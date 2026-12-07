@@ -9,6 +9,7 @@ The best way to store a quantum calculation can change midstream
 A classical computer simulated a 14-qubit circuit. By changing how it grouped the qubits as the calculation unfolded, it cut a key measure of storage complexity in half compared with the best possible fixed grouping order.
 
 Why would order matter?
+
 Imagine lining up people who need to pass messages to their partners. One seating plan works well while the partners stay the same. If the partnerships change, yesterday's ideal arrangement can leave important conversations stretching across the room. In the simulation, the qubits stayed in the same logical circuit. What moved was their place in the computer's description. The software stored the state as a chain of linked pieces. Each link had to carry enough information to preserve the relationships between the qubits on either side. The width of the widest link is called the peak bond dimension.
 
 What happened over 140 operations?
