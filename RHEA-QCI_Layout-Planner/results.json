@@ -1,0 +1,2039 @@
+[
+  {
+    "n": 16,
+    "seed": 1,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00024776700001893914,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0001939669998591853,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 1,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00020101799987060076,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00017623200005800754,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 1,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.000181739000026937,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0001636930001041037,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 1,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.0002911110000241024,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00015776400005051983,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 1,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0005295150001529692,
+      "processed": 17,
+      "methods": {
+        "path": 15,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0005531799999971554,
+      "processed": 17,
+      "methods": {
+        "path": 15,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 1,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 88,
+      "seconds": 0.00032854699998097203,
+      "processed": 23,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 5
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0002375530000335857,
+      "processed": 23,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 4,
+        "breadth_signatures": 1
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 2,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00018192000015915255,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00015875500002948684,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 2,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.0003071060000365833,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0001843330001065624,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 2,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00018422299990561442,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0001699510000889859,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 2,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00017247499999939464,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00016356300011466374,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 2,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0005712170000151673,
+      "processed": 17,
+      "methods": {
+        "path": 15,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0007106230000317737,
+      "processed": 17,
+      "methods": {
+        "path": 15,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 2,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 99,
+      "seconds": 0.0002811069998642779,
+      "processed": 23,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 5
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0002686079999421054,
+      "processed": 23,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 4,
+        "breadth_signatures": 1
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 3,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00016764900010457495,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00021446699997795804,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 3,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.0004031780001696461,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00015714300002400705,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 3,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00019135299999106792,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00015027299991743348,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 3,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.0001614889999927982,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00014504499995382503,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 3,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0004957250000643398,
+      "processed": 17,
+      "methods": {
+        "path": 15,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0005132400001457427,
+      "processed": 17,
+      "methods": {
+        "path": 15,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 3,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 215,
+      "seconds": 0.0005036269999436627,
+      "processed": 23,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 5
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 26,
+      "seconds": 0.0003523020000102406,
+      "processed": 23,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3,
+        "breadth_signatures": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 4,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.0001854350000485283,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00014944100007596717,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 4,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00026768599991555675,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00015144399981181778,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 4,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.0001602679999450629,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0001464370000121562,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 4,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 48,
+      "seconds": 0.00015758299991830427,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 3
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00014707800005453464,
+      "processed": 21,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 3
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 4,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0005298250000578264,
+      "processed": 17,
+      "methods": {
+        "path": 15,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0005631650001305388,
+      "processed": 17,
+      "methods": {
+        "path": 15,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 16,
+    "seed": 4,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 99,
+      "seconds": 0.000278102000038416,
+      "processed": 23,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "search": 5
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.00022777700019105396,
+      "processed": 23,
+      "methods": {
+        "path": 16,
+        "path_plus_edge": 2,
+        "cut_signatures": 4,
+        "breadth_signatures": 1
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 1,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0017465390001234482,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0013417990001016733,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 1,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.001459774000068137,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0013886679998904583,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 1,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0017839950000961835,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0015532529998836253,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 1,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0016088849999960075,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0012920560000111436,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 1,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0010565659999883792,
+      "processed": 33,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0012032940001063253,
+      "processed": 33,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 1,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 727,
+      "seconds": 0.002538612999842371,
+      "processed": 36,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 4
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 164,
+      "seconds": 0.002466275999950085,
+      "processed": 47,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 9,
+        "breadth_signatures": 1,
+        "search": 3
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 2,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0016314289998717868,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0013966900000923488,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 2,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0017804389999582781,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0014469949999238452,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 2,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0017241250000097352,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.001402558999870962,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 2,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0015787799998179253,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0014105610000569868,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 2,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.001252467000085744,
+      "processed": 33,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0013682379999409022,
+      "processed": 33,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 2,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 575,
+      "seconds": 0.0021537319998969906,
+      "processed": 47,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 13
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 151,
+      "seconds": 0.002741143000093871,
+      "processed": 47,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 8,
+        "breadth_signatures": 2,
+        "search": 3
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 3,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.001621893999981694,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.001352765000092404,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 3,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.001766688999850885,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0012815089999094198,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 3,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0013916430000335822,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.001191076000168323,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 3,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0014828879998276534,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0012482509998790192,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 3,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0009701479998511786,
+      "processed": 33,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.001086771000018416,
+      "processed": 33,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 3,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 727,
+      "seconds": 0.0022972449999087985,
+      "processed": 36,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 4
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 164,
+      "seconds": 0.0024618290001399146,
+      "processed": 47,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 9,
+        "breadth_signatures": 1,
+        "search": 3
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 4,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0014980910000303993,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0013800560000163387,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 4,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.0014444710000134364,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0015196419999483624,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 4,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.001634802999888052,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0012320270000145683,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 4,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 352,
+      "seconds": 0.001466022999920824,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 11
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.0013301520000368328,
+      "processed": 45,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 11
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 4,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0007737569999335392,
+      "processed": 33,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0008935750001910492,
+      "processed": 33,
+      "methods": {
+        "path": 31,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 32,
+    "seed": 4,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 574,
+      "seconds": 0.0021655000000464497,
+      "processed": 47,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "search": 13
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 99,
+      "seconds": 0.0025640809999458725,
+      "processed": 47,
+      "methods": {
+        "path": 32,
+        "path_plus_edge": 2,
+        "cut_signatures": 10,
+        "breadth_signatures": 1,
+        "search": 2
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 1,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.01481566099982956,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.012928253999916706,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 1,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.014018529999930252,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.012793332999990525,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 1,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.013605467000161298,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.011837395999918954,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 1,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.014138285999933942,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.012096831000008024,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 1,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.002636909000102605,
+      "processed": 65,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0033197520001522207,
+      "processed": 65,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 1,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 320,
+      "seconds": 0.003057211999930587,
+      "processed": 66,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 2
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 575,
+      "seconds": 0.01781636900000194,
+      "processed": 95,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 18,
+        "breadth_signatures": 6,
+        "search": 5
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 2,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.013320163999878787,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.011918937000018559,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 2,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.01317807400005222,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.011793731000125263,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 2,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.01302921299998161,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.011608507000119062,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 2,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.014686469000025681,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.011602969000023222,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 2,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0020536740000807185,
+      "processed": 65,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0026644390000001295,
+      "processed": 65,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 2,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 320,
+      "seconds": 0.0028336899999885645,
+      "processed": 66,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 2
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 687,
+      "seconds": 0.01949366500002725,
+      "processed": 95,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 22,
+        "breadth_signatures": 1,
+        "search": 6
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 3,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.013820255999917208,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.01151193400005468,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 3,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.01393874199993661,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.013130572999898504,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 3,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.014478460999953313,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.012500338000108968,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 3,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.0152765550001277,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.012684070999966934,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 3,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0028845560000263504,
+      "processed": 65,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0031846499998664513,
+      "processed": 65,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 3,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 320,
+      "seconds": 0.0040918559998317505,
+      "processed": 66,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 2
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 575,
+      "seconds": 0.019304415000078734,
+      "processed": 95,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 22,
+        "breadth_signatures": 2,
+        "search": 5
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 4,
+    "family": "fan",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.015550891000202682,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.01509277199988901,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 4,
+    "family": "fan",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.01578929400011475,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.012974532000043837,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 4,
+    "family": "separated",
+    "cap": 4,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.016100465000135955,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.01349714700018012,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 4,
+    "family": "separated",
+    "cap": 8,
+    "v92": {
+      "status": "feasible",
+      "evaluations": 1728,
+      "seconds": 0.015313037999931112,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "search": 27
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 0,
+      "seconds": 0.013163692000034644,
+      "processed": 93,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 27
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 4,
+    "family": "crossing",
+    "cap": 4,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.003045043999918562,
+      "processed": 65,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    },
+    "v93": {
+      "status": "budget_exhausted",
+      "evaluations": 256,
+      "seconds": 0.0037674839998089737,
+      "processed": 65,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 1
+      }
+    }
+  },
+  {
+    "n": 64,
+    "seed": 4,
+    "family": "crossing",
+    "cap": 8,
+    "v92": {
+      "status": "budget_exhausted",
+      "evaluations": 320,
+      "seconds": 0.0035747889999129256,
+      "processed": 66,
+      "methods": {
+        "path": 63,
+        "path_plus_edge": 1,
+        "search": 2
+      }
+    },
+    "v93": {
+      "status": "feasible",
+      "evaluations": 575,
+      "seconds": 0.02035968900008811,
+      "processed": 95,
+      "methods": {
+        "path": 64,
+        "path_plus_edge": 2,
+        "cut_signatures": 18,
+        "breadth_signatures": 6,
+        "search": 5
+      }
+    }
+  }
+]
