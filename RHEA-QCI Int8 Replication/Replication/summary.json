@@ -1,0 +1,62 @@
+{
+  "time": {
+    "correct": 115,
+    "gains": 0,
+    "losses": 0,
+    "delta": 0,
+    "interval": [
+      0,
+      0
+    ],
+    "mean_nll": 1.128313798699916,
+    "packed_bytes": 4403580,
+    "median_pack_ms": 10.607894000031592,
+    "median_read_ms": 117.96680999987075,
+    "peak_rss_kib": 1084352
+  },
+  "channel": {
+    "correct": 119,
+    "gains": 5,
+    "losses": 1,
+    "delta": 0.020833333333333332,
+    "interval": [
+      0,
+      0.046875
+    ],
+    "mean_nll": 1.1132842356455512,
+    "packed_bytes": 4403580,
+    "median_pack_ms": 11.179201000004468,
+    "median_read_ms": 126.93936849996135,
+    "peak_rss_kib": 1084372
+  },
+  "planned": {
+    "correct": 119,
+    "gains": 4,
+    "losses": 0,
+    "delta": 0.020833333333333332,
+    "interval": [
+      0.005208333333333333,
+      0.041666666666666664
+    ],
+    "mean_nll": 1.0916500724852085,
+    "packed_bytes": 4403580,
+    "median_pack_ms": 18.760261000124956,
+    "median_read_ms": 124.30187850009133,
+    "peak_rss_kib": 1084320
+  },
+  "full": {
+    "correct": 116,
+    "gains": 2,
+    "losses": 1,
+    "delta": 0.005208333333333333,
+    "interval": [
+      -0.010416666666666666,
+      0.026041666666666664
+    ],
+    "mean_nll": 1.097598603189302,
+    "packed_bytes": 17401680,
+    "median_pack_ms": 2.9921155000920407,
+    "median_read_ms": 123.29443599992373,
+    "peak_rss_kib": 1084416
+  }
+}
