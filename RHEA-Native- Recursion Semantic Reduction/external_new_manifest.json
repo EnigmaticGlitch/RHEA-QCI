@@ -1,0 +1,53 @@
+{
+  "source": "https://raw.githubusercontent.com/ayaqen/ai-systems-skills/a291326562b46c6d534d233a6f18400c43e91a99/labs/data/squad-sample.json",
+  "raw_sha256": "871f0021f08fa936f74edfc61ad45bf818d5ded112de103d1ec6ad96a0446777",
+  "cases_sha256": "0dad7e3e585d99f8257753c4b49dbe608618867f3a14dd487877ee78f35a43c6",
+  "attribution": {
+    "dataset": "Stanford Question Answering Dataset (SQuAD) 2.0",
+    "authors": "Pranav Rajpurkar, Robin Jia, and Percy Liang",
+    "homepage": "https://rajpurkar.github.io/SQuAD-explorer/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "upstreamUrl": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+    "upstreamSha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8"
+  },
+  "included": [
+    "5a6cb5c14eec6b001a80a624",
+    "5a66413dc2b11c001a425ec7",
+    "5705e26d75f01819005e76d4",
+    "5a234eef82b03a001a4aa76a",
+    "5a6787d4f038b7001ab0c27a",
+    "5a81ee4b31013a001a334f9d",
+    "5a1c539bb4fb5d00187145fa",
+    "57112686b654c5140001fbd3",
+    "5ad242e5d7d075001a4289a4",
+    "571a484210f8ca1400304fbd",
+    "5725b33f6a3fe71400b8952d",
+    "5ad3ffb3604f3c001a3ffc93",
+    "5725b7f389a1e219009abd5d",
+    "5ad49c34ba00c4001a268d9a",
+    "5a3e2a95378766001a0024af",
+    "5a89117e19b91f001a626f2d",
+    "5725ce4d38643c19005acd4d",
+    "5ad25e17d7d075001a428f12",
+    "5725d34089a1e219009abf50",
+    "5ad0213377cf76001a686b0c",
+    "57264684708984140094c123",
+    "5acfe40a77cf76001a686390",
+    "5acff36377cf76001a6865ee"
+  ],
+  "excluded": [
+    "56ddde6b9a695914005b9628",
+    "56e16182e3433e1400422e28",
+    "57092322efce8f15003a7db0",
+    "570d2417fed7b91900d45c3d",
+    "57105da9a58dae1900cd699e",
+    "5acf774877cf76001a684e96",
+    "5725b81b271a42140099d097",
+    "5725c0f289a1e219009abdf2",
+    "572657d9dd62a815002e8230"
+  ],
+  "screen": "question ID and normalized paragraph equality/containment or SequenceMatcher >=0.92 against archived and v0.41 external passages; malformed annotation excluded",
+  "gold": "any exact annotated answer paired with independently punctuation-segmented sentence containing annotated character span",
+  "engine_sha256": "ec51498e7a87edd4c3eb9832c37c6c9de177c8e7fd6ce116c2d5a1ab0382ab1d"
+}

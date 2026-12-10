@@ -1,0 +1,230 @@
+[
+  [
+    "f01",
+    [
+      "Marianne Keene is also known as M. Keene.",
+      "M. Keene purchased Hawthorn Farm in 1978."
+    ],
+    "When did Marianne Keene buy Hawthorn Farm?",
+    "1978",
+    [
+      1
+    ]
+  ],
+  [
+    "f02",
+    [
+      "Glenwood Observatory is also known as Glenwood Station.",
+      "The council established Glenwood Station in 1932."
+    ],
+    "When did the council found Glenwood Observatory?",
+    "1932",
+    [
+      1
+    ]
+  ],
+  [
+    "f03",
+    [
+      "Irene Holt is a person.",
+      "Bayside Archive is an organization.",
+      "Irene Holt established Bayside Archive in 1998.",
+      "She resigned in 2010."
+    ],
+    "When did Irene Holt resign?",
+    "2010",
+    [
+      3
+    ]
+  ],
+  [
+    "f04",
+    [
+      "The institute was founded by Dr. Elena Rossi in 1954.",
+      "Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      1
+    ]
+  ],
+  [
+    "f05",
+    [
+      "Cedar Hall was designed by an architect named Leon Carr.",
+      "The designer received an award in 1969."
+    ],
+    "When did Leon Carr receive an award?",
+    "1969",
+    [
+      1
+    ]
+  ],
+  [
+    "f06",
+    [
+      "Anita Wynn is a person.",
+      "Rosa Wynn is a person.",
+      "Anita Wynn hired Rosa Wynn in 2007.",
+      "She resigned in 2014."
+    ],
+    "When did Anita Wynn resign?",
+    null,
+    null
+  ],
+  [
+    "f07",
+    [
+      "The borough of Westmere was formerly called West Marsh.",
+      "West Marsh opened its first library in 1890."
+    ],
+    "When did Westmere open its first library?",
+    "1890",
+    [
+      1
+    ]
+  ],
+  [
+    "f08",
+    [
+      "Event F7: The historical society acquired the mill in 1972.",
+      "Correction F8 supersedes F7: The historical society acquired the mill in 1973."
+    ],
+    "When did the historical society acquire the mill?",
+    "1973",
+    [
+      1
+    ]
+  ],
+  [
+    "f09",
+    [
+      "Alba Mercer is also known as A Mercer.",
+      "A Mercer established a workshop in 1985.",
+      "Alba Mercer did not establish a workshop in 1985."
+    ],
+    "When did Alba Mercer found a workshop?",
+    null,
+    null
+  ],
+  [
+    "f10",
+    [
+      "Two researchers, both surnamed Lam, worked on the survey. Lam published the report in 2008."
+    ],
+    "When did Mei Lam publish the report?",
+    null,
+    null
+  ],
+  [
+    "f11",
+    [
+      "The original register gives the opening year as 1902; a later annotation corrects that date to 1904."
+    ],
+    "When was the building opened?",
+    "1904",
+    [
+      0
+    ]
+  ],
+  [
+    "f12",
+    [
+      "Oren Vale is also known as O Vale.",
+      "Mina said “O Vale purchased Oak Farm in 2001.”"
+    ],
+    "When did Oren Vale buy Oak Farm?",
+    null,
+    null
+  ],
+  [
+    "f13",
+    [
+      "Lina Frost is a person.",
+      "Cedar Workshop is an organization.",
+      "Event R1: Lina Frost founded Cedar Workshop in 1990.",
+      "She resigned five years later.",
+      "Correction R2 supersedes R1: Lina Frost founded Cedar Workshop in 1992."
+    ],
+    "In what year did Lina Frost resign?",
+    "1997",
+    [
+      3
+    ]
+  ],
+  [
+    "f14",
+    [
+      "Event T1: Kai Chen visited Harbor Museum in 1991.",
+      "Event T2: Kai Chen visited Harbor Museum in 1998."
+    ],
+    "When did Kai Chen visit Harbor Museum?",
+    null,
+    null
+  ],
+  [
+    "f15",
+    [
+      "The committee chair reported that the deputy approved the proposal. It was withdrawn the following day."
+    ],
+    "Who withdrew the proposal?",
+    null,
+    null
+  ],
+  [
+    "f16",
+    [
+      "Northfield School is also known as Northfield Academy.",
+      "Northfield Academy closed in 2012."
+    ],
+    "When did Northfield School close?",
+    "2012",
+    [
+      1
+    ]
+  ],
+  [
+    "f17",
+    [
+      "Ruth Park joined the association in 2004. The membership list was amended on 6 June 2005."
+    ],
+    "When did Ruth Park join the association?",
+    "2004",
+    [
+      0
+    ]
+  ],
+  [
+    "f18",
+    [
+      "The bridge was rebuilt in 1982, and its predecessor had been demolished two years earlier."
+    ],
+    "When was the predecessor demolished?",
+    "1980",
+    [
+      0
+    ]
+  ],
+  [
+    "f19",
+    [
+      "Weston House is also known as The Lodge.",
+      "Easton House is also known as The Lodge.",
+      "The Lodge opened in 1974."
+    ],
+    "When did Weston House open?",
+    null,
+    null
+  ],
+  [
+    "f20",
+    [
+      "Event P1: The council approved the plan in 2020.",
+      "Correction P2 supersedes P1: The council rejected the plan in 2021."
+    ],
+    "What year is recorded for event P1?",
+    null,
+    null
+  ]
+]

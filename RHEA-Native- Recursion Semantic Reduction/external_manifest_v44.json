@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v2.0.json",
+  "source_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "license": "SQuAD 2.0, Rajpurkar, Jia, Liang; CC BY-SA 4.0; https://rajpurkar.github.io/SQuAD-explorer/",
+  "selection": "FNV1a v44-topic: title ranks first 17 holdout topics; 18 training topics; FNV1a v44:id within class, up to 3200 positives and 1200 negatives training (all 3038 available positives), 210 per class holdout pool; screen against prior evaluation and training, up to 60/class, 6/class/topic",
+  "training_pool_sha256": "41b31be5e2747752fec2f70c88a758e013081863bc75db067b47690fb24317ae",
+  "holdout_pool_sha256": "284874cda39e2da9c264342717ee9fb49d062c45f5d6433900ffe60a4c6658c6",
+  "training_sha256": "c83af85084311c0c07d41110b7a2ebfd44404913e199b087e91fd43c9be7c1b0",
+  "cases_sha256": "85f5c1b80ecdb7057f32860d1616ae07ecdb76f9083e159b5728ce7a1b1898a4",
+  "training_answerable": 3016,
+  "training_unanswerable": 1200,
+  "holdout_answerable": 60,
+  "holdout_unanswerable": 60,
+  "holdout_topics": 16,
+  "excluded": {
+    "overlap": 72
+  },
+  "gate": {
+    "fresh_correct_cited_min": 6,
+    "fresh_unsupported_max": 0,
+    "inherited_losses_max": 0,
+    "controlled_failures_max": 0
+  },
+  "engine_sha256": "d174db9620ddb82f299b7dbf92011663e513d58ac1336dc494a8e8c5a7404c6a",
+  "synthetic_training_sha256": "44a92973a2d20d1fde0dd12fb098c2c07b1a96dcba211786eff3eecd004799b6",
+  "rulebook_digest": "7dd494db39b423011439d743bae409da3f382aaddb0cf31a8d3a5f3e9d3b8f6c"
+}

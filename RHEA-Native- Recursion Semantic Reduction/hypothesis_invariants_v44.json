@@ -1,0 +1,14 @@
+{
+  "late_candidate_revocation": true,
+  "historical_view_preserved": true,
+  "reconcile_after_resolution": true,
+  "both_candidates_retained": true,
+  "explicit_resolution_provenance": true,
+  "same_value_not_identity": true,
+  "no_answer_availability_selection": true,
+  "duplicate_no_additional_root": true,
+  "scope_resolution_isolated": true,
+  "role_qualified": true,
+  "unsupported_span_rejected": true,
+  "negative_constraint_provenance": true
+}

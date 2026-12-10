@@ -1,0 +1,9 @@
+{
+  "controlled_exact_and_abstention": true,
+  "duplicate_root_stable": true,
+  "conflict_revokes": true,
+  "historical_horizon": true,
+  "explicit_scope": true,
+  "elliptical_alternative": true,
+  "agentless_no_invention": true
+}

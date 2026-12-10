@@ -1,0 +1,310 @@
+{
+  "rules": [
+    {
+      "id": "d3969ec0175315ce2e94d77f7230a3bead30314aa2ab337f84c37b6f1eeafefd",
+      "q": [
+        "how",
+        "many",
+        "seats",
+        "were",
+        "allocated",
+        "to",
+        "<X>"
+      ],
+      "s": [
+        "the",
+        "seating",
+        "allotment",
+        "for",
+        "<X>",
+        "comprised",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-capacity-0",
+        "synthetic-capacity-1",
+        "synthetic-capacity-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 6
+    },
+    {
+      "id": "3fa8e6bb0d7a83426be66953a628a74063670567e5615c87f387ca85ed4b604d",
+      "q": [
+        "what",
+        "are",
+        "<X>",
+        "law"
+      ],
+      "s": [
+        "<X>",
+        "law",
+        "are",
+        "<A>"
+      ],
+      "evidence": [
+        "5725c28a271a42140099d14f",
+        "57268b43dd62a815002e88f1"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 2
+    },
+    {
+      "id": "b66786e45fdb4e14f69cefddbfe7e2d9ad722ed1291bf4c8bdbc3eec5921471c",
+      "q": [
+        "what",
+        "are",
+        "the",
+        "<X>",
+        "law"
+      ],
+      "s": [
+        "the",
+        "<X>",
+        "law",
+        "are",
+        "<A>"
+      ],
+      "evidence": [
+        "5725c28a271a42140099d14f",
+        "57268b43dd62a815002e88f1"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 2
+    },
+    {
+      "id": "3b211f667cff68e499a06734fcf0c31ee6b93c63ecbdef3e0124789253ff5d35",
+      "q": [
+        "what",
+        "is",
+        "the",
+        "process",
+        "<X>"
+      ],
+      "s": [
+        "<A>",
+        "is",
+        "the",
+        "process",
+        "<X>"
+      ],
+      "evidence": [
+        "57273a465951b619008f86ff",
+        "57274046dd62a815002e9a12"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 2
+    },
+    {
+      "id": "8434d20a14837f5a968381e1348ab83055369ded86a06b6822ad2846e0df63a0",
+      "q": [
+        "what",
+        "is",
+        "the",
+        "process",
+        "of",
+        "<X>"
+      ],
+      "s": [
+        "<A>",
+        "is",
+        "the",
+        "process",
+        "of",
+        "<X>"
+      ],
+      "evidence": [
+        "57273a465951b619008f86ff",
+        "57274046dd62a815002e9a12"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 2
+    },
+    {
+      "id": "4c063c88ae027c83b6244717c71e04fa62eca025de874813cbe137e579a06c6c",
+      "q": [
+        "what",
+        "nickname",
+        "was",
+        "assigned",
+        "to",
+        "<X>"
+      ],
+      "s": [
+        "the",
+        "informal",
+        "designation",
+        "for",
+        "<X>",
+        "was",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-designation-0",
+        "synthetic-designation-1",
+        "synthetic-designation-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 4
+    },
+    {
+      "id": "18e755c4d436ed6cfff94cc10b6407f45bc1bb678d529e7aa4761cb1292bde81",
+      "q": [
+        "what",
+        "was",
+        "the",
+        "average",
+        "<X>",
+        "size"
+      ],
+      "s": [
+        "the",
+        "average",
+        "<X>",
+        "size",
+        "was",
+        "<A>"
+      ],
+      "evidence": [
+        "5725f8f5ec44d21400f3d7b4",
+        "5725f8f5ec44d21400f3d7b5"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 4
+    },
+    {
+      "id": "8db56d7e2cb1092333e04bc210f4b9aca286ce749ae7d984504df328545f75c3",
+      "q": [
+        "when",
+        "did",
+        "<X>",
+        "commence",
+        "operations"
+      ],
+      "s": [
+        "operational",
+        "commencement",
+        "for",
+        "<X>",
+        "occurred",
+        "in",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-inauguration-0",
+        "synthetic-inauguration-1",
+        "synthetic-inauguration-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 5
+    },
+    {
+      "id": "873ce1f57b41977a334ae689dcfe00485b2b3e3e59fda937f54f62b047896368",
+      "q": [
+        "where",
+        "did",
+        "<X>",
+        "originate"
+      ],
+      "s": [
+        "the",
+        "documented",
+        "provenance",
+        "of",
+        "<X>",
+        "traces",
+        "to",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-origin-0",
+        "synthetic-origin-1",
+        "synthetic-origin-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 4
+    },
+    {
+      "id": "d2d88bb3263392ec31872eaeebb912edd25c8193c1901c7bcc37b1018f38868b",
+      "q": [
+        "which",
+        "institution",
+        "underwrote",
+        "<X>"
+      ],
+      "s": [
+        "financial",
+        "backing",
+        "for",
+        "<X>",
+        "came",
+        "from",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-underwriting-0",
+        "synthetic-underwriting-1",
+        "synthetic-underwriting-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 5
+    },
+    {
+      "id": "03bc534eaacb7b35efde9d49e9d8880a512d8f7c298605a86aec001d8cc58481",
+      "q": [
+        "who",
+        "assumed",
+        "custody",
+        "of",
+        "<X>"
+      ],
+      "s": [
+        "responsibility",
+        "for",
+        "safekeeping",
+        "<X>",
+        "passed",
+        "to",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-custody-0",
+        "synthetic-custody-1",
+        "synthetic-custody-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 5
+    }
+  ],
+  "quarantine": [
+    {
+      "id": "d24ed8874da4340239e0c0d37c372f5f3a6571c584dc625b5ffc2554875ac1ac",
+      "reason": "negative training evidence",
+      "negative_ids": [
+        "synthetic-negative-quarantine"
+      ]
+    }
+  ],
+  "learning": {
+    "positive_examples": 3037,
+    "negative_examples": 1201,
+    "proposals": 22206,
+    "eligible": 15,
+    "dominated": 3,
+    "negative_veto": 1,
+    "pmr_veto": 0,
+    "admitted": 11,
+    "seconds": 4.492898914999387
+  }
+}

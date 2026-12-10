@@ -1,0 +1,324 @@
+[
+  [
+    "nested-property",
+    [
+      "The museum of the Cedar Foundation is Alder Museum.",
+      "The director of Alder Museum is Mara Vale.",
+      "The birthplace of Mara Vale is Nora City."
+    ],
+    "What is the birthplace of the director of the museum of the Cedar Foundation?",
+    "Nora City",
+    [
+      2
+    ]
+  ],
+  [
+    "nested-wrong-root",
+    [
+      "The museum of the Cedar Foundation is Alder Museum.",
+      "The director of Alder Museum is Mara Vale.",
+      "The birthplace of Mara Vale is Nora City."
+    ],
+    "What is the birthplace of the director of the museum of the Birch Foundation?",
+    null,
+    null
+  ],
+  [
+    "nested-missing-terminal",
+    [
+      "The museum of the Cedar Foundation is Alder Museum.",
+      "The director of Alder Museum is Mara Vale."
+    ],
+    "What is the birthplace of the director of the museum of the Cedar Foundation?",
+    null,
+    null
+  ],
+  [
+    "nested-conflict",
+    [
+      "The museum of the Cedar Foundation is Alder Museum.",
+      "The director of Alder Museum is Mara Vale.",
+      "The birthplace of Mara Vale is Nora City.",
+      "The director of Alder Museum is Nora Roe."
+    ],
+    "What is the birthplace of the director of the museum of the Cedar Foundation?",
+    null,
+    null
+  ],
+  [
+    "nested-historical",
+    [
+      "The museum of the Cedar Foundation is Alder Museum.",
+      "The director of Alder Museum is Mara Vale.",
+      "The birthplace of Mara Vale is Nora City.",
+      "The director of Alder Museum is Nora Roe."
+    ],
+    "As of sentence 3, what is the birthplace of the director of the museum of the Cedar Foundation?",
+    "Nora City",
+    [
+      2
+    ]
+  ],
+  [
+    "nested-duplicate",
+    [
+      "The museum of the Cedar Foundation is Alder Museum.",
+      "The director of Alder Museum is Mara Vale.",
+      "The birthplace of Mara Vale is Nora City.",
+      "The birthplace of Mara Vale is Nora City."
+    ],
+    "What is the birthplace of the director of the museum of the Cedar Foundation?",
+    "Nora City",
+    [
+      2
+    ]
+  ],
+  [
+    "nested-negated",
+    [
+      "The museum of the Cedar Foundation is Alder Museum.",
+      "The director of Alder Museum is Mara Vale.",
+      "The birthplace of Mara Vale is Nora City.",
+      "The director of Alder Museum is not Mara Vale."
+    ],
+    "What is the birthplace of the director of the museum of the Cedar Foundation?",
+    null,
+    null
+  ],
+  [
+    "abbreviation",
+    [
+      "The Cedar Observatory, commonly abbreviated CO, is a research institute."
+    ],
+    "What is the Cedar Observatory commonly abbreviated as?",
+    "CO",
+    [
+      0
+    ]
+  ],
+  [
+    "abbreviation-wrong",
+    [
+      "The Cedar Observatory, commonly abbreviated CO, is a research institute."
+    ],
+    "What is the Birch Observatory commonly abbreviated as?",
+    null,
+    null
+  ],
+  [
+    "definition",
+    [
+      "Neural glass is a porous material, such as a synthetic ceramic, which filters light."
+    ],
+    "What is neural glass?",
+    "a porous material",
+    [
+      0
+    ]
+  ],
+  [
+    "definition-conditional",
+    [
+      "If neural glass is a porous material, it filters light."
+    ],
+    "What is neural glass?",
+    null,
+    null
+  ],
+  [
+    "definition-conflict",
+    [
+      "Neural glass is a porous material, such as a synthetic ceramic.",
+      "Neural glass is a dense material."
+    ],
+    "What is neural glass?",
+    null,
+    null
+  ],
+  [
+    "attribute",
+    [
+      "Rhodium is a chemical element with symbol Rh and atomic number 45."
+    ],
+    "The atomic number of rhodium?",
+    "45",
+    [
+      0
+    ]
+  ],
+  [
+    "attribute-swapped",
+    [
+      "Rhodium is a chemical element with symbol Rh and atomic number 45."
+    ],
+    "The atomic number of palladium?",
+    null,
+    null
+  ],
+  [
+    "attribute-possessive",
+    [
+      "Mara Vale's birthplace is Nora City."
+    ],
+    "What is the birthplace of Mara Vale?",
+    "Nora City",
+    [
+      0
+    ]
+  ],
+  [
+    "inverse",
+    [
+      "Mara Vale, a retired astronomer, was the first chair of the Cedar Foundation."
+    ],
+    "Who was the first chair of the Cedar Foundation?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "inverse-wrong-role",
+    [
+      "Mara Vale, a retired astronomer, was the first chair of the Cedar Foundation."
+    ],
+    "Who was the first chair of the Birch Foundation?",
+    null,
+    null
+  ],
+  [
+    "time-adjunct",
+    [
+      "Mara Vale catalogued the manuscripts in October 1981 when the museum reopened."
+    ],
+    "When did Mara Vale catalogue the manuscripts?",
+    "October 1981",
+    [
+      0
+    ]
+  ],
+  [
+    "time-role-swap",
+    [
+      "Mara Vale catalogued the manuscripts in October 1981 when the museum reopened."
+    ],
+    "When did the manuscripts catalogue Mara Vale?",
+    null,
+    null
+  ],
+  [
+    "fronted-adjunct",
+    [
+      "Starting in the late 1970s, Mara Vale catalogued the manuscripts with the goal to preserve them."
+    ],
+    "What did Mara Vale catalogue?",
+    "the manuscripts",
+    [
+      0
+    ]
+  ],
+  [
+    "scope",
+    [
+      "Nora said \u201cThe Cedar Observatory, commonly abbreviated CO, is a research institute.\u201d"
+    ],
+    "According to Nora, what is the Cedar Observatory commonly abbreviated as?",
+    "CO",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    [
+      "Nora said \u201cThe Cedar Observatory, commonly abbreviated CO, is a research institute.\u201d"
+    ],
+    "What is the Cedar Observatory commonly abbreviated as?",
+    null,
+    null
+  ],
+  [
+    "opaque-negation",
+    [
+      "The Cedar Observatory, commonly abbreviated CO, is a research institute.",
+      "The Cedar Observatory is not abbreviated CO."
+    ],
+    "What is the Cedar Observatory commonly abbreviated as?",
+    null,
+    null
+  ],
+  [
+    "alternative",
+    [
+      "Mara Vale catalogued the manuscripts in October 1981 when the museum reopened.",
+      "An alternative account gives November 1982 instead."
+    ],
+    "When did Mara Vale catalogue the manuscripts?",
+    null,
+    null
+  ],
+  [
+    "role-title",
+    [
+      "Starting in 1971, British engineer Mara Vale catalogued the manuscripts with the goal to preserve them."
+    ],
+    "What did Mara Vale catalogue?",
+    "the manuscripts",
+    [
+      0
+    ]
+  ],
+  [
+    "relational-prefix",
+    [
+      "The daughter of Mara Vale catalogued the manuscripts with the goal to preserve them."
+    ],
+    "What did Mara Vale catalogue?",
+    null,
+    null
+  ],
+  [
+    "definition-other-role",
+    [
+      "Neural glass is a porous material, such as a synthetic ceramic.",
+      "The maker of neural glass is a researcher."
+    ],
+    "What is neural glass?",
+    "a porous material",
+    [
+      0
+    ]
+  ],
+  [
+    "abbreviation-other-relation",
+    [
+      "The Cedar Observatory, commonly abbreviated CO, is a research institute.",
+      "The Cedar Observatory is a major institution."
+    ],
+    "What is the Cedar Observatory commonly abbreviated as?",
+    "CO",
+    [
+      0
+    ]
+  ],
+  [
+    "typed-inverse-mismatch",
+    [
+      "Mara Vale was the first chair of the Cedar Foundation."
+    ],
+    "Which city was the first chair of the Cedar Foundation?",
+    null,
+    null
+  ],
+  [
+    "nested-cross-scope",
+    [
+      "The museum of the Cedar Foundation is Alder Museum.",
+      "Nora said \u201cThe director of Alder Museum is Mara Vale.\u201d",
+      "The birthplace of Mara Vale is Nora City."
+    ],
+    "What is the birthplace of the director of the museum of the Cedar Foundation?",
+    null,
+    null
+  ]
+]

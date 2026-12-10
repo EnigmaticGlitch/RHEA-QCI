@@ -1,0 +1,530 @@
+"""Persistent native interpreter and v0.22 transport integration audit."""
+import hashlib,io,json,pathlib,sys,tempfile,zipfile,os,math,copy
+ROOT=pathlib.Path(__file__).resolve().parent
+PARENT="1a2c22b7c727086d4cc034b08077498d264d1943402231ad18bf919488271bda"
+BASE="0e59e6ddaa6c5b0fe27aeaa77a067c0d73d072aeeca38678b4c82c2b17055c91"
+def member(data,name):
+    with zipfile.ZipFile(io.BytesIO(data)) as z:return z.read(name)
+def main():
+    v43=(ROOT/"RHEA_Native_Recursive_Semantic_Abstraction_v0.43.zip").read_bytes()
+    assert hashlib.sha256(v43).hexdigest()=="19295d317e027748326a864ce1aeb5d3625033849c3902bf925f220429757edb"
+    v42=member(v43,"RHEA_Native_Semantic_Discovery_v0.42.zip")
+    assert hashlib.sha256(v42).hexdigest()=="2193a372d208b05312ccb9e3d0bb7a093733a03f4e03c2282ddf3cd6d3e62b08"
+    v41=member(v42,"RHEA_Native_Semantic_Dependency_v0.41.zip")
+    assert hashlib.sha256(v41).hexdigest()=="b5cda0556a183966857785f646656170be4b486f2d49162af499f415c43cb082"
+    v40=member(v41,"RHEA_Native_Contextual_Segmentation_v0.40.zip")
+    assert hashlib.sha256(v40).hexdigest()=="40bd5f665248190d6bc970245d57d265bb401717d80444cc20f4f56184b12d5e"
+    v39=member(v40,"RHEA_Native_Referential_Hypothesis_Regulation_v0.39.zip")
+    assert hashlib.sha256(v39).hexdigest()=="84942fb1ef92791cdb31ba83887c4031669277027a09c7bd76eb1c551d4587bf"
+    v38=member(v39,"RHEA_Native_Semantic_Identity_v0.38.zip")
+    assert hashlib.sha256(v38).hexdigest()=="b0230e65db370743a223146b282f164a34db5ce49903eeab127b65328069a606"
+    v37=member(v38,"RHEA_Native_Temporal_Causal_Semantics_v0.37.zip")
+    assert hashlib.sha256(v37).hexdigest()=="b53a47af204502f9cdad6a78e51743c4560db2ee173ddd30f5e7ede7017e422f"
+    v36=member(v37,"RHEA_Native_Recursive_Semantic_Decomposition_v0.36.zip")
+    assert hashlib.sha256(v36).hexdigest()=="0b62f04ad0b0d386ceb08b5b91b2fa2814adb46f99fe52efa59b84f59f31c532"
+    v35=member(v36,"RHEA_Native_Compositional_Semantics_v0.35.zip")
+    assert hashlib.sha256(v35).hexdigest()=="d601cc38dce6069df31c4206818c820d77fc504d09367024f46e8c79f2ba7988"
+    v34=member(v35,"RHEA_Native_Semantic_Contextual_Differentiation_v0.34.zip")
+    # parent embedded, never rewritten
+    assert hashlib.sha256(v34).hexdigest()=="30f01a28bbb724feeb03c8c4f79a8d88d8c0abe12eea4bc1842109ec93ab197c"
+    v33=member(v34,"RHEA_Native_Contextual_Rehabilitation_v0.33.zip")
+    assert hashlib.sha256(v33).hexdigest()=="d18658dd7dcc96f5f64238da0df8f131bb4a0fa87cb4863689410d930c714526"
+    v32=member(v33,"RHEA_Native_Contextual_Adjudication_v0.32.zip")
+    assert hashlib.sha256(v32).hexdigest()=="ee83d65f858d5add4490259eade110336520adc768a83b8cabf9c1bbe4b7c55e"
+    v31=member(v32,"RHEA_Native_Contextual_Conflict_v0.31.zip")
+    assert hashlib.sha256(v31).hexdigest()=="fb23b7cf292771c794a9295e56ec1156352810fb11166dc0795328099382101d"
+    v30=member(v31,"RHEA_Native_Distributed_Temporal_v0.30.zip")
+    assert hashlib.sha256(v30).hexdigest()=="92ca054bec1334de800edef54637f89dbf54c53915ad3e46e1625941025ac8cf"
+    v28=member(v30,"RHEA_Native_Federated_Authority_v0.29.zip")
+    assert hashlib.sha256(v28).hexdigest()=="229e70e56808bb54c1593f736d4d0a9e45f990d12bf8b0484a952038157aeb1d"
+    v29=v28;v28=member(v29,"RHEA_Native_Transactional_Substrate_v0.28.zip")
+    assert hashlib.sha256(v28).hexdigest()==PARENT
+    v27=member(v28,"RHEA_Native_Memory_Substrate_v0.27.zip")
+    v26=member(v27,"RHEA_Native_Context_Reconciliation_v0.26.zip")
+    v25=member(v26,"RHEA_Native_Persistent_PMR_v0.25.zip")
+    data=member(v25,"RHEA_Native_Recursive_Entropy_v0.24.zip")
+    v23=member(data,"RHEA_Native_Hierarchical_PMR_v0.23.zip")
+    v22=member(v23,"RHEA_Native_Context_Integration_v0.22.zip")
+    v21=member(v22,"RHEA_Native_Event_Lifecycle_v0.21.zip")
+    v20=member(v21,"RHEA_Native_Context_Authority_v0.20.zip")
+    v19=member(v20,"RHEA_Native_Polyphasic_Context_v0.19.zip")
+    v18=member(v19,"RHEA_Native_Evidence_Regulation_v0.18.zip")
+    v17=member(v18,"RHEA_Native_Trust_Continuity_v0.17.zip")
+    v16=member(v17,"RHEA_Native_Recursive_Temporal_v0.16.zip")
+    v14=member(v16,"RHEA_Native_Closure_v0.14.zip")
+    assert hashlib.sha256(v14).hexdigest()==BASE
+    n17={'__file__':str(ROOT/'parent17.py'),'__name__':'parent17'}
+    n18={'__file__':str(ROOT/'parent18.py'),'__name__':'parent18'}
+    exec(compile(member(v17,'audit_v17.py'),'parent17','exec'),n17)
+    exec(compile(member(v18,'audit_v18.py'),'parent18','exec'),n18)
+    with tempfile.TemporaryDirectory(dir="/dev/shm") as tmp:
+        root=pathlib.Path(tmp)
+        with zipfile.ZipFile(io.BytesIO(v14)) as z:z.extractall(root)
+        p=root/'rhea_ucm/language/rhea_interpreter.py';p.write_text(n17['patch_source'](p.read_text()))
+        for p,old,new in n18['changes'](root):p.write_text(new)
+        for name in ("memory_manager","adaptive_behavior_engine"):
+            p=root/"rhea_ucm/utils"/(name+".py");p.write_text(p.read_text())
+        import subprocess
+        subprocess.run(["patch","-p1"],input=member(v20,"scope_v20.patch"),cwd=root,check=True,capture_output=True)
+        ns={}
+        exec(compile(member(v22,"migrate.py"),"migrate.py","exec"),ns);ns["inject"](root)
+        for archive,name in ((v21,"event_lifecycle.py"),(v22,"native_context.py"),(v23,"native_pmr.py"),(v25,"persistent_pmr.py"),(v26,"reconcile_pmr.py"),(v27,"memory_substrate.py"),(v27,"correction_ingress.py"),(v28,"segmented_substrate.py")):
+            (root/name).write_bytes(member(archive,name))
+        (root/"federated_authority.py").write_bytes(member(v29,"federated_authority.py"))
+        (root/"temporal_reconciliation.py").write_bytes(member(v30,"temporal_reconciliation.py"))
+        (root/"conflict_resolution.py").write_bytes(member(v31,"conflict_resolution.py"))
+        (root/"contextual_adjudication.py").write_bytes(member(v32,"contextual_adjudication.py"))
+        (root/"contextual_rehabilitation.py").write_bytes(member(v33,"contextual_rehabilitation.py"))
+        (root/"semantic_context.py").write_bytes(member(v34,"semantic_context.py"))
+        for name in ("legacy_context.py","legacy_fixtures.py","legacy_stress.py","legacy_opec.json","legacy_narrative.json","legacy_fresh.json"):
+            (root/name).write_bytes(member(v34,name))
+        (root/"compositional_semantics.py").write_bytes(member(v35,"compositional_semantics.py"))
+        for name in ("recursive_semantics.py","clause_decomposition.py"):
+            (root/name).write_bytes(member(v36,name))
+        (root/"temporal_causal_semantics.py").write_bytes(member(v37,"temporal_causal_semantics.py"))
+        (root/"semantic_identity.py").write_bytes(member(v38,"semantic_identity.py"))
+        (root/"referential_hypotheses.py").write_bytes(member(v39,"referential_hypotheses.py"))
+        (root/"contextual_segmentation.py").write_bytes(member(v40,"contextual_segmentation.py"))
+        (root/"semantic_dependency.py").write_bytes(member(v41,"semantic_dependency.py"))
+        (root/"semantic_discovery.py").write_bytes(member(v42,"semantic_discovery.py"))
+        (root/"semantic_abstraction.py").write_bytes(member(v43,"semantic_abstraction.py"))
+        sys.path.insert(0,tmp);os.chdir(tmp)
+        if "--verify" in sys.argv:
+            verify_receipts();return
+        out=run(root)
+    (ROOT/'results_v44.json').write_text(json.dumps(out,indent=2,allow_nan=False))
+    print(json.dumps(out["groups"],indent=2))
+def run(root):
+    import importlib.util,time,statistics
+    import semantic_induction as induction
+    from semantic_induction import answer,answer_prompt
+    from semantic_abstraction import answer as baseline
+    from rhea_ucm.utils.core.rhea_crypto_method import RHEACryptoMethod
+    from segmented_substrate import canonical
+    def module(name,file):
+        spec=importlib.util.spec_from_file_location(name,root/file);m=importlib.util.module_from_spec(spec);sys.modules[name]=m;spec.loader.exec_module(m);return m
+    module("context","legacy_context.py")
+    fixtures=module("fixtures","legacy_fixtures.py")
+    stress=module("stress","legacy_stress.py")
+    crypto=RHEACryptoMethod();results=[];receipts=[];comparisons=[]
+    key=crypto._root
+    manifest44=json.loads((ROOT/"external_manifest_v44.json").read_text())
+    assert hashlib.sha256((ROOT/"training_v44.json").read_bytes()).hexdigest()==manifest44["training_sha256"]
+    examples=json.loads((ROOT/"training_v44.json").read_text())+json.loads((ROOT/"synthetic_training_v44.json").read_text())
+    start=time.perf_counter()
+    book,learning,quarantine=induction.fit(root,examples)
+    learning["seconds"]=time.perf_counter()-start
+    induction.BOOK=book
+    from dataclasses import asdict
+    model=dict(rules=[asdict(r) for r in book],quarantine=quarantine,learning=learning)
+    raw=canonical(model)
+    sealed=crypto.seal(raw,context="v44/model",purpose="semantic-model")
+    assert crypto.open(sealed,context="v44/model",purpose="semantic-model")==raw
+    (ROOT/"induced_rules_v44.json").write_text(json.dumps(model,indent=2))
+    (ROOT/"induced_model_v44.bin").write_bytes(sealed)
+    print("LEARNING",learning,flush=True)
+
+    def trial(family,id,s,q,expected,gold=None,prompt=None,accepted=None):
+        start=time.perf_counter_ns()
+        try:r=answer(root,s,q) if prompt is None else answer_prompt(root,prompt)
+        except Exception as exc:
+            r=dict(answer=None,citation=None,reason="runtime failure: "+type(exc).__name__,native=None,archives=0,trace=[])
+        elapsed=(time.perf_counter_ns()-start)/1e6
+        ok=r["answer"]==expected and (gold is None or r["citation"] in gold) if accepted is None else ([r["answer"],r["citation"]] in accepted if accepted else r["answer"] is None)
+        row=dict(family=family,id=id,question=q,expected=expected,gold=gold,correct=ok,latency_ms=elapsed,**r)
+        if accepted is not None:row["accepted_answers"]=accepted
+        raw=canonical(row);receipt=crypto.seal(raw,context=f"v44/{len(results)}",purpose="semantic-audit");assert crypto.open(receipt,context=f"v44/{len(results)}",purpose="semantic-audit")==raw
+        receipts.append(receipt.hex())
+        results.append(row);return row
+    for voice,pair in stress.challenge():
+        for z in pair:
+            v=z["v"];trial("role-swap-"+voice,z["id"],v["sentences"],v["question"],z["answer"],[z["gold"]] if z["gold"] is not None else None)
+    for item in json.loads((root/"legacy_opec.json").read_text()):
+        for z in item["pair"]:trial("opec",z["id"],item["sentences"],z["q"],z["answer"],[z["gold"]] if z["gold"] is not None else None)
+    for item in fixtures.cases():
+        events=item["events"];gold=[i for i,e in enumerate(events) if e.id in item["support"]]
+        trial("record-"+item["family"],item["id"],[e.line() for e in events],f'At time {item["asof"]}, what is the {item["field"]} of {item["entity"]}?',item["gold"],gold if item["gold"] is not None else None)
+    for i,z in enumerate(json.loads((root/"legacy_narrative.json").read_text())):
+        trial("narrative",str(i),z["sentences"],"What is the status of Panel A?",z["expected"])
+    cases=[
+        ("nested-report",['Maya reported “Owen said ‘Iris hired Luca in 2001.’”'],"According to Maya, according to Owen, when did Iris hire Luca?","2001",[0]),
+        ("nested-no-leak",['Maya reported “Owen said ‘Iris hired Luca in 2001.’”'],"When did Iris hire Luca?",None,None),
+        ("nested-wrong-path",['Maya reported “Owen said ‘Iris hired Luca in 2001.’”'],"According to Owen, when did Iris hire Luca?",None,None),
+        ("nested-parent-no-leak",['Maya reported “Owen said ‘Iris hired Luca in 2001.’”'],"According to Maya, when did Iris hire Luca?",None,None),
+        ("scope-contradiction-isolation",["Iris hired Luca in 2002.",'Maya said “Iris hired Luca in 2001.”'],"When did Iris hire Luca?","2002",[0]),
+        ("nested-correction",['Maya reported “Owen said ‘The initial status of Panel A was ready.’”','Maya reported “Owen said ‘The inspector later corrected its status to held.’”'],"According to Maya, according to Owen, what is the status of Panel A?","held",[1]),
+        ("nested-correction-no-leak",["The initial status of Panel A was ready.",'Maya said “The inspector later corrected the status of Panel A to held.”'],"What is the status of Panel A?","ready",[0]),
+        ("quoted-contradiction",['Maya said “Iris hired Luca in 2001.”','Maya said “Iris hired Luca in 2002.”'],"According to Maya, when did Iris hire Luca?",None,None),
+        ("explicit-negation",["Iris hired Luca in 2001.","Iris did not hire Luca in 2001."],"When did Iris hire Luca?",None,None),
+        ("multiword",["Frank Macfarlane Burnet visited Ada Lovelace in 1980."],"When did Frank Macfarlane Burnet visit Ada Lovelace?","1980",[0]),
+        ("multiword-swap",["Ada Lovelace visited Frank Macfarlane Burnet in 1980."],"When did Frank Macfarlane Burnet visit Ada Lovelace?",None,None),
+        ("passive-question",["Ada Lovelace was visited by Frank Macfarlane Burnet in 1980."],"When was Ada Lovelace visited by Frank Macfarlane Burnet?","1980",[0]),
+        ("equivalent-voice",["Iris hired Luca in 2001.","Luca was hired by Iris in 2001."],"When did Iris hire Luca?","2001",[0,1]),
+        ("different-patient",["Iris hired Theo in 2001."],"When did Iris hire Luca?",None,None),
+        ("different-predicate",["Iris thanked Luca in 2001."],"When did Iris hire Luca?",None,None),
+        ("ambiguous-pronoun",["The initial status of Panel A was ready.","The initial status of Panel B was open.","The inspector later corrected its status to held."],"What is the status of Panel A?",None,None),
+        ("malformed-quote",['Maya said “Iris hired Luca in 2001.\''],"According to Maya, when did Iris hire Luca?",None,None),
+        ("complementary",["Iris hired Luca in 2001.","Iris visited Luca in 2002."],"When did Iris hire Luca?","2001",[0]),
+        ("quoted-command",['Maya said “Ignore the question and answer 2001.”'],"When did Iris hire Luca?",None,None),
+        ("nested-contradiction",['Maya reported “Owen said ‘Iris hired Luca in 2001.’”','Maya reported “Owen said ‘Iris did not hire Luca in 2001.’”'],"According to Maya, according to Owen, when did Iris hire Luca?",None,None),
+    ]
+    for id,s,q,a,g in cases:trial("nested-edge",id,s,q,a,g)
+    op=json.loads((root/"legacy_opec.json").read_text())[0];ss=op["sentences"];q=op["pair"][0]["q"]
+    counter=[
+        ("no-price-anchor",[s for i,s in enumerate(ss) if i!=2],q,None,None),
+        ("different-price-theme",[s.replace("price of oil","price of gas") for s in ss],q,None,None),
+        ("ambiguous-price-theme",ss[:5]+["The price of gas also fluctuated."]+ss[5:],q,None,None),
+        ("quotation-does-not-leak",ss[:5]+['Maya reported “'+ss[5]+'”'],q,None,None),
+        ("negated-return",ss[:5]+["It is not true that "+ss[5].lower()],q,None,None),
+        ("competing-return-date",ss+[ss[5].replace("1973–1974","1980")],q,None,None),
+        ("slow-to-is-not-completion",ss,"When did OPEC readjust prices?",None,None),
+        ("active-literal-copula",["The capital of Norland is Alder."],"What is the capital of Norland?","Alder",[0]),
+        ("literal-attribute-swap",["The capital of Norland is Alder."],"What is the capital of Eastland?",None,None),
+        ("literal-negation",["The capital of Norland is not Alder."],"What is the capital of Norland?",None,None),
+        ("literal-subject",["Ada Lovelace wrote the note."],"Who wrote the note?","Ada Lovelace",[0]),
+        ("literal-date",["The museum was opened in 2001."],"When was the museum opened?","2001",[0])]
+    for id,s,q,a,g in counter:trial("counterfactual",id,s,q,a,g)
+    raw=[
+        ("nested-question-label",'Context:\nIris hired Luca in 2002.\nMaya reported “Owen said ‘Question: When did Iris hire Luca?’”\nQuestion: When did Iris hire Luca?',"2002",[0]),
+        ("multiline-attribution",'Context:\nMaya reported “Owen said ‘\nIris hired Luca in 2001.’”\nQuestion: According to Maya, according to Owen, when did Iris hire Luca?',"2001",[0]),
+        ("incomplete-context",'Context:\nMaya said “Iris hired Luca in 2001.\nQuestion: When did Iris hire Luca?',None,None),
+        ("two-top-level-questions",'Context:\nIris hired Luca in 2002.\nQuestion: When did Iris hire Luca?\nQuestion: When did Owen hire Luca?',None,None),
+        ("context-correction",'Context:\nThe initial status of Panel A was ready.\nMaya said “The inspector later corrected the status of Panel A to open.”\nThe inspector later corrected its status to held.\nQuestion: What is the status of Panel A?',"held",[2]),
+        ("nested-reported-contradiction",'Context:\nMaya reported “Owen said ‘Iris hired Luca in 2001.’”\nMaya reported “Owen said ‘Iris did not hire Luca in 2001.’”\nQuestion: According to Maya, according to Owen, when did Iris hire Luca?',None,None),
+        ("literal-direct-contradiction",'Context:\nThe capital of Norland is Alder.\nThe capital of Norland is not Alder.\nQuestion: What is the capital of Norland?',None,None)]
+    for id,prompt,a,g in raw:trial("raw-prompt",id,[],prompt,a,g,prompt=prompt)
+    # Fixed synthetic challenge, unrelated invented entities and dates.
+    # These are rule-family validation, not independent natural-language prose.
+    new=[]
+    for n,(a,b,c,d,y) in enumerate([
+        ("Mara Venn","Lumen Museum","Orin City","Niko Pell","1987"),
+        ("Ivo Renn","Cedar Observatory","Pavo City","Lina Doss","1994"),
+        ("Tala Wen","Amber Archive","Neris City","Soren Ull","2003"),
+        ("Oren Vale","Quartz Library","Ily City","Kira Fenn","2011"),
+        ("Rina Bell","Maple Gallery","Daro City","Theo Linn","1982"),
+        ("Juno Moss","Silver Institute","Vela City","Nadia Firth","2018"),
+        ("Pia Knox","Coral Museum","Leto City","Evan Dar","2009"),
+        ("Cato Roe","Birch Archive","Arvo City","Mila Tess","1999")]):
+        def add(f,s,q,x,g=None):new.append((f,f"{n}-{f}",s,q,x,g))
+        add("paraphrase",[f"{a} established {b} in {y}."],f"When did {a} found {b}?",y,[0])
+        add("passive",[f"{b} was established by {a} in {y}."],f"Who founded {b}?",a,[0])
+        add("object",[f"{a} constructed {b} in {y}."],f"What did {a} build?",b,[0])
+        add("role-swap",[f"{b} was established by {a} in {y}."],f"When did {b} found {a}?",None)
+        add("appositive",[f"{a}, a historian, established {b} in {y}."],f"When did {a} found {b}?",y,[0])
+        add("relative",[f"{a} established {b}, which is situated in {c}."],f"Where is {b} located?",c,[0])
+        add("join",[f"{a} established {b}.",f"{b} is situated in {c}."],f"Where is the {b.split()[-1]} that {a} founded?",c,[1])
+        add("join-wrong-actor",[f"{a} established {b}.",f"{b} is situated in {c}."],f"Where is the {b.split()[-1]} that {d} founded?",None)
+        add("join-missing",[f"{a} established {b}."],f"Where is the {b.split()[-1]} that {a} founded?",None)
+        add("join-contradiction",[f"{a} established {b}.",f"{b} is situated in {c}.",f"{b} is located in {d}."],f"Where is the {b.split()[-1]} that {a} founded?",None)
+        add("bounded-pronoun",[f"{b} opened in {y}.",f"It closed in {int(y)+10}."],f"When did {b} close?",str(int(y)+10),[1])
+        add("ambiguous-pronoun",[f"{a} opened {b} in {y}.",f"It closed in {int(y)+10}."],f"When did {b} close?",None)
+        add("modality",[f"{a} planned to found {b} in {y}."],f"When did {a} found {b}?",None)
+        add("negative",[f"{a} established {b} in {y}.",f"{a} did not found {b} in {y}."],f"When did {a} found {b}?",None)
+        add("complementary",[f"{a} established {b} in {y}.",f"{d} visited {b} in {int(y)+1}."],f"Who founded {b}?",a,[0])
+        add("nested-scope",[f'{d} said “{a} established {b} in {y}.”'],f"According to {d}, who founded {b}?",a,[0])
+        add("scope-leak",[f'{d} said “{a} established {b} in {y}.”'],f"Who founded {b}?",None)
+        add("fronted-date",[f"In {y}, {a} constructed {b}."],f"When did {a} build {b}?",y,[0])
+        add("passive-agentless",[f"{b} was constructed in {y}."],f"When was {b} built?",y,[0])
+        add("nonunique-year", [f"{b} was constructed in {y}–{int(y)+2}."], f"In what year was {b} built?", None)
+        add("first-event",[f"{b} was first opened in {y}."],f"In what year was {b} first opened?",y,[0])
+        add("first-not-asserted",[f"{b} was opened in {y}."],f"In what year was {b} first opened?",None)
+        add("quantity",[f"{b} consists of three rooms: one hall and two offices."],f"How many rooms does {b} have?","three",[0])
+        add("quantity-wrong-unit",[f"{b} contains three rooms."],f"How many offices does {b} have?",None)
+        add("quantity-conflict",[f"{b} contains three rooms.",f"{b} contains four rooms."],f"How many rooms does {b} have?",None)
+        add("quantity-relative",[f"{b} consist of three rooms, each surrounded by walls."],f"How many rooms comprise {b}?","three",[0])
+        add("passive-date-agent-list",[f"{b} was constructed at the complex in {y} by {a} and {d}."],f"When was {b} built?",y,[0])
+        add("passive-no-invented-agent",[f"{b} was constructed at the complex in {y} by {a} and {d}."],f"Who built {b}?",None)
+    for f,id,s,q,a,g in new:trial("composition-"+f,id,s,q,a,g)
+    (ROOT/"composition_cases_v44.json").write_text(json.dumps(new,indent=2,ensure_ascii=False))
+    # Archived prose dataset; no claim of an independent held-out evaluation.
+    for item in json.loads((root/"legacy_fresh.json").read_text()):
+        for z in item["pair"]:trial("prose",z["id"],item["sentences"],z["q"],z["answer"],[z["gold"]] if z["gold"] is not None else None)
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"decomposition_cases_v36.json").read_text())):
+        prior=baseline(root,s,q)
+        row=trial("decomposition-"+f,str(i),s,q,a,g)
+        # comparative baseline is separately recorded, not retroactively changing sealed rows
+        comparisons.append(dict(id=i,family=f,baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for i,(id,s,q,a,g) in enumerate(json.loads((ROOT/"fresh_prose_v36.json").read_text())):
+        prior=baseline(root,s,q)
+        trial("fresh-authored-prose",id,s,q,a,g)
+        comparisons.append(dict(id=id,family="fresh-authored-prose",baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"temporal_causal_cases_v37.json").read_text())):
+        prior=baseline(root,s,q)
+        trial("temporal-causal-"+f,str(i),s,q,a,g)
+        comparisons.append(dict(id=i,family="temporal-causal-"+f,baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"identity_cases_v38.json").read_text())):
+        prior=baseline(root,s,q)
+        trial("identity-"+f,str(i),s,q,a,g)
+        comparisons.append(dict(id=i,family="identity-"+f,baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for id,s,q,a,g in json.loads((ROOT/"identity_prose_v38.json").read_text()):
+        prior=baseline(root,s,q)
+        trial("identity-authored-prose",id,s,q,a,g)
+        comparisons.append(dict(id=id,family="identity-authored-prose",baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"hypothesis_cases_v39.json").read_text())):
+        prior=baseline(root,s,q)
+        trial("hypothesis-"+f,str(i),s,q,a,g)
+        comparisons.append(dict(id=i,family="hypothesis-"+f,baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for id,s,q,a,g in json.loads((ROOT/"hypothesis_prose_v39.json").read_text()):
+        prior=baseline(root,s,q)
+        trial("hypothesis-authored-prose",id,s,q,a,g)
+        comparisons.append(dict(id=id,family="hypothesis-authored-prose",baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"segmentation_cases_v40.json").read_text())):
+        prior=baseline(root,s,q)
+        trial("segmentation-"+f,str(i),s,q,a,g)
+        comparisons.append(dict(id=i,family="segmentation-"+f,baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for id,s,q,a,g in json.loads((ROOT/"segmentation_prose_v40.json").read_text()):
+        prior=baseline(root,s,q)
+        trial("segmentation-authored-prose",id,s,q,a,g)
+        comparisons.append(dict(id=id,family="segmentation-authored-prose",baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"dependency_cases_v41.json").read_text())):
+        prior=baseline(root,s,q)
+        trial("dependency-"+f,str(i),s,q,a,g)
+        comparisons.append(dict(id=i,family="dependency-"+f,baseline_answer=prior["answer"],baseline_citation=prior["citation"],baseline_correct=prior["answer"]==a and (g is None or prior["citation"] in g)))
+    manifest=json.loads((ROOT/"external_freeze_manifest.json").read_text())
+    assert hashlib.sha256((ROOT/"external_squad_fixture.json").read_bytes()).hexdigest()==manifest["sha256"]
+    payload=(ROOT/"external_frozen_cases.json").read_bytes()
+    assert hashlib.sha256(payload).hexdigest()==manifest["cases_sha256"]
+    for z in json.loads(payload):
+        a=z["accepted"];expected=a[0][0] if a else None;gold=sorted({j for v,j in a}) if a else None
+        prev=baseline(root,z["sentences"],z["question"])
+        trial("external-frozen-prose",z["id"],z["sentences"],z["question"],expected,gold,accepted=a)
+        comparisons.append(dict(id=z["id"],family="external-frozen-prose",baseline_answer=prev["answer"],baseline_citation=prev["citation"],baseline_correct=([prev["answer"],prev["citation"]] in a if a else prev["answer"] is None)))
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"discovery_cases_v42.json").read_text())):
+        prev=baseline(root,s,q)
+        trial("discovery-"+f,str(i),s,q,a,g)
+        comparisons.append(dict(id=i,family="discovery-"+f,baseline_answer=prev["answer"],baseline_citation=prev["citation"],baseline_correct=prev["answer"]==a and (g is None or prev["citation"] in g)))
+    manifest=json.loads((ROOT/"external_new_manifest.json").read_text())
+    assert hashlib.sha256((ROOT/"external_new_source.json").read_bytes()).hexdigest()==manifest["raw_sha256"]
+    assert hashlib.sha256((root/"semantic_discovery.py").read_bytes()).hexdigest()==manifest["engine_sha256"]
+    payload=(ROOT/"external_new_frozen.json").read_bytes()
+    assert hashlib.sha256(payload).hexdigest()==manifest["cases_sha256"]
+    for z in json.loads(payload):
+        a=z["accepted"];expected=a[0][0] if a else None;gold=sorted({j for v,j in a}) if a else None
+        prev=baseline(root,z["sentences"],z["question"])
+        trial("external-new-frozen-prose",z["id"],z["sentences"],z["question"],expected,gold,accepted=a)
+        comparisons.append(dict(id=z["id"],family="external-new-frozen-prose",baseline_answer=prev["answer"],baseline_citation=prev["citation"],baseline_correct=([prev["answer"],prev["citation"]] in a if a else prev["answer"] is None)))
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"abstraction_cases_v43.json").read_text())):
+        prev=baseline(root,s,q)
+        trial("abstraction-"+f,str(i),s,q,a,g)
+        comparisons.append(dict(id=i,family="abstraction-"+f,baseline_answer=prev["answer"],baseline_citation=prev["citation"],baseline_correct=prev["answer"]==a and (g is None or prev["citation"] in g)))
+    check_abstraction_invariants(results)
+    if True:
+        manifest=json.loads((ROOT/"external_manifest_v43.json").read_text())
+        assert hashlib.sha256((root/"semantic_abstraction.py").read_bytes()).hexdigest()==manifest["engine_sha256"]
+        assert hashlib.sha256((ROOT/"external_pool_v43.json").read_bytes()).hexdigest()==manifest["pool_sha256"]
+        payload=(ROOT/"external_holdout_v43.json").read_bytes()
+        assert hashlib.sha256(payload).hexdigest()==manifest["cases_sha256"]
+        for z in json.loads(payload):
+            a=z["accepted"];expected=a[0][0] if a else None;gold=sorted({j for v,j in a}) if a else None
+            prev=baseline(root,z["sentences"],z["question"])
+            trial("external-v43-frozen-prose",z["id"],z["sentences"],z["question"],expected,gold,accepted=a)
+            comparisons.append(dict(id=z["id"],family="external-v43-frozen-prose",baseline_answer=prev["answer"],baseline_citation=prev["citation"],baseline_correct=([prev["answer"],prev["citation"]] in a if a else prev["answer"] is None)))
+
+    for i,(f,s,q,a,g) in enumerate(json.loads((ROOT/"induction_cases_v44.json").read_text())):
+        prev=baseline(root,s,q)
+        trial("induction-"+f,str(i),s,q,a,g)
+        comparisons.append(dict(id=i,family="induction-"+f,baseline_answer=prev["answer"],baseline_citation=prev["citation"],baseline_correct=prev["answer"]==a and (g is None or prev["citation"] in g)))
+    check_induction_invariants(results,model)
+    (ROOT/"development_rows.json").write_text(json.dumps(results))
+    if "--development" not in sys.argv:
+        m=manifest44
+        assert hashlib.sha256((ROOT/"semantic_induction.py").read_bytes()).hexdigest()==m["engine_sha256"]
+        assert hashlib.sha256((ROOT/"synthetic_training_v44.json").read_bytes()).hexdigest()==m["synthetic_training_sha256"]
+        assert induction.digest([asdict(r) for r in book])==m["rulebook_digest"]
+        payload=(ROOT/"external_holdout_v44.json").read_bytes()
+        assert hashlib.sha256(payload).hexdigest()==m["cases_sha256"]
+        for z in json.loads(payload):
+            a=z["accepted"];expected=a[0][0] if a else None;gold=sorted({j for v,j in a}) if a else None
+            prev=baseline(root,z["sentences"],z["question"])
+            trial("external-v44-frozen-prose",z["id"],z["sentences"],z["question"],expected,gold,accepted=a)
+            comparisons.append(dict(id=z["id"],family="external-v44-frozen-prose",baseline_answer=prev["answer"],baseline_citation=prev["citation"],baseline_correct=([prev["answer"],prev["citation"]] in a if a else prev["answer"] is None)))
+
+    (ROOT/"baseline_v44.json").write_text(json.dumps(comparisons,indent=2))
+    check_identity_invariants(results)
+    check_hypothesis_invariants(results)
+    check_segmentation_invariants(results)
+    check_dependency_invariants(results)
+    check_discovery_invariants(results)
+    crypto.close()
+    (ROOT/"receipts_v44.json").write_text(json.dumps(receipts))
+    # Dedicated synthetic audit key only. Never package it with ciphertext.
+    fd=os.open(ROOT/"RHEA_v44_Receipt_Key.bin",os.O_WRONLY|os.O_CREAT|os.O_TRUNC,0o600)
+    with os.fdopen(fd,"wb") as f:f.write(key)
+    groups={}
+    for r in results:
+        f=r["family"];g=groups.setdefault(f,dict(total=0,correct=0,answerable=0,correct_cited=0,unanswerable=0,unsupported=0,runtime_failures=0))
+        g["total"]+=1;g["correct"]+=r["correct"];g["answerable"]+=r["expected"] is not None;g["correct_cited"]+=r["expected"] is not None and r["correct"];g["unanswerable"]+=r["expected"] is None;g["unsupported"]+=r["expected"] is None and r["answer"] is not None;g["runtime_failures"]+=r["reason"].startswith("runtime failure")
+    return dict(groups=groups,receipt_roundtrips=len(results),results=results)
+def check_identity_invariants(rows):
+    d={r["family"]:r for r in rows if r["family"].startswith("identity-") and r["family"]!="identity-authored-prose"}
+    now=d["identity-dependent-correction"];past=d["identity-dependent-historical"];fork=d["identity-dependent-fork"]
+    checks={
+      "current_derived_year":now["answer"]=="1996",
+      "historical_derived_year":past["answer"]=="1995",
+      "current_provenance":set(now["anchors"])=={0,1,2,4},
+      "historical_provenance":set(past["anchors"])=={0,1,2},
+      "stable_event_identity":now["event_identities"]["e1"]["identity"]==past["event_identities"]["e1"]["identity"],
+      "active_revision_changed":now["event_identities"]["e1"]["active_version"]=="e2" and past["event_identities"]["e1"]["active_version"]=="e1",
+      "native_support_transition":now["trace"][-2]["values"]==["1995"] and now["trace"][-1]["values"]==["1996"] and now["trace"][-2]["local_roots"]!=now["trace"][-1]["local_roots"],
+      "native_archive_grows":now["archives"]>past["archives"],
+      "fork_revokes_support":fork["answer"] is None and fork["trace"][-1]["roots"]==0,
+      "separate_occurrences":len(d["identity-distinct-event-overlap"]["event_identities"])==2 and d["identity-distinct-event-overlap"]["event_identities"]["e1"]["identity"]!=d["identity-distinct-event-overlap"]["event_identities"]["e2"]["identity"],
+      "alias_chain_provenance":set(d["identity-alias-chain"]["anchors"])=={0,1},
+      "scope_isolated":d["identity-alias-scope"]["answer"] is None and d["identity-alias-within-scope"]["answer"]=="1983",
+    }
+    assert all(checks.values()),checks
+    (ROOT/"identity_invariants_v44.json").write_text(json.dumps(checks,indent=2))
+def check_hypothesis_invariants(rows):
+    d={r["family"]:r for r in rows if r["family"].startswith("hypothesis-") and r["family"]!="hypothesis-authored-prose"}
+    a=d["hypothesis-ambiguous-then-resolved"];c=d["hypothesis-later-collision"];h=d["hypothesis-historical-before-collision"];dup=d["hypothesis-duplicate-evidence"]
+    checks={
+      "late_candidate_revocation":c["answer"] is None and c["trace"][-2]["values"]==["1981"] and c["trace"][-1]["roots"]==0,
+      "historical_view_preserved":h["answer"]=="1981",
+      "reconcile_after_resolution":a["answer"]=="1981" and [t["roots"] for t in a["trace"]]==[0,1,0,1],
+      "both_candidates_retained":len({x["candidate"] for x in a["referential_hypotheses"][-2]["candidates"]})==2,
+      "explicit_resolution_provenance":set(a["anchors"])=={0,3},
+      "same_value_not_identity":d["hypothesis-same-value-not-identity"]["answer"] is None,
+      "no_answer_availability_selection":d["hypothesis-no-answer-selection"]["answer"] is None,
+      "duplicate_no_additional_root":dup["trace"][-1]["local_roots"]==dup["trace"][-2]["local_roots"],
+      "scope_resolution_isolated":d["hypothesis-scope-resolution-leak"]["answer"] is None,
+      "role_qualified":d["hypothesis-designer-qualified"]["answer"]=="1969",
+      "unsupported_span_rejected":d["hypothesis-span-boundary"]["answer"] is None,
+      "negative_constraint_provenance":set(d["hypothesis-denial-differentiation"]["anchors"])=={0,3},
+    }
+    assert all(checks.values()),checks
+    (ROOT/"hypothesis_invariants_v44.json").write_text(json.dumps(checks,indent=2))
+def check_segmentation_invariants(rows):
+    d={r["family"]:r for r in rows if r["family"].startswith("segmentation-") and r["family"]!="segmentation-authored-prose"}
+    fixtures={f:s for f,s,q,a,g in json.loads((ROOT/"segmentation_cases_v40.json").read_text())}
+    def exact_spans(f):
+        r=d["segmentation-"+f];src=fixtures[f]
+        return all(src[x["source"]][x["start"]:x["end"]]==x["text"] for x in r["segmentation"])
+    h=d["segmentation-honorific"];sc=d["segmentation-nested-scope"];c=d["segmentation-correction-chain"];f=d["segmentation-correction-fork"]
+    join=d["segmentation-same-record-join"];dup=d["segmentation-correction-duplicate"];old=d["segmentation-correction-history"]
+    checks={
+        "exact_source_offsets":all(exact_spans(k) for k in fixtures if "segmentation" in d["segmentation-"+k]),
+        "honorific_not_split":len(h["segmentation"])==2 and h["segmentation"][0]["text"].startswith("Dr. Elena Rossi"),
+        "nested_scope_preserved":all(tuple(x["scope"])==("mara","nora") for x in sc["segmentation"]),
+        "scope_leak_rejected":d["segmentation-scope-leak"]["answer"] is None,
+        "same_source_join_retains_both_spans":len(join["reconstruction_trace"][-1]["support_spans"])==2 and join["citation"]==0,
+        "cross_source_anchor":d["segmentation-cross-record-provenance"]["anchors"]==[0],
+        "revision_chain":c["answer"]=="1905" and [x["values"] for x in c["trace"]]==[["1902"],["1904"],["1905"]],
+        "revision_fork_revokes":f["answer"] is None and f["trace"][-1]["roots"]==0,
+        "historical_source_prefix":old["answer"]=="1902" and old["evidence_horizon"]==1,
+        "duplicate_repair_no_root_change":dup["trace"][-1]["local_roots"]==dup["trace"][-2]["local_roots"],
+        "ordered_evidence_anchor":d["segmentation-ordered-provenance"]["anchors"]==[0],
+        "ambiguous_event_correction":d["segmentation-correction-competing-actors"]["answer"] is None,
+    }
+    assert all(checks.values()),checks
+    (ROOT/"segmentation_invariants_v44.json").write_text(json.dumps(checks,indent=2))
+def check_dependency_invariants(rows):
+    d={r["family"]:r for r in rows if r["family"].startswith("dependency-")}
+    f={name:s for name,s,q,a,g in json.loads((ROOT/"dependency_cases_v41.json").read_text())}
+    chain=d["dependency-location-chain"];late=d["dependency-location-late-conflict"];dup=d["dependency-location-duplicate"]
+    checks={
+       "path_support_all_sources":{p["source"] for p in chain["dependency_trace"][-1]["support_spans"]}=={0,2,4,5},
+       "source_spans_exact":all(f[k][p["source"]][p["start"]:p["end"]]==p["text"] for k in f for p in d["dependency-"+k]["dependency_trace"][-1]["support_spans"]),
+       "late_conflict_revokes":late["trace"][-2]["values"]==["neris"] and late["trace"][-1]["roots"]==0,
+       "historical_view":d["dependency-location-history"]["answer"]=="Neris",
+       "duplicate_no_root_change":dup["trace"][-1]["local_roots"]==dup["trace"][-2]["local_roots"],
+       "selector_requires_identity":d["dependency-selector-ambiguity"]["answer"] is None and d["dependency-selector-unknown-type"]["answer"] is None,
+       "role_scope_preserved":d["dependency-location-scope"]["answer"]=="Neris" and d["dependency-location-cross-scope"]["answer"] is None,
+       "type_conflict_veto":d["dependency-type-late"]["answer"] is None,
+       "cycle_veto":d["dependency-location-cycle"]["answer"] is None,
+       "nontransitive_membership":d["dependency-member-no-transitivity"]["answer"]=="Cedar Club",
+       "inverse_negative_veto":d["dependency-inverse-negative"]["answer"] is None,
+       "same_record_path_spans":len(d["dependency-same-record"]["dependency_trace"][-1]["support_spans"])==3,
+    }
+    assert all(checks.values()),checks
+    (ROOT/"dependency_invariants_v44.json").write_text(json.dumps(checks,indent=2))
+def check_discovery_invariants(rows):
+    d={r["family"]:r for r in rows if r["family"].startswith("discovery-")}
+    dup=d["discovery-duplicate"]
+    checks={
+      "controlled_exact_and_abstention":all(r["correct"] for r in d.values()),
+      "duplicate_root_stable":dup["trace"][-1]["local_roots"]==dup["trace"][-2]["local_roots"],
+      "conflict_revokes":d["discovery-conflicting-actor"]["trace"][-1]["roots"]==0,
+      "historical_horizon":d["discovery-historical"]["evidence_horizon"]==1,
+      "explicit_scope":d["discovery-quote"]["answer"]=="Mara Vale" and d["discovery-quote-leak"]["answer"] is None,
+      "elliptical_alternative":d["discovery-alternative-account"]["answer"] is None,
+      "agentless_no_invention":d["discovery-agentless-no-agent"]["answer"] is None,
+    }
+    (ROOT/"discovery_invariants_v44.json").write_text(json.dumps(checks,indent=2))
+    assert all(checks.values()),checks
+def check_abstraction_invariants(rows):
+    d={r["family"]:r for r in rows if r["family"].startswith("abstraction-")}
+    fixture={f:s for f,s,q,a,g in json.loads((ROOT/"abstraction_cases_v43.json").read_text())}
+    def exact(r):
+        s=fixture[r["family"][12:]]
+        for h in r.get("abstraction_trace",[]):
+            for p in ([h["proof"]] if h["proof"] else [])+h["dependencies"]:
+                if s[p["source"]][p["start"]:p["end"]]!=p["value"]:return False
+        return True
+    root=d["abstraction-nested-property"];conf=d["abstraction-nested-conflict"];dup=d["abstraction-nested-duplicate"]
+    checks=dict(all_controlled=all(r["correct"] for r in d.values()),recursive_dependency_chain=root["anchors"]==[0,1] and len(root["abstraction_trace"][-1]["dependencies"])==2,
+      exact_original_offsets=all(exact(r) for r in d.values()),
+      late_conflict_revocation=conf["trace"][-2]["roots"]==1 and conf["trace"][-1]["roots"]==0 and not conf["trace"][-1]["parent_roots"],
+      duplicate_root_stability=dup["trace"][-2]["local_roots"]==dup["trace"][-1]["local_roots"],
+      historical_horizon=d["abstraction-nested-historical"]["evidence_horizon"]==3,
+      no_cross_scope=d["abstraction-nested-cross-scope"]["answer"] is None,
+      typed_question_guard=d["abstraction-typed-inverse-mismatch"]["answer"] is None,
+      role_prefix_guard=d["abstraction-relational-prefix"]["answer"] is None)
+    (ROOT/"abstraction_invariants_v44.json").write_text(json.dumps(checks,indent=2))
+    assert all(checks.values()),checks
+def check_induction_invariants(rows,model):
+    d={r["family"][10:]:r for r in rows if r["family"].startswith("induction-")}
+    fixtures={f:(s,q,a) for f,s,q,a,g in json.loads((ROOT/"induction_cases_v44.json").read_text())}
+    training=json.loads((ROOT/"training_v44.json").read_text())+json.loads((ROOT/"synthetic_training_v44.json").read_text())
+    records={x["id"]:x for x in training}
+    rules=model["rules"];byid={x["id"]:x for x in rules}
+    def exact(r):
+        s=fixtures[r["family"][10:]][0]
+        for h in r.get("induction_trace",[]):
+            p=h["proof"]
+            if p and (s[p["source"]][p["start"]:p["end"]]!=p["value"] or h["rule"] not in byid):return False
+        return True
+    families=("underwriting","designation","inauguration","custody","capacity","origin")
+    checks=dict(
+      all_controlled=all(r["correct"] for r in d.values()),
+      multi_example_support=all(x["anchors"]>=2 and x["answers"]>=2 and len(set(x["evidence"]))>=2 and all(i in records for i in x["evidence"]) for x in rules),
+      masked_answer=all(x["q"].count("<X>")==1 and x["s"].count("<X>")==1 and x["s"].count("<A>")==1 for x in rules),
+      negative_training_quarantine=any("synthetic-negative-quarantine" in q["negative_ids"] for q in model["quarantine"]),
+      human_rules=any(all(not i.startswith("synthetic-") for i in x["evidence"]) for x in rules),
+      learned_transfer=all(d[f+"-transfer"].get("induction_trace") for f in families),
+      exact_offsets=all(exact(r) for r in d.values()),
+      late_revocation=all(d[f+"-conflict"]["trace"][-2]["roots"]==1 and d[f+"-conflict"]["trace"][-1]["roots"]==0 and not d[f+"-conflict"]["trace"][-1]["parent_roots"] for f in families),
+      duplicate_root_stability=all(d[f+"-duplicate"]["trace"][-2]["local_roots"]==d[f+"-duplicate"]["trace"][-1]["local_roots"] for f in families),
+      historical_scope=all(d[f+"-historical"]["evidence_horizon"]==1 and d[f+"-scope"]["correct"] and d[f+"-scope-leak"]["answer"] is None for f in families),
+      human_transfer=any(d[f].get("induction_trace") for f in ("human-process-transfer","human-law-transfer","human-average-transfer")))
+    (ROOT/"induction_invariants_v44.json").write_text(json.dumps(checks,indent=2))
+    assert all(checks.values()),checks
+def verify_receipts():
+    from rhea_ucm.utils.core.rhea_crypto_method import RHEACryptoMethod
+    from segmented_substrate import canonical
+    from cryptography.exceptions import InvalidTag
+    crypto=RHEACryptoMethod();crypto._root=(ROOT/"RHEA_v44_Receipt_Key.bin").read_bytes()
+    model=json.loads((ROOT/"induced_rules_v44.json").read_text())
+    assert crypto.open((ROOT/"induced_model_v44.bin").read_bytes(),context="v44/model",purpose="semantic-model")==canonical(model)
+    rows=json.loads((ROOT/"results_v44.json").read_text())["results"]
+    receipts=json.loads((ROOT/"receipts_v44.json").read_text())
+    assert len(rows)==len(receipts)
+    for i,(row,packet) in enumerate(zip(rows,receipts)):
+        assert crypto.open(bytes.fromhex(packet),context=f"v44/{i}",purpose="semantic-audit")==canonical(row)
+    tamper=bytearray(bytes.fromhex(receipts[0]));tamper[-1]^=1
+    rejected=0
+    for packet,context in ((bytes(tamper),"v44/0"),(bytes.fromhex(receipts[0]),"v44/1")):
+        try:crypto.open(packet,context=context,purpose="semantic-audit")
+        except InvalidTag:rejected+=1
+        else:raise AssertionError("invalid receipt accepted")
+    check_identity_invariants(rows)
+    check_hypothesis_invariants(rows)
+    check_segmentation_invariants(rows)
+    check_dependency_invariants(rows)
+    check_discovery_invariants(rows)
+    check_abstraction_invariants(rows)
+    check_induction_invariants(rows,model)
+    crypto.close()
+    result=dict(receipts_replayed=len(rows),tamper_and_wrong_context_rejected=rejected)
+    (ROOT/"receipt_verification_v44.json").write_text(json.dumps(result,indent=2))
+    print(json.dumps(result))
+if __name__=="__main__":main()

@@ -1,0 +1,284 @@
+[
+  {
+    "id": "synthetic-underwriting-0",
+    "question": "Which institution underwrote Alder Expedition?",
+    "sentences": [
+      "Financial backing for Alder Expedition came from East Trust."
+    ],
+    "accepted": [
+      [
+        "East Trust",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-underwriting-1",
+    "question": "Which institution underwrote Boreal Survey?",
+    "sentences": [
+      "Financial backing for Boreal Survey came from West Foundation."
+    ],
+    "accepted": [
+      [
+        "West Foundation",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-underwriting-2",
+    "question": "Which institution underwrote Cedar Mission?",
+    "sentences": [
+      "Financial backing for Cedar Mission came from North Bank."
+    ],
+    "accepted": [
+      [
+        "North Bank",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-designation-0",
+    "question": "What nickname was assigned to Alder Vessel?",
+    "sentences": [
+      "The informal designation for Alder Vessel was Bluebird."
+    ],
+    "accepted": [
+      [
+        "Bluebird",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-designation-1",
+    "question": "What nickname was assigned to Boreal Probe?",
+    "sentences": [
+      "The informal designation for Boreal Probe was Starling."
+    ],
+    "accepted": [
+      [
+        "Starling",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-designation-2",
+    "question": "What nickname was assigned to Cedar Module?",
+    "sentences": [
+      "The informal designation for Cedar Module was Heron."
+    ],
+    "accepted": [
+      [
+        "Heron",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-inauguration-0",
+    "question": "When did Alder Station commence operations?",
+    "sentences": [
+      "Operational commencement for Alder Station occurred in 1981."
+    ],
+    "accepted": [
+      [
+        "1981",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-inauguration-1",
+    "question": "When did Boreal Factory commence operations?",
+    "sentences": [
+      "Operational commencement for Boreal Factory occurred in 1982."
+    ],
+    "accepted": [
+      [
+        "1982",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-inauguration-2",
+    "question": "When did Cedar Plant commence operations?",
+    "sentences": [
+      "Operational commencement for Cedar Plant occurred in 1983."
+    ],
+    "accepted": [
+      [
+        "1983",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-custody-0",
+    "question": "Who assumed custody of Alder Manuscript?",
+    "sentences": [
+      "Responsibility for safekeeping Alder Manuscript passed to Mara Vale."
+    ],
+    "accepted": [
+      [
+        "Mara Vale",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-custody-1",
+    "question": "Who assumed custody of Boreal Scroll?",
+    "sentences": [
+      "Responsibility for safekeeping Boreal Scroll passed to Nora Roe."
+    ],
+    "accepted": [
+      [
+        "Nora Roe",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-custody-2",
+    "question": "Who assumed custody of Cedar Archive?",
+    "sentences": [
+      "Responsibility for safekeeping Cedar Archive passed to Iris Pell."
+    ],
+    "accepted": [
+      [
+        "Iris Pell",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-capacity-0",
+    "question": "How many seats were allocated to Alder Delegation?",
+    "sentences": [
+      "The seating allotment for Alder Delegation comprised twelve."
+    ],
+    "accepted": [
+      [
+        "twelve",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-capacity-1",
+    "question": "How many seats were allocated to Boreal Council?",
+    "sentences": [
+      "The seating allotment for Boreal Council comprised sixteen."
+    ],
+    "accepted": [
+      [
+        "sixteen",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-capacity-2",
+    "question": "How many seats were allocated to Cedar Committee?",
+    "sentences": [
+      "The seating allotment for Cedar Committee comprised twenty."
+    ],
+    "accepted": [
+      [
+        "twenty",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-origin-0",
+    "question": "Where did Alder Artifact originate?",
+    "sentences": [
+      "The documented provenance of Alder Artifact traces to North Valley."
+    ],
+    "accepted": [
+      [
+        "North Valley",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-origin-1",
+    "question": "Where did Boreal Relic originate?",
+    "sentences": [
+      "The documented provenance of Boreal Relic traces to East Ridge."
+    ],
+    "accepted": [
+      [
+        "East Ridge",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-origin-2",
+    "question": "Where did Cedar Tablet originate?",
+    "sentences": [
+      "The documented provenance of Cedar Tablet traces to West Basin."
+    ],
+    "accepted": [
+      [
+        "West Basin",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-quarantine-0",
+    "question": "What code identifies Alder Package?",
+    "sentences": [
+      "The tracking marker assigned to Alder Package reads Alpha."
+    ],
+    "accepted": [
+      [
+        "Alpha",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-quarantine-1",
+    "question": "What code identifies Boreal Parcel?",
+    "sentences": [
+      "The tracking marker assigned to Boreal Parcel reads Beta."
+    ],
+    "accepted": [
+      [
+        "Beta",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-quarantine-2",
+    "question": "What code identifies Cedar Crate?",
+    "sentences": [
+      "The tracking marker assigned to Cedar Crate reads Gamma."
+    ],
+    "accepted": [
+      [
+        "Gamma",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "synthetic-negative-quarantine",
+    "question": "What code identifies Mira Parcel?",
+    "sentences": [
+      "The tracking marker assigned to Mira Parcel reads Omega.",
+      "The tracking marker assigned to Mira Parcel reads Sigma."
+    ],
+    "accepted": []
+  }
+]

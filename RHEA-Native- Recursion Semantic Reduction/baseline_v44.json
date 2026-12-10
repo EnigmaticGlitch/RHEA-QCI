@@ -1,0 +1,5028 @@
+[
+  {
+    "id": 0,
+    "family": "coord",
+    "baseline_answer": "1994",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "coord-second",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "shared",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "three",
+    "baseline_answer": "2003",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "subject-relative",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "relative-inner",
+    "baseline_answer": "1994",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "contrast",
+    "baseline_answer": "Emil",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "join",
+    "baseline_answer": "Flint City",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "conditional",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "disjunction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "quote",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "quote-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "ambiguous-coordination",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "nested-relative",
+    "baseline_answer": "2003",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "unsupported-branch",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "temporal",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "before",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "passive-shared-hazard",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "modal-scope-hazard",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "date-order-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "nested-quote",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "semicolons",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "contrast-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p01",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "1972",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p02",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "1989",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p03",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "2007",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p04",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "Mercer City",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p05",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "1934",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p06",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p07",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p08",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p09",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p10",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "early nineteenth century",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p11",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "A series of droughts",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p12",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "Two",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p13",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p14",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "several years later",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p15",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "six",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p16",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p17",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p18",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p19",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "1904",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p20",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "temporal-causal-absolute-period",
+    "baseline_answer": "the early nineteenth century",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "temporal-causal-period-not-year",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "temporal-causal-period-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "temporal-causal-period-role-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "temporal-causal-nominalization",
+    "baseline_answer": "early nineteenth century",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "temporal-causal-nominalization-ambiguity",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "temporal-causal-relative-surface",
+    "baseline_answer": "three years later",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "temporal-causal-relative-year",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "temporal-causal-relative-cross-sentence",
+    "baseline_answer": "1983",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "temporal-causal-vague-offset",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "temporal-causal-vague-relative",
+    "baseline_answer": "several years later",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "temporal-causal-missing-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "temporal-causal-ambiguous-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "temporal-causal-relative-earlier",
+    "baseline_answer": "1978",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "temporal-causal-relative-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "temporal-causal-relative-confirmation",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "temporal-causal-scope-isolation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "temporal-causal-scope-with-anchor",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "temporal-causal-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "temporal-causal-causal-force",
+    "baseline_answer": "Flooding",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "temporal-causal-causal-actor-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "temporal-causal-causal-object-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "temporal-causal-mere-sequence",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "temporal-causal-causal-because",
+    "baseline_answer": "the bridge collapsed",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "temporal-causal-causal-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "temporal-causal-causal-modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "temporal-causal-causal-conditional",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 27,
+    "family": "temporal-causal-causal-quoted",
+    "baseline_answer": "Flooding",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "temporal-causal-causal-no-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "temporal-causal-causal-multiple",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "temporal-causal-causal-not-transitive",
+    "baseline_answer": "The closure",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 31,
+    "family": "temporal-causal-quantity-occupy",
+    "baseline_answer": "Five",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "temporal-causal-quantity-unit",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 33,
+    "family": "temporal-causal-quantity-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 34,
+    "family": "temporal-causal-quantity-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 35,
+    "family": "temporal-causal-quantity-modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 36,
+    "family": "temporal-causal-anchor-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 37,
+    "family": "temporal-causal-anchor-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 38,
+    "family": "temporal-causal-relative-chain",
+    "baseline_answer": "1985",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 39,
+    "family": "temporal-causal-observation-not-event",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 40,
+    "family": "temporal-causal-relative-directional",
+    "baseline_answer": "several years later",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 41,
+    "family": "temporal-causal-because-modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 42,
+    "family": "temporal-causal-cause-after",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 43,
+    "family": "temporal-causal-cause-negated-clause",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 44,
+    "family": "temporal-causal-one-year",
+    "baseline_answer": "1981",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 45,
+    "family": "temporal-causal-same-sentence-anchor-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 46,
+    "family": "temporal-causal-same-sentence-event-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 47,
+    "family": "temporal-causal-same-sentence-anchor-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 48,
+    "family": "temporal-causal-recorded-not-occurrence",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "identity-alias-actor",
+    "baseline_answer": "1983",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "identity-alias-query",
+    "baseline_answer": "1983",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "identity-alias-patient",
+    "baseline_answer": "1983",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "identity-alias-both",
+    "baseline_answer": "1983",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "identity-alias-chain",
+    "baseline_answer": "1983",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "identity-alias-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "identity-alias-cycle",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "identity-alias-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "identity-alias-role-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "identity-alias-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "identity-alias-within-scope",
+    "baseline_answer": "1983",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "identity-alias-negative-declaration",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "identity-pronoun-person",
+    "baseline_answer": "1995",
+    "baseline_citation": 3,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "identity-pronoun-organization",
+    "baseline_answer": "1995",
+    "baseline_citation": 3,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "identity-pronoun-ambiguous",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "identity-pronoun-untyped",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "identity-pronoun-cross-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "identity-pronoun-gap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "identity-pronoun-relative",
+    "baseline_answer": "1995",
+    "baseline_citation": 3,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "identity-event-initial",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "identity-event-correction",
+    "baseline_answer": "1984",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "identity-event-historical",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "identity-event-chain",
+    "baseline_answer": "1985",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "identity-event-reordered",
+    "baseline_answer": "1984",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "identity-event-fork",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "identity-event-missing",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "identity-event-duplicate",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 27,
+    "family": "identity-event-id-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "identity-event-role-change",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "identity-event-cycle",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "identity-event-scope",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 31,
+    "family": "identity-event-scope-dangling",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "identity-event-unrelated",
+    "baseline_answer": "2001",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 33,
+    "family": "identity-event-alias-correction",
+    "baseline_answer": "1984",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 34,
+    "family": "identity-event-asof-invalid",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 35,
+    "family": "identity-event-unmarked-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 36,
+    "family": "identity-event-two-occurrences",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 37,
+    "family": "identity-event-two-occurrences-id",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 38,
+    "family": "identity-dependent-correction",
+    "baseline_answer": "1996",
+    "baseline_citation": 3,
+    "baseline_correct": true
+  },
+  {
+    "id": 39,
+    "family": "identity-dependent-historical",
+    "baseline_answer": "1995",
+    "baseline_citation": 3,
+    "baseline_correct": true
+  },
+  {
+    "id": 40,
+    "family": "identity-dependent-fork",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 41,
+    "family": "identity-dependent-contradiction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 42,
+    "family": "identity-unresolved-pronoun-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 43,
+    "family": "identity-distinct-event-overlap",
+    "baseline_answer": "1985",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 44,
+    "family": "identity-nested-scope-identity",
+    "baseline_answer": "1983",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 45,
+    "family": "identity-historical-alias",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f01",
+    "family": "identity-authored-prose",
+    "baseline_answer": "1978",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "f02",
+    "family": "identity-authored-prose",
+    "baseline_answer": "1932",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "f03",
+    "family": "identity-authored-prose",
+    "baseline_answer": "2010",
+    "baseline_citation": 3,
+    "baseline_correct": true
+  },
+  {
+    "id": "f04",
+    "family": "identity-authored-prose",
+    "baseline_answer": "1981",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "f05",
+    "family": "identity-authored-prose",
+    "baseline_answer": "1969",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "f06",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f07",
+    "family": "identity-authored-prose",
+    "baseline_answer": "1890",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "f08",
+    "family": "identity-authored-prose",
+    "baseline_answer": "1973",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "f09",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f10",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f11",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f12",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f13",
+    "family": "identity-authored-prose",
+    "baseline_answer": "1997",
+    "baseline_citation": 3,
+    "baseline_correct": true
+  },
+  {
+    "id": "f14",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f15",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f16",
+    "family": "identity-authored-prose",
+    "baseline_answer": "2012",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "f17",
+    "family": "identity-authored-prose",
+    "baseline_answer": "2004",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "f18",
+    "family": "identity-authored-prose",
+    "baseline_answer": "1980",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "f19",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f20",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "hypothesis-surname",
+    "baseline_answer": "1981",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "hypothesis-surname-query",
+    "baseline_answer": "1981",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "hypothesis-surname-collision",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "hypothesis-later-collision",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "hypothesis-historical-before-collision",
+    "baseline_answer": "1981",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "hypothesis-explicit-resolution",
+    "baseline_answer": "1981",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "hypothesis-resolution-not-other",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "hypothesis-resolution-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "hypothesis-no-answer-selection",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "hypothesis-surname-role-blocker",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "hypothesis-wrong-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "hypothesis-same-scope",
+    "baseline_answer": "1981",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "hypothesis-designer",
+    "baseline_answer": "1969",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "hypothesis-designer-collision",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "hypothesis-designer-qualified",
+    "baseline_answer": "1969",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "hypothesis-designer-wrong",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "hypothesis-historical-alias",
+    "baseline_answer": "1890",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "hypothesis-historical-alias-collision",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "hypothesis-historical-alias-no-date",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "hypothesis-negated-reference",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "hypothesis-modal-reference",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "hypothesis-same-date-ambiguity",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "hypothesis-explicit-name-not-short",
+    "baseline_answer": "1981",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "hypothesis-conflicting-year",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "hypothesis-negated-year",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "hypothesis-scope-resolution-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "hypothesis-opaque-name-blocker",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 27,
+    "family": "hypothesis-opaque-modal-blocker",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "hypothesis-designer-direct",
+    "baseline_answer": "1969",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "hypothesis-designer-direct-collision",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "hypothesis-explicit-surname-distinct",
+    "baseline_answer": "1983",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 31,
+    "family": "hypothesis-same-value-not-identity",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "hypothesis-span-boundary",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 33,
+    "family": "hypothesis-duplicate-evidence",
+    "baseline_answer": "1981",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 34,
+    "family": "hypothesis-denial-differentiation",
+    "baseline_answer": "1981",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 35,
+    "family": "hypothesis-ambiguous-then-resolved",
+    "baseline_answer": "1981",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "p01",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": "1991",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "p02",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p03",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": "2003",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "p04",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": "1889",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "p05",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p06",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p07",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p08",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": "1991",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "p09",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p10",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": "2000",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": "p11",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p12",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p13",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p14",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p15",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p16",
+    "family": "hypothesis-authored-prose",
+    "baseline_answer": "1994",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "segmentation-multi-source",
+    "baseline_answer": "2004",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "segmentation-second-sentence",
+    "baseline_answer": "2005",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "segmentation-cross-record-provenance",
+    "baseline_answer": "1985",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "segmentation-same-record-join",
+    "baseline_answer": "Orin City",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "segmentation-compound-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "segmentation-compound-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "segmentation-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "segmentation-honorific",
+    "baseline_answer": "1981",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "segmentation-honorific-collision",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "segmentation-initial",
+    "baseline_answer": "1978",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "segmentation-scope",
+    "baseline_answer": "2005",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "segmentation-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "segmentation-nested-scope",
+    "baseline_answer": "2005",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "segmentation-history",
+    "baseline_answer": "2004",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "segmentation-unresolved-description",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "segmentation-decade",
+    "baseline_answer": "1994",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "segmentation-decade-anchor-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "segmentation-decade-actor-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "segmentation-decade-cross-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "segmentation-predecessor",
+    "baseline_answer": "1980",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "segmentation-predecessor-ambiguity",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "segmentation-predecessor-not-current",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "segmentation-correction",
+    "baseline_answer": "1904",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "segmentation-correction-cross-record",
+    "baseline_answer": "1904",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "segmentation-correction-history",
+    "baseline_answer": "1902",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "segmentation-correction-chain",
+    "baseline_answer": "1905",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "segmentation-correction-fork",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 27,
+    "family": "segmentation-correction-missing",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "segmentation-correction-wrong-entity",
+    "baseline_answer": "1902",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "segmentation-correction-modal",
+    "baseline_answer": "1902",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "segmentation-correction-unqualified",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 31,
+    "family": "segmentation-correction-scope",
+    "baseline_answer": "1902",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "segmentation-correction-passive",
+    "baseline_answer": "1904",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 33,
+    "family": "segmentation-correction-competing-actors",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 34,
+    "family": "segmentation-correction-unmarked-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 35,
+    "family": "segmentation-correction-duplicate",
+    "baseline_answer": "1904",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 36,
+    "family": "segmentation-decade-anchor-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 37,
+    "family": "segmentation-decade-outcome-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 38,
+    "family": "segmentation-predecessor-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 39,
+    "family": "segmentation-correction-asof-same-record",
+    "baseline_answer": "1904",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 40,
+    "family": "segmentation-ordered-former",
+    "baseline_answer": "a deputy",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 41,
+    "family": "segmentation-ordered-latter",
+    "baseline_answer": "a secretary",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 42,
+    "family": "segmentation-ordered-missing",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 43,
+    "family": "segmentation-ordered-ambiguous",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 44,
+    "family": "segmentation-ordered-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 45,
+    "family": "segmentation-ordered-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 46,
+    "family": "segmentation-ordered-provenance",
+    "baseline_answer": "a secretary",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": "p01",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "1972",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p02",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "1890",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p03",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p04",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "2010",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p05",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "1985",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p06",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p07",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "1932",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p08",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "1950",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p09",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "1970",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p10",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p11",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p12",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p13",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "a deputy",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p14",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p15",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": "1967",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p16",
+    "family": "segmentation-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "dependency-location-chain",
+    "baseline_answer": "Neris",
+    "baseline_citation": 5,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "dependency-location-city",
+    "baseline_answer": "Orin City",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "dependency-location-inline",
+    "baseline_answer": "Neris",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "dependency-location-within",
+    "baseline_answer": "Neris",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "dependency-location-reverse",
+    "baseline_answer": "Neris",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "dependency-location-reverse-untyped",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "dependency-location-missing-type",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "dependency-location-type-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "dependency-location-branch",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "dependency-location-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "dependency-location-cycle",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "dependency-location-late-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "dependency-location-history",
+    "baseline_answer": "Neris",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "dependency-location-duplicate",
+    "baseline_answer": "Neris",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "dependency-location-scope",
+    "baseline_answer": "Neris",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "dependency-location-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "dependency-location-cross-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "dependency-location-modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "dependency-selector-chain",
+    "baseline_answer": "Neris",
+    "baseline_citation": 4,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "dependency-selector-ambiguity",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "dependency-selector-unknown-type",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "dependency-selector-wrong-actor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "dependency-member-direct",
+    "baseline_answer": "Cedar Club",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "dependency-member-no-transitivity",
+    "baseline_answer": "Cedar Club",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "dependency-member-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "dependency-member-ambiguity",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "dependency-location-descriptive",
+    "baseline_answer": "Neris",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 27,
+    "family": "dependency-same-record",
+    "baseline_answer": "Neris",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "dependency-location-place-role",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "dependency-location-negated-type",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "dependency-inverse-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 31,
+    "family": "dependency-base-not-containment",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "dependency-nonspatial-intermediate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 33,
+    "family": "dependency-selector-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 34,
+    "family": "dependency-long-chain",
+    "baseline_answer": "Sera",
+    "baseline_citation": 5,
+    "baseline_correct": true
+  },
+  {
+    "id": 35,
+    "family": "dependency-type-late",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 36,
+    "family": "dependency-membership-not-location",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "56ddde6b9a695914005b9628",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "56ddde6b9a695914005b9629",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "56ddde6b9a695914005b962a",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5ad39d53604f3c001a3fe8d3",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad39d53604f3c001a3fe8d4",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "56e16182e3433e1400422e28",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5ad5316b5b96ef001a10ab76",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "56e16839cd28a01900c67887",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "56e16839cd28a01900c67888",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "56e16839cd28a01900c67889",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5ad532575b96ef001a10ab7f",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad532575b96ef001a10ab80",
+    "family": "external-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "discovery-novel-active",
+    "baseline_answer": "Mara Vale",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "discovery-novel-object",
+    "baseline_answer": "the specimens",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "discovery-novel-time",
+    "baseline_answer": "1981",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "discovery-novel-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "discovery-passive-agent",
+    "baseline_answer": "Mara Vale",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "discovery-passive-time",
+    "baseline_answer": "1981",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "discovery-passive-wrong-patient",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "discovery-appositive",
+    "baseline_answer": "Mara Vale",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "discovery-appositive-role",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "discovery-preposition",
+    "baseline_answer": "Mara Vale",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "discovery-preposition-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "discovery-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "discovery-modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "discovery-conditional",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "discovery-opaque-role",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "discovery-conflicting-actor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "discovery-conflicting-year",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "discovery-quote",
+    "baseline_answer": "Mara Vale",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "discovery-quote-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "discovery-duplicate",
+    "baseline_answer": "Mara Vale",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "discovery-label",
+    "baseline_answer": "a seed record",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "discovery-label-wrong",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "discovery-label-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "discovery-date-interval",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "discovery-year-unique",
+    "baseline_answer": "1981",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "discovery-scope-contradiction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "discovery-unknown-predicate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 27,
+    "family": "discovery-adjacent-no-inference",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "discovery-historical",
+    "baseline_answer": "Mara Vale",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "discovery-passive-role-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "discovery-agentless-passive",
+    "baseline_answer": "1981",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 31,
+    "family": "discovery-agentless-no-agent",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "discovery-alternative-account",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a6cb5c14eec6b001a80a624",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a66413dc2b11c001a425ec7",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5705e26d75f01819005e76d4",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": "SoCal",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a234eef82b03a001a4aa76a",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a6787d4f038b7001ab0c27a",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a81ee4b31013a001a334f9d",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a1c539bb4fb5d00187145fa",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "57112686b654c5140001fbd3",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5ad242e5d7d075001a4289a4",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "571a484210f8ca1400304fbd",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5725b33f6a3fe71400b8952d",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": "October 1973",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3ffb3604f3c001a3ffc93",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5725b7f389a1e219009abd5d",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": "a body of treaties and legislation",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad49c34ba00c4001a268d9a",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a3e2a95378766001a0024af",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a89117e19b91f001a626f2d",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5725ce4d38643c19005acd4d",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5ad25e17d7d075001a428f12",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5725d34089a1e219009abf50",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": "the concept Distributed Adaptive Message Block Switching",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad0213377cf76001a686b0c",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "57264684708984140094c123",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5acfe40a77cf76001a686390",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5acff36377cf76001a6865ee",
+    "family": "external-new-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "abstraction-nested-property",
+    "baseline_answer": "Nora City",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "abstraction-nested-wrong-root",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "abstraction-nested-missing-terminal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "abstraction-nested-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "abstraction-nested-historical",
+    "baseline_answer": "Nora City",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "abstraction-nested-duplicate",
+    "baseline_answer": "Nora City",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "abstraction-nested-negated",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "abstraction-abbreviation",
+    "baseline_answer": "CO",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "abstraction-abbreviation-wrong",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "abstraction-definition",
+    "baseline_answer": "a porous material",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "abstraction-definition-conditional",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "abstraction-definition-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "abstraction-attribute",
+    "baseline_answer": "45",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "abstraction-attribute-swapped",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "abstraction-attribute-possessive",
+    "baseline_answer": "Nora City",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "abstraction-inverse",
+    "baseline_answer": "Mara Vale",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "abstraction-inverse-wrong-role",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "abstraction-time-adjunct",
+    "baseline_answer": "October 1981",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "abstraction-time-role-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "abstraction-fronted-adjunct",
+    "baseline_answer": "the manuscripts",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "abstraction-scope",
+    "baseline_answer": "CO",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "abstraction-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "abstraction-opaque-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "abstraction-alternative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "abstraction-role-title",
+    "baseline_answer": "the manuscripts",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "abstraction-relational-prefix",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "abstraction-definition-other-role",
+    "baseline_answer": "a porous material",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 27,
+    "family": "abstraction-abbreviation-other-relation",
+    "baseline_answer": "CO",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "abstraction-typed-inverse-mismatch",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "abstraction-nested-cross-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "57297bc9af94a219006aa4c8",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57286bf84b864d19001649d4",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "570d2556fed7b91900d45c4b",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572654e2708984140094c2b9",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fe393947a6a140053cdbd",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5733a560d058e614000b5f7a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726ddf6f1498d1400e8ee06",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727cb4b2ca10214002d967a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726a34bf1498d1400e8e59e",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "56de4c324396321400ee27ac",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "571c9074dd7acb1400e4c103",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5705edcd52bb8914006896cc",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fb059947a6a140053cb81",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57300200b2c2fd140056872a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726431aec44d21400f3dd16",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5710f4b8b654c5140001fa46",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5728fc2eaf94a219006a9ec7",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572a03086aef0514001551a3",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572a18a4af94a219006aa7e3",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57297bc9af94a219006aa4c9",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572a12386aef051400155237",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57286bf84b864d19001649d5",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57264b3edd62a815002e80ac",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572654e2708984140094c2b8",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fe393947a6a140053cdbe",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726ddf6f1498d1400e8ee07",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5728809f2ca10214002da410",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5728df634b864d1900164fe6",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572996c73f37b319004784b3",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "571c9074dd7acb1400e4c102",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726c3da708984140094d0da",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572987e46aef051400154fa4",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5705edcd52bb8914006896cd",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "573403394776f419006616e0",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726431aec44d21400f3dd17",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5725be0f271a42140099d11b",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5710f4b8b654c5140001fa45",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572a03086aef0514001551a2",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "570960cf200fba1400367f04",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57286bf84b864d19001649d6",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5725fabc89a1e219009ac12c",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5737898f1c45671900574498",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5728659f4b864d190016498a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57264b3edd62a815002e80ab",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "56de15dbcffd8e1900b4b5c8",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fe393947a6a140053cdbb",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "56e1cbe2cd28a01900c67baf",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5710e9f8a58dae1900cd6b33",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726ddf6f1498d1400e8ee04",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572649d8f1498d1400e8db3a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "571c9074dd7acb1400e4c101",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5705edcd52bb8914006896ce",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57266c015951b619008f7238",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "570960cf200fba1400367f05",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5725fabc89a1e219009ac12b",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5737898f1c45671900574499",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "56de15dbcffd8e1900b4b5c9",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726c19add62a815002e8f8d",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727aeac3acd2414000de987",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5710e9f8a58dae1900cd6b32",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5ad41260604f3c001a400242",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad27f33d7d075001a429754",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad03b0b77cf76001a686e93",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a8241e631013a001a335364",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad13ef3645df0001a2d138c",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a25e4a2ef59cd001a623d0e",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a81f28431013a001a334fb2",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a0c7fb2f5590b0018dab448",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a6381d868151a001a922324",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a636c5a68151a001a9222c8",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a2c1622bfd06b001a5ae9e0",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a58e3833e1742001a15ce84",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad28035d7d075001a4297a7",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad40c2d604f3c001a40004a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4f8255b96ef001a10a812",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad40432604f3c001a3ffdbf",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a55068b134fea001a0e180d",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a2c0a5abfd06b001a5ae995",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad41813604f3c001a4003dd",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad02fda77cf76001a686d8e",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad27f33d7d075001a429753",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3a8fe604f3c001a3feb07",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad03b0b77cf76001a686e92",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a81f28431013a001a334fb3",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a6381d868151a001a922325",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a636c5a68151a001a9222c9",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a8917433b2508001a72a4b2",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a58e3833e1742001a15ce85",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a892d303b2508001a72a4ef",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a838a2ee60761001a2eb797",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad40955604f3c001a3fff2d",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a0c7edcf5590b0018dab43a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a55068b134fea001a0e180e",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a2c0a5abfd06b001a5ae994",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad41813604f3c001a4003de",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a7b0ec521c2de001afe9d1f",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad27f33d7d075001a429752",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3a8fe604f3c001a3feb06",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad03b0b77cf76001a686e91",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a8917433b2508001a72a4b3",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a892d303b2508001a72a4ee",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a838a2ee60761001a2eb796",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad40c2d604f3c001a40004c",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a836273e60761001a2eb641",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4bcc45b96ef001a109ea0",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a55319c134fea001a0e19ba",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a38d2f9a4b263001a8c193d",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad41813604f3c001a4003df",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4bdbd5b96ef001a109edb",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a669800f038b7001ab0c03c",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a25ab1bef59cd001a623c32",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad26367d7d075001a429102",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4e61e5b96ef001a10a5af",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3ad60604f3c001a3fec03",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a838a2ee60761001a2eb795",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3bbcc604f3c001a3feed0",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a38d2f9a4b263001a8c193e",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad25efad7d075001a428f5a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a25e4a2ef59cd001a623d0a",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4bdbd5b96ef001a109edc",
+    "family": "external-v43-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "induction-underwriting-transfer",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 1,
+    "family": "induction-underwriting-wrong-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "induction-underwriting-wrong-slot",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "induction-underwriting-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "induction-underwriting-duplicate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 5,
+    "family": "induction-underwriting-historical",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 6,
+    "family": "induction-underwriting-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 7,
+    "family": "induction-underwriting-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "induction-underwriting-negated",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "induction-underwriting-alternative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "induction-designation-transfer",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 11,
+    "family": "induction-designation-wrong-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "induction-designation-wrong-slot",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "induction-designation-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "induction-designation-duplicate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 15,
+    "family": "induction-designation-historical",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 16,
+    "family": "induction-designation-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 17,
+    "family": "induction-designation-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "induction-designation-negated",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "induction-designation-alternative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "induction-inauguration-transfer",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 21,
+    "family": "induction-inauguration-wrong-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "induction-inauguration-wrong-slot",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "induction-inauguration-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "induction-inauguration-duplicate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 25,
+    "family": "induction-inauguration-historical",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 26,
+    "family": "induction-inauguration-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 27,
+    "family": "induction-inauguration-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "induction-inauguration-negated",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "induction-inauguration-alternative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "induction-custody-transfer",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 31,
+    "family": "induction-custody-wrong-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "induction-custody-wrong-slot",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 33,
+    "family": "induction-custody-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 34,
+    "family": "induction-custody-duplicate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 35,
+    "family": "induction-custody-historical",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 36,
+    "family": "induction-custody-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 37,
+    "family": "induction-custody-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 38,
+    "family": "induction-custody-negated",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 39,
+    "family": "induction-custody-alternative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 40,
+    "family": "induction-capacity-transfer",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 41,
+    "family": "induction-capacity-wrong-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 42,
+    "family": "induction-capacity-wrong-slot",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 43,
+    "family": "induction-capacity-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 44,
+    "family": "induction-capacity-duplicate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 45,
+    "family": "induction-capacity-historical",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 46,
+    "family": "induction-capacity-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 47,
+    "family": "induction-capacity-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 48,
+    "family": "induction-capacity-negated",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 49,
+    "family": "induction-capacity-alternative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 50,
+    "family": "induction-origin-transfer",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 51,
+    "family": "induction-origin-wrong-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 52,
+    "family": "induction-origin-wrong-slot",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 53,
+    "family": "induction-origin-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 54,
+    "family": "induction-origin-duplicate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 55,
+    "family": "induction-origin-historical",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 56,
+    "family": "induction-origin-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 57,
+    "family": "induction-origin-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 58,
+    "family": "induction-origin-negated",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 59,
+    "family": "induction-origin-alternative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 60,
+    "family": "induction-quarantine",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 61,
+    "family": "induction-human-process-transfer",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 62,
+    "family": "induction-human-process-role-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 63,
+    "family": "induction-human-law-transfer",
+    "baseline_answer": "clear documentation",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 64,
+    "family": "induction-human-law-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 65,
+    "family": "induction-human-average-transfer",
+    "baseline_answer": "8 square meters",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 66,
+    "family": "induction-human-average-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "572fdc34a23a5019007fca97",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727cebc2ca10214002d96f1",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727478cf1498d1400e8f59d",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57337ea24776f41900660bd1",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fcd86947a6a140053ccde",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5733fd66d058e614000b6735",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fdc34a23a5019007fca96",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727cebc2ca10214002d96f2",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727afa82ca10214002d93c5",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727478cf1498d1400e8f59e",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57268527708984140094c8bf",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fcd86947a6a140053ccdd",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5733fd66d058e614000b6736",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fe288a23a5019007fcad9",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57265d08708984140094c397",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727cebc2ca10214002d96f3",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57286dfa2ca10214002da333",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727afa82ca10214002d93c4",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57340b1bd058e614000b6869",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5733fd66d058e614000b6737",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57287ee3ff5b5019007da274",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fe288a23a5019007fcad8",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57286dfa2ca10214002da332",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572f65e9b2c2fd14005680cb",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57300a9a04bcaa1900d77064",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726f0e35951b619008f82f7",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57287ee3ff5b5019007da275",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fdc34a23a5019007fca93",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572fc5a1947a6a140053cc8a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5727afa82ca10214002d93c6",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572f65e9b2c2fd14005680cc",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57300a9a04bcaa1900d77065",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57339ad74776f41900660e87",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57287ee3ff5b5019007da276",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57261f9f271a42140099d4aa",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726241189a1e219009ac2e1",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726edecdd62a815002e957f",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57339ad74776f41900660e86",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "570d26efb3d812140066d492",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5733f8dc4776f419006615fa",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57261f9f271a42140099d4ab",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726241189a1e219009ac2e0",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "570d26efb3d812140066d493",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572a0bebaf94a219006aa76f",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5733f8dc4776f419006615fb",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57261f9f271a42140099d4ac",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "570d26efb3d812140066d490",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57286fa83acd2414000df9e6",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57274a1edd62a815002e9a9b",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57261dab38643c19005ad03a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "570d26efb3d812140066d491",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57274a1edd62a815002e9a9c",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726887e708984140094c91a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5726887e708984140094c91b",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5729f0db6aef051400155126",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57274a1edd62a815002e9a9a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572a135daf94a219006aa79f",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5729f0db6aef051400155127",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "572a0f073f37b31900478682",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "57332b66d058e614000b575a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "5a6cb7ce4eec6b001a80a63a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3b826604f3c001a3fee4b",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a580ab1770dc0001aeeff7b",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a665549846392001a1e1ad8",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad28098d7d075001a4297b9",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a591a5f3e1742001a15cf8a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a580ab1770dc0001aeeff7c",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a665549846392001a1e1ad9",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad28098d7d075001a4297b8",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4cf8e5b96ef001a10a149",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a8235a931013a001a3352d7",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad400f0604f3c001a3ffcf3",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a57cc97770dc0001aeefd88",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a679f83f038b7001ab0c364",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4cf8e5b96ef001a10a148",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a7505e497ca42001a521de4",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad5489b5b96ef001a10ac2c",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad400f0604f3c001a3ffcf2",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4bea25b96ef001a109ef7",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a8251c231013a001a3353f1",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a580ab1770dc0001aeeff7a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a67a898f038b7001ab0c3f6",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a679f83f038b7001ab0c365",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad5036c5b96ef001a10a984",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a6ce6b54eec6b001a80a6a8",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a57f717770dc0001aeeff07",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad5489b5b96ef001a10ac2b",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4f3a25b96ef001a10a758",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad400f0604f3c001a3ffcf1",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4bea25b96ef001a109ef6",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a8251c231013a001a3353f0",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a0c7cb3f5590b0018dab42a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a67a898f038b7001ab0c3f7",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a679f83f038b7001ab0c366",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a63772268151a001a9222f4",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad5036c5b96ef001a10a985",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3a01a604f3c001a3fe973",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a7505e497ca42001a521de2",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad5489b5b96ef001a10ac2a",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad4f3a25b96ef001a10a759",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad400f0604f3c001a3ffcf0",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a8251c231013a001a3353f3",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad546c75b96ef001a10ac0e",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a0c7cb3f5590b0018dab42b",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a67a898f038b7001ab0c3f4",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad5036c5b96ef001a10a986",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3a01a604f3c001a3fe972",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a7505e497ca42001a521de3",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad28861d7d075001a42993e",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a8251c231013a001a3353f2",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad50bb95b96ef001a10aaae",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad546c75b96ef001a10ac0f",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a0c7cb3f5590b0018dab42c",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad3a01a604f3c001a3fe971",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad28861d7d075001a42993f",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad40cdb604f3c001a400093",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a7505e497ca42001a521de1",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad40cdb604f3c001a400092",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5a63772268151a001a9222f0",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "5ad5489b5b96ef001a10ac2e",
+    "family": "external-v44-frozen-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  }
+]

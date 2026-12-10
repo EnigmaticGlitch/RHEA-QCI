@@ -1,0 +1,373 @@
+[
+  {
+    "id": "56ddde6b9a695914005b9628",
+    "question": "In what country is Normandy located?",
+    "sentences": [
+      "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France.",
+      "They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their leader Rollo, agreed to swear fealty to King Charles III of West Francia.",
+      "Through generations of assimilation and mixing with the native Frankish and Roman-Gaulish populations, their descendants would gradually merge with the Carolingian-based cultures of West Francia.",
+      "The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century, and it continued to evolve over the succeeding centuries."
+    ],
+    "accepted": [
+      [
+        "France",
+        0
+      ]
+    ],
+    "source_ranges": [
+      [
+        0,
+        166
+      ],
+      [
+        167,
+        374
+      ],
+      [
+        375,
+        570
+      ],
+      [
+        571,
+        742
+      ]
+    ]
+  },
+  {
+    "id": "56ddde6b9a695914005b9629",
+    "question": "When were the Normans in Normandy?",
+    "sentences": [
+      "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France.",
+      "They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their leader Rollo, agreed to swear fealty to King Charles III of West Francia.",
+      "Through generations of assimilation and mixing with the native Frankish and Roman-Gaulish populations, their descendants would gradually merge with the Carolingian-based cultures of West Francia.",
+      "The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century, and it continued to evolve over the succeeding centuries."
+    ],
+    "accepted": [
+      [
+        "10th and 11th centuries",
+        0
+      ],
+      [
+        "in the 10th and 11th centuries",
+        0
+      ]
+    ],
+    "source_ranges": [
+      [
+        0,
+        166
+      ],
+      [
+        167,
+        374
+      ],
+      [
+        375,
+        570
+      ],
+      [
+        571,
+        742
+      ]
+    ]
+  },
+  {
+    "id": "56ddde6b9a695914005b962a",
+    "question": "From which countries did the Norse originate?",
+    "sentences": [
+      "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France.",
+      "They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their leader Rollo, agreed to swear fealty to King Charles III of West Francia.",
+      "Through generations of assimilation and mixing with the native Frankish and Roman-Gaulish populations, their descendants would gradually merge with the Carolingian-based cultures of West Francia.",
+      "The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century, and it continued to evolve over the succeeding centuries."
+    ],
+    "accepted": [
+      [
+        "Denmark, Iceland and Norway",
+        1
+      ]
+    ],
+    "source_ranges": [
+      [
+        0,
+        166
+      ],
+      [
+        167,
+        374
+      ],
+      [
+        375,
+        570
+      ],
+      [
+        571,
+        742
+      ]
+    ]
+  },
+  {
+    "id": "5ad39d53604f3c001a3fe8d3",
+    "question": "Who did King Charles III swear fealty to?",
+    "sentences": [
+      "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France.",
+      "They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their leader Rollo, agreed to swear fealty to King Charles III of West Francia.",
+      "Through generations of assimilation and mixing with the native Frankish and Roman-Gaulish populations, their descendants would gradually merge with the Carolingian-based cultures of West Francia.",
+      "The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century, and it continued to evolve over the succeeding centuries."
+    ],
+    "accepted": [],
+    "source_ranges": [
+      [
+        0,
+        166
+      ],
+      [
+        167,
+        374
+      ],
+      [
+        375,
+        570
+      ],
+      [
+        571,
+        742
+      ]
+    ]
+  },
+  {
+    "id": "5ad39d53604f3c001a3fe8d4",
+    "question": "When did the Frankish identity emerge?",
+    "sentences": [
+      "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France.",
+      "They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their leader Rollo, agreed to swear fealty to King Charles III of West Francia.",
+      "Through generations of assimilation and mixing with the native Frankish and Roman-Gaulish populations, their descendants would gradually merge with the Carolingian-based cultures of West Francia.",
+      "The distinct cultural and ethnic identity of the Normans emerged initially in the first half of the 10th century, and it continued to evolve over the succeeding centuries."
+    ],
+    "accepted": [],
+    "source_ranges": [
+      [
+        0,
+        166
+      ],
+      [
+        167,
+        374
+      ],
+      [
+        375,
+        570
+      ],
+      [
+        571,
+        742
+      ]
+    ]
+  },
+  {
+    "id": "56e16182e3433e1400422e28",
+    "question": "What branch of theoretical computer science deals with broadly classifying computational problems by difficulty and class of relationship?",
+    "sentences": [
+      "Computational complexity theory is a branch of the theory of computation in theoretical computer science that focuses on classifying computational problems according to their inherent difficulty, and relating those classes to each other.",
+      "A computational problem is understood to be a task that is in principle amenable to being solved by a computer, which is equivalent to stating that the problem may be solved by mechanical application of mathematical steps, such as an algorithm."
+    ],
+    "accepted": [
+      [
+        "Computational complexity theory",
+        0
+      ]
+    ],
+    "source_ranges": [
+      [
+        0,
+        237
+      ],
+      [
+        238,
+        482
+      ]
+    ]
+  },
+  {
+    "id": "5ad5316b5b96ef001a10ab76",
+    "question": "What is a manual application of mathematical steps?",
+    "sentences": [
+      "Computational complexity theory is a branch of the theory of computation in theoretical computer science that focuses on classifying computational problems according to their inherent difficulty, and relating those classes to each other.",
+      "A computational problem is understood to be a task that is in principle amenable to being solved by a computer, which is equivalent to stating that the problem may be solved by mechanical application of mathematical steps, such as an algorithm."
+    ],
+    "accepted": [],
+    "source_ranges": [
+      [
+        0,
+        237
+      ],
+      [
+        238,
+        482
+      ]
+    ]
+  },
+  {
+    "id": "56e16839cd28a01900c67887",
+    "question": "What measure of a computational problem broadly defines the inherent difficulty of the solution?",
+    "sentences": [
+      "A problem is regarded as inherently difficult if its solution requires significant resources, whatever the algorithm used.",
+      "The theory formalizes this intuition, by introducing mathematical models of computation to study these problems and quantifying the amount of resources needed to solve them, such as time and storage.",
+      "Other complexity measures are also used, such as the amount of communication (used in communication complexity), the number of gates in a circuit (used in circuit complexity) and the number of processors (used in parallel computing).",
+      "One of the roles of computational complexity theory is to determine the practical limits on what computers can and cannot do."
+    ],
+    "accepted": [
+      [
+        "if its solution requires significant resources",
+        0
+      ],
+      [
+        "its solution requires significant resources",
+        0
+      ]
+    ],
+    "source_ranges": [
+      [
+        0,
+        122
+      ],
+      [
+        123,
+        322
+      ],
+      [
+        323,
+        556
+      ],
+      [
+        557,
+        682
+      ]
+    ]
+  },
+  {
+    "id": "56e16839cd28a01900c67888",
+    "question": "What method is used to intuitively assess or quantify the amount of resources required to solve a computational problem?",
+    "sentences": [
+      "A problem is regarded as inherently difficult if its solution requires significant resources, whatever the algorithm used.",
+      "The theory formalizes this intuition, by introducing mathematical models of computation to study these problems and quantifying the amount of resources needed to solve them, such as time and storage.",
+      "Other complexity measures are also used, such as the amount of communication (used in communication complexity), the number of gates in a circuit (used in circuit complexity) and the number of processors (used in parallel computing).",
+      "One of the roles of computational complexity theory is to determine the practical limits on what computers can and cannot do."
+    ],
+    "accepted": [
+      [
+        "mathematical models of computation",
+        1
+      ]
+    ],
+    "source_ranges": [
+      [
+        0,
+        122
+      ],
+      [
+        123,
+        322
+      ],
+      [
+        323,
+        556
+      ],
+      [
+        557,
+        682
+      ]
+    ]
+  },
+  {
+    "id": "56e16839cd28a01900c67889",
+    "question": "What are two basic primary resources used to guage complexity?",
+    "sentences": [
+      "A problem is regarded as inherently difficult if its solution requires significant resources, whatever the algorithm used.",
+      "The theory formalizes this intuition, by introducing mathematical models of computation to study these problems and quantifying the amount of resources needed to solve them, such as time and storage.",
+      "Other complexity measures are also used, such as the amount of communication (used in communication complexity), the number of gates in a circuit (used in circuit complexity) and the number of processors (used in parallel computing).",
+      "One of the roles of computational complexity theory is to determine the practical limits on what computers can and cannot do."
+    ],
+    "accepted": [
+      [
+        "time and storage",
+        1
+      ]
+    ],
+    "source_ranges": [
+      [
+        0,
+        122
+      ],
+      [
+        123,
+        322
+      ],
+      [
+        323,
+        556
+      ],
+      [
+        557,
+        682
+      ]
+    ]
+  },
+  {
+    "id": "5ad532575b96ef001a10ab7f",
+    "question": "What unit is measured to determine circuit simplicity?",
+    "sentences": [
+      "A problem is regarded as inherently difficult if its solution requires significant resources, whatever the algorithm used.",
+      "The theory formalizes this intuition, by introducing mathematical models of computation to study these problems and quantifying the amount of resources needed to solve them, such as time and storage.",
+      "Other complexity measures are also used, such as the amount of communication (used in communication complexity), the number of gates in a circuit (used in circuit complexity) and the number of processors (used in parallel computing).",
+      "One of the roles of computational complexity theory is to determine the practical limits on what computers can and cannot do."
+    ],
+    "accepted": [],
+    "source_ranges": [
+      [
+        0,
+        122
+      ],
+      [
+        123,
+        322
+      ],
+      [
+        323,
+        556
+      ],
+      [
+        557,
+        682
+      ]
+    ]
+  },
+  {
+    "id": "5ad532575b96ef001a10ab80",
+    "question": "What number is used in perpendicular computing?",
+    "sentences": [
+      "A problem is regarded as inherently difficult if its solution requires significant resources, whatever the algorithm used.",
+      "The theory formalizes this intuition, by introducing mathematical models of computation to study these problems and quantifying the amount of resources needed to solve them, such as time and storage.",
+      "Other complexity measures are also used, such as the amount of communication (used in communication complexity), the number of gates in a circuit (used in circuit complexity) and the number of processors (used in parallel computing).",
+      "One of the roles of computational complexity theory is to determine the practical limits on what computers can and cannot do."
+    ],
+    "accepted": [],
+    "source_ranges": [
+      [
+        0,
+        122
+      ],
+      [
+        123,
+        322
+      ],
+      [
+        323,
+        556
+      ],
+      [
+        557,
+        682
+      ]
+    ]
+  }
+]

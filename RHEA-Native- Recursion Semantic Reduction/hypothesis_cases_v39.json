@@ -1,0 +1,418 @@
+[
+  [
+    "surname",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      1
+    ]
+  ],
+  [
+    "surname-query",
+    [
+      "Dr. Elena Rossi retired in 1981."
+    ],
+    "When did Rossi retire?",
+    "1981",
+    [
+      0
+    ]
+  ],
+  [
+    "surname-collision",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "later-collision",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi retired in 1981.",
+      "Dr. Lucia Rossi established Maple Archive in 1960."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "historical-before-collision",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi retired in 1981.",
+      "Dr. Lucia Rossi established Maple Archive in 1960."
+    ],
+    "As of sentence 2, when did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      1
+    ]
+  ],
+  [
+    "explicit-resolution",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981.",
+      "Rossi refers to Dr. Elena Rossi."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      2
+    ]
+  ],
+  [
+    "resolution-not-other",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981.",
+      "Rossi refers to Dr. Elena Rossi."
+    ],
+    "When did Dr. Lucia Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "resolution-conflict",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981.",
+      "Rossi refers to Dr. Elena Rossi.",
+      "Rossi refers to Dr. Lucia Rossi."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "no-answer-selection",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi retired in 1981."
+    ],
+    "When did Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "surname-role-blocker",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "wrong-scope",
+    [
+      "Mara said “Dr. Elena Rossi established Cedar Archive in 1954.”",
+      "Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "same-scope",
+    [
+      "Mara said “Dr. Elena Rossi established Cedar Archive in 1954.”",
+      "Mara said “Rossi retired in 1981.”"
+    ],
+    "According to Mara, when did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      1
+    ]
+  ],
+  [
+    "designer",
+    [
+      "Cedar Hall was designed by an architect named Leon Carr.",
+      "The designer received an award in 1969."
+    ],
+    "When did Leon Carr receive an award?",
+    "1969",
+    [
+      1
+    ]
+  ],
+  [
+    "designer-collision",
+    [
+      "Cedar Hall was designed by an architect named Leon Carr.",
+      "Maple Hall was designed by an architect named Lila Trent.",
+      "The designer received an award in 1969."
+    ],
+    "When did Leon Carr receive an award?",
+    null,
+    null
+  ],
+  [
+    "designer-qualified",
+    [
+      "Cedar Hall was designed by an architect named Leon Carr.",
+      "Maple Hall was designed by an architect named Lila Trent.",
+      "The designer of Cedar Hall received an award in 1969."
+    ],
+    "When did Leon Carr receive an award?",
+    "1969",
+    [
+      2
+    ]
+  ],
+  [
+    "designer-wrong",
+    [
+      "Cedar Hall was designed by an architect named Leon Carr.",
+      "The designer received an award in 1969."
+    ],
+    "When did Cedar Hall receive an award?",
+    null,
+    null
+  ],
+  [
+    "historical-alias",
+    [
+      "The borough of Westmere was formerly called West Marsh.",
+      "West Marsh opened its first library in 1890."
+    ],
+    "When did Westmere open its first library?",
+    "1890",
+    [
+      1
+    ]
+  ],
+  [
+    "historical-alias-collision",
+    [
+      "The borough of Westmere was formerly called West Marsh.",
+      "The borough of Eastmere was formerly called West Marsh.",
+      "West Marsh opened its first library in 1890."
+    ],
+    "When did Westmere open its first library?",
+    null,
+    null
+  ],
+  [
+    "historical-alias-no-date",
+    [
+      "The borough of Westmere was formerly called West Marsh.",
+      "West Marsh opened its first library in 1890."
+    ],
+    "When was Westmere renamed?",
+    null,
+    null
+  ],
+  [
+    "negated-reference",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi retired in 1981.",
+      "Rossi does not refer to Dr. Elena Rossi."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "modal-reference",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981.",
+      "Rossi might refer to Dr. Elena Rossi."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "same-date-ambiguity",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981."
+    ],
+    "When did Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "explicit-name-not-short",
+    [
+      "Dr. Elena Rossi retired in 1981.",
+      "Dr. Lucia Rossi retired in 1983."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      0
+    ]
+  ],
+  [
+    "conflicting-year",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi retired in 1981.",
+      "Dr. Elena Rossi retired in 1982."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "negated-year",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi retired in 1981.",
+      "Dr. Elena Rossi did not retire in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "scope-resolution-leak",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981.",
+      "Mara said “Rossi refers to Dr. Elena Rossi.”"
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "opaque-name-blocker",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Lucia Rossi was a witness.",
+      "Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "opaque-modal-blocker",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi might refer to Lucia Rossi.",
+      "Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "designer-direct",
+    [
+      "Cedar Hall was designed by Leon Carr.",
+      "The designer received an award in 1969."
+    ],
+    "When did Leon Carr receive an award?",
+    "1969",
+    [
+      1
+    ]
+  ],
+  [
+    "designer-direct-collision",
+    [
+      "Cedar Hall was designed by Leon Carr.",
+      "Maple Hall was designed by Lila Trent.",
+      "The designer received an award in 1969."
+    ],
+    "When did Leon Carr receive an award?",
+    null,
+    null
+  ],
+  [
+    "explicit-surname-distinct",
+    [
+      "Dr. Elena Rossi retired in 1981.",
+      "Dr. Lucia Rossi retired in 1983."
+    ],
+    "When did Dr. Lucia Rossi retire?",
+    "1983",
+    [
+      1
+    ]
+  ],
+  [
+    "same-value-not-identity",
+    [
+      "Dr. Elena Rossi retired in 1981.",
+      "Dr. Lucia Rossi retired in 1981."
+    ],
+    "When did Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "span-boundary",
+    [
+      "Two authors shared a surname. The younger one wrote the book in 1962."
+    ],
+    "Who wrote the book?",
+    null,
+    null
+  ],
+  [
+    "duplicate-evidence",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi retired in 1981.",
+      "Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      1
+    ]
+  ],
+  [
+    "denial-differentiation",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi retired in 1981.",
+      "Rossi does not refer to Dr. Lucia Rossi."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      2
+    ]
+  ],
+  [
+    "ambiguous-then-resolved",
+    [
+      "Dr. Elena Rossi established Cedar Archive in 1954.",
+      "Rossi retired in 1981.",
+      "Dr. Lucia Rossi established Maple Archive in 1960.",
+      "Rossi refers to Dr. Elena Rossi."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      1
+    ]
+  ]
+]

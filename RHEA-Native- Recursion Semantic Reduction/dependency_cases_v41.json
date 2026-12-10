@@ -1,0 +1,466 @@
+[
+  [
+    "location-chain",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is a city.",
+      "Orin City is located in Leto Province.",
+      "Leto Province is a province.",
+      "Leto Province is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    "Neris",
+    [
+      4,
+      5
+    ]
+  ],
+  [
+    "location-city",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is a city.",
+      "Orin City is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which city is Cedar Museum located?",
+    "Orin City",
+    [
+      0,
+      1
+    ]
+  ],
+  [
+    "location-inline",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is a city in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    "Neris",
+    [
+      1,
+      2
+    ]
+  ],
+  [
+    "location-within",
+    [
+      "Cedar Museum is situated within Orin City.",
+      "Orin City is a city in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    "Neris",
+    [
+      1,
+      2
+    ]
+  ],
+  [
+    "location-reverse",
+    [
+      "Orin City contains Cedar Museum.",
+      "Orin City is a city in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    "Neris",
+    [
+      1,
+      2
+    ]
+  ],
+  [
+    "location-reverse-untyped",
+    [
+      "Orin City contains Cedar Museum.",
+      "Orin City is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-missing-type",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is located in Neris."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-type-conflict",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is located in Neris.",
+      "Neris is a country.",
+      "Neris is not a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-branch",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Cedar Museum is located in Pavo City.",
+      "Orin City is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-negative",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is located in Neris.",
+      "Orin City is not located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-cycle",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is located in Cedar Museum.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-late-conflict",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is located in Neris.",
+      "Neris is a country.",
+      "Orin City is located in Pavo State."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-history",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is located in Neris.",
+      "Neris is a country.",
+      "Orin City is located in Pavo State."
+    ],
+    "As of sentence 3, in which country is Cedar Museum located?",
+    "Neris",
+    [
+      1,
+      2
+    ]
+  ],
+  [
+    "location-duplicate",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is located in Neris.",
+      "Neris is a country.",
+      "Orin City is located in Neris."
+    ],
+    "In which country is Cedar Museum located?",
+    "Neris",
+    [
+      1,
+      2
+    ]
+  ],
+  [
+    "location-scope",
+    [
+      "Mara said “Cedar Museum is located in Orin City.”",
+      "Mara said “Orin City is located in Neris.”",
+      "Mara said “Neris is a country.”"
+    ],
+    "According to Mara, in which country is Cedar Museum located?",
+    "Neris",
+    [
+      1,
+      2
+    ]
+  ],
+  [
+    "location-scope-leak",
+    [
+      "Mara said “Cedar Museum is located in Orin City.”",
+      "Orin City is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-cross-scope",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Mara said “Orin City is located in Neris.”",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-modal",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City might be located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "selector-chain",
+    [
+      "Mara founded Cedar Museum.",
+      "Cedar Museum is a museum.",
+      "Cedar Museum is located in Orin City.",
+      "Orin City is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is the museum that Mara founded?",
+    "Neris",
+    [
+      3,
+      4
+    ]
+  ],
+  [
+    "selector-ambiguity",
+    [
+      "Mara founded Cedar Museum.",
+      "Mara founded Birch Museum.",
+      "Cedar Museum is a museum.",
+      "Birch Museum is a museum.",
+      "Cedar Museum is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is the museum that Mara founded?",
+    null,
+    null
+  ],
+  [
+    "selector-unknown-type",
+    [
+      "Mara founded Cedar Museum.",
+      "Mara founded Birch Hall.",
+      "Cedar Museum is a museum.",
+      "Cedar Museum is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is the museum that Mara founded?",
+    null,
+    null
+  ],
+  [
+    "selector-wrong-actor",
+    [
+      "Mara founded Cedar Museum.",
+      "Cedar Museum is a museum.",
+      "Cedar Museum is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is the museum that Nora founded?",
+    null,
+    null
+  ],
+  [
+    "member-direct",
+    [
+      "Mara is a member of Cedar Club."
+    ],
+    "What organization is Mara a member of?",
+    "Cedar Club",
+    [
+      0
+    ]
+  ],
+  [
+    "member-no-transitivity",
+    [
+      "Mara is a member of Cedar Club.",
+      "Cedar Club is a member of Neris Federation."
+    ],
+    "What organization is Mara a member of?",
+    "Cedar Club",
+    [
+      0
+    ]
+  ],
+  [
+    "member-negative",
+    [
+      "Mara is a member of Cedar Club.",
+      "Mara is not a member of Cedar Club."
+    ],
+    "What organization is Mara a member of?",
+    null,
+    null
+  ],
+  [
+    "member-ambiguity",
+    [
+      "Mara is a member of Cedar Club.",
+      "Mara is a member of Birch Club."
+    ],
+    "What organization is Mara a member of?",
+    null,
+    null
+  ],
+  [
+    "location-descriptive",
+    [
+      "Cedar Museum is a museum in Orin City.",
+      "Orin City is a city in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    "Neris",
+    [
+      1,
+      2
+    ]
+  ],
+  [
+    "same-record",
+    [
+      "Cedar Museum is located in Orin City. Orin City is located in Neris. Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    "Neris",
+    [
+      0
+    ]
+  ],
+  [
+    "location-place-role",
+    [
+      "Mara visited Cedar Museum in Orin City.",
+      "Orin City is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "location-negated-type",
+    [
+      "Cedar Museum is located in Orin City.",
+      "Orin City is not a city.",
+      "Orin City is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which city is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "inverse-negative",
+    [
+      "Orin City contains Cedar Museum.",
+      "Orin City does not contain Cedar Museum.",
+      "Orin City is a city in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "base-not-containment",
+    [
+      "Cedar Museum is based in Orin City.",
+      "Orin City is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "nonspatial-intermediate",
+    [
+      "Cedar Museum is located in Cedar Club.",
+      "Cedar Club is an organization.",
+      "Cedar Club is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "selector-negative",
+    [
+      "Mara founded Cedar Museum.",
+      "Mara did not found Cedar Museum.",
+      "Cedar Museum is a museum.",
+      "Cedar Museum is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is the museum that Mara founded?",
+    null,
+    null
+  ],
+  [
+    "long-chain",
+    [
+      "Cedar Museum is located in North District.",
+      "North District is located in Orin City.",
+      "Orin City is located in Leto Province.",
+      "Leto Province is located in Neris.",
+      "Neris is located in Sera.",
+      "Sera is a continent."
+    ],
+    "In which continent is Cedar Museum located?",
+    "Sera",
+    [
+      4,
+      5
+    ]
+  ],
+  [
+    "type-late",
+    [
+      "Cedar Museum is located in Neris.",
+      "Neris is a country.",
+      "Neris is a city."
+    ],
+    "In which country is Cedar Museum located?",
+    null,
+    null
+  ],
+  [
+    "membership-not-location",
+    [
+      "Mara is a member of Cedar Club.",
+      "Cedar Club is located in Neris.",
+      "Neris is a country."
+    ],
+    "In which country is Mara located?",
+    null,
+    null
+  ]
+]

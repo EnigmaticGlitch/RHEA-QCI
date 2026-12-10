@@ -1,0 +1,204 @@
+[
+  [
+    "p01",
+    [
+      "The Severn Observatory opened in 1968, and the municipal council purchased the adjacent estate in 1972."
+    ],
+    "When did the municipal council buy the adjacent estate?",
+    "1972",
+    [
+      0
+    ]
+  ],
+  [
+    "p02",
+    [
+      "Carlisle Press published the atlas in 1981 and released the revised edition in 1989."
+    ],
+    "When did Carlisle Press release the revised edition?",
+    "1989",
+    [
+      0
+    ]
+  ],
+  [
+    "p03",
+    [
+      "The Northern Academy, who appointed Lila Chen in 2004, established a research institute in 2007."
+    ],
+    "When did the Northern Academy found a research institute?",
+    "2007",
+    [
+      0
+    ]
+  ],
+  [
+    "p04",
+    [
+      "Rita Calder established Elm Library, and Elm Library is situated in Mercer City."
+    ],
+    "Where is the Library that Rita Calder founded?",
+    "Mercer City",
+    [
+      0
+    ]
+  ],
+  [
+    "p05",
+    [
+      "After Julian Reed constructed the bridge in 1932, the county opened the bridge in 1934."
+    ],
+    "When did the county open the bridge?",
+    "1934",
+    [
+      0
+    ]
+  ],
+  [
+    "p06",
+    [
+      "The depot was purchased by the railway company in 1906 and closed in 1977."
+    ],
+    "When did the railway company close?",
+    null,
+    null
+  ],
+  [
+    "p07",
+    [
+      "Linden School hired Ahmed Bashir in 2011, but Eastwick School hired Tara Hill in 2012."
+    ],
+    "When did Eastwick School hire Ahmed Bashir?",
+    null,
+    null
+  ],
+  [
+    "p08",
+    [
+      "If the board purchased the terminal in 2002, it controlled the waterfront."
+    ],
+    "When did the board buy the terminal?",
+    null,
+    null
+  ],
+  [
+    "p09",
+    [
+      "The recorder claimed that a contractor installed the antenna, but the inspection did not establish its installation date."
+    ],
+    "When did the contractor install the antenna?",
+    null,
+    null
+  ],
+  [
+    "p10",
+    [
+      "The coastal settlement grew rapidly following the construction of a deepwater harbor in the early nineteenth century."
+    ],
+    "When was the harbor built?",
+    "early nineteenth century",
+    [
+      0
+    ]
+  ],
+  [
+    "p11",
+    [
+      "A series of droughts forced the regional authority to abandon the canal project."
+    ],
+    "What caused the regional authority to abandon the canal project?",
+    "A series of droughts",
+    [
+      0
+    ]
+  ],
+  [
+    "p12",
+    [
+      "Two galleries occupy the upper floor, with a reading room on the ground level."
+    ],
+    "How many galleries occupy the upper floor?",
+    "Two",
+    [
+      0
+    ]
+  ],
+  [
+    "p13",
+    [
+      "The chair resigned after the audit, which revealed a discrepancy in the accounts."
+    ],
+    "Who performed the audit?",
+    null,
+    null
+  ],
+  [
+    "p14",
+    [
+      "The festival moved to the south bank in 1999; the previous venue reopened several years later."
+    ],
+    "When did the previous venue reopen?",
+    "several years later",
+    [
+      0
+    ]
+  ],
+  [
+    "p15",
+    [
+      "The museum contains four exhibition rooms, and the library contains six rooms."
+    ],
+    "How many rooms does the library have?",
+    "six",
+    [
+      0
+    ]
+  ],
+  [
+    "p16",
+    [
+      "Aldebaran Trust opened Maple Clinic in 1975, but Aldebaran Trust did not open Maple Clinic in 1975."
+    ],
+    "When did Aldebaran Trust open Maple Clinic?",
+    null,
+    null
+  ],
+  [
+    "p17",
+    [
+      "The register lists 1948 as the founding year of the institute, whereas the archival ledger gives 1951."
+    ],
+    "When was the institute founded?",
+    null,
+    null
+  ],
+  [
+    "p18",
+    [
+      "The committee planned to establish a museum in 2010 and hoped to purchase the station in 2011."
+    ],
+    "When did the committee buy the station?",
+    null,
+    null
+  ],
+  [
+    "p19",
+    [
+      "The pier opened in 1892, and the lighthouse opened in 1904."
+    ],
+    "When did the lighthouse open?",
+    "1904",
+    [
+      0
+    ]
+  ],
+  [
+    "p20",
+    [
+      "The physician identified the disease during the winter of 1923, after studying specimens sent by the laboratory."
+    ],
+    "When did the laboratory identify the disease?",
+    null,
+    null
+  ]
+]
