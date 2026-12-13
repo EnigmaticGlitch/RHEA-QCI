@@ -1,0 +1,443 @@
+{
+  "mode": "regression",
+  "start": 0,
+  "stop": 1200,
+  "code_sha256": "b332f7fc3e1cbee423bacf29cd22bafa160814c022569d9b30a9d95a77c79153",
+  "adapter_sha256": "5ee26f2edf473fba14823210c4f13aa95ee39924f04fea8c97041de6a927a6b6",
+  "parent_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "receipts": 1200,
+  "total": 1200,
+  "correct_before": 1028,
+  "correct_after": 1028,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "mean_ms": 12.0384,
+  "median_ms": 6.647,
+  "p95_ms": 34.8291,
+  "peak_rss_kib": 1093584,
+  "families": {
+    "composition-ambiguous-pronoun": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-appositive": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-bounded-pronoun": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-complementary": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-first-event": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-first-not-asserted": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-fronted-date": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-join": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-join-contradiction": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-join-missing": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-join-wrong-actor": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-modality": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-negative": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-nested-scope": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-nonunique-year": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-object": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-paraphrase": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-passive": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-passive-agentless": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-passive-date-agent-list": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-passive-no-invented-agent": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-quantity": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-quantity-conflict": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-quantity-relative": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-quantity-wrong-unit": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-relative": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-role-swap": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "composition-scope-leak": {
+      "total": 8,
+      "correct_before": 8,
+      "correct_after": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "counterfactual": {
+      "total": 12,
+      "correct_before": 12,
+      "correct_after": 12,
+      "gained": 0,
+      "lost": 0
+    },
+    "narrative": {
+      "total": 12,
+      "correct_before": 12,
+      "correct_after": 12,
+      "gained": 0,
+      "lost": 0
+    },
+    "nested-edge": {
+      "total": 20,
+      "correct_before": 20,
+      "correct_after": 20,
+      "gained": 0,
+      "lost": 0
+    },
+    "opec": {
+      "total": 2,
+      "correct_before": 2,
+      "correct_after": 2,
+      "gained": 0,
+      "lost": 0
+    },
+    "prose": {
+      "total": 347,
+      "correct_before": 175,
+      "correct_after": 175,
+      "gained": 0,
+      "lost": 0
+    },
+    "raw-prompt": {
+      "total": 7,
+      "correct_before": 7,
+      "correct_after": 7,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-article order reversed": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-chain": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-correction": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-corroboration": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-cross-entity reference": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-dangling correction": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-different entity": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-different field": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-duplicate id conflict": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-duplicate retransmit": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-explicit reconciliation": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-fork": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-future only": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-independent disagreement": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-independent new observation after withdrawal": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-initial": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-long distractor gap": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-one source withdrawn": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-only tentative": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-prior snapshot": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-same time incompatible": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-shuffled delivery": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-tentative reversal": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "record-withdrawal": {
+      "total": 16,
+      "correct_before": 16,
+      "correct_after": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "role-swap-active": {
+      "total": 96,
+      "correct_before": 96,
+      "correct_after": 96,
+      "gained": 0,
+      "lost": 0
+    },
+    "role-swap-passive": {
+      "total": 96,
+      "correct_before": 96,
+      "correct_after": 96,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}

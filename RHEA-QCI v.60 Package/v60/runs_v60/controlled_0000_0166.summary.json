@@ -1,0 +1,30 @@
+{
+  "mode": "controlled",
+  "start": 0,
+  "stop": 166,
+  "code_sha256": "b332f7fc3e1cbee423bacf29cd22bafa160814c022569d9b30a9d95a77c79153",
+  "adapter_sha256": "5ee26f2edf473fba14823210c4f13aa95ee39924f04fea8c97041de6a927a6b6",
+  "parent_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "receipts": 166,
+  "total": 166,
+  "correct_before": 123,
+  "correct_after": 161,
+  "gained": 38,
+  "lost": 0,
+  "changed": 38,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "mean_ms": 22.6406,
+  "median_ms": 15.4483,
+  "p95_ms": 34.1817,
+  "peak_rss_kib": 1069672,
+  "families": {
+    "v60-controlled-development": {
+      "total": 166,
+      "correct_before": 123,
+      "correct_after": 161,
+      "gained": 38,
+      "lost": 0
+    }
+  }
+}

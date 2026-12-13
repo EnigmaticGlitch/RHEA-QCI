@@ -1,0 +1,114 @@
+{
+  "mode": "regression",
+  "start": 3500,
+  "stop": 4518,
+  "code_sha256": "b332f7fc3e1cbee423bacf29cd22bafa160814c022569d9b30a9d95a77c79153",
+  "adapter_sha256": "5ee26f2edf473fba14823210c4f13aa95ee39924f04fea8c97041de6a927a6b6",
+  "parent_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "receipts": 1018,
+  "total": 1018,
+  "correct_before": 598,
+  "correct_after": 598,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "mean_ms": 17.764,
+  "median_ms": 9.7926,
+  "p95_ms": 59.9994,
+  "peak_rss_kib": 1094480,
+  "families": {
+    "adversarial": {
+      "total": 42,
+      "correct_before": 42,
+      "correct_after": 42,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v48-frozen-prose": {
+      "total": 53,
+      "correct_before": 26,
+      "correct_after": 26,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v49-frozen-prose": {
+      "total": 120,
+      "correct_before": 61,
+      "correct_after": 61,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v50-frozen-prose": {
+      "total": 120,
+      "correct_before": 64,
+      "correct_after": 64,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v51-frozen-prose": {
+      "total": 128,
+      "correct_before": 68,
+      "correct_after": 68,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v52-frozen-prose": {
+      "total": 120,
+      "correct_before": 61,
+      "correct_after": 61,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v53-frozen-prose": {
+      "total": 119,
+      "correct_before": 59,
+      "correct_after": 59,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v54-frozen-prose": {
+      "total": 46,
+      "correct_before": 25,
+      "correct_after": 25,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v55-frozen-prose": {
+      "total": 30,
+      "correct_before": 0,
+      "correct_after": 0,
+      "gained": 0,
+      "lost": 0
+    },
+    "fresh-human": {
+      "total": 40,
+      "correct_before": 3,
+      "correct_after": 3,
+      "gained": 0,
+      "lost": 0
+    },
+    "natural-development": {
+      "total": 22,
+      "correct_before": 11,
+      "correct_after": 11,
+      "gained": 0,
+      "lost": 0
+    },
+    "new-controls": {
+      "total": 155,
+      "correct_before": 155,
+      "correct_after": 155,
+      "gained": 0,
+      "lost": 0
+    },
+    "recovered-negatives": {
+      "total": 23,
+      "correct_before": 23,
+      "correct_after": 23,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}
