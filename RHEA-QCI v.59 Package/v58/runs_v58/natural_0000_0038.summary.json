@@ -1,0 +1,39 @@
+{
+  "mode": "natural",
+  "start": 0,
+  "stop": 38,
+  "code_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 38,
+  "families": {
+    "constructed-actor-negative": {
+      "total": 14,
+      "correct_parent": 14,
+      "correct_v58": 14,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.822,
+      "p95_ms": 53.262
+    },
+    "preselected-squad-temporal-positive": {
+      "total": 24,
+      "correct_parent": 0,
+      "correct_v58": 0,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 55.785,
+      "p95_ms": 45.044
+    }
+  },
+  "correct_before": 14,
+  "correct_after": 14,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_false_positives": [],
+  "new_wrong_answers": [],
+  "peak_rss_kib": 1068632
+}
