@@ -1,0 +1,253 @@
+[
+  {
+    "id": "literal-actor-event",
+    "sentences": [
+      "On 18 April 1521, Luther appeared as ordered before the Diet of Worms."
+    ],
+    "question": "When did Luther appear before the Diet of Worms?",
+    "accepted": [
+      [
+        "18 April 1521",
+        0
+      ]
+    ],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "inflection",
+    "sentences": [
+      "On 18 April 1521, Luther appeared as ordered before the Diet of Worms."
+    ],
+    "question": "When did Luther appeared before the Diet of Worms?",
+    "accepted": [
+      [
+        "18 April 1521",
+        0
+      ]
+    ],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "wrong-actor",
+    "sentences": [
+      "On 18 April 1521, Luther appeared as ordered before the Diet of Worms."
+    ],
+    "question": "When did Ferdinand appear before the Diet of Worms?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "wrong-patient",
+    "sentences": [
+      "On 18 April 1521, Luther appeared as ordered before the Diet of Worms."
+    ],
+    "question": "When did Luther appear before the Senate?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "inverted-roles",
+    "sentences": [
+      "On 18 April 1521, Luther appeared as ordered before the Diet of Worms."
+    ],
+    "question": "When did the Diet of Worms appear before Luther?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "aspect-explicit",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "aspect-absent",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle developed its cycling strategy in 1998."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "aspect-role-swap",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998."
+    ],
+    "question": "What year did Hexagon first develop its cycling strategy?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "aspect-object-swap",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998."
+    ],
+    "question": "What year did Newcastle first develop its cycling road?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "passive-event",
+    "sentences": [
+      "The soundtrack for Series 5 was released on 8 November 2010."
+    ],
+    "question": "When was the soundtrack for Series 5 released?",
+    "accepted": [
+      [
+        "8 November 2010",
+        0
+      ]
+    ],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "passive-patient-swap",
+    "sentences": [
+      "The soundtrack for Series 5 was released on 8 November 2010."
+    ],
+    "question": "When was the soundtrack for Series 6 released?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "passive-negated",
+    "sentences": [
+      "The soundtrack for Series 5 was not released on 8 November 2010."
+    ],
+    "question": "When was the soundtrack for Series 5 released?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "explicit-scope-correction",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998. That date was wrong."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "contradicting-denial",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998. Newcastle did not develop its cycling strategy."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "correction-different-clause",
+    "sentences": [
+      "The soundtrack for Series 5 was released on 8 November 2010. Correction: that date was wrong."
+    ],
+    "question": "When was the soundtrack for Series 5 released?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "conditional",
+    "sentences": [
+      "If Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "counterfactual",
+    "sentences": [
+      "Luther might have appeared on 18 April 1521 before the Diet of Worms."
+    ],
+    "question": "When did Luther appear before the Diet of Worms?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "quoted",
+    "sentences": [
+      "\"The soundtrack for Series 5 was released on 8 November 2010.\""
+    ],
+    "question": "When was the soundtrack for Series 5 released?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "competing-dates",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998. Newcastle first developed its cycling strategy in 2001."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "same-date-two-witnesses",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998. Newcastle first developed its cycling strategy in 1998."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "unrelated-dated-fact",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998. Ashton opened the observatory in 2010."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "date-cross-role",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998. Newcastle first developed its cycling road in 2001."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "reported-speech",
+    "sentences": [
+      "A historian said that Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998."
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  },
+  {
+    "id": "quoted-date",
+    "sentences": [
+      "The record says \"Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998.\""
+    ],
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "accepted": [],
+    "origin": "synthetic-development-v59"
+  }
+]
