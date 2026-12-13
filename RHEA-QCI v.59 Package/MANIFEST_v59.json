@@ -1,0 +1,311 @@
+{
+  "title": "RHEA-QCI Native Meaning Construction v0.58+v0.59 experimental delta",
+  "parent_v56_archive_sha256": "c7ad9415b64d2c7d730d4b7dc95750f91a9dd8891c6888a6883eca429611e227",
+  "keys_present": false,
+  "keys_required_separately": [
+    "RHEA_v58_Receipt_Key.bin",
+    "RHEA_v59_Receipt_Key.bin"
+  ],
+  "v58_code_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "v59_code_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "inherited_decisions": 4518,
+  "verified_receipts_v58": 4672,
+  "verified_receipts_v59": 4645,
+  "negative_unsupported_full_replay": 2286,
+  "independent_human_positive_v59": 14,
+  "independent_human_positive_correct_v59": 0,
+  "files": {
+    "v57/authority_state_v57.py": {
+      "sha256": "727b5df8c7cc63dcbbc7c3242d98cc59e8b2099fddd9d38cf2610454bca8e048",
+      "length": 9081
+    },
+    "v58/adversarial_new_v58.json": {
+      "sha256": "90be7cc6aa9dcdfc5c9aa6b7102dceb0dac798628a2f50f0fd923dccbee4fbe0",
+      "length": 6328
+    },
+    "v58/complex_dev_original_v58.json": {
+      "sha256": "c1b44f551292798b82e3fb86878da9bee9a044911a4e78c4ba2b05228620f24d",
+      "length": 3901
+    },
+    "v58/complex_dev_v58.json": {
+      "sha256": "d95148cd58e217935dda6857d3828c6e3c9853df81a3ee7b2e176bbcd5384c0e",
+      "length": 5313
+    },
+    "v58/dev_cases_v58.json": {
+      "sha256": "64df3e4a2253f65214ac9e483a25c3fde822ebe036af08d63e6deb2e3f8fcdbe",
+      "length": 5933
+    },
+    "v58/evaluate_v58.py": {
+      "sha256": "8e47a095c1b7357a6a7d26bd7ef6f8442c0b9d98097981fb69bf6081054f5a49",
+      "length": 7145
+    },
+    "v58/freeze_followup_v59.py": {
+      "sha256": "c4d32133937a5504f59598f82eb3054e8c836351d1e5d2b5c196cc151555e130",
+      "length": 3532
+    },
+    "v58/freeze_natural_v58.py": {
+      "sha256": "fa95e472ec15ceaa0b54cd936bfafe949ae7c1ae2ba67a2f52d99e3031be6f6a",
+      "length": 3796
+    },
+    "v58/native_meaning_graph_v58.py": {
+      "sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+      "length": 30015
+    },
+    "v58/natural_freeze_v58.json": {
+      "sha256": "376708ccefe500a155eb53ac86c0a6eb9d6eebeb1b7a7d3635d3e08d39e3397f",
+      "length": 1512
+    },
+    "v58/natural_freeze_v59.json": {
+      "sha256": "325692cfa065b18196efc57eb7df28d5c58b7900ccec013fe14f4524e14a5865",
+      "length": 1142
+    },
+    "v58/natural_holdout_v58.json": {
+      "sha256": "e48da2b60bfd2160a9fc6d2997f1dd200bed76f7cc508f03669557df2e608dbf",
+      "length": 44321
+    },
+    "v58/natural_holdout_v59.json": {
+      "sha256": "37410837832c8078c9811e52b8a7241b65e8a7d1da18db1bbc6449e758e30753",
+      "length": 25971
+    },
+    "v58/probe_v58.py": {
+      "sha256": "24718afed17ed0dff1f3e35e447f09142b6c696365e5aaa9b889540a24b4ea46",
+      "length": 4058
+    },
+    "v58/runs_v58/development_0000_0076.json": {
+      "sha256": "25a243286f6c489a56713b29b194b3a0df15f37b75c85ed9fd14966f0c101303",
+      "length": 83574
+    },
+    "v58/runs_v58/development_0000_0076.sealed.json": {
+      "sha256": "9ffa6be8851aa143c1c7f8ce1251b6dbb3292ad64a9fda4671aa8d7ebeca30ca",
+      "length": 136026
+    },
+    "v58/runs_v58/development_0000_0076.summary.json": {
+      "sha256": "5f13441d34f2dfc9834768ce61d14fe1995ff006c2cc11ca7297a246c71e2078",
+      "length": 605
+    },
+    "v58/runs_v58/exhausted_0000_0040.json": {
+      "sha256": "9abb1d5d6e241da118c8d831a046559a6c84e6e7eb92e648ad29775edf9610af",
+      "length": 48880
+    },
+    "v58/runs_v58/exhausted_0000_0040.sealed.json": {
+      "sha256": "2e5e13227a371f88d33e415b7b6170ba9466fc27f262e3bca17e53e6fe8b4e4f",
+      "length": 83840
+    },
+    "v58/runs_v58/exhausted_0000_0040.summary.json": {
+      "sha256": "9dccba724ba5a9c1eba4ef3f65c76d566d2cdee14ff4508256a1a769afbc73f7",
+      "length": 594
+    },
+    "v58/runs_v58/natural_0000_0038.json": {
+      "sha256": "ef7cb71067d7c1ef896a68cb303efeebf80c3b8860922846dc29a2636adb2f0c",
+      "length": 36970
+    },
+    "v58/runs_v58/natural_0000_0038.sealed.json": {
+      "sha256": "9742def053f6ccf8db4e9ade560a505f128bb6a842e1cd6b87167ce3936365d0",
+      "length": 62154
+    },
+    "v58/runs_v58/natural_0000_0038.summary.json": {
+      "sha256": "b20515229b8c9363c29fbdba0936c848a36460a95cbe66f62d8da8439a375b9e",
+      "length": 854
+    },
+    "v58/runs_v58/regression_0000_1000.json": {
+      "sha256": "b92e93fddc680f8ebb14277d1ea20d4c66fbdfb9605b78535e928baeb0cc0828",
+      "length": 1197705
+    },
+    "v58/runs_v58/regression_0000_1000.sealed.json": {
+      "sha256": "05df72c4d7ba64064d2192ce2157a8d21b934ce098df73704e5376e7e67fe8f4",
+      "length": 1988330
+    },
+    "v58/runs_v58/regression_0000_1000.summary.json": {
+      "sha256": "64060997f5d2979585ecb996d9356a0373c58afea0bb3a0cdcd59365b5af9a64",
+      "length": 14796
+    },
+    "v58/runs_v58/regression_1000_2200.json": {
+      "sha256": "4b08d110f632e11b051456419db1b03a0d0570576035bafac04507a328010faf",
+      "length": 1392953
+    },
+    "v58/runs_v58/regression_1000_2200.sealed.json": {
+      "sha256": "7c3667874971fb5c18f3c49055799c0377347ba12873fa256b07c4b1625854a7",
+      "length": 2357700
+    },
+    "v58/runs_v58/regression_1000_2200.summary.json": {
+      "sha256": "79847366e087ab2ae912fe694918402c4ba1f203004c194c44ca95d967c4f70f",
+      "length": 135797
+    },
+    "v58/runs_v58/regression_2200_3400.json": {
+      "sha256": "8fc1a86396149ec1bf6058d57a93f9b561b0910a64adfa040f13b74897c79a7c",
+      "length": 1323441
+    },
+    "v58/runs_v58/regression_2200_3400.sealed.json": {
+      "sha256": "b1429bacc13f8b6c11be802169e8f751e005755b07f8b1d418fed81b77d88ed8",
+      "length": 2227338
+    },
+    "v58/runs_v58/regression_2200_3400.summary.json": {
+      "sha256": "1a3e91cd1ac526222b0a3270cd73ab7ff3314cecf5187aa80fb5753879cfd023",
+      "length": 218243
+    },
+    "v58/runs_v58/regression_3400_4518.json": {
+      "sha256": "51acf92da9f79bde4d8474887f5d86f3da98c605e3eedc4853ebcd0700ba4b16",
+      "length": 1316090
+    },
+    "v58/runs_v58/regression_3400_4518.sealed.json": {
+      "sha256": "40284c843325701e4e4ca28ff71f64b3500a14b1df35560ae04bedcbff3dd5ee",
+      "length": 2261062
+    },
+    "v58/runs_v58/regression_3400_4518.summary.json": {
+      "sha256": "e49401c054e2af701bc6dfd9a422dbcd38ef6f34b267be6e1563e1785fdfc8fd",
+      "length": 3758
+    },
+    "v59/README.md": {
+      "sha256": "1d1822d137e082e0eb514a4cc49bb9b40ecf7278a86afb88d9fec4a12569a028",
+      "length": 1543
+    },
+    "v59/REPORT_v59.md": {
+      "sha256": "983d4f4d6fca9167fef71248ba7ac7bebc2433ac5a9dfde0c83082231e252f68",
+      "length": 16030
+    },
+    "v59/authentication_v59.json": {
+      "sha256": "32ac1641934518e4583cd65aaf974bab57e68cf81b44a42aa4dfc9557ba9b37e",
+      "length": 6298
+    },
+    "v59/compositional_span_v59.py": {
+      "sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+      "length": 14646
+    },
+    "v59/controlled_v59.json": {
+      "sha256": "ea57482778b752e0e5cdbd49e2698108b28c633ab1d637cc48ca173dbecea121",
+      "length": 7929
+    },
+    "v59/create_controls_v59.py": {
+      "sha256": "6a92d93c519b604c03f42b2ff6bb354971fc98411d4c03e413a9a5d96ae98e8c",
+      "length": 3332
+    },
+    "v59/diagnose_v59.py": {
+      "sha256": "aee04330f4e55737c3c0bea997b1ccd4588e9edce142168a2dd9091df761a9ee",
+      "length": 849
+    },
+    "v59/evaluate_v59.py": {
+      "sha256": "4524d064b41fd10e89b1122799cff4affca091a6e6cea9498bbb45279a78fd52",
+      "length": 7500
+    },
+    "v59/probe_natural_v59.py": {
+      "sha256": "769e3b77ae21379b98c1864c0f70140edb87caa36c8f084ab4240db1f4f19e0e",
+      "length": 940
+    },
+    "v59/probe_v59.py": {
+      "sha256": "6e32174bab8773308ab8eda5981822d8c8b544d354716cafdc6b057900219c96",
+      "length": 1008
+    },
+    "v59/runs_v59/controlled_0000_0024.json": {
+      "sha256": "49e054d8e78ec897d17fffd0e706ff9c87b10393cd41dccdb48392a1659bca18",
+      "length": 22427
+    },
+    "v59/runs_v59/controlled_0000_0024.sealed.json": {
+      "sha256": "4fc18170c987f442d1b0e2a003423a616709097216ffc89cd802d95018140528",
+      "length": 39906
+    },
+    "v59/runs_v59/controlled_0000_0024.summary.json": {
+      "sha256": "0f9a8a6fd9ec1ae84ae2e376cc5a7840346fbbc70f1d03660036b6b75f166c3a",
+      "length": 750
+    },
+    "v59/runs_v59/dev_old_natural_0000_0038.json": {
+      "sha256": "f130649da4959c957d5d45bbec4faa5ecd4e18210866cb621b4bbb9410e5aa78",
+      "length": 36160
+    },
+    "v59/runs_v59/dev_old_natural_0000_0038.sealed.json": {
+      "sha256": "5dd181ea768d1dad823e489a2629c87ab2be335ef5e4fe21c2cb9a102061d730",
+      "length": 64488
+    },
+    "v59/runs_v59/dev_old_natural_0000_0038.summary.json": {
+      "sha256": "ea2b23dbde81cba14a89462fbac2f2f774adcf245d215285ea2501311aebf7d4",
+      "length": 965
+    },
+    "v59/runs_v59/exhausted_0000_0040.json": {
+      "sha256": "bcf5d949699f3f92cacb1de73b574f6b89fbbbef0e64ce88988d162df29b0112",
+      "length": 48501
+    },
+    "v59/runs_v59/exhausted_0000_0040.sealed.json": {
+      "sha256": "991f69a93f1821ae4a48b2161809d73beb7447d202be3506ee0e335b7b77a867",
+      "length": 86658
+    },
+    "v59/runs_v59/exhausted_0000_0040.summary.json": {
+      "sha256": "6663278ac76a915014b98915456b1d9922bedf79616272691dc9bb3868a5a187",
+      "length": 729
+    },
+    "v59/runs_v59/new_holdout_0000_0025.json": {
+      "sha256": "e7b3fecbdb5ac24817b6cc7376b372d69b8fa8bc68f62bba12d02a4872cdfa4c",
+      "length": 23820
+    },
+    "v59/runs_v59/new_holdout_0000_0025.sealed.json": {
+      "sha256": "2e51222b52cd2a797a63d1727f3ce2d852d03cd82b3021d005aceb9791030693",
+      "length": 42486
+    },
+    "v59/runs_v59/new_holdout_0000_0025.summary.json": {
+      "sha256": "496c0b0a9e39fb64021fc158b5271502e53e2413e3df82f92506a35632410e30",
+      "length": 962
+    },
+    "v59/runs_v59/regression_0000_1000.json": {
+      "sha256": "83f8abd637aa4dd01c40c13a26a7a06597e2184f35362833749857e7aa8ef3e6",
+      "length": 1073266
+    },
+    "v59/runs_v59/regression_0000_1000.sealed.json": {
+      "sha256": "eaf1def8e2fc092a6494687436afa97237d0cd15cce6a0400e367858d3d598b5",
+      "length": 1913108
+    },
+    "v59/runs_v59/regression_0000_1000.summary.json": {
+      "sha256": "191c0c05eefba24124c8f2185d1d768558e4674e7789767a9a3e372d0b740943",
+      "length": 11818
+    },
+    "v59/runs_v59/regression_1000_2200.json": {
+      "sha256": "bf4661de4d292e1cbacaea1a040bb92969d333621fd03de192094954b80dc414",
+      "length": 1335949
+    },
+    "v59/runs_v59/regression_1000_2200.sealed.json": {
+      "sha256": "ea03131d438d565516da05c96669011925e891931e72b6038180a38744b5c67c",
+      "length": 2382288
+    },
+    "v59/runs_v59/regression_1000_2200.summary.json": {
+      "sha256": "941d07c4bd56c35229be3b3518ff8162c6593f6bedf8a4a4bf03a4a66a0bca07",
+      "length": 104648
+    },
+    "v59/runs_v59/regression_2200_2800.json": {
+      "sha256": "19b5b99bb7768d3593c580bb5f0c93c9fdaf1599c479539c7f6f6b7020c5dbeb",
+      "length": 577461
+    },
+    "v59/runs_v59/regression_2200_2800.sealed.json": {
+      "sha256": "407c20488dec46d36fa15e175ddb06fcea8a14d12801cbb0bbd4e6d86464227d",
+      "length": 1028910
+    },
+    "v59/runs_v59/regression_2200_2800.summary.json": {
+      "sha256": "f22f30ea9d43ad9efadb304446db2b8208f23e58cd8d1c096ecacd8d659e09e6",
+      "length": 114207
+    },
+    "v59/runs_v59/regression_2800_3400.json": {
+      "sha256": "7943eaca7a9a1830205d571f72b64dfddd238e3268e1a7e1cec1557d54e79698",
+      "length": 670870
+    },
+    "v59/runs_v59/regression_2800_3400.sealed.json": {
+      "sha256": "859069404dff2b21a78078a48aee39a624b2b5b8be5a87435d6cf47fb4182454",
+      "length": 1199012
+    },
+    "v59/runs_v59/regression_2800_3400.summary.json": {
+      "sha256": "a2e4fc80c8a7764d2cc1db8cafb8cbd91cd3e27d2c7c7d3f02ac3c4c3d05dbd6",
+      "length": 55615
+    },
+    "v59/runs_v59/regression_3400_4518.json": {
+      "sha256": "04dcc0b56e5ca659d27957a1f4ac8d61b1465d3dd536f227b0ea141c74d8b145",
+      "length": 1319197
+    },
+    "v59/runs_v59/regression_3400_4518.sealed.json": {
+      "sha256": "933f2353e3f96f51fbe6108cafe3b5efc3e268ae61360f5172ac35840aebad7c",
+      "length": 2357556
+    },
+    "v59/runs_v59/regression_3400_4518.summary.json": {
+      "sha256": "266cb613c13bf209bf54a7ad782667b7b6542adee4ebdaa2aaea7b5d6205cea5",
+      "length": 3292
+    },
+    "v59/verify_v59.py": {
+      "sha256": "bc8f8af9609d164c122c8c2f99e1776f39e2463e29adfaf3b1d0c85a63c2a72d",
+      "length": 4482
+    }
+  }
+}
