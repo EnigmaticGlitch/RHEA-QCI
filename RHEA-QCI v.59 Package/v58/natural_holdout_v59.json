@@ -1,0 +1,333 @@
+{
+  "source": "archived SQuAD human-authored questions, no output consulted",
+  "eligible": 57,
+  "positives": 14,
+  "negatives": 11,
+  "cases": [
+    {
+      "id": "57309a6c2461fd1900a9cf00",
+      "title": "United_Methodist_Church",
+      "sentences": [
+        "Though John Wesley originally wanted the Methodists to stay within the Church of England, the American Revolution decisively separated the Methodists in the American colonies from the life and sacraments of the Anglican Church. In 1784, after unsuccessful attempts to have the Church of England send a bishop to start a new church in the colonies, Wesley decisively appointed fellow priest Thomas Coke as superintendent (bishop) to organize a separate Methodist Society. Together with Coke, Wesley sent a revision of the Anglican Prayerbook and the Articles of Religion which were received and adopted by the Baltimore Christmas Conference of 1784, officially establishing the Methodist Episcopal Church. The conference was held at the Lovely Lane Methodist Church, considered the Mother Church of American Methodism."
+      ],
+      "question": "When did Wesley appoint Thomas Coke as bishop?",
+      "accepted": [
+        [
+          "1784",
+          0
+        ],
+        [
+          "In 1784",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "56f884cba6d7ea1400e1770a",
+      "title": "Martin_Luther",
+      "sentences": [
+        "The Lutheran theologian Franz Pieper observed that Luther's teaching about the state of the Christian's soul after death differed from the later Lutheran theologians such as Johann Gerhard. Lessing (1755) had earlier reached the same conclusion in his analysis of Lutheran orthodoxy on this issue."
+      ],
+      "question": "When did Gerhard Lessing reach his conclusions about Luther?",
+      "accepted": [
+        [
+          "1755",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "572699b55951b619008f7790",
+      "title": "Newcastle_upon_Tyne",
+      "sentences": [
+        "Newcastle has three cathedrals, the Anglican St. Nicholas, with its elegant lantern tower of 1474, the Roman Catholic St. Mary's designed by Augustus Welby Pugin and the Coptic Cathedral located in Fenham. All three cathedrals began their lives as parish churches. St Mary's became a cathedral in 1850 and St Nicholas' in 1882. Another prominent church in the city centre is the Church of St Thomas the Martyr which is the only parish church in the Church of England without a parish and which is not a peculiar."
+      ],
+      "question": "What year was St. Nicholas' lantern tower made?",
+      "accepted": [
+        [
+          "1474",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "56beb3083aeaaa14008c923d",
+      "title": "Super_Bowl_50",
+      "sentences": [
+        "Despite waiving longtime running back DeAngelo Williams and losing top wide receiver Kelvin Benjamin to a torn ACL in the preseason, the Carolina Panthers had their best regular season in franchise history, becoming the seventh team to win at least 15 regular season games since the league expanded to a 16-game schedule in 1978. Carolina started the season 14–0, not only setting franchise records for the best start and the longest single-season winning streak, but also posting the best start to a season by an NFC team in NFL history, breaking the 13–0 record previously shared with the 2009 New Orleans Saints and the 2011 Green Bay Packers. With their NFC-best 15–1 regular season record, the Panthers clinched home-field advantage throughout the NFC playoffs for the first time in franchise history. Ten players were selected to the Pro Bowl (the most in franchise history) along with eight All-Pro selections."
+      ],
+      "question": "In what year did the NFL switch to a 16-game regular season?",
+      "accepted": [
+        [
+          "1978",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "56e0d54a7aa994140058e76b",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "In 1882, Tesla began working for the Continental Edison Company in France, designing and making improvements to electrical equipment. In June 1884, he relocated to New York City:57–60 where he was hired by Thomas Edison to work at his Edison Machine Works on Manhattan's lower east side. Tesla's work for Edison began with simple electrical engineering and quickly progressed to solving more difficult problems."
+      ],
+      "question": "When did Tesla move to New York City?",
+      "accepted": [
+        [
+          "1884",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "5725cda338643c19005acd41",
+      "title": "Apollo_program",
+      "sentences": [
+        "North American Aviation won the contract to build the CSM, and also the second stage of the Saturn V launch vehicle for NASA. Because the CSM design was started early before the selection of lunar orbit rendezvous, the service propulsion engine was sized to lift the CSM off of the Moon, and thus was oversized to about twice the thrust required for translunar flight. Also, there was no provision for docking with the Lunar Module. A 1964 program definition study concluded that the initial design should be continued as Block I which would be used for early testing, while Block II, the actual lunar spacecraft, would incorporate the docking equipment and take advantage of the lessons learned in Block I development."
+      ],
+      "question": "In what year was a program study done on the modules labeled as Block I and Block II?",
+      "accepted": [
+        [
+          "1964",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "572803493acd2414000df22c",
+      "title": "Doctor_Who",
+      "sentences": [
+        "Between about 1964 and 1973, large amounts of older material stored in the BBC's various video tape and film libraries were either destroyed,[note 3] wiped, or suffered from poor storage which led to severe deterioration from broadcast quality. This included many old episodes of Doctor Who, mostly stories featuring the first two Doctors: William Hartnell and Patrick Troughton. In all, 97 of 253 episodes produced during the first six years of the programme are not held in the BBC's archives (most notably seasons 3, 4, & 5, from which 79 episodes are missing). In 1972, almost all episodes then made were known to exist at the BBC, while by 1978 the practice of wiping tapes and destroying \"spare\" film copies had been brought to a stop."
+      ],
+      "question": "When did the practice of wiping tapes stop?",
+      "accepted": [
+        [
+          "1978",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "572768d9708984140094dd15",
+      "title": "American_Broadcasting_Company",
+      "sentences": [
+        "ABC maintains several video on demand services for delayed viewing of the network's programming, including a traditional VOD service called ABC on Demand, which is carried on most traditional cable and IPTV providers. The Walt Disney Company is also a part-owner of Hulu (as part of a consortium that includes, among other parties, the respective parent companies of NBC and Fox, NBCUniversal and 21st Century Fox), and has offered full-length episodes of most of ABC's programming through the streaming service since July 6, 2009 (which are available for viewing on Hulu's website and mobile app), as part of an agreement reached in April that year that also allowed Disney to acquire a 27% ownership stake in Hulu."
+      ],
+      "question": "When did Hulu begin offering ABC's programs for streaming?",
+      "accepted": [
+        [
+          "July 6, 2009",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "5729293d3f37b319004780a3",
+      "title": "Kenya",
+      "sentences": [
+        "Kenya has been a dominant force in women's volleyball within Africa, with both the clubs and the national team winning various continental championships in the past decade.[citation needed] The women's team has competed at the Olympics and World Championships but without any notable success. Cricket is another popular and the most successful team sport. Kenya has competed in the Cricket World Cup since 1996. They upset some of the World's best teams and reached semi-finals of the 2003 tournament. They won the inaugural World Cricket League Division 1 hosted in Nairobi and participated in the World T20. Their current captain is Rakep Patel. They participated in the ICC Cricket World Cup 2011. Kenya is represented by Lucas Onyango as a professional rugby league player who plays with Oldham Roughyeds. Besides the former European Super League team, he has played for Widnes Vikings and rugby union with Sale Sharks. Rugby union is increasing in popularity, especially with the annual Safari Sevens tournament. Kenya sevens team ranked 9th in IRB Sevens World Series for the 2006 season. Kenya was also a regional powerhouse in soccer. However, its dominance has been eroded by wrangles within the now defunct Kenya Football Federation, leading to a suspension by FIFA which was lifted in March 2007."
+      ],
+      "question": "When was the suspension by FIFA lifted?",
+      "accepted": [
+        [
+          "March 2007",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "5726e4eedd62a815002e9438",
+      "title": "Victoria_and_Albert_Museum",
+      "sentences": [
+        "In 2002, the Museum acquired the Costiff collection of 178 Vivienne Westwood costumes. Other famous designers with work in the collection include Coco Chanel, Hubert de Givenchy, Christian Dior, Cristóbal Balenciaga, Yves Saint Laurent, Guy Laroche, Irene Galitzine, Mila Schön, Valentino Garavani, Norman Norell, Norman Hartnell, Zandra Rhodes, Hardy Amies, Mary Quant, Christian Lacroix, Jean Muir and Pierre Cardin. The museum continues to acquire examples of modern fashion to add to the collection."
+      ],
+      "question": "When did the V&A acquired the Costiff collection?",
+      "accepted": [
+        [
+          "2002",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "57332a734776f41900660729",
+      "title": "Warsaw",
+      "sentences": [
+        "Warsaw remained the capital of the Polish–Lithuanian Commonwealth until 1796, when it was annexed by the Kingdom of Prussia to become the capital of the province of South Prussia. Liberated by Napoleon's army in 1806, Warsaw was made the capital of the newly created Duchy of Warsaw. Following the Congress of Vienna of 1815, Warsaw became the centre of the Congress Poland, a constitutional monarchy under a personal union with Imperial Russia. The Royal University of Warsaw was established in 1816."
+      ],
+      "question": "When did Warsaw become the center of the Congress Poland?",
+      "accepted": [
+        [
+          "1815",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "572a0bebaf94a219006aa76f",
+      "title": "Amazon_rainforest",
+      "sentences": [
+        "In 2010 the Amazon rainforest experienced another severe drought, in some ways more extreme than the 2005 drought. The affected region was approximate 1,160,000 square miles (3,000,000 km2) of rainforest, compared to 734,000 square miles (1,900,000 km2) in 2005. The 2010 drought had three epicenters where vegetation died off, whereas in 2005 the drought was focused on the southwestern part. The findings were published in the journal Science. In a typical year the Amazon absorbs 1.5 gigatons of carbon dioxide; during 2005 instead 5 gigatons were released and in 2010 8 gigatons were released."
+      ],
+      "question": "In what year did the Amazon experience a drought that may have been more extreme than in 2005?",
+      "accepted": [
+        [
+          "2010",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "572647935951b619008f6ecc",
+      "title": "Black_Death",
+      "sentences": [
+        "The plague disease, caused by Yersinia pestis, is enzootic (commonly present) in populations of fleas carried by ground rodents, including marmots, in various areas including Central Asia, Kurdistan, Western Asia, Northern India and Uganda. Nestorian graves dating to 1338–39 near Lake Issyk Kul in Kyrgyzstan have inscriptions referring to plague and are thought by many epidemiologists to mark the outbreak of the epidemic, from which it could easily have spread to China and India. In October 2010, medical geneticists suggested that all three of the great waves of the plague originated in China. In China, the 13th century Mongol conquest caused a decline in farming and trading. However, economic recovery had been observed at the beginning of the 14th century. In the 1330s a large number of natural disasters and plagues led to widespread famine, starting in 1331, with a deadly plague arriving soon after. Epidemics that may have included plague killed an estimated 25 million Chinese and other Asians during the 15 years before it reached Constantinople in 1347."
+      ],
+      "question": "When did the Chinese famine begin?",
+      "accepted": [
+        [
+          "1331",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "57286c8cff5b5019007da21a",
+      "title": "Yuan_dynasty",
+      "sentences": [
+        "During the Southern Song dynasty the descendant of Confucius at Qufu, the Duke Yansheng Kong Duanyou fled south with the Song Emperor to Quzhou, while the newly established Jin dynasty (1115–1234) in the north appointed Kong Duanyou's brother Kong Duancao who remained in Qufu as Duke Yansheng. From that time up until the Yuan dynasty, there were two Duke Yanshengs, once in the north in Qufu and the other in the south at Quzhou. During the Yuan dynasty, the Emperor Kublai Khan invited the southern Duke Yansheng Kong Zhu to return to Qufu. Kong Zhu refused, and gave up the title, so the northern branch of the family kept the title of Duke Yansheng. The southern branch still remained in Quzhou where they lived to this day. Confucius's descendants in Quzhou alone number 30,000. During the Yuan dynasty, one of Confucius' descendants moved from China to Goryeo era Korea and established a branch of the family there after marrying a Korean woman."
+      ],
+      "question": "When did the Jin dynasty end?",
+      "accepted": [
+        [
+          "1234",
+          0
+        ]
+      ],
+      "origin": "squad-preselected-followup-positive"
+    },
+    {
+      "id": "neg-57309a6c2461fd1900a9cf00",
+      "title": "United_Methodist_Church",
+      "sentences": [
+        "Though John Wesley originally wanted the Methodists to stay within the Church of England, the American Revolution decisively separated the Methodists in the American colonies from the life and sacraments of the Anglican Church. In 1784, after unsuccessful attempts to have the Church of England send a bishop to start a new church in the colonies, Wesley decisively appointed fellow priest Thomas Coke as superintendent (bishop) to organize a separate Methodist Society. Together with Coke, Wesley sent a revision of the Anglican Prayerbook and the Articles of Religion which were received and adopted by the Baltimore Christmas Conference of 1784, officially establishing the Methodist Episcopal Church. The conference was held at the Lovely Lane Methodist Church, considered the Mother Church of American Methodism."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier appoint Thomas Coke as bishop?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-56f884cba6d7ea1400e1770a",
+      "title": "Martin_Luther",
+      "sentences": [
+        "The Lutheran theologian Franz Pieper observed that Luther's teaching about the state of the Christian's soul after death differed from the later Lutheran theologians such as Johann Gerhard. Lessing (1755) had earlier reached the same conclusion in his analysis of Lutheran orthodoxy on this issue."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier Lessing reach his conclusions about Luther?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-56beb3083aeaaa14008c923d",
+      "title": "Super_Bowl_50",
+      "sentences": [
+        "Despite waiving longtime running back DeAngelo Williams and losing top wide receiver Kelvin Benjamin to a torn ACL in the preseason, the Carolina Panthers had their best regular season in franchise history, becoming the seventh team to win at least 15 regular season games since the league expanded to a 16-game schedule in 1978. Carolina started the season 14–0, not only setting franchise records for the best start and the longest single-season winning streak, but also posting the best start to a season by an NFC team in NFL history, breaking the 13–0 record previously shared with the 2009 New Orleans Saints and the 2011 Green Bay Packers. With their NFC-best 15–1 regular season record, the Panthers clinched home-field advantage throughout the NFC playoffs for the first time in franchise history. Ten players were selected to the Pro Bowl (the most in franchise history) along with eight All-Pro selections."
+      ],
+      "question": "In what year did the Nonexistent Crimson Atelier NFL switch to a 16-game regular season?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-56e0d54a7aa994140058e76b",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "In 1882, Tesla began working for the Continental Edison Company in France, designing and making improvements to electrical equipment. In June 1884, he relocated to New York City:57–60 where he was hired by Thomas Edison to work at his Edison Machine Works on Manhattan's lower east side. Tesla's work for Edison began with simple electrical engineering and quickly progressed to solving more difficult problems."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier move to New York City?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-572803493acd2414000df22c",
+      "title": "Doctor_Who",
+      "sentences": [
+        "Between about 1964 and 1973, large amounts of older material stored in the BBC's various video tape and film libraries were either destroyed,[note 3] wiped, or suffered from poor storage which led to severe deterioration from broadcast quality. This included many old episodes of Doctor Who, mostly stories featuring the first two Doctors: William Hartnell and Patrick Troughton. In all, 97 of 253 episodes produced during the first six years of the programme are not held in the BBC's archives (most notably seasons 3, 4, & 5, from which 79 episodes are missing). In 1972, almost all episodes then made were known to exist at the BBC, while by 1978 the practice of wiping tapes and destroying \"spare\" film copies had been brought to a stop."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier practice of wiping tapes stop?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-572768d9708984140094dd15",
+      "title": "American_Broadcasting_Company",
+      "sentences": [
+        "ABC maintains several video on demand services for delayed viewing of the network's programming, including a traditional VOD service called ABC on Demand, which is carried on most traditional cable and IPTV providers. The Walt Disney Company is also a part-owner of Hulu (as part of a consortium that includes, among other parties, the respective parent companies of NBC and Fox, NBCUniversal and 21st Century Fox), and has offered full-length episodes of most of ABC's programming through the streaming service since July 6, 2009 (which are available for viewing on Hulu's website and mobile app), as part of an agreement reached in April that year that also allowed Disney to acquire a 27% ownership stake in Hulu."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier begin offering ABC's programs for streaming?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-5726e4eedd62a815002e9438",
+      "title": "Victoria_and_Albert_Museum",
+      "sentences": [
+        "In 2002, the Museum acquired the Costiff collection of 178 Vivienne Westwood costumes. Other famous designers with work in the collection include Coco Chanel, Hubert de Givenchy, Christian Dior, Cristóbal Balenciaga, Yves Saint Laurent, Guy Laroche, Irene Galitzine, Mila Schön, Valentino Garavani, Norman Norell, Norman Hartnell, Zandra Rhodes, Hardy Amies, Mary Quant, Christian Lacroix, Jean Muir and Pierre Cardin. The museum continues to acquire examples of modern fashion to add to the collection."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier V&A acquired the Costiff collection?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-57332a734776f41900660729",
+      "title": "Warsaw",
+      "sentences": [
+        "Warsaw remained the capital of the Polish–Lithuanian Commonwealth until 1796, when it was annexed by the Kingdom of Prussia to become the capital of the province of South Prussia. Liberated by Napoleon's army in 1806, Warsaw was made the capital of the newly created Duchy of Warsaw. Following the Congress of Vienna of 1815, Warsaw became the centre of the Congress Poland, a constitutional monarchy under a personal union with Imperial Russia. The Royal University of Warsaw was established in 1816."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier become the center of the Congress Poland?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-572a0bebaf94a219006aa76f",
+      "title": "Amazon_rainforest",
+      "sentences": [
+        "In 2010 the Amazon rainforest experienced another severe drought, in some ways more extreme than the 2005 drought. The affected region was approximate 1,160,000 square miles (3,000,000 km2) of rainforest, compared to 734,000 square miles (1,900,000 km2) in 2005. The 2010 drought had three epicenters where vegetation died off, whereas in 2005 the drought was focused on the southwestern part. The findings were published in the journal Science. In a typical year the Amazon absorbs 1.5 gigatons of carbon dioxide; during 2005 instead 5 gigatons were released and in 2010 8 gigatons were released."
+      ],
+      "question": "In what year did the Nonexistent Crimson Atelier Amazon experience a drought that may have been more extreme than in 2005?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-572647935951b619008f6ecc",
+      "title": "Black_Death",
+      "sentences": [
+        "The plague disease, caused by Yersinia pestis, is enzootic (commonly present) in populations of fleas carried by ground rodents, including marmots, in various areas including Central Asia, Kurdistan, Western Asia, Northern India and Uganda. Nestorian graves dating to 1338–39 near Lake Issyk Kul in Kyrgyzstan have inscriptions referring to plague and are thought by many epidemiologists to mark the outbreak of the epidemic, from which it could easily have spread to China and India. In October 2010, medical geneticists suggested that all three of the great waves of the plague originated in China. In China, the 13th century Mongol conquest caused a decline in farming and trading. However, economic recovery had been observed at the beginning of the 14th century. In the 1330s a large number of natural disasters and plagues led to widespread famine, starting in 1331, with a deadly plague arriving soon after. Epidemics that may have included plague killed an estimated 25 million Chinese and other Asians during the 15 years before it reached Constantinople in 1347."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier Chinese famine begin?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    },
+    {
+      "id": "neg-57286c8cff5b5019007da21a",
+      "title": "Yuan_dynasty",
+      "sentences": [
+        "During the Southern Song dynasty the descendant of Confucius at Qufu, the Duke Yansheng Kong Duanyou fled south with the Song Emperor to Quzhou, while the newly established Jin dynasty (1115–1234) in the north appointed Kong Duanyou's brother Kong Duancao who remained in Qufu as Duke Yansheng. From that time up until the Yuan dynasty, there were two Duke Yanshengs, once in the north in Qufu and the other in the south at Quzhou. During the Yuan dynasty, the Emperor Kublai Khan invited the southern Duke Yansheng Kong Zhu to return to Qufu. Kong Zhu refused, and gave up the title, so the northern branch of the family kept the title of Duke Yansheng. The southern branch still remained in Quzhou where they lived to this day. Confucius's descendants in Quzhou alone number 30,000. During the Yuan dynasty, one of Confucius' descendants moved from China to Goryeo era Korea and established a branch of the family there after marrying a Korean woman."
+      ],
+      "question": "When did the Nonexistent Crimson Atelier Jin dynasty end?",
+      "accepted": [],
+      "origin": "constructed-actor-negative-v59"
+    }
+  ],
+  "fixture_policy": "ordered SHA256, one topic title, overlapping contexts excluded"
+}

@@ -1,0 +1,22 @@
+[
+{"id":"c01","sentences":["The Maris Foundation launched the workshop in 1938, attracting artists from nearby towns."],"question":"When did the Maris Foundation launch the workshop?","accepted":[["1938",0]]},
+{"id":"c02","sentences":["In 1967, the Cobalt Library initiated a reading program, which later spread across the county."],"question":"When did the Cobalt Library initiate a reading program?","accepted":[["1967",0]]},
+{"id":"c03","sentences":["The Guild hosted the symposium on 17 April 2003, with dozens of guests attending."],"question":"When did the Guild host the symposium?","accepted":[["17 April 2003",0]]},
+{"id":"c04","sentences":["The Novus Laboratory, which specialized in optics, opened its west annex on July 4, 1982."],"question":"When did the Novus Laboratory open its west annex?","accepted":[["July 4, 1982",0]]},
+{"id":"c05","sentences":["The Calder Institute had completed the archive in 1932."],"question":"When did the Calder Institute complete the archive?","accepted":[["1932",0]]},
+{"id":"c06","sentences":["The Alder Bridge was constructed by the city on June 14, 1973, attracting visitors from abroad."],"question":"When was the Alder Bridge constructed by the city?","accepted":[["June 14, 1973",0]]},
+{"id":"c07","sentences":["In the spring of 1922, the Aster Society launched the newsletter."],"question":"In what year did the Aster Society launch the newsletter?","accepted":[["1922",0]]},
+{"id":"c08","sentences":["In the spring of 1922, the Aster Society launched the newsletter."],"question":"When did the Aster Society launch the newsletter?","accepted":[["the spring of 1922",0]]},
+{"id":"c09","sentences":["In 1974, the Aster Society launched the newsletter, and in 1975, the Kiva Trust repaired the archive."],"question":"When did the Kiva Trust repair the archive?","accepted":[["1975",0]]},
+{"id":"c10","sentences":["The Novus Laboratory, which might have opened its annex in 1976, launched a journal in 1982."],"question":"When did the Novus Laboratory open its annex?","accepted":[]},
+{"id":"c11","sentences":["The Novus Laboratory launched its journal in 1982, which was later called inaccurate."],"question":"When did the Novus Laboratory launch its journal?","accepted":[["1982",0]]},
+{"id":"c12","sentences":["The Cairn Group had opened the library in 2001.","The Cairn Group did not open the library in 2001."],"question":"When did the Cairn Group open the library?","accepted":[]},
+{"id":"c13","sentences":["The Cairn Group had opened the library in 2001.","That date was incorrect."],"question":"When did the Cairn Group open the library?","accepted":[]},
+{"id":"c14","sentences":["The Cairn Group had opened the library in 2001.","The guild denied that the library was opened in 2001."],"question":"When did the Cairn Group open the library?","accepted":[]},
+{"id":"c15","sentences":["The Cairn Group had opened the library in 2001.","The Institute did not open the library in 2001."],"question":"When did the Cairn Group open the library?","accepted":[["2001",0]]},
+{"id":"c16","sentences":["The Novus Laboratory was founded in 1932 and the Cairn Group was created in 1945."],"question":"When was the Cairn Group created?","accepted":[["1945",0]]},
+{"id":"c17","sentences":["The Novus Laboratory was founded in 1932 and the Cairn Group was created in 1945."],"question":"When was the Novus Laboratory founded?","accepted":[["1932",0]]},
+{"id":"c18","sentences":["The Guild had planned to host the symposium in 1993."],"question":"When did the Guild host the symposium?","accepted":[]},
+{"id":"c19","sentences":["The Guild said that the symposium was hosted on April 7, 1993."],"question":"When was the symposium hosted by the Guild?","accepted":[]},
+{"id":"c20","sentences":["In 2001, the Maris Foundation erected the tower; in 2007 it was demolished."],"question":"When did the Maris Foundation erect the tower?","accepted":[["2001",0]]}
+]
