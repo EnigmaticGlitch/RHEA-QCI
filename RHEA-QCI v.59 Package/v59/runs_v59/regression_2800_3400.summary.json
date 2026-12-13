@@ -1,0 +1,2505 @@
+{
+  "mode": "regression",
+  "start": 2800,
+  "stop": 3400,
+  "code_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "adapter_sha256": "6e32174bab8773308ab8eda5981822d8c8b544d354716cafdc6b057900219c96",
+  "v58_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 600,
+  "families": {
+    "alignment-child-2-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.5206
+    },
+    "alignment-child-2-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.297
+    },
+    "alignment-child-2-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.6573
+    },
+    "alignment-child-2-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.2212
+    },
+    "alignment-child-3-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.3611
+    },
+    "alignment-child-3-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.7026
+    },
+    "alignment-child-3-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.5387
+    },
+    "alignment-child-3-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8551
+    },
+    "alignment-relative-2-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 817.7604
+    },
+    "alignment-relative-3-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.9559
+    },
+    "alignment-relative-3-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.9982
+    },
+    "alignment-relative-3-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.1652
+    },
+    "alignment-relative-3-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5535
+    },
+    "alignment-spatial-2-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.1393
+    },
+    "alignment-spatial-2-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.5774
+    },
+    "alignment-spatial-2-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.2163
+    },
+    "alignment-spatial-2-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.4881
+    },
+    "alignment-spatial-3-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.2903
+    },
+    "alignment-spatial-3-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.4457
+    },
+    "alignment-spatial-3-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.4819
+    },
+    "alignment-spatial-3-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9124
+    },
+    "external-v45-frozen-prose": {
+      "total": 120,
+      "before": 62,
+      "after": 62,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.206436666666667
+    },
+    "external-v46-frozen-prose": {
+      "total": 120,
+      "before": 61,
+      "after": 61,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.680700833333333
+    },
+    "external-v47-frozen-prose": {
+      "total": 87,
+      "before": 48,
+      "after": 48,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.280228735632186
+    },
+    "ownership-0-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 31.9096
+    },
+    "ownership-0-first-not-asserted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.6608
+    },
+    "ownership-0-first-qualifier": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 41.683
+    },
+    "ownership-0-global-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.9021
+    },
+    "ownership-0-global-reported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.3487
+    },
+    "ownership-0-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 22.1163
+    },
+    "ownership-0-independent-active-active-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 54.4583
+    },
+    "ownership-0-independent-active-active-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.561
+    },
+    "ownership-0-independent-active-active-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9818
+    },
+    "ownership-0-independent-active-active-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 37.0048
+    },
+    "ownership-0-independent-active-active-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 29.6659
+    },
+    "ownership-0-independent-active-active-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.8628
+    },
+    "ownership-0-independent-active-active-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.1707
+    },
+    "ownership-0-independent-active-passive-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.5408
+    },
+    "ownership-0-independent-active-passive-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.3319
+    },
+    "ownership-0-independent-active-passive-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.0087
+    },
+    "ownership-0-independent-active-passive-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.516
+    },
+    "ownership-0-independent-active-passive-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0492
+    },
+    "ownership-0-independent-active-passive-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.7204
+    },
+    "ownership-0-independent-active-passive-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5272
+    },
+    "ownership-0-independent-passive-active-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 45.6153
+    },
+    "ownership-0-independent-passive-active-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.1622
+    },
+    "ownership-0-independent-passive-active-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.3768
+    },
+    "ownership-0-independent-passive-active-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.4112
+    },
+    "ownership-0-independent-passive-active-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 26.0978
+    },
+    "ownership-0-independent-passive-active-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.1634
+    },
+    "ownership-0-independent-passive-active-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.9435
+    },
+    "ownership-0-independent-passive-passive-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.2262
+    },
+    "ownership-0-independent-passive-passive-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.9444
+    },
+    "ownership-0-independent-passive-passive-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.1744
+    },
+    "ownership-0-independent-passive-passive-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.8585
+    },
+    "ownership-0-independent-passive-passive-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.7077
+    },
+    "ownership-0-independent-passive-passive-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8874
+    },
+    "ownership-0-independent-passive-passive-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9588
+    },
+    "ownership-0-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.311
+    },
+    "ownership-0-local-modal-affirmed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.4874
+    },
+    "ownership-0-local-modal-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2382
+    },
+    "ownership-0-local-neg-affirmed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.1517
+    },
+    "ownership-0-local-neg-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.333
+    },
+    "ownership-0-local-related-neg": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.066
+    },
+    "ownership-0-nominal-ambiguous": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.3102
+    },
+    "ownership-0-same-record-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 39.3349
+    },
+    "ownership-0-shared-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.8406
+    },
+    "ownership-0-shared-actor-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.7285
+    },
+    "ownership-0-shared-actor-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.8744
+    },
+    "ownership-0-shared-actor-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 23.8679
+    },
+    "ownership-0-shared-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.113
+    },
+    "ownership-0-shared-passive-active": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.2363
+    },
+    "ownership-0-shared-passive-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.53
+    },
+    "ownership-0-shared-passive-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0634
+    },
+    "ownership-0-triple": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.4005
+    },
+    "ownership-0-triple-middle": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.0653
+    },
+    "ownership-1-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 25.1316
+    },
+    "ownership-1-first-not-asserted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.1411
+    },
+    "ownership-1-first-qualifier": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 38.1645
+    },
+    "ownership-1-global-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.008
+    },
+    "ownership-1-global-reported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.2866
+    },
+    "ownership-1-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.5897
+    },
+    "ownership-1-independent-active-active-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 32.3576
+    },
+    "ownership-1-independent-active-active-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 254.3634
+    },
+    "ownership-1-independent-active-active-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.4095
+    },
+    "ownership-1-independent-active-active-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 38.5778
+    },
+    "ownership-1-independent-active-active-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 31.257
+    },
+    "ownership-1-independent-active-active-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 31.1487
+    },
+    "ownership-1-independent-active-active-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 29.1029
+    },
+    "ownership-1-independent-active-passive-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.3078
+    },
+    "ownership-1-independent-active-passive-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.5586
+    },
+    "ownership-1-independent-active-passive-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7023
+    },
+    "ownership-1-independent-active-passive-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.6569
+    },
+    "ownership-1-independent-active-passive-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.6394
+    },
+    "ownership-1-independent-active-passive-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.6965
+    },
+    "ownership-1-independent-active-passive-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.9049
+    },
+    "ownership-1-independent-passive-active-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 37.3484
+    },
+    "ownership-1-independent-passive-active-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 25.0434
+    },
+    "ownership-1-independent-passive-active-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6766
+    },
+    "ownership-1-independent-passive-active-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 25.4468
+    },
+    "ownership-1-independent-passive-active-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 32.5363
+    },
+    "ownership-1-independent-passive-active-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 33.7721
+    },
+    "ownership-1-independent-passive-active-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.6028
+    },
+    "ownership-1-independent-passive-passive-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.066
+    },
+    "ownership-1-independent-passive-passive-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.1407
+    },
+    "ownership-1-independent-passive-passive-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2549
+    },
+    "ownership-1-independent-passive-passive-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.805
+    },
+    "ownership-1-independent-passive-passive-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.3555
+    },
+    "ownership-1-independent-passive-passive-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6997
+    },
+    "ownership-1-independent-passive-passive-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.051
+    },
+    "ownership-1-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.224
+    },
+    "ownership-1-local-modal-affirmed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 68.9919
+    },
+    "ownership-1-local-modal-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.6019
+    },
+    "ownership-1-local-neg-affirmed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.931
+    },
+    "ownership-1-local-neg-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.5084
+    },
+    "ownership-1-local-related-neg": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.9214
+    },
+    "ownership-1-nominal-ambiguous": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.1744
+    },
+    "ownership-1-same-record-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.9952
+    },
+    "ownership-1-shared-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 22.0753
+    },
+    "ownership-1-shared-actor-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.9484
+    },
+    "ownership-1-shared-actor-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.3878
+    },
+    "ownership-1-shared-actor-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 35.5295
+    },
+    "ownership-1-shared-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.4031
+    },
+    "ownership-1-shared-passive-active": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 36.107
+    },
+    "ownership-1-shared-passive-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.2251
+    },
+    "ownership-1-shared-passive-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.3596
+    },
+    "ownership-1-triple": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.7379
+    },
+    "ownership-1-triple-middle": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4973
+    },
+    "ownership-2-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.6367
+    },
+    "ownership-2-first-not-asserted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.9472
+    },
+    "ownership-2-first-qualifier": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 39.1876
+    },
+    "ownership-2-global-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.8234
+    },
+    "ownership-2-global-reported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.6111
+    },
+    "ownership-2-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.4426
+    },
+    "ownership-2-independent-active-active-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 39.3436
+    },
+    "ownership-2-independent-active-active-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.3634
+    },
+    "ownership-2-independent-active-active-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2296
+    },
+    "ownership-2-independent-active-active-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 32.6539
+    },
+    "ownership-2-independent-active-active-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.5185
+    },
+    "ownership-2-independent-active-active-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.0884
+    },
+    "ownership-2-independent-active-active-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 29.0058
+    },
+    "ownership-2-independent-active-passive-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.7534
+    },
+    "ownership-2-independent-active-passive-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.2301
+    },
+    "ownership-2-independent-active-passive-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.2773
+    },
+    "ownership-2-independent-active-passive-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.0843
+    },
+    "ownership-2-independent-active-passive-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2464
+    },
+    "ownership-2-independent-active-passive-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5089
+    },
+    "ownership-2-independent-active-passive-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3745
+    },
+    "ownership-2-independent-passive-active-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 48.6437
+    },
+    "ownership-2-independent-passive-active-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.5776
+    },
+    "ownership-2-independent-passive-active-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0768
+    },
+    "ownership-2-independent-passive-active-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.4849
+    },
+    "ownership-2-independent-passive-active-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.6352
+    },
+    "ownership-2-independent-passive-active-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 26.9413
+    },
+    "ownership-2-independent-passive-active-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.5444
+    },
+    "ownership-2-independent-passive-passive-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.877
+    },
+    "ownership-2-independent-passive-passive-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.2353
+    },
+    "ownership-2-independent-passive-passive-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.326
+    },
+    "ownership-2-independent-passive-passive-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.6927
+    },
+    "ownership-2-independent-passive-passive-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9086
+    },
+    "ownership-2-independent-passive-passive-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.7076
+    },
+    "ownership-2-independent-passive-passive-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6746
+    },
+    "ownership-2-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.8559
+    },
+    "ownership-2-local-modal-affirmed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.4291
+    },
+    "ownership-2-local-modal-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.4763
+    },
+    "ownership-2-local-neg-affirmed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.3543
+    },
+    "ownership-2-local-neg-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.3901
+    },
+    "ownership-2-local-related-neg": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2779
+    },
+    "ownership-2-nominal-ambiguous": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.4243
+    },
+    "ownership-2-same-record-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 39.4038
+    },
+    "ownership-2-shared-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.5625
+    },
+    "ownership-2-shared-actor-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5402
+    },
+    "ownership-2-shared-actor-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.2256
+    },
+    "ownership-2-shared-actor-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 24.0188
+    },
+    "ownership-2-shared-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.7075
+    },
+    "ownership-2-shared-passive-active": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.1978
+    },
+    "ownership-2-shared-passive-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5513
+    },
+    "ownership-2-shared-passive-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1771
+    },
+    "ownership-2-triple": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5432
+    },
+    "ownership-2-triple-middle": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.2094
+    },
+    "ownership-3-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.4876
+    },
+    "ownership-3-first-not-asserted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 32.3147
+    },
+    "ownership-3-first-qualifier": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.28
+    },
+    "ownership-3-global-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.616
+    },
+    "ownership-3-global-reported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.5406
+    },
+    "ownership-3-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.8362
+    },
+    "ownership-3-independent-active-active-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2847
+    },
+    "ownership-3-independent-active-active-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.6012
+    },
+    "ownership-3-independent-active-active-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.9078
+    },
+    "ownership-3-independent-active-active-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.7309
+    },
+    "ownership-3-independent-active-active-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.7211
+    },
+    "ownership-3-independent-active-active-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 32.336
+    },
+    "ownership-3-independent-active-active-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 42.2258
+    },
+    "ownership-3-independent-active-passive-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5909
+    },
+    "ownership-3-independent-active-passive-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.244
+    },
+    "ownership-3-independent-active-passive-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.771
+    },
+    "ownership-3-independent-active-passive-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1615
+    },
+    "ownership-3-independent-active-passive-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.4879
+    },
+    "ownership-3-independent-active-passive-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.1307
+    },
+    "ownership-3-independent-active-passive-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8437
+    },
+    "ownership-3-independent-passive-active-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6365
+    },
+    "ownership-3-independent-passive-active-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1354
+    },
+    "ownership-3-independent-passive-active-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2362
+    },
+    "ownership-3-independent-passive-active-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5536
+    },
+    "ownership-3-independent-passive-active-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.3999
+    },
+    "ownership-3-independent-passive-active-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.876
+    },
+    "ownership-3-independent-passive-active-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.8421
+    },
+    "ownership-3-independent-passive-passive-first": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4867
+    },
+    "ownership-3-independent-passive-passive-owned": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0704
+    },
+    "ownership-3-independent-passive-passive-quoted-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2834
+    },
+    "ownership-3-independent-passive-passive-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7018
+    },
+    "ownership-3-independent-passive-passive-swapped-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2238
+    },
+    "ownership-3-independent-passive-passive-swapped-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.84
+    },
+    "ownership-3-independent-passive-passive-wrong-date-premise": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2384
+    },
+    "ownership-3-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.9269
+    },
+    "ownership-3-local-modal-affirmed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.2107
+    },
+    "ownership-3-local-modal-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.4156
+    },
+    "ownership-3-local-neg-affirmed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.318
+    },
+    "ownership-3-local-neg-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.9754
+    },
+    "ownership-3-local-related-neg": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1426
+    },
+    "ownership-3-nominal-ambiguous": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.2925
+    },
+    "ownership-3-same-record-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 31.2521
+    },
+    "ownership-3-shared-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.1873
+    },
+    "ownership-3-shared-actor-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.3957
+    },
+    "ownership-3-shared-actor-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 29.3528
+    },
+    "ownership-3-shared-actor-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.9234
+    },
+    "ownership-3-shared-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.3102
+    },
+    "ownership-3-shared-passive-active": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.8751
+    },
+    "ownership-3-shared-passive-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.3721
+    },
+    "ownership-3-shared-passive-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.644
+    },
+    "ownership-3-triple": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4762
+    },
+    "ownership-3-triple-middle": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.524
+    },
+    "ownership-extra-0-guard-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.0084
+    },
+    "ownership-extra-0-guarded-global": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.9694
+    },
+    "ownership-extra-0-guarded-passive-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.8925
+    },
+    "ownership-extra-0-guarded-passive-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6108
+    },
+    "ownership-extra-0-nested-authority": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 23.8148
+    },
+    "ownership-extra-0-nested-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2355
+    },
+    "ownership-extra-0-related-undated-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.1297
+    },
+    "ownership-extra-0-related-undated-repeat": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.3503
+    },
+    "ownership-extra-0-undated-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 22.0643
+    },
+    "ownership-extra-0-undated-independent": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 36.0601
+    },
+    "ownership-extra-0-undated-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.8654
+    },
+    "ownership-extra-1-guard-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.4639
+    },
+    "ownership-extra-1-guarded-global": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5637
+    },
+    "ownership-extra-1-guarded-passive-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8099
+    },
+    "ownership-extra-1-guarded-passive-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.1437
+    },
+    "ownership-extra-1-nested-authority": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.0845
+    },
+    "ownership-extra-1-nested-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2186
+    },
+    "ownership-extra-1-related-undated-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.6765
+    },
+    "ownership-extra-1-related-undated-repeat": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.0935
+    },
+    "ownership-extra-1-undated-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.3727
+    },
+    "ownership-extra-1-undated-independent": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.7849
+    },
+    "ownership-extra-1-undated-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.7353
+    },
+    "ownership-extra-2-guard-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.316
+    },
+    "ownership-extra-2-guarded-global": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.2074
+    },
+    "ownership-extra-2-guarded-passive-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.3184
+    },
+    "ownership-extra-2-guarded-passive-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2403
+    },
+    "ownership-extra-2-nested-authority": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 24.3273
+    },
+    "ownership-extra-2-nested-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.0624
+    },
+    "ownership-extra-2-related-undated-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.5068
+    },
+    "ownership-extra-2-related-undated-repeat": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.921
+    },
+    "ownership-extra-2-undated-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 22.8141
+    },
+    "ownership-extra-2-undated-independent": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 33.6291
+    },
+    "ownership-extra-2-undated-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.4449
+    },
+    "ownership-extra-3-guard-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.7984
+    },
+    "ownership-extra-3-guarded-global": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.1424
+    },
+    "ownership-extra-3-guarded-passive-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.9443
+    },
+    "ownership-extra-3-guarded-passive-unsupported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.295
+    },
+    "ownership-extra-3-nested-authority": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.4097
+    },
+    "ownership-extra-3-nested-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8593
+    },
+    "ownership-extra-3-related-undated-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.5759
+    },
+    "ownership-extra-3-related-undated-repeat": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1335
+    },
+    "ownership-extra-3-undated-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 23.4502
+    },
+    "ownership-extra-3-undated-independent": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 33.6064
+    },
+    "ownership-extra-3-undated-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.2971
+    }
+  },
+  "before": 444,
+  "after": 444,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "peak_rss_kib": 1096968,
+  "mean_ms": 16.099,
+  "p95_ms": 39.1876
+}

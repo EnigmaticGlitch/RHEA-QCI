@@ -1,0 +1,147 @@
+{
+  "mode": "regression",
+  "start": 3400,
+  "stop": 4518,
+  "code_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "adapter_sha256": "6e32174bab8773308ab8eda5981822d8c8b544d354716cafdc6b057900219c96",
+  "v58_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 1118,
+  "families": {
+    "adversarial": {
+      "total": 42,
+      "before": 42,
+      "after": 42,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.684411904761904
+    },
+    "external-v47-frozen-prose": {
+      "total": 33,
+      "before": 14,
+      "after": 14,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 34.83398787878788
+    },
+    "external-v48-frozen-prose": {
+      "total": 120,
+      "before": 61,
+      "after": 61,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.292996666666667
+    },
+    "external-v49-frozen-prose": {
+      "total": 120,
+      "before": 61,
+      "after": 61,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.699113333333333
+    },
+    "external-v50-frozen-prose": {
+      "total": 120,
+      "before": 64,
+      "after": 64,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.854069166666665
+    },
+    "external-v51-frozen-prose": {
+      "total": 128,
+      "before": 67,
+      "after": 68,
+      "gained": 1,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.19110625
+    },
+    "external-v52-frozen-prose": {
+      "total": 120,
+      "before": 61,
+      "after": 61,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.835921666666666
+    },
+    "external-v53-frozen-prose": {
+      "total": 119,
+      "before": 59,
+      "after": 59,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.316500840336134
+    },
+    "external-v54-frozen-prose": {
+      "total": 46,
+      "before": 23,
+      "after": 25,
+      "gained": 2,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 31.33551304347826
+    },
+    "external-v55-frozen-prose": {
+      "total": 30,
+      "before": 0,
+      "after": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 39.313696666666665
+    },
+    "fresh-human": {
+      "total": 40,
+      "before": 1,
+      "after": 3,
+      "gained": 2,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 35.9646025
+    },
+    "natural-development": {
+      "total": 22,
+      "before": 10,
+      "after": 11,
+      "gained": 1,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 26.554904545454544
+    },
+    "new-controls": {
+      "total": 155,
+      "before": 155,
+      "after": 155,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.995842580645162
+    },
+    "recovered-negatives": {
+      "total": 23,
+      "before": 23,
+      "after": 23,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 39.48223043478261
+    }
+  },
+  "before": 641,
+  "after": 647,
+  "gained": 6,
+  "lost": 0,
+  "changed": 6,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "peak_rss_kib": 1098412,
+  "mean_ms": 16.943,
+  "p95_ms": 56.3549
+}
