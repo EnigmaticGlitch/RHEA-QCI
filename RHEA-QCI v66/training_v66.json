@@ -1,0 +1,514 @@
+[
+  {
+    "id": "train-post-inspection-0",
+    "source": "The inspection of the training post inspection unit 1 took place on November 12, 1912.",
+    "question": "When was the training post inspection unit 1 inspected?",
+    "source_roles": {
+      "predicate": [
+        4,
+        14
+      ],
+      "patient": [
+        18,
+        53
+      ],
+      "time": [
+        68,
+        85
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        44
+      ],
+      "predicate": [
+        45,
+        54
+      ]
+    },
+    "expected": "November 12, 1912",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-post-inspection-1",
+    "source": "The inspection of the training post inspection unit 2 took place on December 13, 1913.",
+    "question": "When was the training post inspection unit 2 inspected?",
+    "source_roles": {
+      "predicate": [
+        4,
+        14
+      ],
+      "patient": [
+        18,
+        53
+      ],
+      "time": [
+        68,
+        85
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        44
+      ],
+      "predicate": [
+        45,
+        54
+      ]
+    },
+    "expected": "December 13, 1913",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-post-restoration-0",
+    "source": "The restoration of the training post restoration unit 1 took place on October 23, 1923.",
+    "question": "When was the training post restoration unit 1 restored?",
+    "source_roles": {
+      "predicate": [
+        4,
+        15
+      ],
+      "patient": [
+        19,
+        55
+      ],
+      "time": [
+        70,
+        86
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        45
+      ],
+      "predicate": [
+        46,
+        54
+      ]
+    },
+    "expected": "October 23, 1923",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-post-restoration-1",
+    "source": "The restoration of the training post restoration unit 2 took place on November 24, 1924.",
+    "question": "When was the training post restoration unit 2 restored?",
+    "source_roles": {
+      "predicate": [
+        4,
+        15
+      ],
+      "patient": [
+        19,
+        55
+      ],
+      "time": [
+        70,
+        87
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        45
+      ],
+      "predicate": [
+        46,
+        54
+      ]
+    },
+    "expected": "November 24, 1924",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-post-certification-0",
+    "source": "The certification of the training post certification unit 1 took place on September 10, 1934.",
+    "question": "When was the training post certification unit 1 certified?",
+    "source_roles": {
+      "predicate": [
+        4,
+        17
+      ],
+      "patient": [
+        21,
+        59
+      ],
+      "time": [
+        74,
+        92
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        47
+      ],
+      "predicate": [
+        48,
+        57
+      ]
+    },
+    "expected": "September 10, 1934",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-post-certification-1",
+    "source": "The certification of the training post certification unit 2 took place on October 11, 1935.",
+    "question": "When was the training post certification unit 2 certified?",
+    "source_roles": {
+      "predicate": [
+        4,
+        17
+      ],
+      "patient": [
+        21,
+        59
+      ],
+      "time": [
+        74,
+        90
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        47
+      ],
+      "predicate": [
+        48,
+        57
+      ]
+    },
+    "expected": "October 11, 1935",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-post-activation-0",
+    "source": "The activation of the training post activation unit 1 took place on August 21, 1945.",
+    "question": "When was the training post activation unit 1 activated?",
+    "source_roles": {
+      "predicate": [
+        4,
+        14
+      ],
+      "patient": [
+        18,
+        53
+      ],
+      "time": [
+        68,
+        83
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        44
+      ],
+      "predicate": [
+        45,
+        54
+      ]
+    },
+    "expected": "August 21, 1945",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-post-activation-1",
+    "source": "The activation of the training post activation unit 2 took place on September 22, 1946.",
+    "question": "When was the training post activation unit 2 activated?",
+    "source_roles": {
+      "predicate": [
+        4,
+        14
+      ],
+      "patient": [
+        18,
+        53
+      ],
+      "time": [
+        68,
+        86
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        44
+      ],
+      "predicate": [
+        45,
+        54
+      ]
+    },
+    "expected": "September 22, 1946",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-front-inspection-0",
+    "source": "On August 9, 1957, the inspection of the training front inspection unit 1 occurred.",
+    "question": "When was the training front inspection unit 1 inspected?",
+    "source_roles": {
+      "predicate": [
+        23,
+        33
+      ],
+      "patient": [
+        37,
+        73
+      ],
+      "time": [
+        3,
+        17
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        45
+      ],
+      "predicate": [
+        46,
+        55
+      ]
+    },
+    "expected": "August 9, 1957",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-front-inspection-1",
+    "source": "On September 10, 1958, the inspection of the training front inspection unit 2 occurred.",
+    "question": "When was the training front inspection unit 2 inspected?",
+    "source_roles": {
+      "predicate": [
+        27,
+        37
+      ],
+      "patient": [
+        41,
+        77
+      ],
+      "time": [
+        3,
+        21
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        45
+      ],
+      "predicate": [
+        46,
+        55
+      ]
+    },
+    "expected": "September 10, 1958",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-front-restoration-0",
+    "source": "On July 20, 1968, the restoration of the training front restoration unit 1 occurred.",
+    "question": "When was the training front restoration unit 1 restored?",
+    "source_roles": {
+      "predicate": [
+        22,
+        33
+      ],
+      "patient": [
+        37,
+        74
+      ],
+      "time": [
+        3,
+        16
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        46
+      ],
+      "predicate": [
+        47,
+        55
+      ]
+    },
+    "expected": "July 20, 1968",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-front-restoration-1",
+    "source": "On August 21, 1969, the restoration of the training front restoration unit 2 occurred.",
+    "question": "When was the training front restoration unit 2 restored?",
+    "source_roles": {
+      "predicate": [
+        24,
+        35
+      ],
+      "patient": [
+        39,
+        76
+      ],
+      "time": [
+        3,
+        18
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        46
+      ],
+      "predicate": [
+        47,
+        55
+      ]
+    },
+    "expected": "August 21, 1969",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-front-certification-0",
+    "source": "On June 7, 1979, the certification of the training front certification unit 1 occurred.",
+    "question": "When was the training front certification unit 1 certified?",
+    "source_roles": {
+      "predicate": [
+        21,
+        34
+      ],
+      "patient": [
+        38,
+        77
+      ],
+      "time": [
+        3,
+        15
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        48
+      ],
+      "predicate": [
+        49,
+        58
+      ]
+    },
+    "expected": "June 7, 1979",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-front-certification-1",
+    "source": "On July 8, 1980, the certification of the training front certification unit 2 occurred.",
+    "question": "When was the training front certification unit 2 certified?",
+    "source_roles": {
+      "predicate": [
+        21,
+        34
+      ],
+      "patient": [
+        38,
+        77
+      ],
+      "time": [
+        3,
+        15
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        48
+      ],
+      "predicate": [
+        49,
+        58
+      ]
+    },
+    "expected": "July 8, 1980",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-front-activation-0",
+    "source": "On May 18, 1990, the activation of the training front activation unit 1 occurred.",
+    "question": "When was the training front activation unit 1 activated?",
+    "source_roles": {
+      "predicate": [
+        21,
+        31
+      ],
+      "patient": [
+        35,
+        71
+      ],
+      "time": [
+        3,
+        15
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        45
+      ],
+      "predicate": [
+        46,
+        55
+      ]
+    },
+    "expected": "May 18, 1990",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  },
+  {
+    "id": "train-front-activation-1",
+    "source": "On June 19, 1991, the activation of the training front activation unit 2 occurred.",
+    "question": "When was the training front activation unit 2 activated?",
+    "source_roles": {
+      "predicate": [
+        22,
+        32
+      ],
+      "patient": [
+        36,
+        72
+      ],
+      "time": [
+        3,
+        16
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        45
+      ],
+      "predicate": [
+        46,
+        55
+      ]
+    },
+    "expected": "June 19, 1991",
+    "asserted": true,
+    "source_status": "constructed-supervised"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "heldout-0000",
+    "style": "post",
+    "sentences": [
+      "The inspection of the amber bridge took place on May 6, 2002."
+    ],
+    "question": "When was the amber bridge inspected?",
+    "expected": "May 6, 2002",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0001",
+    "style": "post",
+    "sentences": [
+      "The inspection of the cobalt pavilion took place on June 7, 2003."
+    ],
+    "question": "When was the cobalt pavilion inspected?",
+    "expected": "June 7, 2003",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0002",
+    "style": "post",
+    "sentences": [
+      "The inspection of the marble archive took place on July 8, 2004."
+    ],
+    "question": "When was the marble archive inspected?",
+    "expected": "July 8, 2004",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0003",
+    "style": "post",
+    "sentences": [
+      "The inspection of the river beacon took place on August 9, 2005."
+    ],
+    "question": "When was the river beacon inspected?",
+    "expected": "August 9, 2005",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0004",
+    "style": "post",
+    "sentences": [
+      "The restoration of the silver gallery took place on March 16, 2012."
+    ],
+    "question": "When was the silver gallery restored?",
+    "expected": "March 16, 2012",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0005",
+    "style": "post",
+    "sentences": [
+      "The restoration of the quartz depot took place on April 17, 1902."
+    ],
+    "question": "When was the quartz depot restored?",
+    "expected": "April 17, 1902",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0006",
+    "style": "post",
+    "sentences": [
+      "The restoration of the jade causeway took place on May 18, 1903."
+    ],
+    "question": "When was the jade causeway restored?",
+    "expected": "May 18, 1903",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0007",
+    "style": "post",
+    "sentences": [
+      "The restoration of the violet station took place on June 19, 1904."
+    ],
+    "question": "When was the violet station restored?",
+    "expected": "June 19, 1904",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0008",
+    "style": "post",
+    "sentences": [
+      "The certification of the cedar workshop took place on January 2, 1911."
+    ],
+    "question": "When was the cedar workshop certified?",
+    "expected": "January 2, 1911",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0009",
+    "style": "post",
+    "sentences": [
+      "The certification of the glass harbor took place on February 3, 1912."
+    ],
+    "question": "When was the glass harbor certified?",
+    "expected": "February 3, 1912",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0010",
+    "style": "post",
+    "sentences": [
+      "The certification of the raven observatory took place on March 4, 1913."
+    ],
+    "question": "When was the raven observatory certified?",
+    "expected": "March 4, 1913",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0011",
+    "style": "post",
+    "sentences": [
+      "The certification of the opulent terminal took place on April 5, 1914."
+    ],
+    "question": "When was the opulent terminal certified?",
+    "expected": "April 5, 1914",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0012",
+    "style": "post",
+    "sentences": [
+      "The activation of the scarlet library took place on November 12, 1921."
+    ],
+    "question": "When was the scarlet library activated?",
+    "expected": "November 12, 1921",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0013",
+    "style": "post",
+    "sentences": [
+      "The activation of the verdant engine took place on December 13, 1922."
+    ],
+    "question": "When was the verdant engine activated?",
+    "expected": "December 13, 1922",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0014",
+    "style": "post",
+    "sentences": [
+      "The activation of the pearl dome took place on January 14, 1923."
+    ],
+    "question": "When was the pearl dome activated?",
+    "expected": "January 14, 1923",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0015",
+    "style": "post",
+    "sentences": [
+      "The activation of the slate courtyard took place on February 15, 1924."
+    ],
+    "question": "When was the slate courtyard activated?",
+    "expected": "February 15, 1924",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0016",
+    "style": "front",
+    "sentences": [
+      "On October 23, 1932, the inspection of the tiger facility occurred."
+    ],
+    "question": "When was the tiger facility inspected?",
+    "expected": "October 23, 1932",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0017",
+    "style": "front",
+    "sentences": [
+      "On November 24, 1933, the inspection of the willow chamber occurred."
+    ],
+    "question": "When was the willow chamber inspected?",
+    "expected": "November 24, 1933",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0018",
+    "style": "front",
+    "sentences": [
+      "On December 25, 1934, the inspection of the lunar foundry occurred."
+    ],
+    "question": "When was the lunar foundry inspected?",
+    "expected": "December 25, 1934",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0019",
+    "style": "front",
+    "sentences": [
+      "On January 2, 1935, the inspection of the crimson theater occurred."
+    ],
+    "question": "When was the crimson theater inspected?",
+    "expected": "January 2, 1935",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0020",
+    "style": "front",
+    "sentences": [
+      "On August 9, 1942, the restoration of the onyx tower occurred."
+    ],
+    "question": "When was the onyx tower restored?",
+    "expected": "August 9, 1942",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0021",
+    "style": "front",
+    "sentences": [
+      "On September 10, 1943, the restoration of the birch atelier occurred."
+    ],
+    "question": "When was the birch atelier restored?",
+    "expected": "September 10, 1943",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0022",
+    "style": "front",
+    "sentences": [
+      "On October 11, 1944, the restoration of the maple pier occurred."
+    ],
+    "question": "When was the maple pier restored?",
+    "expected": "October 11, 1944",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0023",
+    "style": "front",
+    "sentences": [
+      "On November 12, 1945, the restoration of the prism relay occurred."
+    ],
+    "question": "When was the prism relay restored?",
+    "expected": "November 12, 1945",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0024",
+    "style": "front",
+    "sentences": [
+      "On June 19, 1952, the certification of the azure forge occurred."
+    ],
+    "question": "When was the azure forge certified?",
+    "expected": "June 19, 1952",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0025",
+    "style": "front",
+    "sentences": [
+      "On July 20, 1953, the certification of the bronze depot occurred."
+    ],
+    "question": "When was the bronze depot certified?",
+    "expected": "July 20, 1953",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0026",
+    "style": "front",
+    "sentences": [
+      "On August 21, 1954, the certification of the orchid studio occurred."
+    ],
+    "question": "When was the orchid studio certified?",
+    "expected": "August 21, 1954",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0027",
+    "style": "front",
+    "sentences": [
+      "On September 22, 1955, the certification of the topaz keep occurred."
+    ],
+    "question": "When was the topaz keep certified?",
+    "expected": "September 22, 1955",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0028",
+    "style": "front",
+    "sentences": [
+      "On April 5, 1962, the activation of the saffron hall occurred."
+    ],
+    "question": "When was the saffron hall activated?",
+    "expected": "April 5, 1962",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0029",
+    "style": "front",
+    "sentences": [
+      "On May 6, 1963, the activation of the coral avenue occurred."
+    ],
+    "question": "When was the coral avenue activated?",
+    "expected": "May 6, 1963",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0030",
+    "style": "front",
+    "sentences": [
+      "On June 7, 1964, the activation of the ivory lighthouse occurred."
+    ],
+    "question": "When was the ivory lighthouse activated?",
+    "expected": "June 7, 1964",
+    "gold": 0
+  },
+  {
+    "id": "heldout-0031",
+    "style": "front",
+    "sentences": [
+      "On July 8, 1965, the activation of the emerald plant occurred."
+    ],
+    "question": "When was the emerald plant activated?",
+    "expected": "July 8, 1965",
+    "gold": 0
+  }
+]

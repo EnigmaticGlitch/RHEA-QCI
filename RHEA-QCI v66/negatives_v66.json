@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "swap-predicate-0000",
+    "style": "post",
+    "sentences": [
+      "The inspection of the amber bridge took place on May 6, 2002."
+    ],
+    "question": "When was the amber bridge restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0001",
+    "style": "post",
+    "sentences": [
+      "The inspection of the cobalt pavilion took place on May 6, 2002."
+    ],
+    "question": "When was the amber bridge inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0002",
+    "style": "post",
+    "sentences": [
+      "It is not established that The inspection of the amber bridge took place on May 6, 2002."
+    ],
+    "question": "When was the amber bridge inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0003",
+    "style": "post",
+    "sentences": [
+      "The inspection of the amber bridge took place on May 6, 2002.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the amber bridge inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0004",
+    "style": "post",
+    "sentences": [
+      "The inspection of the amber bridge took place on May 6, 2002.",
+      "The inspection of the amber bridge took place on June 7, 2003."
+    ],
+    "question": "When was the amber bridge inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0005",
+    "style": "post",
+    "sentences": [
+      "The inspection of the cobalt pavilion took place on June 7, 2003."
+    ],
+    "question": "When was the cobalt pavilion restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0006",
+    "style": "post",
+    "sentences": [
+      "The inspection of the marble archive took place on June 7, 2003."
+    ],
+    "question": "When was the cobalt pavilion inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0007",
+    "style": "post",
+    "sentences": [
+      "It is not established that The inspection of the cobalt pavilion took place on June 7, 2003."
+    ],
+    "question": "When was the cobalt pavilion inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0008",
+    "style": "post",
+    "sentences": [
+      "The inspection of the cobalt pavilion took place on June 7, 2003.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the cobalt pavilion inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0009",
+    "style": "post",
+    "sentences": [
+      "The inspection of the cobalt pavilion took place on June 7, 2003.",
+      "The inspection of the cobalt pavilion took place on July 8, 2004."
+    ],
+    "question": "When was the cobalt pavilion inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0010",
+    "style": "post",
+    "sentences": [
+      "The inspection of the marble archive took place on July 8, 2004."
+    ],
+    "question": "When was the marble archive restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0011",
+    "style": "post",
+    "sentences": [
+      "The inspection of the river beacon took place on July 8, 2004."
+    ],
+    "question": "When was the marble archive inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0012",
+    "style": "post",
+    "sentences": [
+      "It is not established that The inspection of the marble archive took place on July 8, 2004."
+    ],
+    "question": "When was the marble archive inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0013",
+    "style": "post",
+    "sentences": [
+      "The inspection of the marble archive took place on July 8, 2004.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the marble archive inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0014",
+    "style": "post",
+    "sentences": [
+      "The inspection of the marble archive took place on July 8, 2004.",
+      "The inspection of the marble archive took place on August 9, 2005."
+    ],
+    "question": "When was the marble archive inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0015",
+    "style": "post",
+    "sentences": [
+      "The inspection of the river beacon took place on August 9, 2005."
+    ],
+    "question": "When was the river beacon restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0016",
+    "style": "post",
+    "sentences": [
+      "The inspection of the silver gallery took place on August 9, 2005."
+    ],
+    "question": "When was the river beacon inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0017",
+    "style": "post",
+    "sentences": [
+      "It is not established that The inspection of the river beacon took place on August 9, 2005."
+    ],
+    "question": "When was the river beacon inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0018",
+    "style": "post",
+    "sentences": [
+      "The inspection of the river beacon took place on August 9, 2005.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the river beacon inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0019",
+    "style": "post",
+    "sentences": [
+      "The inspection of the river beacon took place on August 9, 2005.",
+      "The inspection of the river beacon took place on September 10, 2006."
+    ],
+    "question": "When was the river beacon inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0020",
+    "style": "post",
+    "sentences": [
+      "The restoration of the silver gallery took place on March 16, 2012."
+    ],
+    "question": "When was the silver gallery certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0021",
+    "style": "post",
+    "sentences": [
+      "The restoration of the quartz depot took place on March 16, 2012."
+    ],
+    "question": "When was the silver gallery restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0022",
+    "style": "post",
+    "sentences": [
+      "It is not established that The restoration of the silver gallery took place on March 16, 2012."
+    ],
+    "question": "When was the silver gallery restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0023",
+    "style": "post",
+    "sentences": [
+      "The restoration of the silver gallery took place on March 16, 2012.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the silver gallery restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0024",
+    "style": "post",
+    "sentences": [
+      "The restoration of the silver gallery took place on March 16, 2012.",
+      "The restoration of the silver gallery took place on April 17, 1902."
+    ],
+    "question": "When was the silver gallery restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0025",
+    "style": "post",
+    "sentences": [
+      "The restoration of the quartz depot took place on April 17, 1902."
+    ],
+    "question": "When was the quartz depot certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0026",
+    "style": "post",
+    "sentences": [
+      "The restoration of the jade causeway took place on April 17, 1902."
+    ],
+    "question": "When was the quartz depot restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0027",
+    "style": "post",
+    "sentences": [
+      "It is not established that The restoration of the quartz depot took place on April 17, 1902."
+    ],
+    "question": "When was the quartz depot restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0028",
+    "style": "post",
+    "sentences": [
+      "The restoration of the quartz depot took place on April 17, 1902.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the quartz depot restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0029",
+    "style": "post",
+    "sentences": [
+      "The restoration of the quartz depot took place on April 17, 1902.",
+      "The restoration of the quartz depot took place on May 18, 1903."
+    ],
+    "question": "When was the quartz depot restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0030",
+    "style": "post",
+    "sentences": [
+      "The restoration of the jade causeway took place on May 18, 1903."
+    ],
+    "question": "When was the jade causeway certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0031",
+    "style": "post",
+    "sentences": [
+      "The restoration of the violet station took place on May 18, 1903."
+    ],
+    "question": "When was the jade causeway restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0032",
+    "style": "post",
+    "sentences": [
+      "It is not established that The restoration of the jade causeway took place on May 18, 1903."
+    ],
+    "question": "When was the jade causeway restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0033",
+    "style": "post",
+    "sentences": [
+      "The restoration of the jade causeway took place on May 18, 1903.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the jade causeway restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0034",
+    "style": "post",
+    "sentences": [
+      "The restoration of the jade causeway took place on May 18, 1903.",
+      "The restoration of the jade causeway took place on June 19, 1904."
+    ],
+    "question": "When was the jade causeway restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0035",
+    "style": "post",
+    "sentences": [
+      "The restoration of the violet station took place on June 19, 1904."
+    ],
+    "question": "When was the violet station certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0036",
+    "style": "post",
+    "sentences": [
+      "The restoration of the cedar workshop took place on June 19, 1904."
+    ],
+    "question": "When was the violet station restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0037",
+    "style": "post",
+    "sentences": [
+      "It is not established that The restoration of the violet station took place on June 19, 1904."
+    ],
+    "question": "When was the violet station restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0038",
+    "style": "post",
+    "sentences": [
+      "The restoration of the violet station took place on June 19, 1904.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the violet station restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0039",
+    "style": "post",
+    "sentences": [
+      "The restoration of the violet station took place on June 19, 1904.",
+      "The restoration of the violet station took place on July 20, 1905."
+    ],
+    "question": "When was the violet station restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0040",
+    "style": "post",
+    "sentences": [
+      "The certification of the cedar workshop took place on January 2, 1911."
+    ],
+    "question": "When was the cedar workshop activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0041",
+    "style": "post",
+    "sentences": [
+      "The certification of the glass harbor took place on January 2, 1911."
+    ],
+    "question": "When was the cedar workshop certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0042",
+    "style": "post",
+    "sentences": [
+      "It is not established that The certification of the cedar workshop took place on January 2, 1911."
+    ],
+    "question": "When was the cedar workshop certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0043",
+    "style": "post",
+    "sentences": [
+      "The certification of the cedar workshop took place on January 2, 1911.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the cedar workshop certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0044",
+    "style": "post",
+    "sentences": [
+      "The certification of the cedar workshop took place on January 2, 1911.",
+      "The certification of the cedar workshop took place on February 3, 1912."
+    ],
+    "question": "When was the cedar workshop certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0045",
+    "style": "post",
+    "sentences": [
+      "The certification of the glass harbor took place on February 3, 1912."
+    ],
+    "question": "When was the glass harbor activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0046",
+    "style": "post",
+    "sentences": [
+      "The certification of the raven observatory took place on February 3, 1912."
+    ],
+    "question": "When was the glass harbor certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0047",
+    "style": "post",
+    "sentences": [
+      "It is not established that The certification of the glass harbor took place on February 3, 1912."
+    ],
+    "question": "When was the glass harbor certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0048",
+    "style": "post",
+    "sentences": [
+      "The certification of the glass harbor took place on February 3, 1912.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the glass harbor certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0049",
+    "style": "post",
+    "sentences": [
+      "The certification of the glass harbor took place on February 3, 1912.",
+      "The certification of the glass harbor took place on March 4, 1913."
+    ],
+    "question": "When was the glass harbor certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0050",
+    "style": "post",
+    "sentences": [
+      "The certification of the raven observatory took place on March 4, 1913."
+    ],
+    "question": "When was the raven observatory activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0051",
+    "style": "post",
+    "sentences": [
+      "The certification of the opulent terminal took place on March 4, 1913."
+    ],
+    "question": "When was the raven observatory certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0052",
+    "style": "post",
+    "sentences": [
+      "It is not established that The certification of the raven observatory took place on March 4, 1913."
+    ],
+    "question": "When was the raven observatory certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0053",
+    "style": "post",
+    "sentences": [
+      "The certification of the raven observatory took place on March 4, 1913.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the raven observatory certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0054",
+    "style": "post",
+    "sentences": [
+      "The certification of the raven observatory took place on March 4, 1913.",
+      "The certification of the raven observatory took place on April 5, 1914."
+    ],
+    "question": "When was the raven observatory certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0055",
+    "style": "post",
+    "sentences": [
+      "The certification of the opulent terminal took place on April 5, 1914."
+    ],
+    "question": "When was the opulent terminal activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0056",
+    "style": "post",
+    "sentences": [
+      "The certification of the scarlet library took place on April 5, 1914."
+    ],
+    "question": "When was the opulent terminal certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0057",
+    "style": "post",
+    "sentences": [
+      "It is not established that The certification of the opulent terminal took place on April 5, 1914."
+    ],
+    "question": "When was the opulent terminal certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0058",
+    "style": "post",
+    "sentences": [
+      "The certification of the opulent terminal took place on April 5, 1914.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the opulent terminal certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0059",
+    "style": "post",
+    "sentences": [
+      "The certification of the opulent terminal took place on April 5, 1914.",
+      "The certification of the opulent terminal took place on May 6, 1915."
+    ],
+    "question": "When was the opulent terminal certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0060",
+    "style": "post",
+    "sentences": [
+      "The activation of the scarlet library took place on November 12, 1921."
+    ],
+    "question": "When was the scarlet library inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0061",
+    "style": "post",
+    "sentences": [
+      "The activation of the verdant engine took place on November 12, 1921."
+    ],
+    "question": "When was the scarlet library activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0062",
+    "style": "post",
+    "sentences": [
+      "It is not established that The activation of the scarlet library took place on November 12, 1921."
+    ],
+    "question": "When was the scarlet library activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0063",
+    "style": "post",
+    "sentences": [
+      "The activation of the scarlet library took place on November 12, 1921.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the scarlet library activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0064",
+    "style": "post",
+    "sentences": [
+      "The activation of the scarlet library took place on November 12, 1921.",
+      "The activation of the scarlet library took place on December 13, 1922."
+    ],
+    "question": "When was the scarlet library activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0065",
+    "style": "post",
+    "sentences": [
+      "The activation of the verdant engine took place on December 13, 1922."
+    ],
+    "question": "When was the verdant engine inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0066",
+    "style": "post",
+    "sentences": [
+      "The activation of the pearl dome took place on December 13, 1922."
+    ],
+    "question": "When was the verdant engine activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0067",
+    "style": "post",
+    "sentences": [
+      "It is not established that The activation of the verdant engine took place on December 13, 1922."
+    ],
+    "question": "When was the verdant engine activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0068",
+    "style": "post",
+    "sentences": [
+      "The activation of the verdant engine took place on December 13, 1922.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the verdant engine activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0069",
+    "style": "post",
+    "sentences": [
+      "The activation of the verdant engine took place on December 13, 1922.",
+      "The activation of the verdant engine took place on January 14, 1923."
+    ],
+    "question": "When was the verdant engine activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0070",
+    "style": "post",
+    "sentences": [
+      "The activation of the pearl dome took place on January 14, 1923."
+    ],
+    "question": "When was the pearl dome inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0071",
+    "style": "post",
+    "sentences": [
+      "The activation of the slate courtyard took place on January 14, 1923."
+    ],
+    "question": "When was the pearl dome activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0072",
+    "style": "post",
+    "sentences": [
+      "It is not established that The activation of the pearl dome took place on January 14, 1923."
+    ],
+    "question": "When was the pearl dome activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0073",
+    "style": "post",
+    "sentences": [
+      "The activation of the pearl dome took place on January 14, 1923.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the pearl dome activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0074",
+    "style": "post",
+    "sentences": [
+      "The activation of the pearl dome took place on January 14, 1923.",
+      "The activation of the pearl dome took place on February 15, 1924."
+    ],
+    "question": "When was the pearl dome activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0075",
+    "style": "post",
+    "sentences": [
+      "The activation of the slate courtyard took place on February 15, 1924."
+    ],
+    "question": "When was the slate courtyard inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0076",
+    "style": "post",
+    "sentences": [
+      "The activation of the tiger facility took place on February 15, 1924."
+    ],
+    "question": "When was the slate courtyard activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0077",
+    "style": "post",
+    "sentences": [
+      "It is not established that The activation of the slate courtyard took place on February 15, 1924."
+    ],
+    "question": "When was the slate courtyard activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0078",
+    "style": "post",
+    "sentences": [
+      "The activation of the slate courtyard took place on February 15, 1924.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the slate courtyard activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0079",
+    "style": "post",
+    "sentences": [
+      "The activation of the slate courtyard took place on February 15, 1924.",
+      "The activation of the slate courtyard took place on March 16, 1925."
+    ],
+    "question": "When was the slate courtyard activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0080",
+    "style": "front",
+    "sentences": [
+      "On October 23, 1932, the inspection of the tiger facility occurred."
+    ],
+    "question": "When was the tiger facility restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0081",
+    "style": "front",
+    "sentences": [
+      "On October 23, 1932, the inspection of the willow chamber occurred."
+    ],
+    "question": "When was the tiger facility inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0082",
+    "style": "front",
+    "sentences": [
+      "It is not established that On October 23, 1932, the inspection of the tiger facility occurred."
+    ],
+    "question": "When was the tiger facility inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0083",
+    "style": "front",
+    "sentences": [
+      "On October 23, 1932, the inspection of the tiger facility occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the tiger facility inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0084",
+    "style": "front",
+    "sentences": [
+      "On October 23, 1932, the inspection of the tiger facility occurred.",
+      "On November 24, 1933, the inspection of the tiger facility occurred."
+    ],
+    "question": "When was the tiger facility inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0085",
+    "style": "front",
+    "sentences": [
+      "On November 24, 1933, the inspection of the willow chamber occurred."
+    ],
+    "question": "When was the willow chamber restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0086",
+    "style": "front",
+    "sentences": [
+      "On November 24, 1933, the inspection of the lunar foundry occurred."
+    ],
+    "question": "When was the willow chamber inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0087",
+    "style": "front",
+    "sentences": [
+      "It is not established that On November 24, 1933, the inspection of the willow chamber occurred."
+    ],
+    "question": "When was the willow chamber inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0088",
+    "style": "front",
+    "sentences": [
+      "On November 24, 1933, the inspection of the willow chamber occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the willow chamber inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0089",
+    "style": "front",
+    "sentences": [
+      "On November 24, 1933, the inspection of the willow chamber occurred.",
+      "On December 25, 1934, the inspection of the willow chamber occurred."
+    ],
+    "question": "When was the willow chamber inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0090",
+    "style": "front",
+    "sentences": [
+      "On December 25, 1934, the inspection of the lunar foundry occurred."
+    ],
+    "question": "When was the lunar foundry restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0091",
+    "style": "front",
+    "sentences": [
+      "On December 25, 1934, the inspection of the crimson theater occurred."
+    ],
+    "question": "When was the lunar foundry inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0092",
+    "style": "front",
+    "sentences": [
+      "It is not established that On December 25, 1934, the inspection of the lunar foundry occurred."
+    ],
+    "question": "When was the lunar foundry inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0093",
+    "style": "front",
+    "sentences": [
+      "On December 25, 1934, the inspection of the lunar foundry occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the lunar foundry inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0094",
+    "style": "front",
+    "sentences": [
+      "On December 25, 1934, the inspection of the lunar foundry occurred.",
+      "On January 2, 1935, the inspection of the lunar foundry occurred."
+    ],
+    "question": "When was the lunar foundry inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0095",
+    "style": "front",
+    "sentences": [
+      "On January 2, 1935, the inspection of the crimson theater occurred."
+    ],
+    "question": "When was the crimson theater restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0096",
+    "style": "front",
+    "sentences": [
+      "On January 2, 1935, the inspection of the onyx tower occurred."
+    ],
+    "question": "When was the crimson theater inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0097",
+    "style": "front",
+    "sentences": [
+      "It is not established that On January 2, 1935, the inspection of the crimson theater occurred."
+    ],
+    "question": "When was the crimson theater inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0098",
+    "style": "front",
+    "sentences": [
+      "On January 2, 1935, the inspection of the crimson theater occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the crimson theater inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0099",
+    "style": "front",
+    "sentences": [
+      "On January 2, 1935, the inspection of the crimson theater occurred.",
+      "On February 3, 1936, the inspection of the crimson theater occurred."
+    ],
+    "question": "When was the crimson theater inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0100",
+    "style": "front",
+    "sentences": [
+      "On August 9, 1942, the restoration of the onyx tower occurred."
+    ],
+    "question": "When was the onyx tower certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0101",
+    "style": "front",
+    "sentences": [
+      "On August 9, 1942, the restoration of the birch atelier occurred."
+    ],
+    "question": "When was the onyx tower restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0102",
+    "style": "front",
+    "sentences": [
+      "It is not established that On August 9, 1942, the restoration of the onyx tower occurred."
+    ],
+    "question": "When was the onyx tower restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0103",
+    "style": "front",
+    "sentences": [
+      "On August 9, 1942, the restoration of the onyx tower occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the onyx tower restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0104",
+    "style": "front",
+    "sentences": [
+      "On August 9, 1942, the restoration of the onyx tower occurred.",
+      "On September 10, 1943, the restoration of the onyx tower occurred."
+    ],
+    "question": "When was the onyx tower restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0105",
+    "style": "front",
+    "sentences": [
+      "On September 10, 1943, the restoration of the birch atelier occurred."
+    ],
+    "question": "When was the birch atelier certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0106",
+    "style": "front",
+    "sentences": [
+      "On September 10, 1943, the restoration of the maple pier occurred."
+    ],
+    "question": "When was the birch atelier restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0107",
+    "style": "front",
+    "sentences": [
+      "It is not established that On September 10, 1943, the restoration of the birch atelier occurred."
+    ],
+    "question": "When was the birch atelier restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0108",
+    "style": "front",
+    "sentences": [
+      "On September 10, 1943, the restoration of the birch atelier occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the birch atelier restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0109",
+    "style": "front",
+    "sentences": [
+      "On September 10, 1943, the restoration of the birch atelier occurred.",
+      "On October 11, 1944, the restoration of the birch atelier occurred."
+    ],
+    "question": "When was the birch atelier restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0110",
+    "style": "front",
+    "sentences": [
+      "On October 11, 1944, the restoration of the maple pier occurred."
+    ],
+    "question": "When was the maple pier certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0111",
+    "style": "front",
+    "sentences": [
+      "On October 11, 1944, the restoration of the prism relay occurred."
+    ],
+    "question": "When was the maple pier restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0112",
+    "style": "front",
+    "sentences": [
+      "It is not established that On October 11, 1944, the restoration of the maple pier occurred."
+    ],
+    "question": "When was the maple pier restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0113",
+    "style": "front",
+    "sentences": [
+      "On October 11, 1944, the restoration of the maple pier occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the maple pier restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0114",
+    "style": "front",
+    "sentences": [
+      "On October 11, 1944, the restoration of the maple pier occurred.",
+      "On November 12, 1945, the restoration of the maple pier occurred."
+    ],
+    "question": "When was the maple pier restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0115",
+    "style": "front",
+    "sentences": [
+      "On November 12, 1945, the restoration of the prism relay occurred."
+    ],
+    "question": "When was the prism relay certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0116",
+    "style": "front",
+    "sentences": [
+      "On November 12, 1945, the restoration of the azure forge occurred."
+    ],
+    "question": "When was the prism relay restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0117",
+    "style": "front",
+    "sentences": [
+      "It is not established that On November 12, 1945, the restoration of the prism relay occurred."
+    ],
+    "question": "When was the prism relay restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0118",
+    "style": "front",
+    "sentences": [
+      "On November 12, 1945, the restoration of the prism relay occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the prism relay restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0119",
+    "style": "front",
+    "sentences": [
+      "On November 12, 1945, the restoration of the prism relay occurred.",
+      "On December 13, 1946, the restoration of the prism relay occurred."
+    ],
+    "question": "When was the prism relay restored?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0120",
+    "style": "front",
+    "sentences": [
+      "On June 19, 1952, the certification of the azure forge occurred."
+    ],
+    "question": "When was the azure forge activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0121",
+    "style": "front",
+    "sentences": [
+      "On June 19, 1952, the certification of the bronze depot occurred."
+    ],
+    "question": "When was the azure forge certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0122",
+    "style": "front",
+    "sentences": [
+      "It is not established that On June 19, 1952, the certification of the azure forge occurred."
+    ],
+    "question": "When was the azure forge certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0123",
+    "style": "front",
+    "sentences": [
+      "On June 19, 1952, the certification of the azure forge occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the azure forge certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0124",
+    "style": "front",
+    "sentences": [
+      "On June 19, 1952, the certification of the azure forge occurred.",
+      "On July 20, 1953, the certification of the azure forge occurred."
+    ],
+    "question": "When was the azure forge certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0125",
+    "style": "front",
+    "sentences": [
+      "On July 20, 1953, the certification of the bronze depot occurred."
+    ],
+    "question": "When was the bronze depot activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0126",
+    "style": "front",
+    "sentences": [
+      "On July 20, 1953, the certification of the orchid studio occurred."
+    ],
+    "question": "When was the bronze depot certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0127",
+    "style": "front",
+    "sentences": [
+      "It is not established that On July 20, 1953, the certification of the bronze depot occurred."
+    ],
+    "question": "When was the bronze depot certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0128",
+    "style": "front",
+    "sentences": [
+      "On July 20, 1953, the certification of the bronze depot occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the bronze depot certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0129",
+    "style": "front",
+    "sentences": [
+      "On July 20, 1953, the certification of the bronze depot occurred.",
+      "On August 21, 1954, the certification of the bronze depot occurred."
+    ],
+    "question": "When was the bronze depot certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0130",
+    "style": "front",
+    "sentences": [
+      "On August 21, 1954, the certification of the orchid studio occurred."
+    ],
+    "question": "When was the orchid studio activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0131",
+    "style": "front",
+    "sentences": [
+      "On August 21, 1954, the certification of the topaz keep occurred."
+    ],
+    "question": "When was the orchid studio certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0132",
+    "style": "front",
+    "sentences": [
+      "It is not established that On August 21, 1954, the certification of the orchid studio occurred."
+    ],
+    "question": "When was the orchid studio certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0133",
+    "style": "front",
+    "sentences": [
+      "On August 21, 1954, the certification of the orchid studio occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the orchid studio certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0134",
+    "style": "front",
+    "sentences": [
+      "On August 21, 1954, the certification of the orchid studio occurred.",
+      "On September 22, 1955, the certification of the orchid studio occurred."
+    ],
+    "question": "When was the orchid studio certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0135",
+    "style": "front",
+    "sentences": [
+      "On September 22, 1955, the certification of the topaz keep occurred."
+    ],
+    "question": "When was the topaz keep activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0136",
+    "style": "front",
+    "sentences": [
+      "On September 22, 1955, the certification of the saffron hall occurred."
+    ],
+    "question": "When was the topaz keep certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0137",
+    "style": "front",
+    "sentences": [
+      "It is not established that On September 22, 1955, the certification of the topaz keep occurred."
+    ],
+    "question": "When was the topaz keep certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0138",
+    "style": "front",
+    "sentences": [
+      "On September 22, 1955, the certification of the topaz keep occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the topaz keep certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0139",
+    "style": "front",
+    "sentences": [
+      "On September 22, 1955, the certification of the topaz keep occurred.",
+      "On October 23, 1956, the certification of the topaz keep occurred."
+    ],
+    "question": "When was the topaz keep certified?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0140",
+    "style": "front",
+    "sentences": [
+      "On April 5, 1962, the activation of the saffron hall occurred."
+    ],
+    "question": "When was the saffron hall inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0141",
+    "style": "front",
+    "sentences": [
+      "On April 5, 1962, the activation of the coral avenue occurred."
+    ],
+    "question": "When was the saffron hall activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0142",
+    "style": "front",
+    "sentences": [
+      "It is not established that On April 5, 1962, the activation of the saffron hall occurred."
+    ],
+    "question": "When was the saffron hall activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0143",
+    "style": "front",
+    "sentences": [
+      "On April 5, 1962, the activation of the saffron hall occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the saffron hall activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0144",
+    "style": "front",
+    "sentences": [
+      "On April 5, 1962, the activation of the saffron hall occurred.",
+      "On May 6, 1963, the activation of the saffron hall occurred."
+    ],
+    "question": "When was the saffron hall activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0145",
+    "style": "front",
+    "sentences": [
+      "On May 6, 1963, the activation of the coral avenue occurred."
+    ],
+    "question": "When was the coral avenue inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0146",
+    "style": "front",
+    "sentences": [
+      "On May 6, 1963, the activation of the ivory lighthouse occurred."
+    ],
+    "question": "When was the coral avenue activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0147",
+    "style": "front",
+    "sentences": [
+      "It is not established that On May 6, 1963, the activation of the coral avenue occurred."
+    ],
+    "question": "When was the coral avenue activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0148",
+    "style": "front",
+    "sentences": [
+      "On May 6, 1963, the activation of the coral avenue occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the coral avenue activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0149",
+    "style": "front",
+    "sentences": [
+      "On May 6, 1963, the activation of the coral avenue occurred.",
+      "On June 7, 1964, the activation of the coral avenue occurred."
+    ],
+    "question": "When was the coral avenue activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0150",
+    "style": "front",
+    "sentences": [
+      "On June 7, 1964, the activation of the ivory lighthouse occurred."
+    ],
+    "question": "When was the ivory lighthouse inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0151",
+    "style": "front",
+    "sentences": [
+      "On June 7, 1964, the activation of the emerald plant occurred."
+    ],
+    "question": "When was the ivory lighthouse activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0152",
+    "style": "front",
+    "sentences": [
+      "It is not established that On June 7, 1964, the activation of the ivory lighthouse occurred."
+    ],
+    "question": "When was the ivory lighthouse activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0153",
+    "style": "front",
+    "sentences": [
+      "On June 7, 1964, the activation of the ivory lighthouse occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the ivory lighthouse activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0154",
+    "style": "front",
+    "sentences": [
+      "On June 7, 1964, the activation of the ivory lighthouse occurred.",
+      "On July 8, 1965, the activation of the ivory lighthouse occurred."
+    ],
+    "question": "When was the ivory lighthouse activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  },
+  {
+    "id": "swap-predicate-0155",
+    "style": "front",
+    "sentences": [
+      "On July 8, 1965, the activation of the emerald plant occurred."
+    ],
+    "question": "When was the emerald plant inspected?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "predicate-mismatch"
+  },
+  {
+    "id": "swap-entity-0156",
+    "style": "front",
+    "sentences": [
+      "On July 8, 1965, the activation of the copper vault occurred."
+    ],
+    "question": "When was the emerald plant activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "entity-mismatch"
+  },
+  {
+    "id": "negation-0157",
+    "style": "front",
+    "sentences": [
+      "It is not established that On July 8, 1965, the activation of the emerald plant occurred."
+    ],
+    "question": "When was the emerald plant activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "negation"
+  },
+  {
+    "id": "withdrawal-0158",
+    "style": "front",
+    "sentences": [
+      "On July 8, 1965, the activation of the emerald plant occurred.",
+      "That statement was withdrawn."
+    ],
+    "question": "When was the emerald plant activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "withdrawal"
+  },
+  {
+    "id": "competing-0159",
+    "style": "front",
+    "sentences": [
+      "On July 8, 1965, the activation of the emerald plant occurred.",
+      "On August 9, 1966, the activation of the emerald plant occurred."
+    ],
+    "question": "When was the emerald plant activated?",
+    "expected": null,
+    "gold": null,
+    "negative_class": "competing"
+  }
+]

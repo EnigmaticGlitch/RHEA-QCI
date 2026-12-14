@@ -1,0 +1,1388 @@
+{
+  "summary": {
+    "cases": 64,
+    "baseline_correct": 59,
+    "candidate_correct": 59,
+    "gain": 0,
+    "loss": 0,
+    "new_wrong": 0,
+    "changed": 0,
+    "median_parent_ms": 24.9618915,
+    "median_candidate_ms": 20.742415,
+    "mean_parent_ms": 35.1929514375,
+    "mean_candidate_ms": 20.81606903125,
+    "peak_rss_kib": 1073552,
+    "cache": {
+      "typed_structure_v62._slot_valid": {
+        "hits": 140499,
+        "misses": 1843,
+        "maxsize": 4096,
+        "currsize": 1843
+      },
+      "native_meaning_graph_v58.normal": {
+        "hits": 2773,
+        "misses": 1121,
+        "maxsize": 4096,
+        "currsize": 1121
+      },
+      "native_meaning_graph_v58.morphset": {
+        "hits": 8212,
+        "misses": 150,
+        "maxsize": 2048,
+        "currsize": 150
+      },
+      "native_meaning_graph_v58.nominal": {
+        "hits": 3171,
+        "misses": 1062,
+        "maxsize": 2048,
+        "currsize": 1062
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "swap0-0",
+      "question": "When did Kira assist Nina?",
+      "expected": "1980",
+      "baseline": {
+        "answer": "1980",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1980",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 786.882,
+      "ms_opt": 10.071
+    },
+    {
+      "id": "swap0-1",
+      "question": "When did Kira assist Nina?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 42.491,
+      "ms_opt": 21.661
+    },
+    {
+      "id": "swap1-0",
+      "question": "When did Amir assist Theo?",
+      "expected": "1981",
+      "baseline": {
+        "answer": "1981",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1981",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.076,
+      "ms_opt": 7.601
+    },
+    {
+      "id": "swap1-1",
+      "question": "When did Amir assist Theo?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.623,
+      "ms_opt": 20.828
+    },
+    {
+      "id": "swap2-0",
+      "question": "When did Rosa invite Iris?",
+      "expected": "1982",
+      "baseline": {
+        "answer": "1982",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1982",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 7.645,
+      "ms_opt": 7.469
+    },
+    {
+      "id": "swap2-1",
+      "question": "When did Rosa invite Iris?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.149,
+      "ms_opt": 20.266
+    },
+    {
+      "id": "swap3-0",
+      "question": "When did Luca reward Sara?",
+      "expected": "1983",
+      "baseline": {
+        "answer": "1983",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1983",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 7.881,
+      "ms_opt": 7.844
+    },
+    {
+      "id": "swap3-1",
+      "question": "When did Luca reward Sara?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.728,
+      "ms_opt": 122.282
+    },
+    {
+      "id": "swap4-0",
+      "question": "When did Iris invite Owen?",
+      "expected": "1984",
+      "baseline": {
+        "answer": "1984",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1984",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 7.86,
+      "ms_opt": 7.414
+    },
+    {
+      "id": "swap4-1",
+      "question": "When did Iris invite Owen?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.906,
+      "ms_opt": 20.027
+    },
+    {
+      "id": "swap5-0",
+      "question": "When did Theo reward Amir?",
+      "expected": "1985",
+      "baseline": {
+        "answer": "1985",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1985",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.18,
+      "ms_opt": 7.505
+    },
+    {
+      "id": "swap5-1",
+      "question": "When did Theo reward Amir?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.222,
+      "ms_opt": 20.744
+    },
+    {
+      "id": "swap6-0",
+      "question": "When did Iris visit Nina?",
+      "expected": "1986",
+      "baseline": {
+        "answer": "1986",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1986",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.042,
+      "ms_opt": 7.449
+    },
+    {
+      "id": "swap6-1",
+      "question": "When did Iris visit Nina?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.259,
+      "ms_opt": 21.058
+    },
+    {
+      "id": "swap7-0",
+      "question": "When did Kira reward Theo?",
+      "expected": "1987",
+      "baseline": {
+        "answer": "1987",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1987",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 7.79,
+      "ms_opt": 7.748
+    },
+    {
+      "id": "swap7-1",
+      "question": "When did Kira reward Theo?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.745,
+      "ms_opt": 20.822
+    },
+    {
+      "id": "swap8-0",
+      "question": "When did Evan reward Rosa?",
+      "expected": "1988",
+      "baseline": {
+        "answer": "1988",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1988",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.523,
+      "ms_opt": 7.967
+    },
+    {
+      "id": "swap8-1",
+      "question": "When did Evan reward Rosa?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.19,
+      "ms_opt": 20.681
+    },
+    {
+      "id": "swap9-0",
+      "question": "When did Leon visit Luca?",
+      "expected": "1989",
+      "baseline": {
+        "answer": "1989",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1989",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.089,
+      "ms_opt": 7.863
+    },
+    {
+      "id": "swap9-1",
+      "question": "When did Leon visit Luca?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.325,
+      "ms_opt": 21.068
+    },
+    {
+      "id": "swap10-0",
+      "question": "When did Sara assist Luca?",
+      "expected": "1990",
+      "baseline": {
+        "answer": "1990",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1990",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.24,
+      "ms_opt": 7.608
+    },
+    {
+      "id": "swap10-1",
+      "question": "When did Sara assist Luca?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.954,
+      "ms_opt": 20.241
+    },
+    {
+      "id": "swap11-0",
+      "question": "When did Kira hire Rosa?",
+      "expected": "1991",
+      "baseline": {
+        "answer": "1991",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1991",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.294,
+      "ms_opt": 7.42
+    },
+    {
+      "id": "swap11-1",
+      "question": "When did Kira hire Rosa?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.416,
+      "ms_opt": 20.741
+    },
+    {
+      "id": "swap12-0",
+      "question": "When did Luca assist Nina?",
+      "expected": "1992",
+      "baseline": {
+        "answer": "1992",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1992",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 7.587,
+      "ms_opt": 7.994
+    },
+    {
+      "id": "swap12-1",
+      "question": "When did Luca assist Nina?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.974,
+      "ms_opt": 20.729
+    },
+    {
+      "id": "swap13-0",
+      "question": "When did Theo invite Amir?",
+      "expected": "1993",
+      "baseline": {
+        "answer": "1993",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1993",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.183,
+      "ms_opt": 8.049
+    },
+    {
+      "id": "swap13-1",
+      "question": "When did Theo invite Amir?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.007,
+      "ms_opt": 21.517
+    },
+    {
+      "id": "swap14-0",
+      "question": "When did Rosa assist Luca?",
+      "expected": "1994",
+      "baseline": {
+        "answer": "1994",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1994",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.463,
+      "ms_opt": 7.46
+    },
+    {
+      "id": "swap14-1",
+      "question": "When did Rosa assist Luca?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.537,
+      "ms_opt": 20.849
+    },
+    {
+      "id": "swap15-0",
+      "question": "When did Kira assist Rosa?",
+      "expected": "1995",
+      "baseline": {
+        "answer": "1995",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1995",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.288,
+      "ms_opt": 8.014
+    },
+    {
+      "id": "swap15-1",
+      "question": "When did Kira assist Rosa?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.996,
+      "ms_opt": 21.68
+    },
+    {
+      "id": "swap16-0",
+      "question": "When did Leon thank Rosa?",
+      "expected": "1996",
+      "baseline": {
+        "answer": "1996",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1996",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 7.889,
+      "ms_opt": 7.654
+    },
+    {
+      "id": "swap16-1",
+      "question": "When did Leon thank Rosa?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.769,
+      "ms_opt": 21.453
+    },
+    {
+      "id": "swap17-0",
+      "question": "When did Luca thank Iris?",
+      "expected": "1997",
+      "baseline": {
+        "answer": "1997",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1997",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 10.184,
+      "ms_opt": 7.937
+    },
+    {
+      "id": "swap17-1",
+      "question": "When did Luca thank Iris?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.424,
+      "ms_opt": 21.215
+    },
+    {
+      "id": "swap18-0",
+      "question": "When did Kira reward Amir?",
+      "expected": "1998",
+      "baseline": {
+        "answer": "1998",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1998",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 7.695,
+      "ms_opt": 7.622
+    },
+    {
+      "id": "swap18-1",
+      "question": "When did Kira reward Amir?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.97,
+      "ms_opt": 21.419
+    },
+    {
+      "id": "swap19-0",
+      "question": "When did Nina reward Rosa?",
+      "expected": "1999",
+      "baseline": {
+        "answer": "1999",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1999",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.112,
+      "ms_opt": 8.334
+    },
+    {
+      "id": "swap19-1",
+      "question": "When did Nina reward Rosa?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.137,
+      "ms_opt": 21.333
+    },
+    {
+      "id": "swap20-0",
+      "question": "When did Iris thank Owen?",
+      "expected": "2000",
+      "baseline": {
+        "answer": "2000",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "2000",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 7.965,
+      "ms_opt": 7.846
+    },
+    {
+      "id": "swap20-1",
+      "question": "When did Iris thank Owen?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.386,
+      "ms_opt": 20.92
+    },
+    {
+      "id": "swap21-0",
+      "question": "When did Maya assist Kira?",
+      "expected": "2001",
+      "baseline": {
+        "answer": "2001",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "2001",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.217,
+      "ms_opt": 8.191
+    },
+    {
+      "id": "swap21-1",
+      "question": "When did Maya assist Kira?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.406,
+      "ms_opt": 21.84
+    },
+    {
+      "id": "swap22-0",
+      "question": "When did Theo hire Leon?",
+      "expected": "2002",
+      "baseline": {
+        "answer": "2002",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "2002",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.883,
+      "ms_opt": 8.105
+    },
+    {
+      "id": "swap22-1",
+      "question": "When did Theo hire Leon?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.297,
+      "ms_opt": 20.541
+    },
+    {
+      "id": "swap23-0",
+      "question": "When did Theo invite Maya?",
+      "expected": "2003",
+      "baseline": {
+        "answer": "2003",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "2003",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.002,
+      "ms_opt": 8.075
+    },
+    {
+      "id": "swap23-1",
+      "question": "When did Theo invite Maya?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.809,
+      "ms_opt": 21.135
+    },
+    {
+      "id": "mint-0-p",
+      "question": "When did Congress pass the Coinage Act?",
+      "expected": "April 2, 1792",
+      "baseline": {
+        "answer": "April 2, 1792",
+        "citation": 0,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "April 2, 1792",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 40.379,
+      "ms_opt": 22.253
+    },
+    {
+      "id": "mint-0-n",
+      "question": "When did Congress repeal the Coinage Act?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 35.549,
+      "ms_opt": 30.564
+    },
+    {
+      "id": "mint-1-p",
+      "question": "In what year was the Constitution ratified by a majority of states?",
+      "expected": "1788",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.269,
+      "ms_opt": 24.805
+    },
+    {
+      "id": "mint-1-n",
+      "question": "When was the Constitution abolished by a majority of states?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 29.593,
+      "ms_opt": 25.762
+    },
+    {
+      "id": "smithsonian-aib-0-p",
+      "question": "In what year did the Arts and Industries Building open?",
+      "expected": "1881",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 45.939,
+      "ms_opt": 33.754
+    },
+    {
+      "id": "smithsonian-aib-0-n",
+      "question": "When was the Arts and Industries Building demolished?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 30.371,
+      "ms_opt": 29.692
+    },
+    {
+      "id": "smithsonian-aib-1-p",
+      "question": "In what year did this national historic landmark reopen?",
+      "expected": "2016",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 36.293,
+      "ms_opt": 33.44
+    },
+    {
+      "id": "smithsonian-aib-1-n",
+      "question": "When did this national historic landmark close permanently?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 43.403,
+      "ms_opt": 39.203
+    },
+    {
+      "id": "smithsonian-african-art-0-p",
+      "question": "In what year did a private Museum of African Art open in Washington, DC?",
+      "expected": "1964",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 44.265,
+      "ms_opt": 47.452
+    },
+    {
+      "id": "smithsonian-african-art-0-n",
+      "question": "When did a private Museum of African Art open in Boston?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 47.34,
+      "ms_opt": 44.922
+    },
+    {
+      "id": "smithsonian-african-art-1-p",
+      "question": "In what year did the National Museum of African Art move to the Quadrangle Complex?",
+      "expected": "1987",
+      "baseline": {
+        "answer": "1987",
+        "citation": 1,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "1987",
+        "citation": 1,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 63.841,
+      "ms_opt": 31.829
+    },
+    {
+      "id": "smithsonian-african-art-1-n",
+      "question": "When did the National Museum of African Art move to the Capitol?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 85.192,
+      "ms_opt": 65.414
+    },
+    {
+      "id": "smithsonian-history-0-p",
+      "question": "When did the Smithsonian\u2019s new Museum of History and Technology open to the public?",
+      "expected": "January 23, 1964",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 58.981,
+      "ms_opt": 42.739
+    },
+    {
+      "id": "smithsonian-history-0-n",
+      "question": "When did the Museum of History and Technology close to the public?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 29.565,
+      "ms_opt": 28.854
+    },
+    {
+      "id": "smithsonian-history-1-p",
+      "question": "On what date was the building dedicated by President Lyndon B. Johnson?",
+      "expected": "January 22, 1964",
+      "baseline": {
+        "answer": "January 22, 1964",
+        "citation": 1,
+        "correct": true
+      },
+      "candidate": {
+        "answer": "January 22, 1964",
+        "citation": 1,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "PARENT_PRESERVED",
+      "state": "INHERITED_AUTHORIZED",
+      "ms_parent": 8.372,
+      "ms_opt": 7.728
+    },
+    {
+      "id": "smithsonian-history-1-n",
+      "question": "When was the building dedicated by President Harry Truman?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 32.307,
+      "ms_opt": 29.53
+    }
+  ]
+}
