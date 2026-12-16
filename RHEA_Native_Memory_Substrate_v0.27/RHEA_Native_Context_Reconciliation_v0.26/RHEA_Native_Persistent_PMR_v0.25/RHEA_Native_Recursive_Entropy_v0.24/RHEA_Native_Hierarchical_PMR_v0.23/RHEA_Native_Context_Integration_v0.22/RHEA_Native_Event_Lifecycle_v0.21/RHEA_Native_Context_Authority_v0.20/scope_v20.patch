@@ -1,0 +1,89 @@
+--- a/rhea_ucm/utils/memory_manager.py
++++ b/rhea_ucm/utils/memory_manager.py
+@@ -206,7 +206,7 @@
+ # MEMORY MANAGER
+ # ════════════════════════════════════════════════════════════════════════════════
+ class MemoryManager:
+-    def __init__(self):
++    def __init__(self, *, entity_id=None, coupled_entities=()):
+         self._lock = threading.RLock()
+ 
+         self.buffer = MemoryBuffer()
+@@ -237,7 +237,9 @@
+         self.idle_fallback_enabled = True
+ 
+         # Trust bus intake
+-        self._bus_subscription_name = "memory_manager"
++        self.entity_id = entity_id
++        self.coupled_entities = frozenset(coupled_entities)
++        self._bus_subscription_name = "memory_manager" if entity_id is None else "memory_manager." + __import__("uuid").uuid4().hex
+         self._last_external_reseal_ts = 0.0
+ 
+         try:
+@@ -265,7 +267,7 @@
+         try:
+             publish_trust_frame(
+                 source=source,
+-                entity_id="memory",
++                entity_id=self.entity_id if self.entity_id is not None else "memory",
+                 trust=float(trust),
+                 entropy=float(self.entropy.current() if entropy is None else entropy),
+                 delta=float(self.buffer.gradient() if delta is None else delta),
+@@ -289,6 +291,8 @@
+         """
+         try:
+             if frame.source.startswith("memory_manager"):
++                return
++            if self.entity_id is not None and frame.entity_id not in ({self.entity_id} | self.coupled_entities):
+                 return
+ 
+             with self._lock:
+--- a/rhea_ucm/utils/adaptive_behavior_engine.py
++++ b/rhea_ucm/utils/adaptive_behavior_engine.py
+@@ -75,7 +75,7 @@
+       • participate in the global trust propagation spine
+     """
+ 
+-    def __init__(self, log_dir: str = "logs", shared_qmf: Optional[QuantumMemoryFabric] = None):
++    def __init__(self, log_dir: str = "logs", shared_qmf: Optional[QuantumMemoryFabric] = None, *, entity_id=None, coupled_entities=()):
+         self.sys_constants = get_latest_system_constants()
+         self.logger = setup_logger("adaptive_behavior_engine", log_dir)
+ 
+@@ -112,7 +112,7 @@
+         self._secure_refs: Deque[bytes] = deque(maxlen=256)
+ 
+         # Last entity context for reflection/glyph feedback
+-        self.last_entity = "global"
++        self.last_entity = entity_id if entity_id is not None else "global"
+ 
+         # Rolling counters / diagnostics
+         self._total_signals = 0
+@@ -121,7 +121,9 @@
+         self._last_feedback_time = 0.0
+ 
+         # External trust spine state
+-        self._bus_name = "adaptive_behavior_engine"
++        self.entity_id = entity_id
++        self.coupled_entities = frozenset(coupled_entities)
++        self._bus_name = "adaptive_behavior_engine" if entity_id is None else "adaptive_behavior_engine." + __import__("uuid").uuid4().hex
+         self._external_trust = 0.5
+         self._external_entropy = 0.0
+         self._external_delta = 0.0
+@@ -161,6 +163,8 @@
+     def _on_trust_frame(self, frame: TrustStateFrame) -> None:
+         try:
+             if frame.source.startswith("adaptive_behavior_engine"):
++                return
++            if self.entity_id is not None and frame.entity_id not in ({self.entity_id} | self.coupled_entities):
+                 return
+ 
+             with self._lock:
+@@ -359,6 +363,8 @@
+         """
+         Canonical trust-processing entry point for unified callers.
+         """
++        if self.entity_id is not None and entity_id != self.entity_id:
++            raise ValueError("Scoped behavior engine cannot process another entity")
+         with self._lock:
+             psi = self._sanitize_scalar(psi, 0.0)
+             delta = self._sanitize_scalar(delta, 0.0)
