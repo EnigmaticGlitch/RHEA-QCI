@@ -1,0 +1,11 @@
+--- a/rhea_ucm/utils/entropy_analysis.py
++++ b/rhea_ucm/utils/entropy_analysis.py
+@@ -162,7 +162,7 @@
+         """
+         if len(self.entropy_window) < 2:
+             return 0.0
+-        return self._cached_std or float(np.std(self.entropy_window))
++        return float(np.std(self.entropy_window))
+ 
+     # ════════════════════════════════════════════════════════════════════════
+     # TREND ACCESSORS
