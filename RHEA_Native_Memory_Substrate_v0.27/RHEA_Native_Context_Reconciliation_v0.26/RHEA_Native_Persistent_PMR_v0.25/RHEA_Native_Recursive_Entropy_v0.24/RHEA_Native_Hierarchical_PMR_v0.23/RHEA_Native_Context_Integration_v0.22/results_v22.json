@@ -1,0 +1,345 @@
+{
+  "checks": [
+    {
+      "name": "six scoped native subscribers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "40 registered native sources",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A all four native families emitted",
+      "passed": true,
+      "detail": [
+        "adaptive_behavior_engine.process_signal",
+        "adaptive_behavior_engine.reseal",
+        "lorenz_sealer.step",
+        "memory_manager.retrieve_last",
+        "memory_manager.secure_store",
+        "recursive_memory.recursive_update",
+        "recursive_memory.store"
+      ]
+    },
+    {
+      "name": "A actual frames authenticated and scoped",
+      "passed": true,
+      "detail": 7
+    },
+    {
+      "name": "A native publication diagnostics clear",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B all four native families emitted",
+      "passed": true,
+      "detail": [
+        "adaptive_behavior_engine.process_signal",
+        "adaptive_behavior_engine.reseal",
+        "lorenz_sealer.step",
+        "memory_manager.retrieve_last",
+        "memory_manager.secure_store",
+        "recursive_memory.recursive_update",
+        "recursive_memory.store"
+      ]
+    },
+    {
+      "name": "B actual frames authenticated and scoped",
+      "passed": true,
+      "detail": 7
+    },
+    {
+      "name": "B native publication diagnostics clear",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native operations did not reach global legacy bus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "direct protected publication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reserved native source external spoof",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native component source spoof",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native component entity spoof",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wrong behavior entity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-thread runtime API denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A collapse authenticated commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A \u2192 A effect 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A \u2192 A effect 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A \u2192 A effect 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A \u2192 B effect 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A \u2192 B effect 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A \u2192 B effect 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B collapse authenticated commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B \u2192 A effect 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B \u2192 A effect 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B \u2192 A effect 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B \u2192 B effect 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B \u2192 B effect 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B \u2192 B effect 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parent collapse authenticated commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parent \u2192 A effect 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parent \u2192 A effect 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parent \u2192 A effect 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parent \u2192 B effect 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parent \u2192 B effect 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parent \u2192 B effect 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "other collapse authenticated commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "other \u2192 A effect 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "other \u2192 A effect 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "other \u2192 A effect 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "other \u2192 B effect 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "other \u2192 B effect 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "other \u2192 B effect 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A aggregate scoped",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B aggregate scoped",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A removal leaves B subscriptions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A removal revokes 20 native and one external authority",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "retired external authority rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "preexisting external history not silently inherited",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "closed port rejects publication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "retired context identity reuse refused",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new generation has fresh producer identities",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new generation starts with empty history",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "retired history remains available for audit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B operates after A recreation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all native source routes exercised",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "coverage native ports report no failures",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coverage still no legacy global traffic",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all producers closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all native callbacks removed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lifetime quota survives revocation",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "authenticated_receipts": 61,
+  "diagnostics": {
+    "publish_count": 40,
+    "subscriber_failures": 0,
+    "dropped_duplicates": 0,
+    "subscriber_count": 6,
+    "history_size": 40,
+    "entity_count": 5,
+    "source_count": 24,
+    "last_publish_ts": 1796925729.1772604,
+    "subscribers": [
+      "memory_manager.24aeab4ac285423f8b9c115b7d2ca209",
+      "adaptive_behavior_engine.72dab4d3ce514b5d84ba215262d43c70",
+      "recursive_memory.e5478b45658b417c8faeadad4ca94937",
+      "memory_manager.c7e961e393ce44748543afc6afee66a3",
+      "adaptive_behavior_engine.e43c530ad30b45b6921ce15d19150807",
+      "recursive_memory.2712b3de6ebf44e783b5282871a12ca6"
+    ]
+  },
+  "limitations": "single-owner process-local scoped runtime; legacy global untouched"
+}

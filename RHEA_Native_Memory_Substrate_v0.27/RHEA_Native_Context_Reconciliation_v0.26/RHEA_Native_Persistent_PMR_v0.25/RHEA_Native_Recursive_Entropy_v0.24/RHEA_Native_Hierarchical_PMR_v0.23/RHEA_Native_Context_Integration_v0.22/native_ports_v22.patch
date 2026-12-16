@@ -1,0 +1,170 @@
+--- a/rhea_ucm/utils/memory_manager.py
++++ b/rhea_ucm/utils/memory_manager.py
+@@ -206,7 +206,9 @@
+ # MEMORY MANAGER
+ # ════════════════════════════════════════════════════════════════════════════════
+ class MemoryManager:
+-    def __init__(self, *, entity_id=None, coupled_entities=()):
++    def __init__(self, *, entity_id=None, coupled_entities=(), native_port=None):
++        self._native_port = native_port
++        self._trust_bus = native_port.bus if native_port else trust_bus
+         self._lock = threading.RLock()
+ 
+         self.buffer = MemoryBuffer()
+@@ -243,7 +245,7 @@
+         self._last_external_reseal_ts = 0.0
+ 
+         try:
+-            trust_bus.subscribe(self._bus_subscription_name, self._on_trust_frame)
++            self._trust_bus.subscribe(self._bus_subscription_name, self._on_trust_frame)
+             glyph_log("signal", "MemoryManager subscribed to trust bus", glyph="Ψ")
+         except Exception as e:
+             glyph_log("error", f"MemoryManager trust bus subscribe failure: {e}", glyph="☣")
+@@ -265,7 +267,7 @@
+         metadata: Optional[Dict[str, Any]] = None,
+     ) -> None:
+         try:
+-            publish_trust_frame(
++            (self._native_port.publish if self._native_port else publish_trust_frame)(
+                 source=source,
+                 entity_id=self.entity_id if self.entity_id is not None else "memory",
+                 trust=float(trust),
+@@ -360,7 +362,7 @@
+ 
+     def get_bus_aggregate(self, n: int = 32) -> Dict[str, Any]:
+         try:
+-            return trust_bus.aggregate(n)
++            return (self._trust_bus.aggregate_for_entity(self.entity_id,n) if self._native_port else self._trust_bus.aggregate(n))
+         except Exception:
+             return {}
+ 
+@@ -603,7 +605,7 @@
+     # --------------------------------------------------------------------------
+     def close(self) -> None:
+         try:
+-            trust_bus.unsubscribe(self._bus_subscription_name)
++            self._trust_bus.unsubscribe(self._bus_subscription_name)
+         except Exception:
+             pass
+ 
+--- a/rhea_ucm/utils/adaptive_behavior_engine.py
++++ b/rhea_ucm/utils/adaptive_behavior_engine.py
+@@ -75,7 +75,9 @@
+       • participate in the global trust propagation spine
+     """
+ 
+-    def __init__(self, log_dir: str = "logs", shared_qmf: Optional[QuantumMemoryFabric] = None, *, entity_id=None, coupled_entities=()):
++    def __init__(self, log_dir: str = "logs", shared_qmf: Optional[QuantumMemoryFabric] = None, *, entity_id=None, coupled_entities=(), native_port=None):
++        self._native_port = native_port
++        self._trust_bus = native_port.bus if native_port else trust_bus
+         self.sys_constants = get_latest_system_constants()
+         self.logger = setup_logger("adaptive_behavior_engine", log_dir)
+ 
+@@ -135,7 +137,7 @@
+         self._last_external_reseal_ts = 0.0
+ 
+         try:
+-            trust_bus.subscribe(self._bus_name, self._on_trust_frame)
++            self._trust_bus.subscribe(self._bus_name, self._on_trust_frame)
+             glyph_log("signal", "AdaptiveBehaviorEngine subscribed to trust bus", glyph="Ψ")
+         except Exception as e:
+             glyph_log("error", f"AdaptiveBehaviorEngine bus subscribe failure: {e}", glyph="☣")
+@@ -268,7 +270,7 @@
+                     "glyph": self._external_glyph,
+                     "source": self._external_source,
+                 },
+-                "trust_bus_aggregate": trust_bus.aggregate(24),
++                "trust_bus_aggregate": (self._trust_bus.aggregate_for_entity(self.entity_id,24) if self._native_port else self._trust_bus.aggregate(24)),
+             }
+ 
+     # --------------------------------------------------------------------------
+@@ -298,7 +300,7 @@
+         metadata: Optional[Dict[str, Any]] = None,
+     ) -> None:
+         try:
+-            publish_trust_frame(
++            (self._native_port.publish if self._native_port else publish_trust_frame)(
+                 source=source,
+                 entity_id=entity_id,
+                 trust=float(trust),
+@@ -846,7 +848,7 @@
+ 
+     def close(self) -> None:
+         try:
+-            trust_bus.unsubscribe(self._bus_name)
++            self._trust_bus.unsubscribe(self._bus_name)
+         except Exception:
+             pass
+ 
+--- a/rhea_ucm/utils/core/recursive_memory.py
++++ b/rhea_ucm/utils/core/recursive_memory.py
+@@ -77,9 +77,11 @@
+ # Recursive Memory
+ # ──────────────────────────────────────────────────────────────────────────────
+ class RecursiveMemory:
+-    def __init__(self, maxlen: int = 512, *, entity_id: str = "recursive_memory", coupled_entities=()):
++    def __init__(self, maxlen: int = 512, *, entity_id: str = "recursive_memory", coupled_entities=(), native_port=None):
+         if maxlen < 1 or not entity_id:
+             raise ValueError("invalid memory configuration")
++        self._native_port = native_port
++        self._trust_bus = native_port.bus if native_port else trust_bus
+         self.entity_id = entity_id
+         self.coupled_entities = frozenset(coupled_entities)
+         self.corrective_trace = deque(maxlen=maxlen)
+@@ -104,7 +106,7 @@
+         self._external_entropy: float = 0.0
+ 
+         try:
+-            trust_bus.subscribe(self._bus_name, self._on_trust_frame)
++            self._trust_bus.subscribe(self._bus_name, self._on_trust_frame)
+             glyph_log("signal", "RecursiveMemory subscribed to trust bus", glyph="Ψ")
+         except Exception as e:
+             glyph_log("error", f"RecursiveMemory bus subscribe fail: {e}", glyph="☣")
+@@ -152,7 +154,7 @@
+         metadata: Dict[str, Any],
+     ):
+         try:
+-            publish_trust_frame(
++            (self._native_port.publish if self._native_port else publish_trust_frame)(
+                 source=source,
+                 entity_id=self.entity_id,
+                 trust=trust,
+@@ -336,7 +338,7 @@
+     # ------------------------------------------------------------------
+     def close(self) -> None:
+         try:
+-            trust_bus.unsubscribe(self._bus_name)
++            self._trust_bus.unsubscribe(self._bus_name)
+         except Exception:
+             pass
+ 
+--- a/rhea_ucm/utils/lorenz_sealer.py
++++ b/rhea_ucm/utils/lorenz_sealer.py
+@@ -260,6 +260,7 @@
+         *,
+         history_maxlen: int = 512,
+         publish_to_trust_bus: bool = False,
++        native_port=None,
+     ):
+         self.params = (sigma, rho, beta)
+         self._lock = threading.RLock()
+@@ -267,6 +268,7 @@
+         self.trust_vector = deque(maxlen=history_maxlen)
+         self.entropy_log = deque(maxlen=history_maxlen)
+         self.phase_log = deque(maxlen=history_maxlen)
++        self._native_port = native_port
+         self._publish_to_trust_bus = publish_to_trust_bus
+ 
+         # deterministic bootstrap
+@@ -281,9 +283,9 @@
+             return
+ 
+         try:
+-            publish_trust_frame(
++            (self._native_port.publish if self._native_port else publish_trust_frame)(
+                 source=source,
+-                entity_id="lorenz_sealer",
++                entity_id=self._native_port.entity if self._native_port else "lorenz_sealer",
+                 trust=self.get_entropy_stability(),
+                 entropy=value,
+                 delta=0.0,
