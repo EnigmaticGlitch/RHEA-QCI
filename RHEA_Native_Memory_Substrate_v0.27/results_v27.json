@@ -1,0 +1,263 @@
+{
+  "checks": [
+    {
+      "name": "authenticated wrong source cannot correct root",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-source correction ciphertext rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tampered correction ciphertext denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "authenticated source correction before snapshot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "correction replay rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source withdrawal authorized",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "checkpoint revision advances",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous committed generation retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "checkpoint contains no obvious raw secret or root ID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wrong externally provisioned key",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wrong expected checkpoint revision",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "old valid checkpoint substituted at current anchor",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tampered checkpoint digest rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "rehashed forged ciphertext fails native authentication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "old anchor resolves old valid state (rollback limitation)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "oversized native checkpoint cannot overwrite committed state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "size rejection preserves committed files",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "latest authenticated checkpoint contains corrected roots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: A state restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: A grammar restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: A recursive restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: A analyzer restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: A behavior restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: A model restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: P state restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: P grammar restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: P recursive restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: P analyzer restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: P behavior restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: P model restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: prior transport sequence audit retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: all archived generations restored exactly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: all support and lineage maps restored",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: all authority held and freshness invalidated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: old correction ciphertext rejected after reprovision",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: native valid QMF reference survives rewrap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: expired QMF reference not revived",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: fresh QMF key generation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: old direct ciphertext cannot decrypt under new keys",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: old producer ciphertext rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: native recursive continuation matches prior process",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: restart cannot automatically propagate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: release without recalculation denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: fresh native recalculation permits duplicate-free authenticated continuation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process PID differs",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "authenticated_receipts": 45,
+  "checkpoint_bytes": 80903,
+  "worker": {
+    "pid": 17,
+    "checks": {
+      "A state restored exactly": true,
+      "A grammar restored exactly": true,
+      "A recursive restored exactly": true,
+      "A analyzer restored exactly": true,
+      "A behavior restored exactly": true,
+      "A model restored exactly": true,
+      "P state restored exactly": true,
+      "P grammar restored exactly": true,
+      "P recursive restored exactly": true,
+      "P analyzer restored exactly": true,
+      "P behavior restored exactly": true,
+      "P model restored exactly": true,
+      "prior transport sequence audit retained": true,
+      "all archived generations restored exactly": true,
+      "all support and lineage maps restored": true,
+      "all authority held and freshness invalidated": true,
+      "old correction ciphertext rejected after reprovision": true,
+      "native valid QMF reference survives rewrap": true,
+      "expired QMF reference not revived": true,
+      "fresh QMF key generation": true,
+      "old direct ciphertext cannot decrypt under new keys": true,
+      "old producer ciphertext rejected": true,
+      "native recursive continuation matches prior process": true,
+      "restart cannot automatically propagate": true,
+      "release without recalculation denied": true,
+      "fresh native recalculation permits duplicate-free authenticated continuation": true
+    }
+  },
+  "notes": "external anchor and key custody required; no production claim"
+}
