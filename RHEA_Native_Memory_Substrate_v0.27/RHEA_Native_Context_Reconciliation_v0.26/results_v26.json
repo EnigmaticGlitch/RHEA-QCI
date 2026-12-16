@@ -1,0 +1,343 @@
+{
+  "checks": [
+    {
+      "name": "correction propagates through delivered support ancestry",
+      "passed": true,
+      "detail": [
+        "A",
+        "B",
+        "G",
+        "P"
+      ]
+    },
+    {
+      "name": "corrected root retains original temporal slot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A old generation exact encrypted state and grammar",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A corrected generation native replay parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A correction cannot grant trust",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B old generation exact encrypted state and grammar",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B corrected generation native replay parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B correction cannot grant trust",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "P old generation exact encrypted state and grammar",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "P corrected generation native replay parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "P correction cannot grant trust",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "G old generation exact encrypted state and grammar",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "G corrected generation native replay parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "G correction cannot grant trust",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unrelated context exact state and generation unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native recursive memories and component authority unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "corrected context held from propagating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "release without native calculation remains stale",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "recalculated released context propagates without duplicate roots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reentrant native control denied during authenticated delivery",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unlink one overlapping support does not rewrite parent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "withdrawal removes root from all four affected contexts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "withdrawal preserves unrelated context",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "withdrawal native replay parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "withdrawn root cannot be readmitted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late evidence creates only local new generation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late evidence inserted by original slot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late local root not yet delivered to parent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late hierarchical delivery requires explicit reconciliation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late refusal leaves parent exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "authenticated late delivery creates parent generation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late evidence not auto-forwarded to grandparent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exclusive support removal propagates invalidation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "removed child local trajectory unchanged by unlink",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all reconciled contexts replay exact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unrelated recursive memory still intact",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-quantity correction denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "invalid native correction fails whole transaction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "failed correction leaves all states and archives unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "historical ciphertext tampering rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "historical source trajectory still available",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "chained correction retains original root slot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "chained correction native replay parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "old correction cannot be reactivated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "alternate edge repeats already directly held roots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent direct support survives unlink",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "retired delivery does not resurrect without new authorization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new authorized delivery restores reacquired support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive capacity refuses reconciliation instead of dropping history",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive quota failure leaves all context states intact",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "authenticated_receipts": 50,
+  "counts": {
+    "generations": {
+      "A": 4,
+      "B": 3,
+      "P": 5,
+      "G": 5,
+      "U": 0
+    },
+    "archives": 17,
+    "bus_commits": 12
+  },
+  "final": {
+    "A": {
+      "psi": 0.307275,
+      "phi": 0.2832625,
+      "delta": 0.04802500000000004,
+      "trust": 0.72,
+      "entropy": 0.04802500000000004,
+      "mu": 0.3375,
+      "sigma": 0.025,
+      "pmr": 0.5458564137718751,
+      "pmr_count": 5,
+      "evidence_count": 3,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "B": {
+      "psi": 0.46994375,
+      "phi": 0.347065625,
+      "delta": 0.24575624999999998,
+      "trust": 0.72,
+      "entropy": 0.24575624999999998,
+      "mu": 0.3625,
+      "sigma": 0.025,
+      "pmr": 0.7372362234388671,
+      "pmr_count": 4,
+      "evidence_count": 3,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "P": {
+      "psi": 0.47109124999999996,
+      "phi": 0.37717687499999997,
+      "delta": 0.18782875,
+      "trust": 0.72,
+      "entropy": 0.18782875,
+      "mu": 0.37,
+      "sigma": 0.022360679774997897,
+      "pmr": 0.7515651691458046,
+      "pmr_count": 4,
+      "evidence_count": 4,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "G": {
+      "psi": 0.47109124999999996,
+      "phi": 0.37717687499999997,
+      "delta": 0.18782875,
+      "trust": 0.72,
+      "entropy": 0.18782875,
+      "mu": 0.37,
+      "sigma": 0.022360679774997897,
+      "pmr": 0.7515651691458046,
+      "pmr_count": 4,
+      "evidence_count": 4,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "U": {
+      "psi": 0.595,
+      "phi": 0.2975,
+      "delta": 0.595,
+      "trust": 0.87,
+      "entropy": 0.595,
+      "mu": 0.5,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.915329,
+      "pmr_count": 1,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    }
+  }
+}
