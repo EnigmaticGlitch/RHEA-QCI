@@ -1,0 +1,296 @@
+{
+  "all": {
+    "total": 2989,
+    "correct": 2282,
+    "answerable": 1511,
+    "correct_cited": 804,
+    "wrong_positive": 3,
+    "unsupported": 0,
+    "relational_proofs": 16,
+    "recursive_proofs": 2,
+    "mean_ms": 10.4502,
+    "p95_ms": 36.8758
+  },
+  "inherited": {
+    "total": 2812,
+    "correct": 2165,
+    "answerable": 1421,
+    "correct_cited": 774,
+    "wrong_positive": 2,
+    "unsupported": 0,
+    "relational_proofs": 1,
+    "recursive_proofs": 0,
+    "mean_ms": 10.1264,
+    "p95_ms": 35.2541
+  },
+  "relational-": {
+    "total": 57,
+    "correct": 57,
+    "answerable": 30,
+    "correct_cited": 30,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 15,
+    "recursive_proofs": 2,
+    "mean_ms": 6.8201,
+    "p95_ms": 13.9899,
+    "baseline_comparison_count": 57,
+    "baseline_correct": 38,
+    "baseline_cited": 13,
+    "baseline_unsupported": 2
+  },
+  "relational-join-": {
+    "total": 6,
+    "correct": 6,
+    "answerable": 2,
+    "correct_cited": 2,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 0,
+    "recursive_proofs": 2,
+    "mean_ms": 11.4547,
+    "p95_ms": 20.3874,
+    "baseline_comparison_count": 6,
+    "baseline_correct": 4,
+    "baseline_cited": 0,
+    "baseline_unsupported": 0
+  },
+  "external-v45": {
+    "total": 120,
+    "correct": 62,
+    "answerable": 60,
+    "correct_cited": 2,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 0,
+    "recursive_proofs": 0,
+    "mean_ms": 8.7372,
+    "p95_ms": 31.0244,
+    "baseline_comparison_count": 120,
+    "baseline_correct": 61,
+    "baseline_cited": 1,
+    "baseline_unsupported": 0
+  },
+  "external-v46": {
+    "total": 120,
+    "correct": 61,
+    "answerable": 60,
+    "correct_cited": 1,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 0,
+    "recursive_proofs": 0,
+    "mean_ms": 12.3146,
+    "p95_ms": 36.8758,
+    "baseline_comparison_count": 120,
+    "baseline_correct": 61,
+    "baseline_cited": 1,
+    "baseline_unsupported": 0
+  },
+  "external-v47": {
+    "total": 120,
+    "correct": 62,
+    "answerable": 60,
+    "correct_cited": 2,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 0,
+    "recursive_proofs": 0,
+    "mean_ms": 13.8467,
+    "p95_ms": 44.4057,
+    "baseline_comparison_count": 120,
+    "baseline_correct": 60,
+    "baseline_cited": 0,
+    "baseline_unsupported": 0
+  },
+  "external-v48": {
+    "total": 120,
+    "correct": 61,
+    "answerable": 60,
+    "correct_cited": 1,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 0,
+    "recursive_proofs": 0,
+    "mean_ms": 13.7923,
+    "p95_ms": 47.3854,
+    "baseline_comparison_count": 120,
+    "baseline_correct": 61,
+    "baseline_cited": 1,
+    "baseline_unsupported": 0
+  },
+  "external-v49": {
+    "total": 120,
+    "correct": 61,
+    "answerable": 60,
+    "correct_cited": 1,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 1,
+    "recursive_proofs": 0,
+    "mean_ms": 11.5834,
+    "p95_ms": 36.8846,
+    "baseline_comparison_count": 120,
+    "baseline_correct": 60,
+    "baseline_cited": 0,
+    "baseline_unsupported": 0
+  },
+  "external-v50": {
+    "total": 120,
+    "correct": 60,
+    "answerable": 60,
+    "correct_cited": 0,
+    "wrong_positive": 1,
+    "unsupported": 0,
+    "relational_proofs": 0,
+    "recursive_proofs": 0,
+    "mean_ms": 19.7632,
+    "p95_ms": 82.5656,
+    "baseline_comparison_count": 120,
+    "baseline_correct": 60,
+    "baseline_cited": 0,
+    "baseline_unsupported": 0
+  },
+  "role-swap-": {
+    "total": 192,
+    "correct": 192,
+    "answerable": 96,
+    "correct_cited": 96,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 0,
+    "recursive_proofs": 0,
+    "mean_ms": 8.8481,
+    "p95_ms": 17.7709
+  },
+  "opec": {
+    "total": 2,
+    "correct": 2,
+    "answerable": 1,
+    "correct_cited": 1,
+    "wrong_positive": 0,
+    "unsupported": 0,
+    "relational_proofs": 0,
+    "recursive_proofs": 0,
+    "mean_ms": 6.2899,
+    "p95_ms": 7.1047
+  },
+  "recall": {
+    "45": {
+      "total": 60,
+      "old": 51,
+      "v49": 60,
+      "v50": 60,
+      "planned": 12,
+      "matched": 1,
+      "bound": 1,
+      "gold_bound": 1
+    },
+    "46": {
+      "total": 60,
+      "old": 53,
+      "v49": 60,
+      "v50": 60,
+      "planned": 19,
+      "matched": 1,
+      "bound": 0,
+      "gold_bound": 0
+    },
+    "47": {
+      "total": 60,
+      "old": 57,
+      "v49": 59,
+      "v50": 60,
+      "planned": 12,
+      "matched": 0,
+      "bound": 0,
+      "gold_bound": 0
+    },
+    "48": {
+      "total": 60,
+      "old": 53,
+      "v49": 60,
+      "v50": 60,
+      "planned": 21,
+      "matched": 1,
+      "bound": 0,
+      "gold_bound": 0
+    },
+    "49": {
+      "total": 60,
+      "old": 50,
+      "v49": 60,
+      "v50": 60,
+      "planned": 15,
+      "matched": 1,
+      "bound": 1,
+      "gold_bound": 1
+    },
+    "50": {
+      "total": 60,
+      "old": 56,
+      "v49": 60,
+      "v50": 60,
+      "planned": 18,
+      "matched": 0,
+      "bound": 0,
+      "gold_bound": 0
+    }
+  },
+  "checks": 155,
+  "checks_passed": 155,
+  "inherited_lost": 0,
+  "inherited_gained": 1,
+  "improved_prior": [
+    {
+      "family": "external-v49-frozen-prose",
+      "id": "57339555d058e614000b5df3",
+      "question": "What year was the University of Warsaw established?",
+      "old": null,
+      "new": "1816"
+    }
+  ],
+  "fresh_errors": [
+    {
+      "id": "572881d34b864d1900164a5b",
+      "question": "Who founded the Office of Western Medicine?",
+      "answer": "The Nestorian physician Jesus the Interpreter",
+      "expected": "Jesus the Interpreter",
+      "reason": "native discovery proof"
+    }
+  ],
+  "control_errors": [],
+  "runtime": {
+    "peak_rss_kib": 482024
+  },
+  "learning": {
+    "examples": 4466,
+    "queries_planned": 1403,
+    "matched_queries": 203,
+    "positive_schemas": 31,
+    "negative_schemas": 1,
+    "eligible": 28,
+    "contradiction_veto": 1,
+    "insufficient_predicates": 1,
+    "insufficient": 1,
+    "admitted": 28,
+    "join": {
+      "positive": 6,
+      "counterexamples": [],
+      "admitted": true
+    }
+  },
+  "rules": {
+    "total": 29,
+    "with_corpus_support": 3,
+    "corpus_only": 0,
+    "quarantine": 1
+  },
+  "target": {
+    "coverage": true,
+    "correct_cited": false,
+    "unsupported": true,
+    "inherited_losses": true,
+    "controls": true
+  }
+}

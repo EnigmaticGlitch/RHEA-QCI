@@ -1,0 +1,13 @@
+{
+  "controls": true,
+  "exact_offsets": true,
+  "chain": true,
+  "recursive_depth": true,
+  "conflict_revocation": true,
+  "history_and_scope": true,
+  "duplicate": true,
+  "inherited": true,
+  "prior_pool_reproduced": true,
+  "misses_accounted": true,
+  "no_runtime_errors": true
+}

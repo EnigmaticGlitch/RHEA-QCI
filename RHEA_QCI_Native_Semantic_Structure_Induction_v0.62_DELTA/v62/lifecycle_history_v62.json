@@ -1,0 +1,26 @@
+[
+  {
+    "digest": "3635260c15056ecb724a5efaa0e7baea55dd779e969a65a6972421d70e8efee6",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "previous": null,
+    "reason": "initial accepted grammar",
+    "rollback": false,
+    "sequence": 0
+  },
+  {
+    "digest": "809525289080bf6df737f96bd015c06279d361dd65b0f7d65e88befd581166ba",
+    "model_id": "9b04056ca11d1cceef4ce4d909ebc04c7461432d76ef024f1bb778a435b00473",
+    "previous": "3635260c15056ecb724a5efaa0e7baea55dd779e969a65a6972421d70e8efee6",
+    "reason": "controlled grounded extension",
+    "rollback": false,
+    "sequence": 1
+  },
+  {
+    "digest": "0c8cba6d045a461cb239289894a6cc72d4bb6f37c926c16d3aaf7fda41ac160b",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "previous": "809525289080bf6df737f96bd015c06279d361dd65b0f7d65e88befd581166ba",
+    "reason": "explicit test rollback",
+    "rollback": true,
+    "sequence": 2
+  }
+]

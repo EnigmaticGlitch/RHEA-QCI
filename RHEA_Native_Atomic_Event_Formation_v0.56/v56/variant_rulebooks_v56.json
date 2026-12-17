@@ -1,0 +1,1368 @@
+{
+  "delimiter": {
+    "rules": [
+      {
+        "key": [
+          "active",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-active-direct",
+          "1-0-active-active-direct",
+          "2-0-active-active-direct",
+          "3-0-active-active-direct",
+          "guard-0",
+          "guard-1",
+          "guard-2",
+          "guard-3"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "d91763aee3cd31bbbf5f6d9675a7ab41daebfe07309962ab5ee579eae6805e62"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-active-active-shared-actor",
+          "1-1-active-active-shared-actor",
+          "2-1-active-active-shared-actor",
+          "3-1-active-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "8c5227f0b64b4f4f97be046ae67b49c1a9982bb9c1b091672cf6e57adc49ce32"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-passive-direct",
+          "1-0-active-passive-direct",
+          "2-0-active-passive-direct",
+          "3-0-active-passive-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "39c65efef4e3ce119a24e47466e32f49e74b76d8a013c37260b98b5253c174fb"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-active-passive-shared-passive-patient",
+          "1-2-active-passive-shared-passive-patient",
+          "2-2-active-passive-shared-passive-patient",
+          "3-2-active-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "4c23abdb9b241a477fee483db33501b7484851759a7f2d02cd5aa97db70a7a12"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-passive-active-direct",
+          "1-0-passive-active-direct",
+          "2-0-passive-active-direct",
+          "3-0-passive-active-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "f10d362c74b2c0fe1411cb3163c004523182b5d77144f2feb9f72423259d64c8"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-passive-active-shared-actor",
+          "1-1-passive-active-shared-actor",
+          "2-1-passive-active-shared-actor",
+          "3-1-passive-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "2ad7a5f4822c941e0a7b2fddb2a005768ae3ace0f45e626c0f84471efe983ad0"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "5730a40f396df91900096235",
+          "57302ad804bcaa1900d772b3",
+          "0-0-passive-passive-direct",
+          "1-0-passive-passive-direct",
+          "2-0-passive-passive-direct",
+          "3-0-passive-passive-direct"
+        ],
+        "human_support": 2,
+        "distinct_predicates": 6,
+        "id": "436cca43f1f4f6e9557250a723e12cc501350009907b7ca1d45d5b98174b575a"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-passive-passive-shared-passive-patient",
+          "1-2-passive-passive-shared-passive-patient",
+          "2-2-passive-passive-shared-passive-patient",
+          "3-2-passive-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "dc8260063c75ea3758465caaab0392db5dd31fc271dea46e396d0c7e89b58451"
+      }
+    ],
+    "stats": {
+      "inherited": true
+    },
+    "rejected": []
+  },
+  "typed-nominal": {
+    "rules": [
+      {
+        "key": [
+          "active",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-active-direct",
+          "1-0-active-active-direct",
+          "2-0-active-active-direct",
+          "3-0-active-active-direct",
+          "guard-0",
+          "guard-1",
+          "guard-2",
+          "guard-3",
+          "seed-0-delimiter-first",
+          "seed-1-delimiter-first",
+          "seed-2-delimiter-first",
+          "seed-3-delimiter-first"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 6,
+        "id": "d91763aee3cd31bbbf5f6d9675a7ab41daebfe07309962ab5ee579eae6805e62"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-active-active-shared-actor",
+          "1-1-active-active-shared-actor",
+          "2-1-active-active-shared-actor",
+          "3-1-active-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "8c5227f0b64b4f4f97be046ae67b49c1a9982bb9c1b091672cf6e57adc49ce32"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-joint-actor",
+          "seed-0-joint-patient",
+          "seed-0-nested-typed",
+          "seed-1-joint-actor",
+          "seed-1-joint-patient",
+          "seed-1-nested-typed",
+          "seed-2-joint-actor",
+          "seed-2-joint-patient",
+          "seed-2-nested-typed",
+          "seed-3-joint-actor",
+          "seed-3-joint-patient",
+          "seed-3-nested-typed"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "b4f0ed95da7b993af9d9b1dbed7febf86c9e7af9d6b4925fdd70bec8a94da4da"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-passive-direct",
+          "1-0-active-passive-direct",
+          "2-0-active-passive-direct",
+          "3-0-active-passive-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "39c65efef4e3ce119a24e47466e32f49e74b76d8a013c37260b98b5253c174fb"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-active-passive-shared-passive-patient",
+          "1-2-active-passive-shared-passive-patient",
+          "2-2-active-passive-shared-passive-patient",
+          "3-2-active-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "4c23abdb9b241a477fee483db33501b7484851759a7f2d02cd5aa97db70a7a12"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-cross-voice-joint",
+          "seed-1-cross-voice-joint",
+          "seed-2-cross-voice-joint",
+          "seed-3-cross-voice-joint"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "ec7ec2e10d85f35729f945f4be57c844084713f7faefe99cfcf93b657fc5b683"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-passive-active-direct",
+          "1-0-passive-active-direct",
+          "2-0-passive-active-direct",
+          "3-0-passive-active-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "f10d362c74b2c0fe1411cb3163c004523182b5d77144f2feb9f72423259d64c8"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-passive-active-shared-actor",
+          "1-1-passive-active-shared-actor",
+          "2-1-passive-active-shared-actor",
+          "3-1-passive-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "2ad7a5f4822c941e0a7b2fddb2a005768ae3ace0f45e626c0f84471efe983ad0"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-joint-passive-query",
+          "seed-1-joint-passive-query",
+          "seed-2-joint-passive-query",
+          "seed-3-joint-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "fc6125d7c39f5b74ce05c41bc6c083bf55158fe7f18c6db346b6e0ba1b794fb5"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "5730a40f396df91900096235",
+          "57302ad804bcaa1900d772b3",
+          "0-0-passive-passive-direct",
+          "1-0-passive-passive-direct",
+          "2-0-passive-passive-direct",
+          "3-0-passive-passive-direct"
+        ],
+        "human_support": 2,
+        "distinct_predicates": 6,
+        "id": "436cca43f1f4f6e9557250a723e12cc501350009907b7ca1d45d5b98174b575a"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-passive-passive-shared-passive-patient",
+          "1-2-passive-passive-shared-passive-patient",
+          "2-2-passive-passive-shared-passive-patient",
+          "3-2-passive-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "dc8260063c75ea3758465caaab0392db5dd31fc271dea46e396d0c7e89b58451"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "57286010ff5b5019007da1cd",
+          "seed-0-passive-joint",
+          "seed-1-passive-joint",
+          "seed-2-passive-joint",
+          "seed-3-passive-joint"
+        ],
+        "human_support": 1,
+        "distinct_predicates": 5,
+        "id": "4895e2602c92972741eb8ac9fa6607fe7cfa242bf803cff934f5b0ca8a78d5e6"
+      }
+    ],
+    "stats": {
+      "examples": 4368,
+      "planned": 395,
+      "compound": 99,
+      "aligned": 74,
+      "keys_proposed": 12,
+      "keys_counterexample": 0,
+      "admitted": 12,
+      "rejected": 0
+    },
+    "rejected": []
+  },
+  "qualified": {
+    "rules": [
+      {
+        "key": [
+          "active",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-active-direct",
+          "1-0-active-active-direct",
+          "2-0-active-active-direct",
+          "3-0-active-active-direct",
+          "guard-0",
+          "guard-1",
+          "guard-2",
+          "guard-3",
+          "seed-0-delimiter-first",
+          "seed-1-delimiter-first",
+          "seed-2-delimiter-first",
+          "seed-3-delimiter-first"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 6,
+        "id": "d91763aee3cd31bbbf5f6d9675a7ab41daebfe07309962ab5ee579eae6805e62"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-active-active-shared-actor",
+          "1-1-active-active-shared-actor",
+          "2-1-active-active-shared-actor",
+          "3-1-active-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "8c5227f0b64b4f4f97be046ae67b49c1a9982bb9c1b091672cf6e57adc49ce32"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-active",
+          "seed-1-apposition-active",
+          "seed-2-apposition-active",
+          "seed-3-apposition-active"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "e8886a8eb9e2e469af483104dfb9677d6d0cea0067e7592f7b7f104bb78d8ef0"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-joint-actor",
+          "seed-0-joint-patient",
+          "seed-0-nested-typed",
+          "seed-1-joint-actor",
+          "seed-1-joint-patient",
+          "seed-1-nested-typed",
+          "seed-2-joint-actor",
+          "seed-2-joint-patient",
+          "seed-2-nested-typed",
+          "seed-3-joint-actor",
+          "seed-3-joint-patient",
+          "seed-3-nested-typed"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "b4f0ed95da7b993af9d9b1dbed7febf86c9e7af9d6b4925fdd70bec8a94da4da"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-passive-direct",
+          "1-0-active-passive-direct",
+          "2-0-active-passive-direct",
+          "3-0-active-passive-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "39c65efef4e3ce119a24e47466e32f49e74b76d8a013c37260b98b5253c174fb"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-active-passive-shared-passive-patient",
+          "1-2-active-passive-shared-passive-patient",
+          "2-2-active-passive-shared-passive-patient",
+          "3-2-active-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "4c23abdb9b241a477fee483db33501b7484851759a7f2d02cd5aa97db70a7a12"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-passive-active-query",
+          "seed-1-apposition-passive-active-query",
+          "seed-2-apposition-passive-active-query",
+          "seed-3-apposition-passive-active-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "4d675c8cc66a5161cf0fa968ec96577a43982281ae44e89a0964e58e7027bc31"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-cross-voice-joint",
+          "seed-1-cross-voice-joint",
+          "seed-2-cross-voice-joint",
+          "seed-3-cross-voice-joint"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "ec7ec2e10d85f35729f945f4be57c844084713f7faefe99cfcf93b657fc5b683"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-passive-active-direct",
+          "1-0-passive-active-direct",
+          "2-0-passive-active-direct",
+          "3-0-passive-active-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "f10d362c74b2c0fe1411cb3163c004523182b5d77144f2feb9f72423259d64c8"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-passive-active-shared-actor",
+          "1-1-passive-active-shared-actor",
+          "2-1-passive-active-shared-actor",
+          "3-1-passive-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "2ad7a5f4822c941e0a7b2fddb2a005768ae3ace0f45e626c0f84471efe983ad0"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-active-passive-query",
+          "seed-1-apposition-active-passive-query",
+          "seed-2-apposition-active-passive-query",
+          "seed-3-apposition-active-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "73ea589572a2eef4edd2f53d383c2c5adb625b4e7ecf580f8c6248e04a1076c5"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-joint-passive-query",
+          "seed-1-joint-passive-query",
+          "seed-2-joint-passive-query",
+          "seed-3-joint-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "fc6125d7c39f5b74ce05c41bc6c083bf55158fe7f18c6db346b6e0ba1b794fb5"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "5730a40f396df91900096235",
+          "57302ad804bcaa1900d772b3",
+          "0-0-passive-passive-direct",
+          "1-0-passive-passive-direct",
+          "2-0-passive-passive-direct",
+          "3-0-passive-passive-direct"
+        ],
+        "human_support": 2,
+        "distinct_predicates": 6,
+        "id": "436cca43f1f4f6e9557250a723e12cc501350009907b7ca1d45d5b98174b575a"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-passive-passive-shared-passive-patient",
+          "1-2-passive-passive-shared-passive-patient",
+          "2-2-passive-passive-shared-passive-patient",
+          "3-2-passive-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "dc8260063c75ea3758465caaab0392db5dd31fc271dea46e396d0c7e89b58451"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-passive",
+          "seed-1-apposition-passive",
+          "seed-2-apposition-passive",
+          "seed-3-apposition-passive"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "cdb1f906579c4d510500da92c5e06797b33ffae74661bf4708a0ad6746450b98"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "57286010ff5b5019007da1cd",
+          "seed-0-passive-joint",
+          "seed-1-passive-joint",
+          "seed-2-passive-joint",
+          "seed-3-passive-joint"
+        ],
+        "human_support": 1,
+        "distinct_predicates": 5,
+        "id": "4895e2602c92972741eb8ac9fa6607fe7cfa242bf803cff934f5b0ca8a78d5e6"
+      }
+    ],
+    "stats": {
+      "examples": 4368,
+      "planned": 395,
+      "compound": 119,
+      "aligned": 90,
+      "keys_proposed": 16,
+      "keys_counterexample": 0,
+      "admitted": 16,
+      "rejected": 0
+    },
+    "rejected": []
+  },
+  "hard-block": {
+    "rules": [
+      {
+        "key": [
+          "active",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-active-direct",
+          "1-0-active-active-direct",
+          "2-0-active-active-direct",
+          "3-0-active-active-direct",
+          "guard-0",
+          "guard-1",
+          "guard-2",
+          "guard-3",
+          "seed-0-delimiter-first",
+          "seed-1-delimiter-first",
+          "seed-2-delimiter-first",
+          "seed-3-delimiter-first"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 6,
+        "id": "d91763aee3cd31bbbf5f6d9675a7ab41daebfe07309962ab5ee579eae6805e62"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "hard-block-direct"
+        ],
+        "supports": [
+          "seed-0-hard-block",
+          "seed-1-hard-block",
+          "seed-2-hard-block",
+          "seed-3-hard-block"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "f2e6f2f0b42c59076ec1ae2a66caa70bfdc8b1c78142ba0acce36feb2872833a"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-active-active-shared-actor",
+          "1-1-active-active-shared-actor",
+          "2-1-active-active-shared-actor",
+          "3-1-active-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "8c5227f0b64b4f4f97be046ae67b49c1a9982bb9c1b091672cf6e57adc49ce32"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-active",
+          "seed-1-apposition-active",
+          "seed-2-apposition-active",
+          "seed-3-apposition-active"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "e8886a8eb9e2e469af483104dfb9677d6d0cea0067e7592f7b7f104bb78d8ef0"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-joint-actor",
+          "seed-0-joint-patient",
+          "seed-0-nested-typed",
+          "seed-1-joint-actor",
+          "seed-1-joint-patient",
+          "seed-1-nested-typed",
+          "seed-2-joint-actor",
+          "seed-2-joint-patient",
+          "seed-2-nested-typed",
+          "seed-3-joint-actor",
+          "seed-3-joint-patient",
+          "seed-3-nested-typed"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "b4f0ed95da7b993af9d9b1dbed7febf86c9e7af9d6b4925fdd70bec8a94da4da"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-passive-direct",
+          "1-0-active-passive-direct",
+          "2-0-active-passive-direct",
+          "3-0-active-passive-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "39c65efef4e3ce119a24e47466e32f49e74b76d8a013c37260b98b5253c174fb"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "hard-block-direct"
+        ],
+        "supports": [
+          "seed-0-hard-block-cross-voice",
+          "seed-1-hard-block-cross-voice",
+          "seed-2-hard-block-cross-voice",
+          "seed-3-hard-block-cross-voice"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "1d1b586b05278a891821821d71c9723682c52e23432f1511a38bd2c2dc30f2e4"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-active-passive-shared-passive-patient",
+          "1-2-active-passive-shared-passive-patient",
+          "2-2-active-passive-shared-passive-patient",
+          "3-2-active-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "4c23abdb9b241a477fee483db33501b7484851759a7f2d02cd5aa97db70a7a12"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-passive-active-query",
+          "seed-1-apposition-passive-active-query",
+          "seed-2-apposition-passive-active-query",
+          "seed-3-apposition-passive-active-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "4d675c8cc66a5161cf0fa968ec96577a43982281ae44e89a0964e58e7027bc31"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-cross-voice-joint",
+          "seed-1-cross-voice-joint",
+          "seed-2-cross-voice-joint",
+          "seed-3-cross-voice-joint"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "ec7ec2e10d85f35729f945f4be57c844084713f7faefe99cfcf93b657fc5b683"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-passive-active-direct",
+          "1-0-passive-active-direct",
+          "2-0-passive-active-direct",
+          "3-0-passive-active-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "f10d362c74b2c0fe1411cb3163c004523182b5d77144f2feb9f72423259d64c8"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "hard-block-direct"
+        ],
+        "supports": [
+          "seed-0-hard-block-passive-query",
+          "seed-1-hard-block-passive-query",
+          "seed-2-hard-block-passive-query",
+          "seed-3-hard-block-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "153f61ba962522a7f6f83dcfbc8ad145a44f3e8f4680405a4e215ceb49c245bf"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-passive-active-shared-actor",
+          "1-1-passive-active-shared-actor",
+          "2-1-passive-active-shared-actor",
+          "3-1-passive-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "2ad7a5f4822c941e0a7b2fddb2a005768ae3ace0f45e626c0f84471efe983ad0"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-active-passive-query",
+          "seed-1-apposition-active-passive-query",
+          "seed-2-apposition-active-passive-query",
+          "seed-3-apposition-active-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "73ea589572a2eef4edd2f53d383c2c5adb625b4e7ecf580f8c6248e04a1076c5"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-joint-passive-query",
+          "seed-1-joint-passive-query",
+          "seed-2-joint-passive-query",
+          "seed-3-joint-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "fc6125d7c39f5b74ce05c41bc6c083bf55158fe7f18c6db346b6e0ba1b794fb5"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "5730a40f396df91900096235",
+          "57302ad804bcaa1900d772b3",
+          "0-0-passive-passive-direct",
+          "1-0-passive-passive-direct",
+          "2-0-passive-passive-direct",
+          "3-0-passive-passive-direct"
+        ],
+        "human_support": 2,
+        "distinct_predicates": 6,
+        "id": "436cca43f1f4f6e9557250a723e12cc501350009907b7ca1d45d5b98174b575a"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "hard-block-direct"
+        ],
+        "supports": [
+          "seed-0-hard-block-passive",
+          "seed-1-hard-block-passive",
+          "seed-2-hard-block-passive",
+          "seed-3-hard-block-passive"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "49e90a76bd86516d1d0e98bb110df0a2fa4cbd5c87eee6a265eabffbf78febe3"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-passive-passive-shared-passive-patient",
+          "1-2-passive-passive-shared-passive-patient",
+          "2-2-passive-passive-shared-passive-patient",
+          "3-2-passive-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "dc8260063c75ea3758465caaab0392db5dd31fc271dea46e396d0c7e89b58451"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-passive",
+          "seed-1-apposition-passive",
+          "seed-2-apposition-passive",
+          "seed-3-apposition-passive"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "cdb1f906579c4d510500da92c5e06797b33ffae74661bf4708a0ad6746450b98"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "57286010ff5b5019007da1cd",
+          "seed-0-passive-joint",
+          "seed-1-passive-joint",
+          "seed-2-passive-joint",
+          "seed-3-passive-joint"
+        ],
+        "human_support": 1,
+        "distinct_predicates": 5,
+        "id": "4895e2602c92972741eb8ac9fa6607fe7cfa242bf803cff934f5b0ca8a78d5e6"
+      }
+    ],
+    "stats": {
+      "examples": 4368,
+      "planned": 395,
+      "compound": 138,
+      "aligned": 106,
+      "keys_proposed": 20,
+      "keys_counterexample": 0,
+      "admitted": 20,
+      "rejected": 0
+    },
+    "rejected": []
+  },
+  "typed-route": {
+    "rules": [
+      {
+        "key": [
+          "active",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-active-direct",
+          "1-0-active-active-direct",
+          "2-0-active-active-direct",
+          "3-0-active-active-direct",
+          "guard-0",
+          "guard-1",
+          "guard-2",
+          "guard-3",
+          "seed-0-delimiter-first",
+          "seed-1-delimiter-first",
+          "seed-2-delimiter-first",
+          "seed-3-delimiter-first"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 6,
+        "id": "d91763aee3cd31bbbf5f6d9675a7ab41daebfe07309962ab5ee579eae6805e62"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "hard-block-direct"
+        ],
+        "supports": [
+          "seed-0-hard-block",
+          "seed-1-hard-block",
+          "seed-2-hard-block",
+          "seed-3-hard-block"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "f2e6f2f0b42c59076ec1ae2a66caa70bfdc8b1c78142ba0acce36feb2872833a"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-active-active-shared-actor",
+          "1-1-active-active-shared-actor",
+          "2-1-active-active-shared-actor",
+          "3-1-active-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "8c5227f0b64b4f4f97be046ae67b49c1a9982bb9c1b091672cf6e57adc49ce32"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-active",
+          "seed-1-apposition-active",
+          "seed-2-apposition-active",
+          "seed-3-apposition-active"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "e8886a8eb9e2e469af483104dfb9677d6d0cea0067e7592f7b7f104bb78d8ef0"
+      },
+      {
+        "key": [
+          "active",
+          "active",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-joint-actor",
+          "seed-0-joint-patient",
+          "seed-0-nested-typed",
+          "seed-1-joint-actor",
+          "seed-1-joint-patient",
+          "seed-1-nested-typed",
+          "seed-2-joint-actor",
+          "seed-2-joint-patient",
+          "seed-2-nested-typed",
+          "seed-3-joint-actor",
+          "seed-3-joint-patient",
+          "seed-3-nested-typed"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "b4f0ed95da7b993af9d9b1dbed7febf86c9e7af9d6b4925fdd70bec8a94da4da"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "0-0-active-passive-direct",
+          "1-0-active-passive-direct",
+          "2-0-active-passive-direct",
+          "3-0-active-passive-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "39c65efef4e3ce119a24e47466e32f49e74b76d8a013c37260b98b5253c174fb"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "hard-block-direct"
+        ],
+        "supports": [
+          "seed-0-hard-block-cross-voice",
+          "seed-1-hard-block-cross-voice",
+          "seed-2-hard-block-cross-voice",
+          "seed-3-hard-block-cross-voice"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "1d1b586b05278a891821821d71c9723682c52e23432f1511a38bd2c2dc30f2e4"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-active-passive-shared-passive-patient",
+          "1-2-active-passive-shared-passive-patient",
+          "2-2-active-passive-shared-passive-patient",
+          "3-2-active-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "4c23abdb9b241a477fee483db33501b7484851759a7f2d02cd5aa97db70a7a12"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-passive-active-query",
+          "seed-1-apposition-passive-active-query",
+          "seed-2-apposition-passive-active-query",
+          "seed-3-apposition-passive-active-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "4d675c8cc66a5161cf0fa968ec96577a43982281ae44e89a0964e58e7027bc31"
+      },
+      {
+        "key": [
+          "active",
+          "passive",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-cross-voice-joint",
+          "seed-1-cross-voice-joint",
+          "seed-2-cross-voice-joint",
+          "seed-3-cross-voice-joint"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "ec7ec2e10d85f35729f945f4be57c844084713f7faefe99cfcf93b657fc5b683"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "direct"
+        ],
+        "supports": [
+          "0-0-passive-active-direct",
+          "1-0-passive-active-direct",
+          "2-0-passive-active-direct",
+          "3-0-passive-active-direct"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "f10d362c74b2c0fe1411cb3163c004523182b5d77144f2feb9f72423259d64c8"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "hard-block-direct"
+        ],
+        "supports": [
+          "seed-0-hard-block-passive-query",
+          "seed-1-hard-block-passive-query",
+          "seed-2-hard-block-passive-query",
+          "seed-3-hard-block-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "153f61ba962522a7f6f83dcfbc8ad145a44f3e8f4680405a4e215ceb49c245bf"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "shared-actor"
+        ],
+        "supports": [
+          "0-1-passive-active-shared-actor",
+          "1-1-passive-active-shared-actor",
+          "2-1-passive-active-shared-actor",
+          "3-1-passive-active-shared-actor"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "2ad7a5f4822c941e0a7b2fddb2a005768ae3ace0f45e626c0f84471efe983ad0"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-active-passive-query",
+          "seed-1-apposition-active-passive-query",
+          "seed-2-apposition-active-passive-query",
+          "seed-3-apposition-active-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "73ea589572a2eef4edd2f53d383c2c5adb625b4e7ecf580f8c6248e04a1076c5"
+      },
+      {
+        "key": [
+          "passive",
+          "active",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "seed-0-joint-passive-query",
+          "seed-1-joint-passive-query",
+          "seed-2-joint-passive-query",
+          "seed-3-joint-passive-query"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "fc6125d7c39f5b74ce05c41bc6c083bf55158fe7f18c6db346b6e0ba1b794fb5"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "direct"
+        ],
+        "supports": [
+          "5730a40f396df91900096235",
+          "57302ad804bcaa1900d772b3",
+          "0-0-passive-passive-direct",
+          "1-0-passive-passive-direct",
+          "2-0-passive-passive-direct",
+          "3-0-passive-passive-direct"
+        ],
+        "human_support": 2,
+        "distinct_predicates": 6,
+        "id": "436cca43f1f4f6e9557250a723e12cc501350009907b7ca1d45d5b98174b575a"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "hard-block-direct"
+        ],
+        "supports": [
+          "seed-0-hard-block-passive",
+          "seed-1-hard-block-passive",
+          "seed-2-hard-block-passive",
+          "seed-3-hard-block-passive"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "49e90a76bd86516d1d0e98bb110df0a2fa4cbd5c87eee6a265eabffbf78febe3"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "shared-passive-patient"
+        ],
+        "supports": [
+          "0-2-passive-passive-shared-passive-patient",
+          "1-2-passive-passive-shared-passive-patient",
+          "2-2-passive-passive-shared-passive-patient",
+          "3-2-passive-passive-shared-passive-patient"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "dc8260063c75ea3758465caaab0392db5dd31fc271dea46e396d0c7e89b58451"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "typed-single-apposition"
+        ],
+        "supports": [
+          "seed-0-apposition-passive",
+          "seed-1-apposition-passive",
+          "seed-2-apposition-passive",
+          "seed-3-apposition-passive"
+        ],
+        "human_support": 0,
+        "distinct_predicates": 4,
+        "id": "cdb1f906579c4d510500da92c5e06797b33ffae74661bf4708a0ad6746450b98"
+      },
+      {
+        "key": [
+          "passive",
+          "passive",
+          "typed-single-nominal"
+        ],
+        "supports": [
+          "57286010ff5b5019007da1cd",
+          "seed-0-passive-joint",
+          "seed-1-passive-joint",
+          "seed-2-passive-joint",
+          "seed-3-passive-joint"
+        ],
+        "human_support": 1,
+        "distinct_predicates": 5,
+        "id": "4895e2602c92972741eb8ac9fa6607fe7cfa242bf803cff934f5b0ca8a78d5e6"
+      }
+    ],
+    "stats": {
+      "examples": 4368,
+      "planned": 395,
+      "compound": 138,
+      "aligned": 106,
+      "keys_proposed": 20,
+      "keys_counterexample": 0,
+      "admitted": 20,
+      "rejected": 0
+    },
+    "rejected": []
+  }
+}

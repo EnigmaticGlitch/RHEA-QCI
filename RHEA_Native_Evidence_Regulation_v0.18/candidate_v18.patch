@@ -1,0 +1,89 @@
+--- a/rhea_ucm/language/grammar.py
++++ b/rhea_ucm/language/grammar.py
+@@ -166,10 +166,16 @@
+         return _safe_logit(float(trust_t))
+ 
+     def TrustGain(self, trust_t: float, amount: float = 0.01) -> float:
+-        return _clamp(float(trust_t) + float(amount), self.state.trust_floor, 1.0)
++        t, a = float(trust_t), float(amount)
++        if not math.isfinite(t) or not 0 <= t <= 1 or not math.isfinite(a) or a < 0:
++            raise ValueError("Invalid trust gain")
++        return _clamp(t + a, 0.0, 1.0)
+ 
+     def TrustLoss(self, trust_t: float, amount: float = 0.02) -> float:
+-        return _clamp(float(trust_t) - float(amount), 0.0, 1.0)
++        t, a = float(trust_t), float(amount)
++        if not math.isfinite(t) or not 0 <= t <= 1 or not math.isfinite(a) or a < 0:
++            raise ValueError("Invalid trust loss")
++        return _clamp(t - a, 0.0, 1.0)
+ 
+     def EntropyClass(self, delta: float) -> str:
+         d = float(delta)
+--- a/rhea_ucm/language/rum_grammar.py
++++ b/rhea_ucm/language/rum_grammar.py
+@@ -69,7 +69,7 @@
+     "⌘": (0, 2),
+     "✫": (0, 1),
+     "☣": (0, 1),
+-    "⧊": (0, 2),
++    "⧊": (2, 3),
+     "🧠": (0, 1),
+     "⭸": (0, 1),
+     "♇": (0, 1),
+--- a/rhea_ucm/language/rhea_interpreter.py
++++ b/rhea_ucm/language/rhea_interpreter.py
+@@ -10,6 +10,7 @@
+ 
+ import ast
+ import math
++import hashlib
+ import json
+ import os
+ from dataclasses import asdict, dataclass, field
+@@ -43,6 +44,7 @@
+     μ: float = 0.30       # Bayesian mean
+     σ: float = 0.05       # Bayesian sigma
+     Ω: List[float] = field(default_factory=list)   # memory trace
++    evidence_digest: Dict[str, str] = field(default_factory=dict)  # declared identity → payload digest
+     γ: str = "unsealed"   # reseal state
+     pmr: str = "open"     # PMR recursion mode
+     signal: float = 1.0
+@@ -357,13 +359,33 @@
+             return self.state.τ
+ 
+         if glyph == "⧊":
+-            x_bar = float(resolved[0]) if resolved else self.state.Ψ
+-            sigma = float(resolved[1]) if len(resolved) > 1 else self.state.σ
+-            if not all(map(math.isfinite, (x_bar, sigma, self.state.σ))) or sigma <= 0 or self.state.σ <= 0:
++            if len(resolved) not in (2, 3):
++                raise ValueError("Explicit observation uncertainty required")
++            x_bar, sigma = float(resolved[0]), float(resolved[1])
++            if not all(map(math.isfinite, (x_bar, sigma, self.state.σ, self.state.μ))) or sigma <= 0 or self.state.σ <= 0:
+                 raise ValueError("Bayesian uncertainty must be finite and positive")
++            key = digest = None
++            if len(resolved) == 3:
++                identity = resolved[2]
++                if not isinstance(identity, str) or not identity.strip():
++                    raise ValueError("Nonempty evidence identity required")
++                key = hashlib.sha256(identity.encode("utf-8")).hexdigest()
++                # Canonical numeric representation; normalize signed zero.
++                payload = json.dumps([x_bar if x_bar != 0 else 0.0, sigma], separators=(",", ":"))
++                digest = hashlib.sha256(payload.encode("ascii")).hexdigest()
++                previous = self.state.evidence_digest.get(key)
++                if previous is not None:
++                    if previous != digest:
++                        raise ValueError("Conflicting payload for existing evidence identity")
++                    return self.state.μ
+             prior_sigma = self.state.σ
+-            self.state.μ = self.grammar.Bayes(self.state.μ, prior_sigma, x_bar, sigma)
+-            self.state.σ = max(1e-6, 1.0 / math.hypot(1.0 / max(prior_sigma, 1e-6), 1.0 / max(sigma, 1e-6)))
++            mu = self.grammar.Bayes(self.state.μ, prior_sigma, x_bar, sigma)
++            uncertainty = max(1e-6, 1.0 / math.hypot(1.0 / max(prior_sigma, 1e-6), 1.0 / max(sigma, 1e-6)))
++            if not all(map(math.isfinite, (mu, uncertainty))):
++                raise ValueError("Nonfinite Bayesian result")
++            self.state.μ, self.state.σ = mu, uncertainty
++            if key is not None:
++                self.state.evidence_digest[key] = digest
+             return self.state.μ
+ 
+         if glyph in {"♻", "⌬"}:

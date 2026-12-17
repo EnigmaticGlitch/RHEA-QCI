@@ -1,0 +1,4244 @@
+{
+  "summary": {
+    "cases": 200,
+    "baseline_correct": 168,
+    "candidate_correct": 200,
+    "gain": 32,
+    "loss": 0,
+    "new_wrong": 0,
+    "changed": 32,
+    "median_parent_ms": 20.008347,
+    "median_candidate_ms": 22.6586645,
+    "mean_parent_ms": 23.8326179,
+    "mean_candidate_ms": 22.998621645,
+    "peak_rss_kib": 1072896,
+    "cache": {
+      "typed_structure_v62._slot_valid": {
+        "hits": 452484,
+        "misses": 3888,
+        "maxsize": 4096,
+        "currsize": 3888
+      },
+      "native_meaning_graph_v58.normal": {
+        "hits": 790,
+        "misses": 2113,
+        "maxsize": 4096,
+        "currsize": 2113
+      },
+      "native_meaning_graph_v58.morphset": {
+        "hits": 20076,
+        "misses": 192,
+        "maxsize": 2048,
+        "currsize": 192
+      },
+      "native_meaning_graph_v58.nominal": {
+        "hits": 3208,
+        "misses": 1977,
+        "maxsize": 2048,
+        "currsize": 1977
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "heldout-0000",
+      "question": "When was the amber bridge inspected?",
+      "expected": "May 6, 2002",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "May 6, 2002",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 806.273,
+      "ms_opt": 35.405
+    },
+    {
+      "id": "heldout-0001",
+      "question": "When was the cobalt pavilion inspected?",
+      "expected": "June 7, 2003",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "June 7, 2003",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 37.098,
+      "ms_opt": 28.543
+    },
+    {
+      "id": "heldout-0002",
+      "question": "When was the marble archive inspected?",
+      "expected": "July 8, 2004",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "July 8, 2004",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.321,
+      "ms_opt": 28.664
+    },
+    {
+      "id": "heldout-0003",
+      "question": "When was the river beacon inspected?",
+      "expected": "August 9, 2005",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 2005",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.859,
+      "ms_opt": 30.22
+    },
+    {
+      "id": "heldout-0004",
+      "question": "When was the silver gallery restored?",
+      "expected": "March 16, 2012",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "March 16, 2012",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.326,
+      "ms_opt": 25.163
+    },
+    {
+      "id": "heldout-0005",
+      "question": "When was the quartz depot restored?",
+      "expected": "April 17, 1902",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 17, 1902",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.42,
+      "ms_opt": 25.068
+    },
+    {
+      "id": "heldout-0006",
+      "question": "When was the jade causeway restored?",
+      "expected": "May 18, 1903",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "May 18, 1903",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.794,
+      "ms_opt": 28.408
+    },
+    {
+      "id": "heldout-0007",
+      "question": "When was the violet station restored?",
+      "expected": "June 19, 1904",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "June 19, 1904",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.916,
+      "ms_opt": 134.321
+    },
+    {
+      "id": "heldout-0008",
+      "question": "When was the cedar workshop certified?",
+      "expected": "January 2, 1911",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "January 2, 1911",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.567,
+      "ms_opt": 25.232
+    },
+    {
+      "id": "heldout-0009",
+      "question": "When was the glass harbor certified?",
+      "expected": "February 3, 1912",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "February 3, 1912",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.818,
+      "ms_opt": 25.186
+    },
+    {
+      "id": "heldout-0010",
+      "question": "When was the raven observatory certified?",
+      "expected": "March 4, 1913",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "March 4, 1913",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.416,
+      "ms_opt": 26.048
+    },
+    {
+      "id": "heldout-0011",
+      "question": "When was the opulent terminal certified?",
+      "expected": "April 5, 1914",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 5, 1914",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.577,
+      "ms_opt": 25.074
+    },
+    {
+      "id": "heldout-0012",
+      "question": "When was the scarlet library activated?",
+      "expected": "November 12, 1921",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "November 12, 1921",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.521,
+      "ms_opt": 26.099
+    },
+    {
+      "id": "heldout-0013",
+      "question": "When was the verdant engine activated?",
+      "expected": "December 13, 1922",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "December 13, 1922",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.732,
+      "ms_opt": 25.471
+    },
+    {
+      "id": "heldout-0014",
+      "question": "When was the pearl dome activated?",
+      "expected": "January 14, 1923",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "January 14, 1923",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.274,
+      "ms_opt": 24.851
+    },
+    {
+      "id": "heldout-0015",
+      "question": "When was the slate courtyard activated?",
+      "expected": "February 15, 1924",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "February 15, 1924",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.596,
+      "ms_opt": 25.064
+    },
+    {
+      "id": "heldout-0016",
+      "question": "When was the tiger facility inspected?",
+      "expected": "October 23, 1932",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "October 23, 1932",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 27.639,
+      "ms_opt": 35.199
+    },
+    {
+      "id": "heldout-0017",
+      "question": "When was the willow chamber inspected?",
+      "expected": "November 24, 1933",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "November 24, 1933",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.357,
+      "ms_opt": 34.885
+    },
+    {
+      "id": "heldout-0018",
+      "question": "When was the lunar foundry inspected?",
+      "expected": "December 25, 1934",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "December 25, 1934",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.919,
+      "ms_opt": 33.712
+    },
+    {
+      "id": "heldout-0019",
+      "question": "When was the crimson theater inspected?",
+      "expected": "January 2, 1935",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "January 2, 1935",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.677,
+      "ms_opt": 34.841
+    },
+    {
+      "id": "heldout-0020",
+      "question": "When was the onyx tower restored?",
+      "expected": "August 9, 1942",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1942",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.637,
+      "ms_opt": 31.33
+    },
+    {
+      "id": "heldout-0021",
+      "question": "When was the birch atelier restored?",
+      "expected": "September 10, 1943",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "September 10, 1943",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.033,
+      "ms_opt": 30.933
+    },
+    {
+      "id": "heldout-0022",
+      "question": "When was the maple pier restored?",
+      "expected": "October 11, 1944",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "October 11, 1944",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 23.642,
+      "ms_opt": 31.624
+    },
+    {
+      "id": "heldout-0023",
+      "question": "When was the prism relay restored?",
+      "expected": "November 12, 1945",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "November 12, 1945",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 23.789,
+      "ms_opt": 31.487
+    },
+    {
+      "id": "heldout-0024",
+      "question": "When was the azure forge certified?",
+      "expected": "June 19, 1952",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "June 19, 1952",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.071,
+      "ms_opt": 35.012
+    },
+    {
+      "id": "heldout-0025",
+      "question": "When was the bronze depot certified?",
+      "expected": "July 20, 1953",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "July 20, 1953",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.391,
+      "ms_opt": 32.525
+    },
+    {
+      "id": "heldout-0026",
+      "question": "When was the orchid studio certified?",
+      "expected": "August 21, 1954",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 21, 1954",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.265,
+      "ms_opt": 32.058
+    },
+    {
+      "id": "heldout-0027",
+      "question": "When was the topaz keep certified?",
+      "expected": "September 22, 1955",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "September 22, 1955",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 28.037,
+      "ms_opt": 31.711
+    },
+    {
+      "id": "heldout-0028",
+      "question": "When was the saffron hall activated?",
+      "expected": "April 5, 1962",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 5, 1962",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.632,
+      "ms_opt": 31.629
+    },
+    {
+      "id": "heldout-0029",
+      "question": "When was the coral avenue activated?",
+      "expected": "May 6, 1963",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "May 6, 1963",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 33.925,
+      "ms_opt": 45.417
+    },
+    {
+      "id": "heldout-0030",
+      "question": "When was the ivory lighthouse activated?",
+      "expected": "June 7, 1964",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "June 7, 1964",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.774,
+      "ms_opt": 31.492
+    },
+    {
+      "id": "heldout-0031",
+      "question": "When was the emerald plant activated?",
+      "expected": "July 8, 1965",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "July 8, 1965",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.627,
+      "ms_opt": 37.542
+    },
+    {
+      "id": "swap-predicate-0000",
+      "question": "When was the amber bridge restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.953,
+      "ms_opt": 20.815
+    },
+    {
+      "id": "swap-entity-0001",
+      "question": "When was the amber bridge inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 9.23,
+      "ms_opt": 11.997
+    },
+    {
+      "id": "negation-0002",
+      "question": "When was the amber bridge inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.671,
+      "ms_opt": 23.424
+    },
+    {
+      "id": "withdrawal-0003",
+      "question": "When was the amber bridge inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 28.353,
+      "ms_opt": 23.88
+    },
+    {
+      "id": "competing-0004",
+      "question": "When was the amber bridge inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.874,
+      "ms_opt": 27.782
+    },
+    {
+      "id": "swap-predicate-0005",
+      "question": "When was the cobalt pavilion restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.641,
+      "ms_opt": 19.525
+    },
+    {
+      "id": "swap-entity-0006",
+      "question": "When was the cobalt pavilion inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 13.237,
+      "ms_opt": 14.065
+    },
+    {
+      "id": "negation-0007",
+      "question": "When was the cobalt pavilion inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 16.174,
+      "ms_opt": 18.063
+    },
+    {
+      "id": "withdrawal-0008",
+      "question": "When was the cobalt pavilion inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.982,
+      "ms_opt": 21.963
+    },
+    {
+      "id": "competing-0009",
+      "question": "When was the cobalt pavilion inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.095,
+      "ms_opt": 25.396
+    },
+    {
+      "id": "swap-predicate-0010",
+      "question": "When was the marble archive restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.824,
+      "ms_opt": 19.289
+    },
+    {
+      "id": "swap-entity-0011",
+      "question": "When was the marble archive inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 11.922,
+      "ms_opt": 17.9
+    },
+    {
+      "id": "negation-0012",
+      "question": "When was the marble archive inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.093,
+      "ms_opt": 19.803
+    },
+    {
+      "id": "withdrawal-0013",
+      "question": "When was the marble archive inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 20.231,
+      "ms_opt": 21.421
+    },
+    {
+      "id": "competing-0014",
+      "question": "When was the marble archive inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.2,
+      "ms_opt": 36.051
+    },
+    {
+      "id": "swap-predicate-0015",
+      "question": "When was the river beacon restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.554,
+      "ms_opt": 16.356
+    },
+    {
+      "id": "swap-entity-0016",
+      "question": "When was the river beacon inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 11.694,
+      "ms_opt": 13.956
+    },
+    {
+      "id": "negation-0017",
+      "question": "When was the river beacon inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 16.301,
+      "ms_opt": 18.941
+    },
+    {
+      "id": "withdrawal-0018",
+      "question": "When was the river beacon inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.97,
+      "ms_opt": 23.702
+    },
+    {
+      "id": "competing-0019",
+      "question": "When was the river beacon inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.527,
+      "ms_opt": 25.311
+    },
+    {
+      "id": "swap-predicate-0020",
+      "question": "When was the silver gallery certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.079,
+      "ms_opt": 17.505
+    },
+    {
+      "id": "swap-entity-0021",
+      "question": "When was the silver gallery restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.549,
+      "ms_opt": 13.777
+    },
+    {
+      "id": "negation-0022",
+      "question": "When was the silver gallery restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 14.7,
+      "ms_opt": 18.313
+    },
+    {
+      "id": "withdrawal-0023",
+      "question": "When was the silver gallery restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.84,
+      "ms_opt": 18.53
+    },
+    {
+      "id": "competing-0024",
+      "question": "When was the silver gallery restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.578,
+      "ms_opt": 22.794
+    },
+    {
+      "id": "swap-predicate-0025",
+      "question": "When was the quartz depot certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.157,
+      "ms_opt": 17.199
+    },
+    {
+      "id": "swap-entity-0026",
+      "question": "When was the quartz depot restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.392,
+      "ms_opt": 11.312
+    },
+    {
+      "id": "negation-0027",
+      "question": "When was the quartz depot restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 12.465,
+      "ms_opt": 15.433
+    },
+    {
+      "id": "withdrawal-0028",
+      "question": "When was the quartz depot restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 15.785,
+      "ms_opt": 18.024
+    },
+    {
+      "id": "competing-0029",
+      "question": "When was the quartz depot restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.52,
+      "ms_opt": 28.527
+    },
+    {
+      "id": "swap-predicate-0030",
+      "question": "When was the jade causeway certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.872,
+      "ms_opt": 21.205
+    },
+    {
+      "id": "swap-entity-0031",
+      "question": "When was the jade causeway restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 5.674,
+      "ms_opt": 8.875
+    },
+    {
+      "id": "negation-0032",
+      "question": "When was the jade causeway restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.328,
+      "ms_opt": 20.605
+    },
+    {
+      "id": "withdrawal-0033",
+      "question": "When was the jade causeway restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.846,
+      "ms_opt": 22.173
+    },
+    {
+      "id": "competing-0034",
+      "question": "When was the jade causeway restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.938,
+      "ms_opt": 26.108
+    },
+    {
+      "id": "swap-predicate-0035",
+      "question": "When was the violet station certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.181,
+      "ms_opt": 17.626
+    },
+    {
+      "id": "swap-entity-0036",
+      "question": "When was the violet station restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.95,
+      "ms_opt": 10.859
+    },
+    {
+      "id": "negation-0037",
+      "question": "When was the violet station restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 12.472,
+      "ms_opt": 15.281
+    },
+    {
+      "id": "withdrawal-0038",
+      "question": "When was the violet station restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 15.347,
+      "ms_opt": 18.85
+    },
+    {
+      "id": "competing-0039",
+      "question": "When was the violet station restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 20.221,
+      "ms_opt": 22.256
+    },
+    {
+      "id": "swap-predicate-0040",
+      "question": "When was the cedar workshop activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.25,
+      "ms_opt": 17.224
+    },
+    {
+      "id": "swap-entity-0041",
+      "question": "When was the cedar workshop certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.655,
+      "ms_opt": 11.738
+    },
+    {
+      "id": "negation-0042",
+      "question": "When was the cedar workshop certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 13.24,
+      "ms_opt": 16.628
+    },
+    {
+      "id": "withdrawal-0043",
+      "question": "When was the cedar workshop certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 16.6,
+      "ms_opt": 18.361
+    },
+    {
+      "id": "competing-0044",
+      "question": "When was the cedar workshop certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.903,
+      "ms_opt": 22.272
+    },
+    {
+      "id": "swap-predicate-0045",
+      "question": "When was the glass harbor activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 17.697,
+      "ms_opt": 16.559
+    },
+    {
+      "id": "swap-entity-0046",
+      "question": "When was the glass harbor certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.762,
+      "ms_opt": 11.338
+    },
+    {
+      "id": "negation-0047",
+      "question": "When was the glass harbor certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 12.946,
+      "ms_opt": 16.358
+    },
+    {
+      "id": "withdrawal-0048",
+      "question": "When was the glass harbor certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 15.223,
+      "ms_opt": 17.728
+    },
+    {
+      "id": "competing-0049",
+      "question": "When was the glass harbor certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.404,
+      "ms_opt": 21.773
+    },
+    {
+      "id": "swap-predicate-0050",
+      "question": "When was the raven observatory activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.282,
+      "ms_opt": 16.741
+    },
+    {
+      "id": "swap-entity-0051",
+      "question": "When was the raven observatory certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.921,
+      "ms_opt": 12.054
+    },
+    {
+      "id": "negation-0052",
+      "question": "When was the raven observatory certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 13.769,
+      "ms_opt": 16.479
+    },
+    {
+      "id": "withdrawal-0053",
+      "question": "When was the raven observatory certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 16.607,
+      "ms_opt": 18.201
+    },
+    {
+      "id": "competing-0054",
+      "question": "When was the raven observatory certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 20.193,
+      "ms_opt": 22.969
+    },
+    {
+      "id": "swap-predicate-0055",
+      "question": "When was the opulent terminal activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.639,
+      "ms_opt": 17.355
+    },
+    {
+      "id": "swap-entity-0056",
+      "question": "When was the opulent terminal certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.92,
+      "ms_opt": 11.724
+    },
+    {
+      "id": "negation-0057",
+      "question": "When was the opulent terminal certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 13.019,
+      "ms_opt": 16.913
+    },
+    {
+      "id": "withdrawal-0058",
+      "question": "When was the opulent terminal certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 15.838,
+      "ms_opt": 18.776
+    },
+    {
+      "id": "competing-0059",
+      "question": "When was the opulent terminal certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.736,
+      "ms_opt": 26.636
+    },
+    {
+      "id": "swap-predicate-0060",
+      "question": "When was the scarlet library inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.484,
+      "ms_opt": 21.607
+    },
+    {
+      "id": "swap-entity-0061",
+      "question": "When was the scarlet library activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.703,
+      "ms_opt": 11.648
+    },
+    {
+      "id": "negation-0062",
+      "question": "When was the scarlet library activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 12.894,
+      "ms_opt": 17.384
+    },
+    {
+      "id": "withdrawal-0063",
+      "question": "When was the scarlet library activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.072,
+      "ms_opt": 20.173
+    },
+    {
+      "id": "competing-0064",
+      "question": "When was the scarlet library activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.13,
+      "ms_opt": 22.063
+    },
+    {
+      "id": "swap-predicate-0065",
+      "question": "When was the verdant engine inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.931,
+      "ms_opt": 19.913
+    },
+    {
+      "id": "swap-entity-0066",
+      "question": "When was the verdant engine activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.461,
+      "ms_opt": 11.234
+    },
+    {
+      "id": "negation-0067",
+      "question": "When was the verdant engine activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 13.493,
+      "ms_opt": 16.024
+    },
+    {
+      "id": "withdrawal-0068",
+      "question": "When was the verdant engine activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 15.767,
+      "ms_opt": 17.714
+    },
+    {
+      "id": "competing-0069",
+      "question": "When was the verdant engine activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 20.57,
+      "ms_opt": 22.596
+    },
+    {
+      "id": "swap-predicate-0070",
+      "question": "When was the pearl dome inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.135,
+      "ms_opt": 19.742
+    },
+    {
+      "id": "swap-entity-0071",
+      "question": "When was the pearl dome activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.701,
+      "ms_opt": 11.389
+    },
+    {
+      "id": "negation-0072",
+      "question": "When was the pearl dome activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 13.545,
+      "ms_opt": 16.407
+    },
+    {
+      "id": "withdrawal-0073",
+      "question": "When was the pearl dome activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 16.321,
+      "ms_opt": 17.792
+    },
+    {
+      "id": "competing-0074",
+      "question": "When was the pearl dome activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.545,
+      "ms_opt": 22.989
+    },
+    {
+      "id": "swap-predicate-0075",
+      "question": "When was the slate courtyard inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.9,
+      "ms_opt": 20.41
+    },
+    {
+      "id": "swap-entity-0076",
+      "question": "When was the slate courtyard activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 14.132,
+      "ms_opt": 12.052
+    },
+    {
+      "id": "negation-0077",
+      "question": "When was the slate courtyard activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 13.762,
+      "ms_opt": 15.725
+    },
+    {
+      "id": "withdrawal-0078",
+      "question": "When was the slate courtyard activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 15.954,
+      "ms_opt": 18.793
+    },
+    {
+      "id": "competing-0079",
+      "question": "When was the slate courtyard activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 20.454,
+      "ms_opt": 22.79
+    },
+    {
+      "id": "swap-predicate-0080",
+      "question": "When was the tiger facility restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.34,
+      "ms_opt": 23.644
+    },
+    {
+      "id": "swap-entity-0081",
+      "question": "When was the tiger facility inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 12.016,
+      "ms_opt": 14.353
+    },
+    {
+      "id": "negation-0082",
+      "question": "When was the tiger facility inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.499,
+      "ms_opt": 25.63
+    },
+    {
+      "id": "withdrawal-0083",
+      "question": "When was the tiger facility inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.319,
+      "ms_opt": 27.681
+    },
+    {
+      "id": "competing-0084",
+      "question": "When was the tiger facility inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 29.018,
+      "ms_opt": 32.427
+    },
+    {
+      "id": "swap-predicate-0085",
+      "question": "When was the willow chamber restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.096,
+      "ms_opt": 24.656
+    },
+    {
+      "id": "swap-entity-0086",
+      "question": "When was the willow chamber inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 12.173,
+      "ms_opt": 17.265
+    },
+    {
+      "id": "negation-0087",
+      "question": "When was the willow chamber inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.662,
+      "ms_opt": 25.461
+    },
+    {
+      "id": "withdrawal-0088",
+      "question": "When was the willow chamber inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.582,
+      "ms_opt": 29.744
+    },
+    {
+      "id": "competing-0089",
+      "question": "When was the willow chamber inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 29.471,
+      "ms_opt": 32.335
+    },
+    {
+      "id": "swap-predicate-0090",
+      "question": "When was the lunar foundry restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.926,
+      "ms_opt": 23.188
+    },
+    {
+      "id": "swap-entity-0091",
+      "question": "When was the lunar foundry inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 12.199,
+      "ms_opt": 14.227
+    },
+    {
+      "id": "negation-0092",
+      "question": "When was the lunar foundry inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.304,
+      "ms_opt": 25.167
+    },
+    {
+      "id": "withdrawal-0093",
+      "question": "When was the lunar foundry inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.233,
+      "ms_opt": 27.881
+    },
+    {
+      "id": "competing-0094",
+      "question": "When was the lunar foundry inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 31.84,
+      "ms_opt": 31.685
+    },
+    {
+      "id": "swap-predicate-0095",
+      "question": "When was the crimson theater restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.825,
+      "ms_opt": 24.046
+    },
+    {
+      "id": "swap-entity-0096",
+      "question": "When was the crimson theater inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 11.576,
+      "ms_opt": 14.66
+    },
+    {
+      "id": "negation-0097",
+      "question": "When was the crimson theater inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.9,
+      "ms_opt": 24.744
+    },
+    {
+      "id": "withdrawal-0098",
+      "question": "When was the crimson theater inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.113,
+      "ms_opt": 27.998
+    },
+    {
+      "id": "competing-0099",
+      "question": "When was the crimson theater inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 28.385,
+      "ms_opt": 31.524
+    },
+    {
+      "id": "swap-predicate-0100",
+      "question": "When was the onyx tower certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.28,
+      "ms_opt": 22.765
+    },
+    {
+      "id": "swap-entity-0101",
+      "question": "When was the onyx tower restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.556,
+      "ms_opt": 11.312
+    },
+    {
+      "id": "negation-0102",
+      "question": "When was the onyx tower restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.283,
+      "ms_opt": 21.432
+    },
+    {
+      "id": "withdrawal-0103",
+      "question": "When was the onyx tower restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.787,
+      "ms_opt": 24.635
+    },
+    {
+      "id": "competing-0104",
+      "question": "When was the onyx tower restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.75,
+      "ms_opt": 28.788
+    },
+    {
+      "id": "swap-predicate-0105",
+      "question": "When was the birch atelier certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 23.39,
+      "ms_opt": 24.707
+    },
+    {
+      "id": "swap-entity-0106",
+      "question": "When was the birch atelier restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.645,
+      "ms_opt": 10.994
+    },
+    {
+      "id": "negation-0107",
+      "question": "When was the birch atelier restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 20.093,
+      "ms_opt": 22.73
+    },
+    {
+      "id": "withdrawal-0108",
+      "question": "When was the birch atelier restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.304,
+      "ms_opt": 27.508
+    },
+    {
+      "id": "competing-0109",
+      "question": "When was the birch atelier restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.198,
+      "ms_opt": 28.158
+    },
+    {
+      "id": "swap-predicate-0110",
+      "question": "When was the maple pier certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.497,
+      "ms_opt": 23.134
+    },
+    {
+      "id": "swap-entity-0111",
+      "question": "When was the maple pier restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.371,
+      "ms_opt": 11.684
+    },
+    {
+      "id": "negation-0112",
+      "question": "When was the maple pier restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.375,
+      "ms_opt": 21.461
+    },
+    {
+      "id": "withdrawal-0113",
+      "question": "When was the maple pier restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.835,
+      "ms_opt": 24.582
+    },
+    {
+      "id": "competing-0114",
+      "question": "When was the maple pier restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.872,
+      "ms_opt": 27.838
+    },
+    {
+      "id": "swap-predicate-0115",
+      "question": "When was the prism relay certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 23.773,
+      "ms_opt": 25.156
+    },
+    {
+      "id": "swap-entity-0116",
+      "question": "When was the prism relay restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.57,
+      "ms_opt": 11.032
+    },
+    {
+      "id": "negation-0117",
+      "question": "When was the prism relay restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.786,
+      "ms_opt": 21.848
+    },
+    {
+      "id": "withdrawal-0118",
+      "question": "When was the prism relay restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.688,
+      "ms_opt": 24.443
+    },
+    {
+      "id": "competing-0119",
+      "question": "When was the prism relay restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 27.195,
+      "ms_opt": 27.424
+    },
+    {
+      "id": "swap-predicate-0120",
+      "question": "When was the azure forge activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 23.986,
+      "ms_opt": 23.102
+    },
+    {
+      "id": "swap-entity-0121",
+      "question": "When was the azure forge certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.546,
+      "ms_opt": 10.973
+    },
+    {
+      "id": "negation-0122",
+      "question": "When was the azure forge certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.744,
+      "ms_opt": 21.76
+    },
+    {
+      "id": "withdrawal-0123",
+      "question": "When was the azure forge certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.011,
+      "ms_opt": 25.181
+    },
+    {
+      "id": "competing-0124",
+      "question": "When was the azure forge certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.884,
+      "ms_opt": 27.444
+    },
+    {
+      "id": "swap-predicate-0125",
+      "question": "When was the bronze depot activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 23.138,
+      "ms_opt": 23.08
+    },
+    {
+      "id": "swap-entity-0126",
+      "question": "When was the bronze depot certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.462,
+      "ms_opt": 11.332
+    },
+    {
+      "id": "negation-0127",
+      "question": "When was the bronze depot certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.909,
+      "ms_opt": 22.708
+    },
+    {
+      "id": "withdrawal-0128",
+      "question": "When was the bronze depot certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.465,
+      "ms_opt": 24.775
+    },
+    {
+      "id": "competing-0129",
+      "question": "When was the bronze depot certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.662,
+      "ms_opt": 28.55
+    },
+    {
+      "id": "swap-predicate-0130",
+      "question": "When was the orchid studio activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.091,
+      "ms_opt": 22.609
+    },
+    {
+      "id": "swap-entity-0131",
+      "question": "When was the orchid studio certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.6,
+      "ms_opt": 11.052
+    },
+    {
+      "id": "negation-0132",
+      "question": "When was the orchid studio certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.558,
+      "ms_opt": 21.687
+    },
+    {
+      "id": "withdrawal-0133",
+      "question": "When was the orchid studio certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.831,
+      "ms_opt": 29.774
+    },
+    {
+      "id": "competing-0134",
+      "question": "When was the orchid studio certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 27.31,
+      "ms_opt": 29.964
+    },
+    {
+      "id": "swap-predicate-0135",
+      "question": "When was the topaz keep activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.217,
+      "ms_opt": 23.836
+    },
+    {
+      "id": "swap-entity-0136",
+      "question": "When was the topaz keep certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.753,
+      "ms_opt": 11.245
+    },
+    {
+      "id": "negation-0137",
+      "question": "When was the topaz keep certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.335,
+      "ms_opt": 22.106
+    },
+    {
+      "id": "withdrawal-0138",
+      "question": "When was the topaz keep certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.851,
+      "ms_opt": 24.697
+    },
+    {
+      "id": "competing-0139",
+      "question": "When was the topaz keep certified?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.473,
+      "ms_opt": 27.839
+    },
+    {
+      "id": "swap-predicate-0140",
+      "question": "When was the saffron hall inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.8,
+      "ms_opt": 25.744
+    },
+    {
+      "id": "swap-entity-0141",
+      "question": "When was the saffron hall activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.424,
+      "ms_opt": 11.062
+    },
+    {
+      "id": "negation-0142",
+      "question": "When was the saffron hall activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.483,
+      "ms_opt": 22.234
+    },
+    {
+      "id": "withdrawal-0143",
+      "question": "When was the saffron hall activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.08,
+      "ms_opt": 24.362
+    },
+    {
+      "id": "competing-0144",
+      "question": "When was the saffron hall activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 37.638,
+      "ms_opt": 43.015
+    },
+    {
+      "id": "swap-predicate-0145",
+      "question": "When was the coral avenue inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 36.225,
+      "ms_opt": 37.144
+    },
+    {
+      "id": "swap-entity-0146",
+      "question": "When was the coral avenue activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 5.225,
+      "ms_opt": 7.988
+    },
+    {
+      "id": "negation-0147",
+      "question": "When was the coral avenue activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 32.518,
+      "ms_opt": 36.192
+    },
+    {
+      "id": "withdrawal-0148",
+      "question": "When was the coral avenue activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 36.982,
+      "ms_opt": 36.024
+    },
+    {
+      "id": "competing-0149",
+      "question": "When was the coral avenue activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 37.656,
+      "ms_opt": 40.935
+    },
+    {
+      "id": "swap-predicate-0150",
+      "question": "When was the ivory lighthouse inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.184,
+      "ms_opt": 25.871
+    },
+    {
+      "id": "swap-entity-0151",
+      "question": "When was the ivory lighthouse activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.778,
+      "ms_opt": 10.924
+    },
+    {
+      "id": "negation-0152",
+      "question": "When was the ivory lighthouse activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.895,
+      "ms_opt": 21.307
+    },
+    {
+      "id": "withdrawal-0153",
+      "question": "When was the ivory lighthouse activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.919,
+      "ms_opt": 24.52
+    },
+    {
+      "id": "competing-0154",
+      "question": "When was the ivory lighthouse activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.155,
+      "ms_opt": 28.116
+    },
+    {
+      "id": "swap-predicate-0155",
+      "question": "When was the emerald plant inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 28.427,
+      "ms_opt": 25.969
+    },
+    {
+      "id": "swap-entity-0156",
+      "question": "When was the emerald plant activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 10.616,
+      "ms_opt": 11.291
+    },
+    {
+      "id": "negation-0157",
+      "question": "When was the emerald plant activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.223,
+      "ms_opt": 21.698
+    },
+    {
+      "id": "withdrawal-0158",
+      "question": "When was the emerald plant activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 22.587,
+      "ms_opt": 24.967
+    },
+    {
+      "id": "competing-0159",
+      "question": "When was the emerald plant activated?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 25.694,
+      "ms_opt": 29.191
+    },
+    {
+      "id": "unseen-predicate-0",
+      "question": "When was the moss hall decommissioned?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.075,
+      "ms_opt": 16.927
+    },
+    {
+      "id": "unseen-predicate-1",
+      "question": "When was the nova chamber decommissioned?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 19.924,
+      "ms_opt": 17.129
+    },
+    {
+      "id": "unseen-predicate-2",
+      "question": "When was the dawn station decommissioned?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.132,
+      "ms_opt": 17.654
+    },
+    {
+      "id": "unseen-predicate-3",
+      "question": "When was the cerulean gardens decommissioned?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.886,
+      "ms_opt": 17.291
+    },
+    {
+      "id": "unseen-predicate-4",
+      "question": "When was the cobalt bridge decommissioned?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.572,
+      "ms_opt": 17.307
+    },
+    {
+      "id": "unseen-predicate-5",
+      "question": "When was the sequoia pier decommissioned?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.339,
+      "ms_opt": 16.423
+    },
+    {
+      "id": "unseen-predicate-6",
+      "question": "When was the harvest facility decommissioned?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.425,
+      "ms_opt": 16.814
+    },
+    {
+      "id": "unseen-predicate-7",
+      "question": "When was the silver forge decommissioned?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 18.207,
+      "ms_opt": 16.586
+    }
+  ]
+}

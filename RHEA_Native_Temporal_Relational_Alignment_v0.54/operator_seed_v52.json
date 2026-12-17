@@ -1,0 +1,1422 @@
+[
+  {
+    "id": "year-0",
+    "sentences": [
+      "Aster Reed restored Beryl Hall in 1972."
+    ],
+    "question": "In which year did Aster Reed restore Beryl Hall?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-swap-0",
+    "sentences": [
+      "Aster Reed restored Beryl Hall in 1972."
+    ],
+    "question": "In which year did Beryl Hall restore Aster Reed?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-apposition-0",
+    "sentences": [
+      "Aster Reed, formerly Cobalt Bay, restored Beryl Hall in March 1972."
+    ],
+    "question": "In which year did Aster Reed restore Beryl Hall?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "range-0",
+    "sentences": [
+      "Aster Reed operated the facility from 1972 to 1977."
+    ],
+    "question": "In what years did Aster Reed operate the facility?",
+    "accepted": [
+      [
+        "1972 to 1977",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "range-wrong-0",
+    "sentences": [
+      "Aster Reed operated the facility from 1972 to 1977."
+    ],
+    "question": "In what years did Aster Reed operate the archive?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-0",
+    "sentences": [
+      "Beryl Hall was stored in Cobalt Bay."
+    ],
+    "question": "Where was Beryl Hall stored?",
+    "accepted": [
+      [
+        "Cobalt Bay",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-swap-0",
+    "sentences": [
+      "Beryl Hall was stored in Cobalt Bay."
+    ],
+    "question": "Where was Aster Reed stored?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-time-0",
+    "sentences": [
+      "Beryl Hall was stored in 1972."
+    ],
+    "question": "Where was Beryl Hall stored?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "street-0",
+    "sentences": [
+      "Beryl Hall was built on Cobalt Street."
+    ],
+    "question": "On what street was Beryl Hall built?",
+    "accepted": [
+      [
+        "Cobalt Street",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "street-wrong-0",
+    "sentences": [
+      "Beryl Hall was built on Cedar Street."
+    ],
+    "question": "On what street was Aster Reed built?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-who-0",
+    "sentences": [
+      "Beryl Hall was dedicated to Aster Reed."
+    ],
+    "question": "Who was Beryl Hall dedicated to?",
+    "accepted": [
+      [
+        "Aster Reed",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-who-direction-0",
+    "sentences": [
+      "Beryl Hall was dedicated to Aster Reed."
+    ],
+    "question": "Who was Aster Reed dedicated to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-what-0",
+    "sentences": [
+      "Beryl Hall was based on the Cobalt Bay survey."
+    ],
+    "question": "What was Beryl Hall based on?",
+    "accepted": [
+      [
+        "the Cobalt Bay survey",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-what-prep-0",
+    "sentences": [
+      "Beryl Hall was based on a field survey."
+    ],
+    "question": "What was Beryl Hall based under?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-what-0",
+    "sentences": [
+      "Aster Reed sent the package to Cobalt Bay."
+    ],
+    "question": "What did Aster Reed send the package to?",
+    "accepted": [
+      [
+        "Cobalt Bay",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-what-object-0",
+    "sentences": [
+      "Aster Reed sent the package to Cobalt Bay."
+    ],
+    "question": "What did Aster Reed send the letter to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-who-0",
+    "sentences": [
+      "Aster Reed wrote to Ansel Fox."
+    ],
+    "question": "Who did Aster Reed write to?",
+    "accepted": [
+      [
+        "Ansel Fox",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-who-swap-0",
+    "sentences": [
+      "Aster Reed wrote to Ansel Fox."
+    ],
+    "question": "Who did Ansel Fox write to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "money-0",
+    "sentences": [
+      "Aster Reed raised $4 million."
+    ],
+    "question": "How much money did Aster Reed raise?",
+    "accepted": [
+      [
+        "$4 million",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "money-unit-0",
+    "sentences": [
+      "Aster Reed raised 12 barrels."
+    ],
+    "question": "How much money did Aster Reed raise?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "count-0",
+    "sentences": [
+      "Aster Reed shipped 12 panels."
+    ],
+    "question": "How many panels did Aster Reed ship?",
+    "accepted": [
+      [
+        "12",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "count-category-0",
+    "sentences": [
+      "Aster Reed shipped 12 panels."
+    ],
+    "question": "How many wires did Aster Reed ship?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "measure-0",
+    "sentences": [
+      "Aster Reed increased by 12% between 1972 and 1977."
+    ],
+    "question": "How much did Aster Reed increase between 1972 and 1977?",
+    "accepted": [
+      [
+        "12%",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "measure-time-0",
+    "sentences": [
+      "Aster Reed increased by 12% between 1972 and 1977."
+    ],
+    "question": "How much did Aster Reed increase between 1972 and 1978?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "superlative-0",
+    "sentences": [
+      "Cobalt Bay is the largest port in Aster Reed."
+    ],
+    "question": "What port is the largest port in Aster Reed?",
+    "accepted": [
+      [
+        "Cobalt Bay",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "superlative-wrong-0",
+    "sentences": [
+      "Cobalt Bay is the largest port in Aster Reed."
+    ],
+    "question": "What port is the smallest port in Aster Reed?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-0",
+    "sentences": [
+      "Aster Reed wrote Beryl Hall and subsequently inspected the display."
+    ],
+    "question": "Who wrote Beryl Hall and subsequently inspected the display?",
+    "accepted": [
+      [
+        "Aster Reed",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-role-0",
+    "sentences": [
+      "Aster Reed wrote Beryl Hall and subsequently inspected the display."
+    ],
+    "question": "Who wrote the display and subsequently inspected Beryl Hall?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-cross-0",
+    "sentences": [
+      "Aster Reed wrote Beryl Hall.",
+      "Cobalt Bay inspected the display."
+    ],
+    "question": "Who wrote Beryl Hall and subsequently inspected the display?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "dated-object-0",
+    "sentences": [
+      "In 1972, Aster Reed wrote Beryl Hall."
+    ],
+    "question": "What did Aster Reed write in 1972?",
+    "accepted": [
+      [
+        "Beryl Hall",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "dated-object-wrong-0",
+    "sentences": [
+      "In 1972, Aster Reed wrote Beryl Hall."
+    ],
+    "question": "What did Aster Reed write in 1973?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-1",
+    "sentences": [
+      "Dara Linn opened Elm Tower in 1983."
+    ],
+    "question": "In which year did Dara Linn open Elm Tower?",
+    "accepted": [
+      [
+        "1983",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-swap-1",
+    "sentences": [
+      "Dara Linn opened Elm Tower in 1983."
+    ],
+    "question": "In which year did Elm Tower open Dara Linn?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-apposition-1",
+    "sentences": [
+      "Dara Linn, formerly Frost Port, opened Elm Tower in March 1983."
+    ],
+    "question": "In which year did Dara Linn open Elm Tower?",
+    "accepted": [
+      [
+        "1983",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "range-1",
+    "sentences": [
+      "Dara Linn managed the facility from 1983 to 1988."
+    ],
+    "question": "In what years did Dara Linn manage the facility?",
+    "accepted": [
+      [
+        "1983 to 1988",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "range-wrong-1",
+    "sentences": [
+      "Dara Linn managed the facility from 1983 to 1988."
+    ],
+    "question": "In what years did Dara Linn manage the archive?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-1",
+    "sentences": [
+      "Elm Tower was installed in Frost Port."
+    ],
+    "question": "Where was Elm Tower installed?",
+    "accepted": [
+      [
+        "Frost Port",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-swap-1",
+    "sentences": [
+      "Elm Tower was installed in Frost Port."
+    ],
+    "question": "Where was Dara Linn installed?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-time-1",
+    "sentences": [
+      "Elm Tower was installed in 1983."
+    ],
+    "question": "Where was Elm Tower installed?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "street-1",
+    "sentences": [
+      "Elm Tower was located on Frost Street."
+    ],
+    "question": "On what street was Elm Tower located?",
+    "accepted": [
+      [
+        "Frost Street",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "street-wrong-1",
+    "sentences": [
+      "Elm Tower was located on Cedar Street."
+    ],
+    "question": "On what street was Dara Linn located?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-who-1",
+    "sentences": [
+      "Elm Tower was assigned to Dara Linn."
+    ],
+    "question": "Who was Elm Tower assigned to?",
+    "accepted": [
+      [
+        "Dara Linn",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-who-direction-1",
+    "sentences": [
+      "Elm Tower was assigned to Dara Linn."
+    ],
+    "question": "Who was Dara Linn assigned to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-what-1",
+    "sentences": [
+      "Elm Tower was modeled on the Frost Port survey."
+    ],
+    "question": "What was Elm Tower modeled on?",
+    "accepted": [
+      [
+        "the Frost Port survey",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-what-prep-1",
+    "sentences": [
+      "Elm Tower was modeled on a field survey."
+    ],
+    "question": "What was Elm Tower modeled under?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-what-1",
+    "sentences": [
+      "Dara Linn routed the package to Frost Port."
+    ],
+    "question": "What did Dara Linn route the package to?",
+    "accepted": [
+      [
+        "Frost Port",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-what-object-1",
+    "sentences": [
+      "Dara Linn routed the package to Frost Port."
+    ],
+    "question": "What did Dara Linn route the letter to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-who-1",
+    "sentences": [
+      "Dara Linn apologized to Bram Hale."
+    ],
+    "question": "Who did Dara Linn apologize to?",
+    "accepted": [
+      [
+        "Bram Hale",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-who-swap-1",
+    "sentences": [
+      "Dara Linn apologized to Bram Hale."
+    ],
+    "question": "Who did Bram Hale apologize to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "money-1",
+    "sentences": [
+      "Dara Linn earned \u00a37 million."
+    ],
+    "question": "How much money did Dara Linn earn?",
+    "accepted": [
+      [
+        "\u00a37 million",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "money-unit-1",
+    "sentences": [
+      "Dara Linn earned 25 barrels."
+    ],
+    "question": "How much money did Dara Linn earn?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "count-1",
+    "sentences": [
+      "Dara Linn purchased 25 panels."
+    ],
+    "question": "How many panels did Dara Linn purchase?",
+    "accepted": [
+      [
+        "25",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "count-category-1",
+    "sentences": [
+      "Dara Linn purchased 25 panels."
+    ],
+    "question": "How many wires did Dara Linn purchase?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "measure-1",
+    "sentences": [
+      "Dara Linn decreased by 25% between 1983 and 1988."
+    ],
+    "question": "How much did Dara Linn decrease between 1983 and 1988?",
+    "accepted": [
+      [
+        "25%",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "measure-time-1",
+    "sentences": [
+      "Dara Linn decreased by 25% between 1983 and 1988."
+    ],
+    "question": "How much did Dara Linn decrease between 1983 and 1989?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "superlative-1",
+    "sentences": [
+      "Frost Port is the largest port in Dara Linn."
+    ],
+    "question": "What port is the largest port in Dara Linn?",
+    "accepted": [
+      [
+        "Frost Port",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "superlative-wrong-1",
+    "sentences": [
+      "Frost Port is the largest port in Dara Linn."
+    ],
+    "question": "What port is the smallest port in Dara Linn?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-1",
+    "sentences": [
+      "Dara Linn painted Elm Tower and subsequently delivered the display."
+    ],
+    "question": "Who painted Elm Tower and subsequently delivered the display?",
+    "accepted": [
+      [
+        "Dara Linn",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-role-1",
+    "sentences": [
+      "Dara Linn painted Elm Tower and subsequently delivered the display."
+    ],
+    "question": "Who painted the display and subsequently delivered Elm Tower?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-cross-1",
+    "sentences": [
+      "Dara Linn painted Elm Tower.",
+      "Frost Port delivered the display."
+    ],
+    "question": "Who painted Elm Tower and subsequently delivered the display?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "dated-object-1",
+    "sentences": [
+      "In 1983, Dara Linn painted Elm Tower."
+    ],
+    "question": "What did Dara Linn paint in 1983?",
+    "accepted": [
+      [
+        "Elm Tower",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "dated-object-wrong-1",
+    "sentences": [
+      "In 1983, Dara Linn painted Elm Tower."
+    ],
+    "question": "What did Dara Linn paint in 1984?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-2",
+    "sentences": [
+      "Galen Ward inspected Holly Depot in 1994."
+    ],
+    "question": "In which year did Galen Ward inspect Holly Depot?",
+    "accepted": [
+      [
+        "1994",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-swap-2",
+    "sentences": [
+      "Galen Ward inspected Holly Depot in 1994."
+    ],
+    "question": "In which year did Holly Depot inspect Galen Ward?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-apposition-2",
+    "sentences": [
+      "Galen Ward, formerly Indigo Town, inspected Holly Depot in March 1994."
+    ],
+    "question": "In which year did Galen Ward inspect Holly Depot?",
+    "accepted": [
+      [
+        "1994",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "range-2",
+    "sentences": [
+      "Galen Ward maintained the facility from 1994 to 1999."
+    ],
+    "question": "In what years did Galen Ward maintain the facility?",
+    "accepted": [
+      [
+        "1994 to 1999",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "range-wrong-2",
+    "sentences": [
+      "Galen Ward maintained the facility from 1994 to 1999."
+    ],
+    "question": "In what years did Galen Ward maintain the archive?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-2",
+    "sentences": [
+      "Holly Depot was assembled in Indigo Town."
+    ],
+    "question": "Where was Holly Depot assembled?",
+    "accepted": [
+      [
+        "Indigo Town",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-swap-2",
+    "sentences": [
+      "Holly Depot was assembled in Indigo Town."
+    ],
+    "question": "Where was Galen Ward assembled?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-time-2",
+    "sentences": [
+      "Holly Depot was assembled in 1994."
+    ],
+    "question": "Where was Holly Depot assembled?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "street-2",
+    "sentences": [
+      "Holly Depot was established on Indigo Street."
+    ],
+    "question": "On what street was Holly Depot established?",
+    "accepted": [
+      [
+        "Indigo Street",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "street-wrong-2",
+    "sentences": [
+      "Holly Depot was established on Cedar Street."
+    ],
+    "question": "On what street was Galen Ward established?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-who-2",
+    "sentences": [
+      "Holly Depot was presented to Galen Ward."
+    ],
+    "question": "Who was Holly Depot presented to?",
+    "accepted": [
+      [
+        "Galen Ward",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-who-direction-2",
+    "sentences": [
+      "Holly Depot was presented to Galen Ward."
+    ],
+    "question": "Who was Galen Ward presented to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-what-2",
+    "sentences": [
+      "Holly Depot was patterned on the Indigo Town survey."
+    ],
+    "question": "What was Holly Depot patterned on?",
+    "accepted": [
+      [
+        "the Indigo Town survey",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-what-prep-2",
+    "sentences": [
+      "Holly Depot was patterned on a field survey."
+    ],
+    "question": "What was Holly Depot patterned under?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-what-2",
+    "sentences": [
+      "Galen Ward delivered the package to Indigo Town."
+    ],
+    "question": "What did Galen Ward deliver the package to?",
+    "accepted": [
+      [
+        "Indigo Town",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-what-object-2",
+    "sentences": [
+      "Galen Ward delivered the package to Indigo Town."
+    ],
+    "question": "What did Galen Ward deliver the letter to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-who-2",
+    "sentences": [
+      "Galen Ward appealed to Cora Finn."
+    ],
+    "question": "Who did Galen Ward appeal to?",
+    "accepted": [
+      [
+        "Cora Finn",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-who-swap-2",
+    "sentences": [
+      "Galen Ward appealed to Cora Finn."
+    ],
+    "question": "Who did Cora Finn appeal to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "money-2",
+    "sentences": [
+      "Galen Ward spent \u20ac11 million."
+    ],
+    "question": "How much money did Galen Ward spend?",
+    "accepted": [
+      [
+        "\u20ac11 million",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "money-unit-2",
+    "sentences": [
+      "Galen Ward spent 38 barrels."
+    ],
+    "question": "How much money did Galen Ward spend?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "count-2",
+    "sentences": [
+      "Galen Ward sold 38 panels."
+    ],
+    "question": "How many panels did Galen Ward sell?",
+    "accepted": [
+      [
+        "38",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "count-category-2",
+    "sentences": [
+      "Galen Ward sold 38 panels."
+    ],
+    "question": "How many wires did Galen Ward sell?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "measure-2",
+    "sentences": [
+      "Galen Ward rose by 38% between 1994 and 1999."
+    ],
+    "question": "How much did Galen Ward rise between 1994 and 1999?",
+    "accepted": [
+      [
+        "38%",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "measure-time-2",
+    "sentences": [
+      "Galen Ward rose by 38% between 1994 and 1999."
+    ],
+    "question": "How much did Galen Ward rise between 1994 and 2000?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "superlative-2",
+    "sentences": [
+      "Indigo Town is the largest port in Galen Ward."
+    ],
+    "question": "What port is the largest port in Galen Ward?",
+    "accepted": [
+      [
+        "Indigo Town",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "superlative-wrong-2",
+    "sentences": [
+      "Indigo Town is the largest port in Galen Ward."
+    ],
+    "question": "What port is the smallest port in Galen Ward?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-2",
+    "sentences": [
+      "Galen Ward recorded Holly Depot and subsequently repaired the display."
+    ],
+    "question": "Who recorded Holly Depot and subsequently repaired the display?",
+    "accepted": [
+      [
+        "Galen Ward",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-role-2",
+    "sentences": [
+      "Galen Ward recorded Holly Depot and subsequently repaired the display."
+    ],
+    "question": "Who recorded the display and subsequently repaired Holly Depot?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-cross-2",
+    "sentences": [
+      "Galen Ward recorded Holly Depot.",
+      "Indigo Town repaired the display."
+    ],
+    "question": "Who recorded Holly Depot and subsequently repaired the display?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "dated-object-2",
+    "sentences": [
+      "In 1994, Galen Ward recorded Holly Depot."
+    ],
+    "question": "What did Galen Ward record in 1994?",
+    "accepted": [
+      [
+        "Holly Depot",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "dated-object-wrong-2",
+    "sentences": [
+      "In 1994, Galen Ward recorded Holly Depot."
+    ],
+    "question": "What did Galen Ward record in 1995?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-3",
+    "sentences": [
+      "Jules Vale designed Kestrel House in 2006."
+    ],
+    "question": "In which year did Jules Vale design Kestrel House?",
+    "accepted": [
+      [
+        "2006",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-swap-3",
+    "sentences": [
+      "Jules Vale designed Kestrel House in 2006."
+    ],
+    "question": "In which year did Kestrel House design Jules Vale?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "year-apposition-3",
+    "sentences": [
+      "Jules Vale, formerly Larch Point, designed Kestrel House in March 2006."
+    ],
+    "question": "In which year did Jules Vale design Kestrel House?",
+    "accepted": [
+      [
+        "2006",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "range-3",
+    "sentences": [
+      "Jules Vale leased the facility from 2006 to 2011."
+    ],
+    "question": "In what years did Jules Vale lease the facility?",
+    "accepted": [
+      [
+        "2006 to 2011",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "range-wrong-3",
+    "sentences": [
+      "Jules Vale leased the facility from 2006 to 2011."
+    ],
+    "question": "In what years did Jules Vale lease the archive?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-3",
+    "sentences": [
+      "Kestrel House was displayed in Larch Point."
+    ],
+    "question": "Where was Kestrel House displayed?",
+    "accepted": [
+      [
+        "Larch Point",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-swap-3",
+    "sentences": [
+      "Kestrel House was displayed in Larch Point."
+    ],
+    "question": "Where was Jules Vale displayed?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-loc-time-3",
+    "sentences": [
+      "Kestrel House was displayed in 2006."
+    ],
+    "question": "Where was Kestrel House displayed?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "street-3",
+    "sentences": [
+      "Kestrel House was constructed on Larch Street."
+    ],
+    "question": "On what street was Kestrel House constructed?",
+    "accepted": [
+      [
+        "Larch Street",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "street-wrong-3",
+    "sentences": [
+      "Kestrel House was constructed on Cedar Street."
+    ],
+    "question": "On what street was Jules Vale constructed?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-who-3",
+    "sentences": [
+      "Kestrel House was transferred to Jules Vale."
+    ],
+    "question": "Who was Kestrel House transferred to?",
+    "accepted": [
+      [
+        "Jules Vale",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-who-direction-3",
+    "sentences": [
+      "Kestrel House was transferred to Jules Vale."
+    ],
+    "question": "Who was Jules Vale transferred to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-what-3",
+    "sentences": [
+      "Kestrel House was founded on the Larch Point survey."
+    ],
+    "question": "What was Kestrel House founded on?",
+    "accepted": [
+      [
+        "the Larch Point survey",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "passive-what-prep-3",
+    "sentences": [
+      "Kestrel House was founded on a field survey."
+    ],
+    "question": "What was Kestrel House founded under?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-what-3",
+    "sentences": [
+      "Jules Vale forwarded the package to Larch Point."
+    ],
+    "question": "What did Jules Vale forward the package to?",
+    "accepted": [
+      [
+        "Larch Point",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-what-object-3",
+    "sentences": [
+      "Jules Vale forwarded the package to Larch Point."
+    ],
+    "question": "What did Jules Vale forward the letter to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-who-3",
+    "sentences": [
+      "Jules Vale replied to Dion West."
+    ],
+    "question": "Who did Jules Vale reply to?",
+    "accepted": [
+      [
+        "Dion West",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "active-who-swap-3",
+    "sentences": [
+      "Jules Vale replied to Dion West."
+    ],
+    "question": "Who did Dion West reply to?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "money-3",
+    "sentences": [
+      "Jules Vale collected $13 million."
+    ],
+    "question": "How much money did Jules Vale collect?",
+    "accepted": [
+      [
+        "$13 million",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "money-unit-3",
+    "sentences": [
+      "Jules Vale collected 41 barrels."
+    ],
+    "question": "How much money did Jules Vale collect?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "count-3",
+    "sentences": [
+      "Jules Vale produced 41 panels."
+    ],
+    "question": "How many panels did Jules Vale produce?",
+    "accepted": [
+      [
+        "41",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "count-category-3",
+    "sentences": [
+      "Jules Vale produced 41 panels."
+    ],
+    "question": "How many wires did Jules Vale produce?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "measure-3",
+    "sentences": [
+      "Jules Vale fell by 41% between 2006 and 2011."
+    ],
+    "question": "How much did Jules Vale fall between 2006 and 2011?",
+    "accepted": [
+      [
+        "41%",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "measure-time-3",
+    "sentences": [
+      "Jules Vale fell by 41% between 2006 and 2011."
+    ],
+    "question": "How much did Jules Vale fall between 2006 and 2012?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "superlative-3",
+    "sentences": [
+      "Larch Point is the largest port in Jules Vale."
+    ],
+    "question": "What port is the largest port in Jules Vale?",
+    "accepted": [
+      [
+        "Larch Point",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "superlative-wrong-3",
+    "sentences": [
+      "Larch Point is the largest port in Jules Vale."
+    ],
+    "question": "What port is the smallest port in Jules Vale?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-3",
+    "sentences": [
+      "Jules Vale built Kestrel House and subsequently published the display."
+    ],
+    "question": "Who built Kestrel House and subsequently published the display?",
+    "accepted": [
+      [
+        "Jules Vale",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-role-3",
+    "sentences": [
+      "Jules Vale built Kestrel House and subsequently published the display."
+    ],
+    "question": "Who built the display and subsequently published Kestrel House?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "conjunction-cross-3",
+    "sentences": [
+      "Jules Vale built Kestrel House.",
+      "Larch Point published the display."
+    ],
+    "question": "Who built Kestrel House and subsequently published the display?",
+    "accepted": [],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "dated-object-3",
+    "sentences": [
+      "In 2006, Jules Vale built Kestrel House."
+    ],
+    "question": "What did Jules Vale build in 2006?",
+    "accepted": [
+      [
+        "Kestrel House",
+        0
+      ]
+    ],
+    "origin": "operator-seed"
+  },
+  {
+    "id": "dated-object-wrong-3",
+    "sentences": [
+      "In 2006, Jules Vale built Kestrel House."
+    ],
+    "question": "What did Jules Vale build in 2007?",
+    "accepted": [],
+    "origin": "operator-seed"
+  }
+]

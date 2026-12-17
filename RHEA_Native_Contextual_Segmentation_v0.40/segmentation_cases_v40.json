@@ -1,0 +1,501 @@
+[
+  [
+    "multi-source",
+    [
+      "Ruth Park joined the association in 2004. The membership list was amended in 2005."
+    ],
+    "When did Ruth Park join the association?",
+    "2004",
+    [
+      0
+    ]
+  ],
+  [
+    "second-sentence",
+    [
+      "Ruth Park joined the association in 2004. Mina Hart purchased the library in 2005."
+    ],
+    "When did Mina Hart buy the library?",
+    "2005",
+    [
+      0
+    ]
+  ],
+  [
+    "cross-record-provenance",
+    [
+      "The depot opened in 1980. The record closed in 1982.",
+      "The station reopened three years later."
+    ],
+    "In what year did the station reopen?",
+    "1985",
+    [
+      1
+    ]
+  ],
+  [
+    "same-record-join",
+    [
+      "Mara Venn founded Lumen Museum. Lumen Museum is located in Orin City."
+    ],
+    "Where is the Museum that Mara Venn founded?",
+    "Orin City",
+    [
+      0
+    ]
+  ],
+  [
+    "compound-conflict",
+    [
+      "Ruth Park joined the association in 2004. Ruth Park joined the association in 2005."
+    ],
+    "When did Ruth Park join the association?",
+    null,
+    null
+  ],
+  [
+    "compound-negation",
+    [
+      "Ruth Park joined the association in 2004. Ruth Park did not join the association in 2004."
+    ],
+    "When did Ruth Park join the association?",
+    null,
+    null
+  ],
+  [
+    "swap",
+    [
+      "Ruth Park joined the association in 2004. Mina Hart purchased the library in 2005."
+    ],
+    "When did the association join Ruth Park?",
+    null,
+    null
+  ],
+  [
+    "honorific",
+    [
+      "Dr. Elena Rossi founded Cedar Archive in 1954. Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    "1981",
+    [
+      0
+    ]
+  ],
+  [
+    "honorific-collision",
+    [
+      "Dr. Elena Rossi founded Cedar Archive in 1954. Dr. Lucia Rossi joined the academy in 1960. Rossi retired in 1981."
+    ],
+    "When did Dr. Elena Rossi retire?",
+    null,
+    null
+  ],
+  [
+    "initial",
+    [
+      "M. Keene is also known as Marianne Keene. Marianne Keene purchased Hawthorn Farm in 1978."
+    ],
+    "When did M. Keene buy Hawthorn Farm?",
+    "1978",
+    [
+      0
+    ]
+  ],
+  [
+    "scope",
+    [
+      "Mara said “Ruth Park joined the association in 2004. Mina Hart purchased the library in 2005.”"
+    ],
+    "According to Mara, when did Mina Hart buy the library?",
+    "2005",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    [
+      "Mara said “Ruth Park joined the association in 2004. Mina Hart purchased the library in 2005.”"
+    ],
+    "When did Mina Hart buy the library?",
+    null,
+    null
+  ],
+  [
+    "nested-scope",
+    [
+      "Mara said “Nora said ‘Ruth Park joined the association in 2004. Mina Hart purchased the library in 2005.’”"
+    ],
+    "According to Mara, according to Nora, when did Mina Hart buy the library?",
+    "2005",
+    [
+      0
+    ]
+  ],
+  [
+    "history",
+    [
+      "Ruth Park joined the association in 2004. Mina Hart purchased the archive in 2005.",
+      "Ruth Park joined the association in 2006."
+    ],
+    "As of sentence 1, when did Ruth Park join the association?",
+    "2004",
+    [
+      0
+    ]
+  ],
+  [
+    "unresolved-description",
+    [
+      "Two authors shared a surname. The younger one wrote the book in 1962."
+    ],
+    "Who wrote the book?",
+    null,
+    null
+  ],
+  [
+    "decade",
+    [
+      "The architect designed the library in 1984. The architect retired a decade later."
+    ],
+    "When did the architect retire?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "decade-anchor-conflict",
+    [
+      "The architect designed the library in 1984. The architect retired a decade later.",
+      "The architect designed the library in 1985."
+    ],
+    "When did the architect retire?",
+    null,
+    null
+  ],
+  [
+    "decade-actor-swap",
+    [
+      "The architect designed the library in 1984. The builder retired a decade later."
+    ],
+    "When did the architect retire?",
+    null,
+    null
+  ],
+  [
+    "decade-cross-scope",
+    [
+      "The architect designed the library in 1984.",
+      "Mara said “The architect retired a decade later.”"
+    ],
+    "According to Mara, when did the architect retire?",
+    null,
+    null
+  ],
+  [
+    "predecessor",
+    [
+      "The bridge was rebuilt in 1982, and its predecessor had been demolished two years earlier."
+    ],
+    "When was the predecessor demolished?",
+    "1980",
+    [
+      0
+    ]
+  ],
+  [
+    "predecessor-ambiguity",
+    [
+      "The bridge was rebuilt in 1982, and its predecessor had been demolished two years earlier.",
+      "The station was rebuilt in 1990, and its predecessor had been demolished two years earlier."
+    ],
+    "When was the predecessor demolished?",
+    null,
+    null
+  ],
+  [
+    "predecessor-not-current",
+    [
+      "The bridge was rebuilt in 1982, and its predecessor had been demolished two years earlier."
+    ],
+    "When was the bridge demolished?",
+    null,
+    null
+  ],
+  [
+    "correction",
+    [
+      "Cedar Hall opened in 1902. The opening year of Cedar Hall was corrected from 1902 to 1904."
+    ],
+    "When did Cedar Hall open?",
+    "1904",
+    [
+      0
+    ]
+  ],
+  [
+    "correction-cross-record",
+    [
+      "Cedar Hall opened in 1902.",
+      "The opening year of Cedar Hall was corrected from 1902 to 1904."
+    ],
+    "When did Cedar Hall open?",
+    "1904",
+    [
+      1
+    ]
+  ],
+  [
+    "correction-history",
+    [
+      "Cedar Hall opened in 1902.",
+      "The opening year of Cedar Hall was corrected from 1902 to 1904."
+    ],
+    "As of sentence 1, when did Cedar Hall open?",
+    "1902",
+    [
+      0
+    ]
+  ],
+  [
+    "correction-chain",
+    [
+      "Cedar Hall opened in 1902.",
+      "The opening year of Cedar Hall was corrected from 1902 to 1904.",
+      "The opening year of Cedar Hall was corrected from 1904 to 1905."
+    ],
+    "When did Cedar Hall open?",
+    "1905",
+    [
+      2
+    ]
+  ],
+  [
+    "correction-fork",
+    [
+      "Cedar Hall opened in 1902.",
+      "The opening year of Cedar Hall was corrected from 1902 to 1904.",
+      "The opening year of Cedar Hall was corrected from 1902 to 1905."
+    ],
+    "When did Cedar Hall open?",
+    null,
+    null
+  ],
+  [
+    "correction-missing",
+    [
+      "The opening year of Cedar Hall was corrected from 1902 to 1904."
+    ],
+    "When did Cedar Hall open?",
+    null,
+    null
+  ],
+  [
+    "correction-wrong-entity",
+    [
+      "Cedar Hall opened in 1902.",
+      "The opening year of Maple Hall was corrected from 1902 to 1904."
+    ],
+    "When did Cedar Hall open?",
+    "1902",
+    [
+      0
+    ]
+  ],
+  [
+    "correction-modal",
+    [
+      "Cedar Hall opened in 1902.",
+      "The opening year of Cedar Hall might be corrected from 1902 to 1904."
+    ],
+    "When did Cedar Hall open?",
+    "1902",
+    [
+      0
+    ]
+  ],
+  [
+    "correction-unqualified",
+    [
+      "The original register gives the opening year as 1902; a later annotation corrects that date to 1904."
+    ],
+    "When was the building opened?",
+    null,
+    null
+  ],
+  [
+    "correction-scope",
+    [
+      "Cedar Hall opened in 1902.",
+      "Mara said “The opening year of Cedar Hall was corrected from 1902 to 1904.”"
+    ],
+    "When did Cedar Hall open?",
+    "1902",
+    [
+      0
+    ]
+  ],
+  [
+    "correction-passive",
+    [
+      "Cedar Hall was built in 1902.",
+      "The construction year of Cedar Hall was corrected from 1902 to 1904."
+    ],
+    "When was Cedar Hall built?",
+    "1904",
+    [
+      1
+    ]
+  ],
+  [
+    "correction-competing-actors",
+    [
+      "Mara founded Cedar Hall in 1902.",
+      "Nora founded Cedar Hall in 1902.",
+      "The founding year of Cedar Hall was corrected from 1902 to 1904."
+    ],
+    "When did Mara found Cedar Hall?",
+    null,
+    null
+  ],
+  [
+    "correction-unmarked-conflict",
+    [
+      "Cedar Hall opened in 1902.",
+      "The opening year of Cedar Hall was corrected from 1902 to 1904.",
+      "Cedar Hall opened in 1905."
+    ],
+    "When did Cedar Hall open?",
+    null,
+    null
+  ],
+  [
+    "correction-duplicate",
+    [
+      "Cedar Hall opened in 1902.",
+      "The opening year of Cedar Hall was corrected from 1902 to 1904.",
+      "The opening year of Cedar Hall was corrected from 1902 to 1904."
+    ],
+    "When did Cedar Hall open?",
+    "1904",
+    [
+      1
+    ]
+  ],
+  [
+    "decade-anchor-negation",
+    [
+      "The architect designed the library in 1984. The architect retired a decade later.",
+      "The architect did not design the library in 1984."
+    ],
+    "When did the architect retire?",
+    null,
+    null
+  ],
+  [
+    "decade-outcome-conflict",
+    [
+      "The architect designed the library in 1984. The architect retired a decade later.",
+      "The architect retired in 1995."
+    ],
+    "When did the architect retire?",
+    null,
+    null
+  ],
+  [
+    "predecessor-negation",
+    [
+      "The bridge was rebuilt in 1982, and its predecessor had been demolished two years earlier.",
+      "The predecessor was not demolished."
+    ],
+    "When was the predecessor demolished?",
+    null,
+    null
+  ],
+  [
+    "correction-asof-same-record",
+    [
+      "Cedar Hall opened in 1902. The opening year of Cedar Hall was corrected from 1902 to 1904.",
+      "Cedar Hall opened in 1905."
+    ],
+    "As of sentence 1, when did Cedar Hall open?",
+    "1904",
+    [
+      0
+    ]
+  ],
+  [
+    "ordered-former",
+    [
+      "The chairman introduced a deputy and a secretary. The former signed the declaration."
+    ],
+    "Who signed the declaration?",
+    "a deputy",
+    [
+      0
+    ]
+  ],
+  [
+    "ordered-latter",
+    [
+      "The chairman introduced a deputy and a secretary. The latter signed the declaration."
+    ],
+    "Who signed the declaration?",
+    "a secretary",
+    [
+      0
+    ]
+  ],
+  [
+    "ordered-missing",
+    [
+      "The former signed the declaration."
+    ],
+    "Who signed the declaration?",
+    null,
+    null
+  ],
+  [
+    "ordered-ambiguous",
+    [
+      "The chairman introduced a deputy and a secretary and a treasurer. The former signed the declaration."
+    ],
+    "Who signed the declaration?",
+    null,
+    null
+  ],
+  [
+    "ordered-conflict",
+    [
+      "The chairman introduced a deputy and a secretary. The former signed the declaration.",
+      "The secretary signed the declaration."
+    ],
+    "Who signed the declaration?",
+    null,
+    null
+  ],
+  [
+    "ordered-scope",
+    [
+      "Mara said “The chairman introduced a deputy and a secretary.”",
+      "The former signed the declaration."
+    ],
+    "Who signed the declaration?",
+    null,
+    null
+  ],
+  [
+    "ordered-provenance",
+    [
+      "The chairman introduced a deputy and a secretary.",
+      "The latter signed the declaration."
+    ],
+    "Who signed the declaration?",
+    "a secretary",
+    [
+      1
+    ]
+  ]
+]

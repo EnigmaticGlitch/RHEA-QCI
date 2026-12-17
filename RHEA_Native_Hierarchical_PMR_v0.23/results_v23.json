@@ -1,0 +1,768 @@
+{
+  "checks": [
+    {
+      "name": "diamond 1/1 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/1 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/1 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/1 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/3 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/3 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/3 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/3 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/10 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/10 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/10 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 1/10 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/1 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/1 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/1 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/1 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/3 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/3 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/3 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/3 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/10 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/10 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/10 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 10/10 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/1 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/1 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/1 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/1 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/3 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/3 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/3 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/3 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/10 exact native flat state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/10 direct native replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/10 root cardinality",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "diamond 100/10 native Bayes control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same original root is idempotent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same original root conflicting value",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same root conflicting dependency",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unresolved shared dependency rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-quantity observation rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "forward edge or cycle rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "hierarchy above depth bound rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "branch replacement rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-root encrypted record substitution",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "root ciphertext tamper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local native context preserved during synthesis",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native Bayes order agreement within tolerance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native PMR trajectory depends on order",
+      "passed": true,
+      "detail": {
+        "a_then_b": {
+          "psi": 0.80325,
+          "phi": 0.401625,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.5,
+          "sigma": 0.028867513459481284,
+          "pmr": 1.2379975,
+          "pmr_count": 1,
+          "evidence_count": 2,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "b_then_a": {
+          "psi": 0.36975,
+          "phi": 0.37612500000000004,
+          "delta": 0.012749999999999984,
+          "trust": 0.72,
+          "entropy": 0.012749999999999984,
+          "mu": 0.5,
+          "sigma": 0.028867513459481284,
+          "pmr": 0.7048518353125,
+          "pmr_count": 2,
+          "evidence_count": 2,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      }
+    },
+    {
+      "name": "native lock label does not gate PMR (negative finding)",
+      "passed": true,
+      "detail": 0.15
+    },
+    {
+      "name": "native trust under recursion threshold",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native PMR still runs below recursion authority (negative finding)",
+      "passed": true,
+      "detail": {
+        "psi": 0.0,
+        "phi": 0.0,
+        "delta": 0.0,
+        "trust": 0.41999999999999993,
+        "entropy": 0.0,
+        "mu": 0.3,
+        "sigma": 0.05,
+        "pmr": 0.15,
+        "pmr_count": 1,
+        "evidence_count": 0,
+        "mode": "open",
+        "seal": "sealed"
+      }
+    },
+    {
+      "name": "native PMR direct sigma invariance",
+      "passed": true,
+      "detail": [
+        1.1368,
+        1.1368,
+        1.1368,
+        1.1368,
+        1.1368,
+        1.1368
+      ]
+    },
+    {
+      "name": "native PMR matches exact algebraic simplification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "different declared dependency IDs are not independently verified",
+      "passed": true,
+      "detail": {
+        "psi": 0.29325,
+        "phi": 0.210375,
+        "delta": 0.16575,
+        "trust": 0.87,
+        "entropy": 0.16575,
+        "mu": 0.3,
+        "sigma": 0.028867513459481284,
+        "pmr": 0.5425968525,
+        "pmr_count": 2,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "unsealed"
+      }
+    }
+  ],
+  "authenticated_receipts": 55,
+  "diamond_comparisons": [
+    {
+      "shared": 1,
+      "independent": 1,
+      "qualified": {
+        "psi": 0.80325,
+        "phi": 0.401625,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.5,
+        "sigma": 0.028867513459481284,
+        "pmr": 1.2379975,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "naive": {
+        "psi": 0.8089875,
+        "phi": 0.50968125,
+        "delta": 0.5986125,
+        "trust": 0.87,
+        "entropy": 0.5986125,
+        "mu": 0.44999999999999996,
+        "sigma": 0.025,
+        "pmr": 1.18373450293125,
+        "pmr_count": 3,
+        "evidence_count": 3,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.1126422225,
+        "phi": 0.55632111125,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.8267617500000001,
+        "sigma": 0.02041241452319315,
+        "pmr": 1.7819308086750003,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": null
+    },
+    {
+      "shared": 1,
+      "independent": 3,
+      "qualified": {
+        "psi": 0.8978231249999999,
+        "phi": 0.7706896875,
+        "delta": 0.2542668749999999,
+        "trust": 0.72,
+        "entropy": 0.2542668749999999,
+        "mu": 0.66,
+        "sigma": 0.022360679774997897,
+        "pmr": 1.410724593791373,
+        "pmr_count": 3,
+        "evidence_count": 4,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "naive": {
+        "psi": 0.89795221875,
+        "phi": 0.797983453125,
+        "delta": 0.19993753125000002,
+        "trust": 0.87,
+        "entropy": 0.19993753125000002,
+        "mu": 0.6,
+        "sigma": 0.020412414523193152,
+        "pmr": 1.5215850546579683,
+        "pmr_count": 5,
+        "evidence_count": 5,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.2594602522226672,
+        "phi": 0.6297301261113336,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 1.037525121119608,
+        "sigma": 0.017677669529663688,
+        "pmr": 2.0678986707936846,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": -4.618886411637966
+    },
+    {
+      "shared": 1,
+      "independent": 10,
+      "qualified": {
+        "psi": 0.899999996280605,
+        "phi": 0.8989861196586204,
+        "delta": 0.0020277532439693102,
+        "trust": 0.72,
+        "entropy": 0.0020277532439693102,
+        "mu": 0.8000000000000002,
+        "sigma": 0.014433756729740642,
+        "pmr": 1.5069984946242694,
+        "pmr_count": 10,
+        "evidence_count": 11,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "naive": {
+        "psi": 0.8999999965011738,
+        "phi": 0.8991995682720699,
+        "delta": 0.0016008564582077334,
+        "trust": 0.87,
+        "entropy": 0.0016008564582077334,
+        "mu": 0.7615384615384617,
+        "sigma": 0.013867504905630726,
+        "pmr": 1.6227680983346349,
+        "pmr_count": 12,
+        "evidence_count": 12,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.341293067930629,
+        "phi": 0.6706465339653145,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 1.2887039956994155,
+        "sigma": 0.012909944487358055,
+        "pmr": 2.294142471404381,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": -627.4077581942832
+    },
+    {
+      "shared": 10,
+      "independent": 1,
+      "qualified": {
+        "psi": 0.8099999997405073,
+        "phi": 0.554822126171677,
+        "delta": 0.5103557471376605,
+        "trust": 0.87,
+        "entropy": 0.5103557471376605,
+        "mu": 0.35000000000000003,
+        "sigma": 0.014433756729740642,
+        "pmr": 1.1781962846418668,
+        "pmr_count": 11,
+        "evidence_count": 11,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "naive": {
+        "psi": 0.81,
+        "phi": 0.5549998262950353,
+        "delta": 0.5100003474099296,
+        "trust": 0.87,
+        "entropy": 0.5100003474099296,
+        "mu": 0.3272727272727272,
+        "sigma": 0.010660035817780519,
+        "pmr": 1.1669922077187342,
+        "pmr_count": 21,
+        "evidence_count": 21,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.0733768132422643,
+        "phi": 0.5366884066211322,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.8600980391390555,
+        "sigma": 0.010206207261596574,
+        "pmr": 1.7503024998575127,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": -3.947846472749367
+    },
+    {
+      "shared": 10,
+      "independent": 3,
+      "qualified": {
+        "psi": 0.8979749999941614,
+        "phi": 0.809318031530269,
+        "delta": 0.17731393692778485,
+        "trust": 0.87,
+        "entropy": 0.17731393692778485,
+        "mu": 0.4285714285714285,
+        "sigma": 0.013363062095621216,
+        "pmr": 1.4396575120969715,
+        "pmr_count": 13,
+        "evidence_count": 13,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "naive": {
+        "psi": 0.897975,
+        "phi": 0.8093624565737588,
+        "delta": 0.17722508685248228,
+        "trust": 0.87,
+        "entropy": 0.17722508685248228,
+        "mu": 0.37499999999999994,
+        "sigma": 0.010206207261596573,
+        "pmr": 1.4128856581796572,
+        "pmr_count": 23,
+        "evidence_count": 23,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.2956188565791031,
+        "phi": 0.6478094282895516,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 1.025353949730482,
+        "sigma": 0.0098058067569092,
+        "pmr": 2.106288168457538,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": -11.498632896143043
+    },
+    {
+      "shared": 10,
+      "independent": 10,
+      "qualified": {
+        "psi": 0.8999999965400977,
+        "phi": 0.8992881577957639,
+        "delta": 0.001423677488667674,
+        "trust": 0.87,
+        "entropy": 0.001423677488667674,
+        "mu": 0.5857142857142855,
+        "sigma": 0.010910894511799616,
+        "pmr": 1.5348562462651372,
+        "pmr_count": 20,
+        "evidence_count": 20,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "naive": {
+        "psi": 0.8999999965400977,
+        "phi": 0.8992885048664259,
+        "delta": 0.0014229833473435871,
+        "trust": 0.87,
+        "entropy": 0.0014229833473435871,
+        "mu": 0.4935483870967742,
+        "sigma": 0.008980265101338744,
+        "pmr": 1.4887732978258148,
+        "pmr_count": 30,
+        "evidence_count": 30,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.376537780622044,
+        "phi": 0.688268890311022,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 1.173817536218267,
+        "sigma": 0.00870388279778489,
+        "pmr": 2.2800502382742476,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": -1433.0837785613617
+    },
+    {
+      "shared": 100,
+      "independent": 1,
+      "qualified": {
+        "psi": 0.81,
+        "phi": 0.5549999999999999,
+        "delta": 0.5100000000000001,
+        "trust": 0.87,
+        "entropy": 0.5100000000000001,
+        "mu": 0.3058823529411765,
+        "sigma": 0.00495073771488337,
+        "pmr": 1.1562971764705883,
+        "pmr_count": 101,
+        "evidence_count": 101,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "naive": {
+        "psi": 0.81,
+        "phi": 0.5549999999999999,
+        "delta": 0.5100000000000001,
+        "trust": 0.87,
+        "entropy": 0.5100000000000001,
+        "mu": 0.30297029702970274,
+        "sigma": 0.0035179877236514567,
+        "pmr": 1.1548411485148513,
+        "pmr_count": 201,
+        "evidence_count": 201,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.0547625999999999,
+        "phi": 0.5273812999999999,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.8588544705882354,
+        "sigma": 0.003500700210070023,
+        "pmr": 1.7267852332941174,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": -3.9506747158994537
+    },
+    {
+      "shared": 100,
+      "independent": 3,
+      "qualified": {
+        "psi": 0.897975,
+        "phi": 0.8093625,
+        "delta": 0.17722499999999997,
+        "trust": 0.87,
+        "entropy": 0.17722499999999997,
+        "mu": 0.31730769230769235,
+        "sigma": 0.0049029033784545985,
+        "pmr": 1.384039517878846,
+        "pmr_count": 103,
+        "evidence_count": 103,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "naive": {
+        "psi": 0.897975,
+        "phi": 0.8093625,
+        "delta": 0.17722499999999997,
+        "trust": 0.87,
+        "entropy": 0.17722499999999997,
+        "mu": 0.3088235294117645,
+        "sigma": 0.003500700210070022,
+        "pmr": 1.379797436430882,
+        "pmr_count": 203,
+        "evidence_count": 203,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.248343590197019,
+        "phi": 0.6241717950985095,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.9767189799000001,
+        "sigma": 0.0034836650714580868,
+        "pmr": 2.0238221058923336,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": -11.50441991806183
+    },
+    {
+      "shared": 100,
+      "independent": 10,
+      "qualified": {
+        "psi": 0.8999999965400977,
+        "phi": 0.8992885052056934,
+        "delta": 0.0014229826688085812,
+        "trust": 0.87,
+        "entropy": 0.0014229826688085812,
+        "mu": 0.35405405405405405,
+        "sigma": 0.004745789978762492,
+        "pmr": 1.4190261313053045,
+        "pmr_count": 110,
+        "evidence_count": 110,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "naive": {
+        "psi": 0.8999999965400977,
+        "phi": 0.8992885052056934,
+        "delta": 0.0014229826688085812,
+        "trust": 0.87,
+        "entropy": 0.0014229826688085812,
+        "mu": 0.3284360189573457,
+        "sigma": 0.0034421419541075682,
+        "pmr": 1.4062171137569504,
+        "pmr_count": 210,
+        "evidence_count": 210,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "derived_as_evidence": {
+        "psi": 1.2780822116095087,
+        "phi": 0.6390411058047544,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 1.0083375613844545,
+        "sigma": 0.0034259435491376567,
+        "pmr": 2.0762099009719233,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "clock": -1433.783521048549
+    }
+  ],
+  "notes": "native PMR AST unchanged; hierarchy is provenance routing, not a canonical upstream fusion operator"
+}

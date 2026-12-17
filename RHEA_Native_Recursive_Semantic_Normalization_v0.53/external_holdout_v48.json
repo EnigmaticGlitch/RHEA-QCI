@@ -1,0 +1,2130 @@
+[
+  {
+    "id": "572ff430a23a5019007fcbac",
+    "title": "Rhine",
+    "question": "What is the name of the longest bridge in Germany?",
+    "sentences": [
+      "The Lower Rhine flows through North Rhine-Westphalia.",
+      "Its banks are usually heavily populated and industrialized, in particular the agglomerations Cologne, Düsseldorf and Ruhr area.",
+      "Here the Rhine flows through the largest conurbation in Germany, the Rhine-Ruhr region.",
+      "One of the most important cities in this region is Duisburg with the largest river port in Europe (Duisport).",
+      "The region downstream of Duisburg is more agricultural.",
+      "In Wesel, 30 km downstream of Duisburg, is located the western end of the second east-west shipping route, the Wesel-Datteln Canal, which runs parallel to the Lippe.",
+      "Between Emmerich and Cleves the Emmerich Rhine Bridge, the longest suspension bridge in Germany, crosses the 400 m wide river.",
+      "Near Krefeld, the river crosses the Uerdingen line, the line which separates the areas where Low German and High German are spoken."
+    ],
+    "accepted": [
+      [
+        "Emmerich Rhine Bridge",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "5726449f1125e71900ae192a",
+    "title": "Ctenophora",
+    "question": "Cypiddids are not what?",
+    "sentences": [
+      "Despite their soft, gelatinous bodies, fossils thought to represent ctenophores, apparently with no tentacles but many more comb-rows than modern forms, have been found in lagerstätten as far back as the early Cambrian, about 515 million years ago.",
+      "The position of the ctenophores in the evolutionary family tree of animals has long been debated, and the majority view at present, based on molecular phylogenetics, is that cnidarians and bilaterians are more closely related to each other than either is to ctenophores.",
+      "A recent molecular phylogenetics analysis concluded that the common ancestor of all modern ctenophores was cydippid-like, and that all the modern groups appeared relatively recently, probably after the Cretaceous–Paleogene extinction event 66 million years ago.",
+      "Evidence accumulating since the 1980s indicates that the \"cydippids\" are not monophyletic, in other words do not include all and only the descendants of a single common ancestor, because all the other traditional ctenophore groups are descendants of various cydippids."
+    ],
+    "accepted": [
+      [
+        "monophyletic",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5ad4d8d65b96ef001a10a363",
+    "title": "Warsaw",
+    "question": "When was the Palace on the Bank rebuilt?",
+    "sentences": [
+      "Building activity occurred in numerous noble palaces and churches during the later decades of the 17th century.",
+      "One of the best examples of this architecture are Krasiński Palace (1677–1683), Wilanów Palace (1677–1696) and St.",
+      "Kazimierz Church (1688–1692).",
+      "The most impressive examples of rococo architecture are Czapski Palace (1712–1721), Palace of the Four Winds (1730s) and Visitationist Church (façade 1728–1761).",
+      "The neoclassical architecture in Warsaw can be described by the simplicity of the geometrical forms teamed with a great inspiration from the Roman period.",
+      "Some of the best examples of the neoclassical style are the Palace on the Water (rebuilt 1775–1795), Królikarnia (1782–1786), Carmelite Church (façade 1761–1783) and Evangelical Holy Trinity Church (1777–1782).",
+      "The economic growth during the first years of Congress Poland caused a rapid rise architecture.",
+      "The Neoclassical revival affected all aspects of architecture, the most notable are the Great Theater (1825–1833) and buildings located at Bank Square (1825–1828)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a58f69e3e1742001a15cee1",
+    "title": "Geology",
+    "question": "What is the matrix?",
+    "sentences": [
+      "The principle of inclusions and components states that, with sedimentary rocks, if inclusions (or clasts) are found in a formation, then the inclusions must be older than the formation that contains them.",
+      "For example, in sedimentary rocks, it is common for gravel from an older formation to be ripped up and included in a newer layer.",
+      "A similar situation with igneous rocks occurs when xenoliths are found.",
+      "These foreign bodies are picked up as magma or lava flows, and are incorporated, later to cool in the matrix.",
+      "As a result, xenoliths are older than the rock which contains them."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d52a5b96ef001a10a263",
+    "title": "Immune_system",
+    "question": "When do antibodies not circulate in?",
+    "sentences": [
+      "A B cell identifies pathogens when antibodies on its surface bind to a specific foreign antigen.",
+      "This antigen/antibody complex is taken up by the B cell and processed by proteolysis into peptides.",
+      "The B cell then displays these antigenic peptides on its surface MHC class II molecules.",
+      "This combination of MHC and antigen attracts a matching helper T cell, which releases lymphokines and activates the B cell.",
+      "As the activated B cell then begins to divide, its offspring (plasma cells) secrete millions of copies of the antibody that recognizes this antigen.",
+      "These antibodies circulate in blood plasma and lymph, bind to pathogens expressing the antigen and mark them for destruction by complement activation or for uptake and destruction by phagocytes.",
+      "Antibodies can also neutralize challenges directly, by binding to bacterial toxins or by interfering with the receptors that viruses and bacteria use to infect cells."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b911604f3c001a3fee64",
+    "title": "French_and_Indian_War",
+    "question": "What was causing New France to have no issues with resupplying?",
+    "sentences": [
+      "Vaudreuil and Montcalm were minimally resupplied in 1758, as the British blockade of the French coastline limited French shipping.",
+      "The situation in New France was further exacerbated by a poor harvest in 1757, a difficult winter, and the allegedly corrupt machinations of François Bigot, the intendant of the territory.",
+      "His schemes to supply the colony inflated prices and were believed by Montcalm to line his pockets and those of his associates.",
+      "A massive outbreak of smallpox among western tribes led many of them to stay away from trading in 1758.",
+      "While many parties to the conflict blamed others (the Indians blamed the French for bringing \"bad medicine\" as well as denying them prizes at Fort William Henry), the disease was probably spread through the crowded conditions at William Henry after the battle.",
+      "Montcalm focused his meager resources on the defense of the St.",
+      "Lawrence, with primary defenses at Carillon, Quebec, and Louisbourg, while Vaudreuil argued unsuccessfully for a continuation of the raiding tactics that had worked quite effectively in previous years."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733638fd058e614000b59eb",
+    "title": "Warsaw",
+    "question": "What building is the most interesting of the late 19th-century architecture?",
+    "sentences": [
+      "Exceptional examples of the bourgeois architecture of the later periods were not restored by the communist authorities after the war (like mentioned Kronenberg Palace and Insurance Company Rosja building) or they were rebuilt in socialist realism style (like Warsaw Philharmony edifice originally inspired by Palais Garnier in Paris).",
+      "Despite that the Warsaw University of Technology building (1899–1902) is the most interesting of the late 19th-century architecture.",
+      "Some 19th-century buildings in the Praga district (the Vistula’s right bank) have been restored although many have been poorly maintained.",
+      "Warsaw’s municipal government authorities have decided to rebuild the Saxon Palace and the Brühl Palace, the most distinctive buildings in prewar Warsaw."
+    ],
+    "accepted": [
+      [
+        "Warsaw University of Technology building",
+        1
+      ],
+      [
+        "Warsaw University of Technology",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad40ac5604f3c001a3fffca",
+    "title": "Yuan_dynasty",
+    "question": " What department did Kublai create to bother doctors?",
+    "sentences": [
+      "The physicians of the Yuan court came from diverse cultures.",
+      "Healers were divided into non-Mongol physicians called otachi and traditional Mongol shamans.",
+      "The Mongols characterized otachi doctors by their use of herbal remedies, which was distinguished from the spiritual cures of Mongol shamanism.",
+      "Physicians received official support from the Yuan government and were given special legal privileges.",
+      "Kublai created the Imperial Academy of Medicine to manage medical treatises and the education of new doctors.",
+      "Confucian scholars were attracted to the medical profession because it ensured a high income and medical ethics were compatible with Confucian virtues."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d5e15b96ef001a10a298",
+    "title": "Immune_system",
+    "question": "What evolved in modern jawed vertebrates?",
+    "sentences": [
+      "Evolution of the adaptive immune system occurred in an ancestor of the jawed vertebrates.",
+      "Many of the classical molecules of the adaptive immune system (e.g., immunoglobulins and T cell receptors) exist only in jawed vertebrates.",
+      "However, a distinct lymphocyte-derived molecule has been discovered in primitive jawless vertebrates, such as the lamprey and hagfish.",
+      "These animals possess a large array of molecules called Variable lymphocyte receptors (VLRs) that, like the antigen receptors of jawed vertebrates, are produced from only a small number (one or two) of genes.",
+      "These molecules are believed to bind pathogenic antigens in a similar way to antibodies, and with the same degree of specificity."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728fc9e1d04691400778f11",
+    "title": "Civil_disobedience",
+    "question": "What is violating a law which is not the goal of the protest called?",
+    "sentences": [
+      "Courts have distinguished between two types of civil disobedience: \"Indirect civil disobedience involves violating a law which is not, itself, the object of protest, whereas direct civil disobedience involves protesting the existence of a particular law by breaking that law.\" During the Vietnam War, courts typically refused to excuse the perpetrators of illegal protests from punishment on the basis of their challenging the legality of the Vietnam War; the courts ruled it was a political question.",
+      "The necessity defense has sometimes been used as a shadow defense by civil disobedients to deny guilt without denouncing their politically motivated acts, and to present their political beliefs in the courtroom.",
+      "However, court cases such as U.S. v.",
+      "Schoon have greatly curtailed the availability of the political necessity defense.",
+      "Likewise, when Carter Wentworth was charged for his role in the Clamshell Alliance's 1977 illegal occupation of the Seabrook Station Nuclear Power Plant, the judge instructed the jury to disregard his competing harms defense, and he was found guilty.",
+      "Fully Informed Jury Association activists have sometimes handed out educational leaflets inside courthouses despite admonitions not to; according to FIJA, many of them have escaped prosecution because \"prosecutors have reasoned (correctly) that if they arrest fully informed jury leafleters, the leaflets will have to be given to the leafleter's own jury as evidence.\""
+    ],
+    "accepted": [
+      [
+        "Indirect civil disobedience",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a8221dc31013a001a335230",
+    "title": "Harvard_University",
+    "question": "Why has Cambridge purchased land in Allston?",
+    "sentences": [
+      "Harvard has purchased tracts of land in Allston, a walk across the Charles River from Cambridge, with the intent of major expansion southward.",
+      "The university now owns approximately fifty percent more land in Allston than in Cambridge.",
+      "Proposals to connect the Cambridge campus with the new Allston campus include new and enlarged bridges, a shuttle service and/or a tram.",
+      "Plans also call for sinking part of Storrow Drive (at Harvard's expense) for replacement with park land and pedestrian access to the Charles River, as well as the construction of bike paths, and buildings throughout the Allston campus.",
+      "The institution asserts that such expansion will benefit not only the school, but surrounding community, pointing to such features as the enhanced transit infrastructure, possible shuttles open to the public, and park space which will also be publicly accessible."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733f5264776f419006615a4",
+    "title": "French_and_Indian_War",
+    "question": "What was the goal of congress?",
+    "sentences": [
+      "An early important political response to the opening of hostilities was the convening of the Albany Congress in June and July, 1754.",
+      "The goal of the congress was to formalize a unified front in trade and negotiations with various Indians, since allegiance of the various tribes and nations was seen to be pivotal in the success in the war that was unfolding.",
+      "The plan that the delegates agreed to was never ratified by the colonial legislatures nor approved of by the crown.",
+      "Nevertheless, the format of the congress and many specifics of the plan became the prototype for confederation during the War of Independence."
+    ],
+    "accepted": [
+      [
+        "formalize a unified front in trade and negotiations with various Indians, since allegiance of the various tribes and nations was seen to be pivotal",
+        1
+      ],
+      [
+        "formalize a unified front in trade and negotiations with various Indians",
+        1
+      ],
+      [
+        "unified front in trade and negotiations with various Indians",
+        1
+      ],
+      [
+        "to formalize a unified front in trade and negotiations with various Indians",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a83acb4e60761001a2eb861",
+    "title": "Ctenophora",
+    "question": "In what time period did the Lobata, Cestida and Thalassocalycida become extinct?",
+    "sentences": [
+      "Since all modern ctenophores except the beroids have cydippid-like larvae, it has widely been assumed that their last common ancestor also resembled cydippids, having an egg-shaped body and a pair of retractable tentacles.",
+      "Richard Harbison's purely morphological analysis in 1985 concluded that the cydippids are not monophyletic, in other words do not contain all and only the descendants of a single common ancestor that was itself a cydippid.",
+      "Instead he found that various cydippid families were more similar to members of other ctenophore orders than to other cydippids.",
+      "He also suggested that the last common ancestor of modern ctenophores was either cydippid-like or beroid-like.",
+      "A molecular phylogeny analysis in 2001, using 26 species, including 4 recently discovered ones, confirmed that the cydippids are not monophyletic and concluded that the last common ancestor of modern ctenophores was cydippid-like.",
+      "It also found that the genetic differences between these species were very small – so small that the relationships between the Lobata, Cestida and Thalassocalycida remained uncertain.",
+      "This suggests that the last common ancestor of modern ctenophores was relatively recent, and perhaps was lucky enough to survive the Cretaceous–Paleogene extinction event 65.5 million years ago while other lineages perished.",
+      "When the analysis was broadened to include representatives of other phyla, it concluded that cnidarians are probably more closely related to bilaterians than either group is to ctenophores but that this diagnosis is uncertain."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572ff935b2c2fd140056869c",
+    "title": "Rhine",
+    "question": "Besides rivers, what shapes the sedimentation of the rivers?",
+    "sentences": [
+      "The Rhine-Meuse Delta is a tidal delta, shaped not only by the sedimentation of the rivers, but also by tidal currents.",
+      "This meant that high tide formed a serious risk because strong tidal currents could tear huge areas of land into the sea.",
+      "Before the construction of the Delta Works, tidal influence was palpable up to Nijmegen, and even today, after the regulatory action of the Delta Works, the tide acts far inland.",
+      "At the Waal, for example, the most landward tidal influence can be detected between Brakel and Zaltbommel."
+    ],
+    "accepted": [
+      [
+        "tidal currents",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572fe41e04bcaa1900d76e4e",
+    "title": "Rhine",
+    "question": "What is the glacial alpine valley known as?",
+    "sentences": [
+      "Near Tamins-Reichenau the Anterior Rhine and the Posterior Rhine join and form the Rhine.",
+      "The river makes a distinctive turn to the north near Chur.",
+      "This section is nearly 86 km long, and descends from a height of 599 m to 396 m.",
+      "It flows through a wide glacial alpine valley known as the Rhine Valley (German: Rheintal).",
+      "Near Sargans a natural dam, only a few metres high, prevents it from flowing into the open Seeztal valley and then through Lake Walen and Lake Zurich into the river Aare.",
+      "The Alpine Rhine begins in the most western part of the Swiss canton of Graubünden, and later forms the border between Switzerland to the West and Liechtenstein and later Austria to the East."
+    ],
+    "accepted": [
+      [
+        "Rhine Valley",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572fae4b04bcaa1900d76be1",
+    "title": "Scottish_Parliament",
+    "question": "When was the Scottish Constitutional Convention held?",
+    "sentences": [
+      "Throughout the 1980s and 1990s, demand for a Scottish Parliament grew, in part because the government of the United Kingdom was controlled by the Conservative Party, while Scotland itself elected relatively few Conservative MPs.",
+      "In the aftermath of the 1979 referendum defeat, the Campaign for a Scottish Assembly was initiated as a pressure group, leading to the 1989 Scottish Constitutional Convention with various organisations such as Scottish churches, political parties and representatives of industry taking part.",
+      "Publishing its blueprint for devolution in 1995, the Convention provided much of the basis for the structure of the Parliament."
+    ],
+    "accepted": [
+      [
+        "1989",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a83acb4e60761001a2eb862",
+    "title": "Ctenophora",
+    "question": "What kind of analysis did Harbison conclude in 2001 about the Lobata?",
+    "sentences": [
+      "Since all modern ctenophores except the beroids have cydippid-like larvae, it has widely been assumed that their last common ancestor also resembled cydippids, having an egg-shaped body and a pair of retractable tentacles.",
+      "Richard Harbison's purely morphological analysis in 1985 concluded that the cydippids are not monophyletic, in other words do not contain all and only the descendants of a single common ancestor that was itself a cydippid.",
+      "Instead he found that various cydippid families were more similar to members of other ctenophore orders than to other cydippids.",
+      "He also suggested that the last common ancestor of modern ctenophores was either cydippid-like or beroid-like.",
+      "A molecular phylogeny analysis in 2001, using 26 species, including 4 recently discovered ones, confirmed that the cydippids are not monophyletic and concluded that the last common ancestor of modern ctenophores was cydippid-like.",
+      "It also found that the genetic differences between these species were very small – so small that the relationships between the Lobata, Cestida and Thalassocalycida remained uncertain.",
+      "This suggests that the last common ancestor of modern ctenophores was relatively recent, and perhaps was lucky enough to survive the Cretaceous–Paleogene extinction event 65.5 million years ago while other lineages perished.",
+      "When the analysis was broadened to include representatives of other phyla, it concluded that cnidarians are probably more closely related to bilaterians than either group is to ctenophores but that this diagnosis is uncertain."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5726deed5951b619008f80c7",
+    "title": "Pharmacy",
+    "question": "What is the medieval Esteve Pharmacy used as at present?",
+    "sentences": [
+      "In Europe there are old pharmacies still operating in Dubrovnik, Croatia, located inside the Franciscan monastery, opened in 1317; and in the Town Hall Square of Tallinn, Estonia, dating from at least 1422.",
+      "The oldest is claimed to have been set up in 1221 in the Church of Santa Maria Novella in Florence, Italy, which now houses a perfume museum.",
+      "The medieval Esteve Pharmacy, located in Llívia, a Catalan enclave close to Puigcerdà, also now a museum, dates back to the 15th century, keeping albarellos from the 16th and 17th centuries, old prescription books and antique drugs."
+    ],
+    "accepted": [
+      [
+        "museum",
+        2
+      ],
+      [
+        "a museum",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5ad4ec305b96ef001a10a66c",
+    "title": "Immune_system",
+    "question": "What could promote free radical production during sleep times?",
+    "sentences": [
+      "In contrast, during wake periods differentiated effector cells, such as cytotoxic natural killer cells and CTLs (cytotoxic T lymphocytes), peak in order to elicit an effective response against any intruding pathogens.",
+      "As well during awake active times, anti-inflammatory molecules, such as cortisol and catecholamines, peak.",
+      "There are two theories as to why the pro-inflammatory state is reserved for sleep time.",
+      "First, inflammation would cause serious cognitive and physical impairments if it were to occur during wake times.",
+      "Second, inflammation may occur during sleep times due to the presence of melatonin.",
+      "Inflammation causes a great deal of oxidative stress and the presence of melatonin during sleep times could actively counteract free radical production during this time."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57339902d058e614000b5e74",
+    "title": "Warsaw",
+    "question": "How much area does the University Library garden cover?",
+    "sentences": [
+      "Another important library – the University Library, founded in 1816, is home to over two million items.",
+      "The building was designed by architects Marek Budzyński and Zbigniew Badowski and opened on 15 December 1999.",
+      "It is surrounded by green.",
+      "The University Library garden, designed by Irena Bajerska, was opened on 12 June 2002.",
+      "It is one of the largest and most beautiful roof gardens in Europe with an area of more than 10,000 m2 (107,639.10 sq ft), and plants covering 5,111 m2 (55,014.35 sq ft).",
+      "As the university garden it is open to the public every day."
+    ],
+    "accepted": [
+      [
+        "10,000 m2",
+        4
+      ],
+      [
+        "more than 10,000 m2",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "572860e03acd2414000df978",
+    "title": "Yuan_dynasty",
+    "question": "What dynasty came before the Yuan?",
+    "sentences": [
+      "The Yuan dynasty is considered both a successor to the Mongol Empire and an imperial Chinese dynasty.",
+      "It was the khanate ruled by the successors of Möngke Khan after the division of the Mongol Empire.",
+      "In official Chinese histories, the Yuan dynasty bore the Mandate of Heaven, following the Song dynasty and preceding the Ming dynasty.",
+      "The dynasty was established by Kublai Khan, yet he placed his grandfather Genghis Khan on the imperial records as the official founder of the dynasty as Taizu.[b] In the Proclamation of the Dynastic Name (《建國號詔》), Kublai announced the name of the new dynasty as Great Yuan and claimed the succession of former Chinese dynasties from the Three Sovereigns and Five Emperors to the Tang dynasty."
+    ],
+    "accepted": [
+      [
+        "Song dynasty",
+        2
+      ],
+      [
+        "Mongol Empire",
+        0
+      ],
+      [
+        "the Song dynasty",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "56e19557e3433e1400422ff0",
+    "title": "Computational_complexity_theory",
+    "question": "What is the term for the set of all connected graphs related to this decision problem?",
+    "sentences": [
+      "An example of a decision problem is the following.",
+      "The input is an arbitrary graph.",
+      "The problem consists in deciding whether the given graph is connected, or not.",
+      "The formal language associated with this decision problem is then the set of all connected graphs—of course, to obtain a precise definition of this language, one has to decide how graphs are encoded as binary strings."
+    ],
+    "accepted": [
+      [
+        "formal language",
+        3
+      ],
+      [
+        "The formal language",
+        3
+      ],
+      [
+        "The formal language associated with this decision problem",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5734025d4776f419006616c4",
+    "title": "French_and_Indian_War",
+    "question": "Who did Abercrombie replace as commander in chief?",
+    "sentences": [
+      "The British failures in North America, combined with other failures in the European theater, led to the fall from power of Newcastle and his principal military advisor, the Duke of Cumberland.",
+      "Newcastle and Pitt joined in an uneasy coalition in which Pitt dominated the military planning.",
+      "He embarked on a plan for the 1758 campaign that was largely developed by Loudoun.",
+      "He had been replaced by Abercrombie as commander in chief after the failures of 1757.",
+      "Pitt's plan called for three major offensive actions involving large numbers of regular troops, supported by the provincial militias, aimed at capturing the heartlands of New France.",
+      "Two of the expeditions were successful, with Fort Duquesne and Louisbourg falling to sizable British forces."
+    ],
+    "accepted": [
+      [
+        "Loudoun",
+        2
+      ],
+      [
+        "Duke of Cumberland",
+        0
+      ],
+      [
+        "Pitt",
+        1
+      ],
+      [
+        "Newcastle",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a820c4931013a001a335149",
+    "title": "Harvard_University",
+    "question": "Where is the office of Edward Harkness located?",
+    "sentences": [
+      "Harvard's 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, about 3 miles (5 km) west-northwest of the State House in downtown Boston, and extends into the surrounding Harvard Square neighborhood.",
+      "Harvard Yard itself contains the central administrative offices and main libraries of the university, academic buildings including Sever Hall and University Hall, Memorial Church, and the majority of the freshman dormitories.",
+      "Sophomore, junior, and senior undergraduates live in twelve residential Houses, nine of which are south of Harvard Yard along or near the Charles River.",
+      "The other three are located in a residential neighborhood half a mile northwest of the Yard at the Quadrangle (commonly referred to as the Quad), which formerly housed Radcliffe College students until Radcliffe merged its residential system with Harvard.",
+      "Each residential house contains rooms for undergraduates, House masters, and resident tutors, as well as a dining hall and library.",
+      "The facilities were made possible by a gift from Yale University alumnus Edward Harkness."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b260604f3c001a3fed07",
+    "title": "French_and_Indian_War",
+    "question": "How much success didn't this expedition with Braddock find?",
+    "sentences": [
+      "Braddock (with George Washington as one of his aides) led about 1,500 army troops and provincial militia on an expedition in June 1755 to take Fort Duquesne.",
+      "The expedition was a disaster.",
+      "It was attacked by French and Indian soldiers ambushing them from up in trees and behind logs.",
+      "Braddock called for a retreat.",
+      "He was killed.",
+      "Approximately 1,000 British soldiers were killed or injured.",
+      "The remaining 500 British troops, led by George Washington, retreated to Virginia.",
+      "Two future opponents in the American Revolutionary War, Washington and Thomas Gage, played key roles in organizing the retreat."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572878942ca10214002da3a4",
+    "title": "Yuan_dynasty",
+    "question": "What was the Yuan's Persian ally?",
+    "sentences": [
+      "A rich cultural diversity developed during the Yuan dynasty.",
+      "The major cultural achievements were the development of drama and the novel and the increased use of the written vernacular.",
+      "The political unity of China and much of central Asia promoted trade between East and West.",
+      "The Mongols' extensive West Asian and European contacts produced a fair amount of cultural exchange.",
+      "The other cultures and peoples in the Mongol World Empire also very much influenced China.",
+      "It had significantly eased trade and commerce across Asia until its decline; the communications between Yuan dynasty and its ally and subordinate in Persia, the Ilkhanate, encouraged this development.",
+      "Buddhism had a great influence in the Yuan government, and the Tibetan-rite Tantric Buddhism had significantly influenced China during this period.",
+      "The Muslims of the Yuan dynasty introduced Middle Eastern cartography, astronomy, medicine, clothing, and diet in East Asia.",
+      "Eastern crops such as carrots, turnips, new varieties of lemons, eggplants, and melons, high-quality granulated sugar, and cotton were all either introduced or successfully popularized during the Yuan dynasty."
+    ],
+    "accepted": [
+      [
+        "the Ilkhanate",
+        5
+      ],
+      [
+        "Ilkhanate",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "57339902d058e614000b5e73",
+    "title": "Warsaw",
+    "question": "Who designed the garden for the University Library?",
+    "sentences": [
+      "Another important library – the University Library, founded in 1816, is home to over two million items.",
+      "The building was designed by architects Marek Budzyński and Zbigniew Badowski and opened on 15 December 1999.",
+      "It is surrounded by green.",
+      "The University Library garden, designed by Irena Bajerska, was opened on 12 June 2002.",
+      "It is one of the largest and most beautiful roof gardens in Europe with an area of more than 10,000 m2 (107,639.10 sq ft), and plants covering 5,111 m2 (55,014.35 sq ft).",
+      "As the university garden it is open to the public every day."
+    ],
+    "accepted": [
+      [
+        "Irena Bajerska",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a8221dc31013a001a335232",
+    "title": "Harvard_University",
+    "question": "Who does Cambridge say the expansion will benefit?",
+    "sentences": [
+      "Harvard has purchased tracts of land in Allston, a walk across the Charles River from Cambridge, with the intent of major expansion southward.",
+      "The university now owns approximately fifty percent more land in Allston than in Cambridge.",
+      "Proposals to connect the Cambridge campus with the new Allston campus include new and enlarged bridges, a shuttle service and/or a tram.",
+      "Plans also call for sinking part of Storrow Drive (at Harvard's expense) for replacement with park land and pedestrian access to the Charles River, as well as the construction of bike paths, and buildings throughout the Allston campus.",
+      "The institution asserts that such expansion will benefit not only the school, but surrounding community, pointing to such features as the enhanced transit infrastructure, possible shuttles open to the public, and park space which will also be publicly accessible."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728fc9e1d04691400778f14",
+    "title": "Civil_disobedience",
+    "question": "What type of defense is sometimes used in court by protestors?",
+    "sentences": [
+      "Courts have distinguished between two types of civil disobedience: \"Indirect civil disobedience involves violating a law which is not, itself, the object of protest, whereas direct civil disobedience involves protesting the existence of a particular law by breaking that law.\" During the Vietnam War, courts typically refused to excuse the perpetrators of illegal protests from punishment on the basis of their challenging the legality of the Vietnam War; the courts ruled it was a political question.",
+      "The necessity defense has sometimes been used as a shadow defense by civil disobedients to deny guilt without denouncing their politically motivated acts, and to present their political beliefs in the courtroom.",
+      "However, court cases such as U.S. v.",
+      "Schoon have greatly curtailed the availability of the political necessity defense.",
+      "Likewise, when Carter Wentworth was charged for his role in the Clamshell Alliance's 1977 illegal occupation of the Seabrook Station Nuclear Power Plant, the judge instructed the jury to disregard his competing harms defense, and he was found guilty.",
+      "Fully Informed Jury Association activists have sometimes handed out educational leaflets inside courthouses despite admonitions not to; according to FIJA, many of them have escaped prosecution because \"prosecutors have reasoned (correctly) that if they arrest fully informed jury leafleters, the leaflets will have to be given to the leafleter's own jury as evidence.\""
+    ],
+    "accepted": [
+      [
+        "competing harms defense",
+        4
+      ],
+      [
+        "necessity defense",
+        1
+      ],
+      [
+        "necessity",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad4d8845b96ef001a10a348",
+    "title": "Immune_system",
+    "question": "What is one of the least common causes of death in humans?",
+    "sentences": [
+      "Long-term active memory is acquired following infection by activation of B and T cells.",
+      "Active immunity can also be generated artificially, through vaccination.",
+      "The principle behind vaccination (also called immunization) is to introduce an antigen from a pathogen in order to stimulate the immune system and develop specific immunity against that particular pathogen without causing disease associated with that organism.",
+      "This deliberate induction of an immune response is successful because it exploits the natural specificity of the immune system, as well as its inducibility.",
+      "With infectious disease remaining one of the leading causes of death in the human population, vaccination represents the most effective manipulation of the immune system mankind has developed."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d9be5b96ef001a10a3b0",
+    "title": "Warsaw",
+    "question": "What style was he Paris Philharmony edifice built in?",
+    "sentences": [
+      "Exceptional examples of the bourgeois architecture of the later periods were not restored by the communist authorities after the war (like mentioned Kronenberg Palace and Insurance Company Rosja building) or they were rebuilt in socialist realism style (like Warsaw Philharmony edifice originally inspired by Palais Garnier in Paris).",
+      "Despite that the Warsaw University of Technology building (1899–1902) is the most interesting of the late 19th-century architecture.",
+      "Some 19th-century buildings in the Praga district (the Vistula’s right bank) have been restored although many have been poorly maintained.",
+      "Warsaw’s municipal government authorities have decided to rebuild the Saxon Palace and the Brühl Palace, the most distinctive buildings in prewar Warsaw."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5727c0402ca10214002d9565",
+    "title": "Harvard_University",
+    "question": "Agassiz's approach to science combined observation and what?",
+    "sentences": [
+      "In 1846, the natural history lectures of Louis Agassiz were acclaimed both in New York and on the campus at Harvard College.",
+      "Agassiz's approach was distinctly idealist and posited Americans' \"participation in the Divine Nature\" and the possibility of understanding \"intellectual existences\".",
+      "Agassiz's perspective on science combined observation with intuition and the assumption that a person can grasp the \"divine plan\" in all phenomena.",
+      "When it came to explaining life-forms, Agassiz resorted to matters of shape based on a presumed archetype for his evidence.",
+      "This dual view of knowledge was in concert with the teachings of Common Sense Realism derived from Scottish philosophers Thomas Reid and Dugald Stewart, whose works were part of the Harvard curriculum at the time.",
+      "The popularity of Agassiz's efforts to \"soar with Plato\" probably also derived from other writings to which Harvard students were exposed, including Platonic treatises by Ralph Cudworth, John Norrisand, in a Romantic vein, Samuel Coleridge.",
+      "The library records at Harvard reveal that the writings of Plato and his early modern and Romantic followers were almost as regularly read during the 19th century as those of the \"official philosophy\" of the more empirical and more deistic Scottish school."
+    ],
+    "accepted": [
+      [
+        "intuition",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57264efddd62a815002e8134",
+    "title": "1973_oil_crisis",
+    "question": "What is the speed limit set to reduce consumption?",
+    "sentences": [
+      "To help reduce consumption, in 1974 a national maximum speed limit of 55 mph (about 88 km/h) was imposed through the Emergency Highway Energy Conservation Act.",
+      "Development of the Strategic Petroleum Reserve began in 1975, and in 1977 the cabinet-level Department of Energy was created, followed by the National Energy Act of 1978.[citation needed] On November 28, 1995, Bill Clinton signed the National Highway Designation Act, ending the federal 55 mph (89 km/h) speed limit, allowing states to restore their prior maximum speed limit."
+    ],
+    "accepted": [
+      [
+        "55 mph",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5729f1fcaf94a219006aa6d7",
+    "title": "Immune_system",
+    "question": "What class of T cells recognizes intact antigens that are not associated with MHC receptors?",
+    "sentences": [
+      "Both B cells and T cells carry receptor molecules that recognize specific targets.",
+      "T cells recognize a \"non-self\" target, such as a pathogen, only after antigens (small fragments of the pathogen) have been processed and presented in combination with a \"self\" receptor called a major histocompatibility complex (MHC) molecule.",
+      "There are two major subtypes of T cells: the killer T cell and the helper T cell.",
+      "In addition there are regulatory T cells which have a role in modulating immune response.",
+      "Killer T cells only recognize antigens coupled to Class I MHC molecules, while helper T cells and regulatory T cells only recognize antigens coupled to Class II MHC molecules.",
+      "These two mechanisms of antigen presentation reflect the different roles of the two types of T cell.",
+      "A third, minor subtype are the γδ T cells that recognize intact antigens that are not bound to MHC receptors."
+    ],
+    "accepted": [
+      [
+        "γδ T cells",
+        6
+      ],
+      [
+        "γδ",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "5ad4b1895b96ef001a109dc8",
+    "title": "Immune_system",
+    "question": "What substances do healthy cells produce?",
+    "sentences": [
+      "Inflammation is one of the first responses of the immune system to infection.",
+      "The symptoms of inflammation are redness, swelling, heat, and pain, which are caused by increased blood flow into tissue.",
+      "Inflammation is produced by eicosanoids and cytokines, which are released by injured or infected cells.",
+      "Eicosanoids include prostaglandins that produce fever and the dilation of blood vessels associated with inflammation, and leukotrienes that attract certain white blood cells (leukocytes).",
+      "Common cytokines include interleukins that are responsible for communication between white blood cells; chemokines that promote chemotaxis; and interferons that have anti-viral effects, such as shutting down protein synthesis in the host cell.",
+      "Growth factors and cytotoxic factors may also be released.",
+      "These cytokines and other chemicals recruit immune cells to the site of infection and promote healing of any damaged tissue following the removal of pathogens."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fe4a304bcaa1900d76e56",
+    "title": "Rhine",
+    "question": "What delimits the delta of the Rhine in the East?",
+    "sentences": [
+      "The mouth of the Rhine into Lake Constance forms an inland delta.",
+      "The delta is delimited in the West by the Alter Rhein (\"Old Rhine\") and in the East by a modern canalized section.",
+      "Most of the delta is a nature reserve and bird sanctuary.",
+      "It includes the Austrian towns of Gaißau, Höchst and Fußach.",
+      "The natural Rhine originally branched into at least two arms and formed small islands by precipitating sediments.",
+      "In the local Alemannic dialect, the singular is pronounced \"Isel\" and this is also the local pronunciation of Esel (\"Donkey\").",
+      "Many local fields have an official name containing this element."
+    ],
+    "accepted": [
+      [
+        "modern canalized section",
+        1
+      ],
+      [
+        "modern canalized",
+        1
+      ],
+      [
+        "canalized section",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57264845f1498d1400e8db0b",
+    "title": "Black_Death",
+    "question": "Who did the army siege belong to?",
+    "sentences": [
+      "Plague was reportedly first introduced to Europe via Genoese traders at the port city of Kaffa in the Crimea in 1347.",
+      "After a protracted siege, during which the Mongol army under Jani Beg was suffering from the disease, the army catapulted the infected corpses over the city walls of Kaffa to infect the inhabitants.",
+      "The Genoese traders fled, taking the plague by ship into Sicily and the south of Europe, whence it spread north.",
+      "Whether or not this hypothesis is accurate, it is clear that several existing conditions such as war, famine, and weather contributed to the severity of the Black Death."
+    ],
+    "accepted": [
+      [
+        "Jani Beg",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572659535951b619008f7040",
+    "title": "1973_oil_crisis",
+    "question": "Name a larger car that Toyota came up with as buyers lamented the small sized compacts?",
+    "sentences": [
+      "Some buyers lamented the small size of the first Japanese compacts, and both Toyota and Nissan (then known as Datsun) introduced larger cars such as the Toyota Corona Mark II, the Toyota Cressida, the Mazda 616 and Datsun 810, which added passenger space and amenities such as air conditioning, power steering, AM-FM radios, and even power windows and central locking without increasing the price of the vehicle.",
+      "A decade after the 1973 oil crisis, Honda, Toyota and Nissan, affected by the 1981 voluntary export restraints, opened US assembly plants and established their luxury divisions (Acura, Lexus and Infiniti, respectively) to distinguish themselves from their mass-market brands."
+    ],
+    "accepted": [
+      [
+        "Toyota Corona Mark II",
+        0
+      ],
+      [
+        "Corona Mark II",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad4d10e5b96ef001a10a1a2",
+    "title": "Immune_system",
+    "question": "How many subtypes of B cells exist?",
+    "sentences": [
+      "Both B cells and T cells carry receptor molecules that recognize specific targets.",
+      "T cells recognize a \"non-self\" target, such as a pathogen, only after antigens (small fragments of the pathogen) have been processed and presented in combination with a \"self\" receptor called a major histocompatibility complex (MHC) molecule.",
+      "There are two major subtypes of T cells: the killer T cell and the helper T cell.",
+      "In addition there are regulatory T cells which have a role in modulating immune response.",
+      "Killer T cells only recognize antigens coupled to Class I MHC molecules, while helper T cells and regulatory T cells only recognize antigens coupled to Class II MHC molecules.",
+      "These two mechanisms of antigen presentation reflect the different roles of the two types of T cell.",
+      "A third, minor subtype are the γδ T cells that recognize intact antigens that are not bound to MHC receptors."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728ec6a4b864d19001650aa",
+    "title": "Civil_disobedience",
+    "question": "Where in Las Vegas did a famous protest take place?",
+    "sentences": [
+      "When the Committee for Non-Violent Action sponsored a protest in August 1957, at the Camp Mercury nuclear test site near Las Vegas, Nevada, 13 of the protesters attempted to enter the test site knowing that they faced arrest.",
+      "At a pre-arranged announced time, one at a time they stepped across the \"line\" and were immediately arrested.",
+      "They were put on a bus and taken to the Nye County seat of Tonopah, Nevada, and arraigned for trial before the local Justice of the Peace, that afternoon.",
+      "A well known civil rights attorney, Francis Heisler, had volunteered to defend the arrested persons, advising them to plead \"nolo contendere\", as an alternative to pleading either guilty or not-guilty.",
+      "The arrested persons were found \"guilty,\" nevertheless, and given suspended sentences, conditional on their not reentering the test site grounds.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "Camp Mercury nuclear test site",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad3b911604f3c001a3fee65",
+    "title": "French_and_Indian_War",
+    "question": "What other reason caused good supply of New France from a difficult winter?",
+    "sentences": [
+      "Vaudreuil and Montcalm were minimally resupplied in 1758, as the British blockade of the French coastline limited French shipping.",
+      "The situation in New France was further exacerbated by a poor harvest in 1757, a difficult winter, and the allegedly corrupt machinations of François Bigot, the intendant of the territory.",
+      "His schemes to supply the colony inflated prices and were believed by Montcalm to line his pockets and those of his associates.",
+      "A massive outbreak of smallpox among western tribes led many of them to stay away from trading in 1758.",
+      "While many parties to the conflict blamed others (the Indians blamed the French for bringing \"bad medicine\" as well as denying them prizes at Fort William Henry), the disease was probably spread through the crowded conditions at William Henry after the battle.",
+      "Montcalm focused his meager resources on the defense of the St.",
+      "Lawrence, with primary defenses at Carillon, Quebec, and Louisbourg, while Vaudreuil argued unsuccessfully for a continuation of the raiding tactics that had worked quite effectively in previous years."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a893604f3c001a3feafb",
+    "title": "French_and_Indian_War",
+    "question": "How didn't Celeron feel about Native relations?",
+    "sentences": [
+      "In his extensively detailed report, Céloron wrote, \"All I can say is that the Natives of these localities are very badly disposed towards the French, and are entirely devoted to the English.",
+      "I don't know in what way they could be brought back.\" Even before his return to Montreal, reports on the situation in the Ohio Country were making their way to London and Paris, each side proposing that action be taken.",
+      "William Shirley, the expansionist governor of the Province of Massachusetts Bay, was particularly forceful, stating that British colonists would not be safe as long as the French were present.",
+      "Conflicts between the colonies, accomplished through raiding parties that included Indian allies, had taken place for decades, leading to a brisk trade in European colonial captives from either side."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a58f69e3e1742001a15cee2",
+    "title": "Geology",
+    "question": "What is another name a formation? ",
+    "sentences": [
+      "The principle of inclusions and components states that, with sedimentary rocks, if inclusions (or clasts) are found in a formation, then the inclusions must be older than the formation that contains them.",
+      "For example, in sedimentary rocks, it is common for gravel from an older formation to be ripped up and included in a newer layer.",
+      "A similar situation with igneous rocks occurs when xenoliths are found.",
+      "These foreign bodies are picked up as magma or lava flows, and are incorporated, later to cool in the matrix.",
+      "As a result, xenoliths are older than the rock which contains them."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a678908f038b7001ab0c298",
+    "title": "Private_school",
+    "question": "When is the term private school never used in the US?",
+    "sentences": [
+      "In the United Kingdom and several other Commonwealth countries including Australia and Canada, the use of the term is generally restricted to primary and secondary educational levels; it is almost never used of universities and other tertiary institutions.",
+      "Private education in North America covers the whole gamut of educational activity, ranging from pre-school to tertiary level institutions.",
+      "Annual tuition fees at K-12 schools range from nothing at so called 'tuition-free' schools to more than $45,000 at several New England preparatory schools."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a2e3604f3c001a3fea3c",
+    "title": "French_and_Indian_War",
+    "question": "What time frame does the Six Years War cover?",
+    "sentences": [
+      "In Europe, the North American theater of the Seven Years' War usually is not given a separate name.",
+      "The entire international conflict is known as the Seven Years' War.",
+      "\"Seven Years\" refers to events in Europe, from the official declaration of war in 1756 to the signing of the peace treaty in 1763.",
+      "These dates do not correspond with the fighting on mainland North America, where the fighting between the two colonial powers was largely concluded in six years, from the Battle of Jumonville Glen in 1754 to the capture of Montreal in 1760."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57339902d058e614000b5e72",
+    "title": "Warsaw",
+    "question": "What profession does Zbigniew Badowski have?",
+    "sentences": [
+      "Another important library – the University Library, founded in 1816, is home to over two million items.",
+      "The building was designed by architects Marek Budzyński and Zbigniew Badowski and opened on 15 December 1999.",
+      "It is surrounded by green.",
+      "The University Library garden, designed by Irena Bajerska, was opened on 12 June 2002.",
+      "It is one of the largest and most beautiful roof gardens in Europe with an area of more than 10,000 m2 (107,639.10 sq ft), and plants covering 5,111 m2 (55,014.35 sq ft).",
+      "As the university garden it is open to the public every day."
+    ],
+    "accepted": [
+      [
+        "architects",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a83acb4e60761001a2eb863",
+    "title": "Ctenophora",
+    "question": "How many species of Cestida were found in 1985?",
+    "sentences": [
+      "Since all modern ctenophores except the beroids have cydippid-like larvae, it has widely been assumed that their last common ancestor also resembled cydippids, having an egg-shaped body and a pair of retractable tentacles.",
+      "Richard Harbison's purely morphological analysis in 1985 concluded that the cydippids are not monophyletic, in other words do not contain all and only the descendants of a single common ancestor that was itself a cydippid.",
+      "Instead he found that various cydippid families were more similar to members of other ctenophore orders than to other cydippids.",
+      "He also suggested that the last common ancestor of modern ctenophores was either cydippid-like or beroid-like.",
+      "A molecular phylogeny analysis in 2001, using 26 species, including 4 recently discovered ones, confirmed that the cydippids are not monophyletic and concluded that the last common ancestor of modern ctenophores was cydippid-like.",
+      "It also found that the genetic differences between these species were very small – so small that the relationships between the Lobata, Cestida and Thalassocalycida remained uncertain.",
+      "This suggests that the last common ancestor of modern ctenophores was relatively recent, and perhaps was lucky enough to survive the Cretaceous–Paleogene extinction event 65.5 million years ago while other lineages perished.",
+      "When the analysis was broadened to include representatives of other phyla, it concluded that cnidarians are probably more closely related to bilaterians than either group is to ctenophores but that this diagnosis is uncertain."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572f7b33947a6a140053c9a2",
+    "title": "Rhine",
+    "question": "If two thirds of the Rhine flows through the Maas, where doe the other one third flow through?",
+    "sentences": [
+      "The other third of the water flows through the Pannerdens Kanaal and redistributes in the IJssel and Nederrijn.",
+      "The IJssel branch carries one ninth of the water flow of the Rhine north into the IJsselmeer (a former bay), while the Nederrijn carries approximately two ninths of the flow west along a route parallel to the Waal.",
+      "However, at Wijk bij Duurstede, the Nederrijn changes its name and becomes the Lek.",
+      "It flows farther west, to rejoin the Noord River into the Nieuwe Maas and to the North Sea."
+    ],
+    "accepted": [
+      [
+        "Pannerdens Kanaal",
+        0
+      ],
+      [
+        "the Pannerdens Kanaal",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad3b08b604f3c001a3fecb4",
+    "title": "French_and_Indian_War",
+    "question": "What weren't the casualties of battle?",
+    "sentences": [
+      "After Washington had returned to Williamsburg, Dinwiddie ordered him to lead a larger force to assist Trent in his work.",
+      "While en route, Washington learned of Trent's retreat.",
+      "Since Tanaghrisson had promised support to the British, Washington continued toward Fort Duquesne and met with the Mingo leader.",
+      "Learning of a French scouting party in the area, Washington, with Tanaghrisson and his party, surprised the Canadians on May 28 in what became known as the Battle of Jumonville Glen.",
+      "They killed many of the Canadians, including their commanding officer, Joseph Coulon de Jumonville, whose head was reportedly split open by Tanaghrisson with a tomahawk.",
+      "The historian Fred Anderson suggests that Tanaghrisson was acting to gain the support of the British and regain authority over his own people.",
+      "They had been inclined to support the French, with whom they had long trading relationships.",
+      "One of Tanaghrisson's men told Contrecoeur that Jumonville had been killed by British musket fire."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57339a554776f41900660e74",
+    "title": "Warsaw",
+    "question": "Where are some of the best medical facilities in East-Central Europe located?",
+    "sentences": [
+      "Today, Warsaw has some of the best medical facilities in Poland and East-Central Europe.",
+      "The city is home to the Children's Memorial Health Institute (CMHI), the highest-reference hospital in all of Poland, as well as an active research and education center.",
+      "While the Maria Skłodowska-Curie Institute of Oncology it is one of the largest and most modern oncological institutions in Europe.",
+      "The clinical section is located in a 10-floor building with 700 beds, 10 operating theatres, an intensive care unit, several diagnostic departments as well as an outpatient clinic.",
+      "The infrastructure has developed a lot over the past years."
+    ],
+    "accepted": [
+      [
+        "Warsaw",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad4ca605b96ef001a10a0cb",
+    "title": "Warsaw",
+    "question": "Whose army liberated Duchy in 1806?",
+    "sentences": [
+      "Warsaw remained the capital of the Polish–Lithuanian Commonwealth until 1796, when it was annexed by the Kingdom of Prussia to become the capital of the province of South Prussia.",
+      "Liberated by Napoleon's army in 1806, Warsaw was made the capital of the newly created Duchy of Warsaw.",
+      "Following the Congress of Vienna of 1815, Warsaw became the centre of the Congress Poland, a constitutional monarchy under a personal union with Imperial Russia.",
+      "The Royal University of Warsaw was established in 1816."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6683d5f038b7001ab0bf22",
+    "title": "Civil_disobedience",
+    "question": "What did Thoreau believe about talking to police officers?",
+    "sentences": [
+      "Many of the same decisions and principles that apply in other criminal investigations and arrests arise also in civil disobedience cases.",
+      "For example, the suspect may need to decide whether or not to grant a consent search of his property, and whether or not to talk to police officers.",
+      "It is generally agreed within the legal community, and is often believed within the activist community, that a suspect's talking to criminal investigators can serve no useful purpose, and may be harmful.",
+      "However, some civil disobedients have nonetheless found it hard to resist responding to investigators' questions, sometimes due to a lack of understanding of the legal ramifications, or due to a fear of seeming rude.",
+      "Also, some civil disobedients seek to use the arrest as an opportunity to make an impression on the officers.",
+      "Thoreau wrote, \"My civil neighbor, the tax-gatherer, is the very man I have to deal with--for it is, after all, with men and not with parchment that I quarrel--and he has voluntarily chosen to be an agent of the government.",
+      "How shall he ever know well that he is and does as an officer of the government, or as a man, until he is obliged to consider whether he will treat me, his neighbor, for whom he has respect, as a neighbor and well-disposed man, or as a maniac and disturber of the peace, and see if he can get over this obstruction to his neighborliness without a ruder and more impetuous thought or speech corresponding with his action.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a839ccfe60761001a2eb823",
+    "title": "Ctenophora",
+    "question": "In what year was the Edicaran Eoandromeda named?",
+    "sentences": [
+      "Because of their soft, gelatinous bodies, ctenophores are extremely rare as fossils, and fossils that have been interpreted as ctenophores have been found only in lagerstätten, places where the environment was exceptionally suited to preservation of soft tissue.",
+      "Until the mid-1990s only two specimens good enough for analysis were known, both members of the crown group, from the early Devonian (Emsian) period.",
+      "Three additional putative species were then found in the Burgess Shale and other Canadian rocks of similar age, about 505 million years ago in the mid-Cambrian period.",
+      "All three apparently lacked tentacles but had between 24 and 80 comb rows, far more than the 8 typical of living species.",
+      "They also appear to have had internal organ-like structures unlike anything found in living ctenophores.",
+      "One of the fossil species first reported in 1996 had a large mouth, apparently surrounded by a folded edge that may have been muscular.",
+      "Evidence from China a year later suggests that such ctenophores were widespread in the Cambrian, but perhaps very different from modern species – for example one fossil's comb-rows were mounted on prominent vanes.",
+      "The Ediacaran Eoandromeda could putatively represent a comb jelly."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad27d5dd7d075001a4296bf",
+    "title": "Rhine",
+    "question": "How many vineyards are located in the \"the Romantic Rhine\"?",
+    "sentences": [
+      "Between Bingen and Bonn, the Middle Rhine flows through the Rhine Gorge, a formation which was created by erosion.",
+      "The rate of erosion equaled the uplift in the region, such that the river was left at about its original level while the surrounding lands raised.",
+      "The gorge is quite deep and is the stretch of the river which is known for its many castles and vineyards.",
+      "It is a UNESCO World Heritage Site (2002) and known as \"the Romantic Rhine\", with more than 40 castles and fortresses from the Middle Ages and many quaint and lovely country villages."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733fe73d058e614000b673d",
+    "title": "French_and_Indian_War",
+    "question": "What was Loudoun's plans for 1757?",
+    "sentences": [
+      "Loudoun, a capable administrator but a cautious field commander, planned one major operation for 1757: an attack on New France's capital, Quebec.",
+      "Leaving a sizable force at Fort William Henry to distract Montcalm, he began organizing for the expedition to Quebec.",
+      "He was then ordered by William Pitt, the Secretary of State responsible for the colonies, to attack Louisbourg first.",
+      "Beset by delays of all kinds, the expedition was finally ready to sail from Halifax, Nova Scotia in early August.",
+      "In the meantime French ships had escaped the British blockade of the French coast, and a fleet outnumbering the British one awaited Loudoun at Louisbourg.",
+      "Faced with this strength, Loudoun returned to New York amid news that a massacre had occurred at Fort William Henry."
+    ],
+    "accepted": [
+      [
+        "attack on New France's capital, Quebec",
+        0
+      ],
+      [
+        "an attack on New France's capital, Quebec",
+        0
+      ],
+      [
+        "one major operation",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad0415577cf76001a686f05",
+    "title": "Scottish_Parliament",
+    "question": "What may be varied by up to two months?",
+    "sentences": [
+      "Under the Scotland Act 1998, ordinary general elections for the Scottish Parliament are held on the first Thursday in May every four years (1999, 2003, 2007 and so on).",
+      "The date of the poll may be varied by up to one month either way by the Monarch on the proposal of the Presiding Officer.",
+      "If the Parliament itself resolves that it should be dissolved (with at least two-thirds of the Members voting in favour), or if the Parliament fails to nominate one of its members to be First Minister within 28 days of a General Election or of the position becoming vacant, the Presiding Officer proposes a date for an extraordinary general election and the Parliament is dissolved by the Queen by royal proclamation.",
+      "Extraordinary general elections are in addition to ordinary general elections, unless held less than six months before the due date of an ordinary general election, in which case they supplant it.",
+      "The following ordinary election reverts to the first Thursday in May, a multiple of four years after 1999 (i.e., 5 May 2011, 7 May 2015, etc.)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5726f48df1498d1400e8f0dc",
+    "title": "Pharmacy",
+    "question": "What body has stated that physicians can also dispense drugs under specific conditions?",
+    "sentences": [
+      "In most jurisdictions (such as the United States), pharmacists are regulated separately from physicians.",
+      "These jurisdictions also usually specify that only pharmacists may supply scheduled pharmaceuticals to the public, and that pharmacists cannot form business partnerships with physicians or give them \"kickback\" payments.",
+      "However, the American Medical Association (AMA) Code of Ethics provides that physicians may dispense drugs within their office practices as long as there is no patient exploitation and patients have the right to a written prescription that can be filled elsewhere.",
+      "7 to 10 percent of American physicians practices reportedly dispense drugs on their own."
+    ],
+    "accepted": [
+      [
+        "the American Medical Association (AMA)",
+        2
+      ],
+      [
+        "American Medical Association",
+        2
+      ],
+      [
+        "American Medical Association (AMA)",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57265360dd62a815002e819e",
+    "title": "1973_oil_crisis",
+    "question": "When was Japan accepted as an Arab-friendly state?",
+    "sentences": [
+      "Although lacking historical connections to the Middle East, Japan was the country most dependent on Arab oil.",
+      "71% of its imported oil came from the Middle East in 1970.",
+      "On November 7, 1973, the Saudi and Kuwaiti governments declared Japan a \"nonfriendly\" country to encourage it to change its noninvolvement policy.",
+      "It received a 5% production cut in December, causing a panic.",
+      "On November 22, Japan issued a statement \"asserting that Israel should withdraw from all of the 1967 territories, advocating Palestinian self-determination, and threatening to reconsider its policy toward Israel if Israel refused to accept these preconditions\".",
+      "By December 25, Japan was considered an Arab-friendly state."
+    ],
+    "accepted": [
+      [
+        "December 25",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "5727cd0f4b864d1900163d72",
+    "title": "Harvard_University",
+    "question": "How much more land does the school own in Allston than Cambridge?",
+    "sentences": [
+      "Harvard has purchased tracts of land in Allston, a walk across the Charles River from Cambridge, with the intent of major expansion southward.",
+      "The university now owns approximately fifty percent more land in Allston than in Cambridge.",
+      "Proposals to connect the Cambridge campus with the new Allston campus include new and enlarged bridges, a shuttle service and/or a tram.",
+      "Plans also call for sinking part of Storrow Drive (at Harvard's expense) for replacement with park land and pedestrian access to the Charles River, as well as the construction of bike paths, and buildings throughout the Allston campus.",
+      "The institution asserts that such expansion will benefit not only the school, but surrounding community, pointing to such features as the enhanced transit infrastructure, possible shuttles open to the public, and park space which will also be publicly accessible."
+    ],
+    "accepted": [
+      [
+        "approximately fifty percent",
+        1
+      ],
+      [
+        "fifty percent",
+        1
+      ],
+      [
+        "fifty percent more",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad40397604f3c001a3ffd86",
+    "title": "Yuan_dynasty",
+    "question": "Where did Kublai shorten the Grand Canal to?",
+    "sentences": [
+      "Kublai Khan promoted commercial, scientific, and cultural growth.",
+      "He supported the merchants of the Silk Road trade network by protecting the Mongol postal system, constructing infrastructure, providing loans that financed trade caravans, and encouraging the circulation of paper banknotes (鈔, Chao).",
+      "Pax Mongolica, Mongol peace, enabled the spread of technologies, commodities, and culture between China and the West.",
+      "Kublai expanded the Grand Canal from southern China to Daidu in the north.",
+      "Mongol rule was cosmopolitan under Kublai Khan.",
+      "He welcomed foreign visitors to his court, such as the Venetian merchant Marco Polo, who wrote the most influential European account of Yuan China.",
+      "Marco Polo's travels would later inspire many others like Christopher Columbus to chart a passage to the Far East in search of its legendary wealth."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57265642f1498d1400e8dc68",
+    "title": "Black_Death",
+    "question": "How many people died of plague in Paris in 1466?",
+    "sentences": [
+      "In 1466, perhaps 40,000 people died of the plague in Paris.",
+      "During the 16th and 17th centuries, the plague was present in Paris around 30 per cent of the time.",
+      "The Black Death ravaged Europe for three years before it continued on into Russia, where the disease was present somewhere in the country 25 times between 1350 to 1490.",
+      "Plague epidemics ravaged London in 1563, 1593, 1603, 1625, 1636, and 1665, reducing its population by 10 to 30% during those years.",
+      "Over 10% of Amsterdam's population died in 1623–25, and again in 1635–36, 1655, and 1664.",
+      "Plague occurred in Venice 22 times between 1361 and 1528.",
+      "The plague of 1576–77 killed 50,000 in Venice, almost a third of the population.",
+      "Late outbreaks in central Europe included the Italian Plague of 1629–1631, which is associated with troop movements during the Thirty Years' War, and the Great Plague of Vienna in 1679.",
+      "Over 60% of Norway's population died in 1348–50.",
+      "The last plague outbreak ravaged Oslo in 1654."
+    ],
+    "accepted": [
+      [
+        "40,000",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad547945b96ef001a10ac1a",
+    "title": "Computational_complexity_theory",
+    "question": "What two resources are uncommonly consumed by alternate models and are typically known to vary?",
+    "sentences": [
+      "Many machine models different from the standard multi-tape Turing machines have been proposed in the literature, for example random access machines.",
+      "Perhaps surprisingly, each of these models can be converted to another without providing any extra computational power.",
+      "The time and memory consumption of these alternate models may vary.",
+      "What all these models have in common is that the machines operate deterministically."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad50c9f5b96ef001a10aae1",
+    "title": "Warsaw",
+    "question": "How much of Europe's population was Jewish?",
+    "sentences": [
+      "After the German Invasion of Poland on 1 September 1939 began the Second World War, Warsaw was defended till September 27.",
+      "Central Poland, including Warsaw, came under the rule of the General Government, a German Nazi colonial administration.",
+      "All higher education institutions were immediately closed and Warsaw's entire Jewish population – several hundred thousand, some 30% of the city – herded into the Warsaw Ghetto.",
+      "The city would become the centre of urban resistance to Nazi rule in occupied Europe.",
+      "When the order came to annihilate the ghetto as part of Hitler's \"Final Solution\" on 19 April 1943, Jewish fighters launched the Warsaw Ghetto Uprising.",
+      "Despite being heavily outgunned and outnumbered, the Ghetto held out for almost a month.",
+      "When the fighting ended, almost all survivors were massacred, with only a few managing to escape or hide."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad28253d7d075001a429836",
+    "title": "Rhine",
+    "question": "How wide is the second east-west shipping route?",
+    "sentences": [
+      "The Lower Rhine flows through North Rhine-Westphalia.",
+      "Its banks are usually heavily populated and industrialized, in particular the agglomerations Cologne, Düsseldorf and Ruhr area.",
+      "Here the Rhine flows through the largest conurbation in Germany, the Rhine-Ruhr region.",
+      "One of the most important cities in this region is Duisburg with the largest river port in Europe (Duisport).",
+      "The region downstream of Duisburg is more agricultural.",
+      "In Wesel, 30 km downstream of Duisburg, is located the western end of the second east-west shipping route, the Wesel-Datteln Canal, which runs parallel to the Lippe.",
+      "Between Emmerich and Cleves the Emmerich Rhine Bridge, the longest suspension bridge in Germany, crosses the 400 m wide river.",
+      "Near Krefeld, the river crosses the Uerdingen line, the line which separates the areas where Low German and High German are spoken."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "56e181d9e3433e1400422fa1",
+    "title": "Computational_complexity_theory",
+    "question": "What is the name of the alphabet is most commonly used in a problem instance?",
+    "sentences": [
+      "When considering computational problems, a problem instance is a string over an alphabet.",
+      "Usually, the alphabet is taken to be the binary alphabet (i.e., the set {0,1}), and thus the strings are bitstrings.",
+      "As in a real-world computer, mathematical objects other than bitstrings must be suitably encoded.",
+      "For example, integers can be represented in binary notation, and graphs can be encoded directly via their adjacency matrices, or by encoding their adjacency lists in binary."
+    ],
+    "accepted": [
+      [
+        "binary alphabet",
+        1
+      ],
+      [
+        "binary",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a2eccc9a83784001a7d24a3",
+    "title": "Black_Death",
+    "question": "In what year did Samuel K. Cohn, Jr.  read Graham Twigg's major work?",
+    "sentences": [
+      "The plague theory was first significantly challenged by the work of British bacteriologist J.",
+      "F.",
+      "D.",
+      "Shrewsbury in 1970, who noted that the reported rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague, leading him to conclude that contemporary accounts were exaggerations.",
+      "In 1984 zoologist Graham Twigg produced the first major work to challenge the bubonic plague theory directly, and his doubts about the identity of the Black Death have been taken up by a number of authors, including Samuel K.",
+      "Cohn, Jr.",
+      "(2002), David Herlihy (1997), and Susan Scott and Christopher Duncan (2001)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0403c77cf76001a686eed",
+    "title": "Scottish_Parliament",
+    "question": "The bill is submitted to whom before it is passed?",
+    "sentences": [
+      "Royal assent: After the bill has been passed, the Presiding Officer submits it to the Monarch for royal assent and it becomes an Act of the Scottish Parliament.",
+      "However he cannot do so until a 4-week period has elapsed, during which the Law Officers of the Scottish Government or UK Government can refer the bill to the Supreme Court of the United Kingdom for a ruling on whether it is within the powers of the Parliament.",
+      "Acts of the Scottish Parliament do not begin with a conventional enacting formula.",
+      "Instead they begin with a phrase that reads: \"The Bill for this Act of the Scottish Parliament was passed by the Parliament on [Date] and received royal assent on [Date]\"."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57339902d058e614000b5e71",
+    "title": "Warsaw",
+    "question": "How many items is the University Library home to?",
+    "sentences": [
+      "Another important library – the University Library, founded in 1816, is home to over two million items.",
+      "The building was designed by architects Marek Budzyński and Zbigniew Badowski and opened on 15 December 1999.",
+      "It is surrounded by green.",
+      "The University Library garden, designed by Irena Bajerska, was opened on 12 June 2002.",
+      "It is one of the largest and most beautiful roof gardens in Europe with an area of more than 10,000 m2 (107,639.10 sq ft), and plants covering 5,111 m2 (55,014.35 sq ft).",
+      "As the university garden it is open to the public every day."
+    ],
+    "accepted": [
+      [
+        "over two million",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad4f4d95b96ef001a10a792",
+    "title": "Warsaw",
+    "question": "Who is Miasta has the power of legislative action?",
+    "sentences": [
+      "Legislative power in Warsaw is vested in a unicameral Warsaw City Council (Rada Miasta), which comprises 60 members.",
+      "Council members are elected directly every four years.",
+      "Like most legislative bodies, the City Council divides itself into committees which have the oversight of various functions of the city government.",
+      "Bills passed by a simple majority are sent to the mayor (the President of Warsaw), who may sign them into law.",
+      "If the mayor vetoes a bill, the Council has 30 days to override the veto by a two-thirds majority vote."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572f57c704bcaa1900d7686d",
+    "title": "Rhine",
+    "question": "The Rhine forms an inland delta into which lake?",
+    "sentences": [
+      "The mouth of the Rhine into Lake Constance forms an inland delta.",
+      "The delta is delimited in the West by the Alter Rhein (\"Old Rhine\") and in the East by a modern canalized section.",
+      "Most of the delta is a nature reserve and bird sanctuary.",
+      "It includes the Austrian towns of Gaißau, Höchst and Fußach.",
+      "The natural Rhine originally branched into at least two arms and formed small islands by precipitating sediments.",
+      "In the local Alemannic dialect, the singular is pronounced \"Isel\" and this is also the local pronunciation of Esel (\"Donkey\").",
+      "Many local fields have an official name containing this element."
+    ],
+    "accepted": [
+      [
+        "Lake Constance",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad27d5dd7d075001a4296be",
+    "title": "Rhine",
+    "question": "What formation was created because the erosion ceased?",
+    "sentences": [
+      "Between Bingen and Bonn, the Middle Rhine flows through the Rhine Gorge, a formation which was created by erosion.",
+      "The rate of erosion equaled the uplift in the region, such that the river was left at about its original level while the surrounding lands raised.",
+      "The gorge is quite deep and is the stretch of the river which is known for its many castles and vineyards.",
+      "It is a UNESCO World Heritage Site (2002) and known as \"the Romantic Rhine\", with more than 40 castles and fortresses from the Middle Ages and many quaint and lovely country villages."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5726ea985951b619008f8261",
+    "title": "Pharmacy",
+    "question": "What is consultant pharmacy mainly concerned with?",
+    "sentences": [
+      "Consultant pharmacy practice focuses more on medication regimen review (i.e.",
+      "\"cognitive services\") than on actual dispensing of drugs.",
+      "Consultant pharmacists most typically work in nursing homes, but are increasingly branching into other institutions and non-institutional settings.",
+      "Traditionally consultant pharmacists were usually independent business owners, though in the United States many now work for several large pharmacy management companies (primarily Omnicare, Kindred Healthcare and PharMerica).",
+      "This trend may be gradually reversing as consultant pharmacists begin to work directly with patients, primarily because many elderly people are now taking numerous medications but continue to live outside of institutional settings.",
+      "Some community pharmacies employ consultant pharmacists and/or provide consulting services."
+    ],
+    "accepted": [
+      [
+        "medication regimen review",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad40397604f3c001a3ffd83",
+    "title": "Yuan_dynasty",
+    "question": " What kinds of growth did Kublai discourage?",
+    "sentences": [
+      "Kublai Khan promoted commercial, scientific, and cultural growth.",
+      "He supported the merchants of the Silk Road trade network by protecting the Mongol postal system, constructing infrastructure, providing loans that financed trade caravans, and encouraging the circulation of paper banknotes (鈔, Chao).",
+      "Pax Mongolica, Mongol peace, enabled the spread of technologies, commodities, and culture between China and the West.",
+      "Kublai expanded the Grand Canal from southern China to Daidu in the north.",
+      "Mongol rule was cosmopolitan under Kublai Khan.",
+      "He welcomed foreign visitors to his court, such as the Venetian merchant Marco Polo, who wrote the most influential European account of Yuan China.",
+      "Marco Polo's travels would later inspire many others like Christopher Columbus to chart a passage to the Far East in search of its legendary wealth."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ce4164eec6b001a80a682",
+    "title": "Pharmacy",
+    "question": "What do clinical pharmacists not participate in?",
+    "sentences": [
+      "Pharmacists provide direct patient care services that optimizes the use of medication and promotes health, wellness, and disease prevention.",
+      "Clinical pharmacists care for patients in all health care settings, but the clinical pharmacy movement initially began inside hospitals and clinics.",
+      "Clinical pharmacists often collaborate with physicians and other healthcare professionals to improve pharmaceutical care.",
+      "Clinical pharmacists are now an integral part of the interdisciplinary approach to patient care.",
+      "They often participate in patient care rounds drug product selection."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d8d65b96ef001a10a364",
+    "title": "Warsaw",
+    "question": "When did painting activity in the palaces and churches take place in the later decades of?",
+    "sentences": [
+      "Building activity occurred in numerous noble palaces and churches during the later decades of the 17th century.",
+      "One of the best examples of this architecture are Krasiński Palace (1677–1683), Wilanów Palace (1677–1696) and St.",
+      "Kazimierz Church (1688–1692).",
+      "The most impressive examples of rococo architecture are Czapski Palace (1712–1721), Palace of the Four Winds (1730s) and Visitationist Church (façade 1728–1761).",
+      "The neoclassical architecture in Warsaw can be described by the simplicity of the geometrical forms teamed with a great inspiration from the Roman period.",
+      "Some of the best examples of the neoclassical style are the Palace on the Water (rebuilt 1775–1795), Królikarnia (1782–1786), Carmelite Church (façade 1761–1783) and Evangelical Holy Trinity Church (1777–1782).",
+      "The economic growth during the first years of Congress Poland caused a rapid rise architecture.",
+      "The Neoclassical revival affected all aspects of architecture, the most notable are the Great Theater (1825–1833) and buildings located at Bank Square (1825–1828)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57264cc6dd62a815002e80e7",
+    "title": "Black_Death",
+    "question": "What did Gasquet's book blame the plague on?",
+    "sentences": [
+      "The historian Francis Aidan Gasquet wrote about the 'Great Pestilence' in 1893 and suggested that \"it would appear to be some form of the ordinary Eastern or bubonic plague\".",
+      "He was able to adopt the epidemiology of the bubonic plague for the Black Death for the second edition in 1908, implicating rats and fleas in the process, and his interpretation was widely accepted for other ancient and medieval epidemics, such as the Justinian plague that was prevalent in the Eastern Roman Empire from 541 to 700 CE."
+    ],
+    "accepted": [
+      [
+        "rats and fleas",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "56e181d9e3433e1400422fa4",
+    "title": "Computational_complexity_theory",
+    "question": "What is one way in which graphs can be encoded? ",
+    "sentences": [
+      "When considering computational problems, a problem instance is a string over an alphabet.",
+      "Usually, the alphabet is taken to be the binary alphabet (i.e., the set {0,1}), and thus the strings are bitstrings.",
+      "As in a real-world computer, mathematical objects other than bitstrings must be suitably encoded.",
+      "For example, integers can be represented in binary notation, and graphs can be encoded directly via their adjacency matrices, or by encoding their adjacency lists in binary."
+    ],
+    "accepted": [
+      [
+        "adjacency matrices",
+        3
+      ],
+      [
+        "directly via their adjacency matrices",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5729f8516aef05140015516c",
+    "title": "Immune_system",
+    "question": "Newborns are vulnerable to infection because they have no previous exposure to what?",
+    "sentences": [
+      "Newborn infants have no prior exposure to microbes and are particularly vulnerable to infection.",
+      "Several layers of passive protection are provided by the mother.",
+      "During pregnancy, a particular type of antibody, called IgG, is transported from mother to baby directly across the placenta, so human babies have high levels of antibodies even at birth, with the same range of antigen specificities as their mother.",
+      "Breast milk or colostrum also contains antibodies that are transferred to the gut of the infant and protect against bacterial infections until the newborn can synthesize its own antibodies.",
+      "This is passive immunity because the fetus does not actually make any memory cells or antibodies—it only borrows them.",
+      "This passive immunity is usually short-term, lasting from a few days up to several months.",
+      "In medicine, protective passive immunity can also be transferred artificially from one individual to another via antibody-rich serum."
+    ],
+    "accepted": [
+      [
+        "microbes",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5728827b2ca10214002da42e",
+    "title": "Yuan_dynasty",
+    "question": "When did the Il-khanate experiment with paper money?",
+    "sentences": [
+      "One of the more notable applications of printing technology was the chao, the paper money of the Yuan.",
+      "Chao were made from the bark of mulberry trees.",
+      "The Yuan government used woodblocks to print paper money, but switched to bronze plates in 1275.",
+      "The Mongols experimented with establishing the Chinese-style paper monetary system in Mongol-controlled territories outside of China.",
+      "The Yuan minister Bolad was sent to Iran, where he explained Yuan paper money to the Il-khanate court of Gaykhatu.",
+      "The Il-khanate government issued paper money in 1294, but public distrust of the exotic new currency doomed the experiment."
+    ],
+    "accepted": [
+      [
+        "1294",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "56e1dc62cd28a01900c67bce",
+    "title": "Computational_complexity_theory",
+    "question": "In what theoretical machine is it confirmed that a problem in P belies membership in the NP class?",
+    "sentences": [
+      "The complexity class P is often seen as a mathematical abstraction modeling those computational tasks that admit an efficient algorithm.",
+      "This hypothesis is called the Cobham–Edmonds thesis.",
+      "The complexity class NP, on the other hand, contains many problems that people would like to solve efficiently, but for which no efficient algorithm is known, such as the Boolean satisfiability problem, the Hamiltonian path problem and the vertex cover problem.",
+      "Since deterministic Turing machines are special non-deterministic Turing machines, it is easily observed that each problem in P is also member of the class NP."
+    ],
+    "accepted": [
+      [
+        "Turing machines",
+        3
+      ],
+      [
+        "deterministic Turing machines",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "56e1ce08e3433e14004231a4",
+    "title": "Computational_complexity_theory",
+    "question": "The complexity of problems often depends on what?",
+    "sentences": [
+      "This motivates the concept of a problem being hard for a complexity class.",
+      "A problem X is hard for a class of problems C if every problem in C can be reduced to X.",
+      "Thus no problem in C is harder than X, since an algorithm for X allows us to solve any problem in C.",
+      "Of course, the notion of hard problems depends on the type of reduction being used.",
+      "For complexity classes larger than P, polynomial-time reductions are commonly used.",
+      "In particular, the set of problems that are hard for NP is the set of NP-hard problems."
+    ],
+    "accepted": [
+      [
+        "the type of reduction being used",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "56e1c7e2cd28a01900c67b76",
+    "title": "Computational_complexity_theory",
+    "question": "Within what variable is L constrained according to the space hierarchy theorem?",
+    "sentences": [
+      "The time and space hierarchy theorems form the basis for most separation results of complexity classes.",
+      "For instance, the time hierarchy theorem tells us that P is strictly contained in EXPTIME, and the space hierarchy theorem tells us that L is strictly contained in PSPACE."
+    ],
+    "accepted": [
+      [
+        "PSPACE",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a6ce6164eec6b001a80a69d",
+    "title": "Pharmacy",
+    "question": "What is the secondary reason consulting pharmacists are increasingly working directly with patients?",
+    "sentences": [
+      "Consultant pharmacy practice focuses more on medication regimen review (i.e.",
+      "\"cognitive services\") than on actual dispensing of drugs.",
+      "Consultant pharmacists most typically work in nursing homes, but are increasingly branching into other institutions and non-institutional settings.",
+      "Traditionally consultant pharmacists were usually independent business owners, though in the United States many now work for several large pharmacy management companies (primarily Omnicare, Kindred Healthcare and PharMerica).",
+      "This trend may be gradually reversing as consultant pharmacists begin to work directly with patients, primarily because many elderly people are now taking numerous medications but continue to live outside of institutional settings.",
+      "Some community pharmacies employ consultant pharmacists and/or provide consulting services."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5726dcbddd62a815002e9323",
+    "title": "Pharmacy",
+    "question": "What stature did pharmacists have in the pre-Heian Imperial court?",
+    "sentences": [
+      "In Japan, at the end of the Asuka period (538–710) and the early Nara period (710–794), the men who fulfilled roles similar to those of modern pharmacists were highly respected.",
+      "The place of pharmacists in society was expressly defined in the Taihō Code (701) and re-stated in the Yōrō Code (718).",
+      "Ranked positions in the pre-Heian Imperial court were established; and this organizational structure remained largely intact until the Meiji Restoration (1868).",
+      "In this highly stable hierarchy, the pharmacists—and even pharmacist assistants—were assigned status superior to all others in health-related fields such as physicians and acupuncturists.",
+      "In the Imperial household, the pharmacist was even ranked above the two personal physicians of the Emperor."
+    ],
+    "accepted": [
+      [
+        "status superior to all others in health-related fields such as physicians and acupuncturists",
+        3
+      ],
+      [
+        "Ranked positions",
+        2
+      ],
+      [
+        "status superior to all others in health-related fields",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a665870846392001a1e1af6",
+    "title": "Civil_disobedience",
+    "question": "What did Ghandi think that using your conscience accomplished?",
+    "sentences": [
+      "Non-revolutionary civil disobedience is a simple disobedience of laws on the grounds that they are judged \"wrong\" by an individual conscience, or as part of an effort to render certain laws ineffective, to cause their repeal, or to exert pressure to get one's political wishes on some other issue.",
+      "Revolutionary civil disobedience is more of an active attempt to overthrow a government (or to change cultural traditions, social customs, religious beliefs, etc...revolution doesn't have to be political, i.e.",
+      "\"cultural revolution\", it simply implies sweeping and widespread change to a section of the social fabric).",
+      "Gandhi's acts have been described as revolutionary civil disobedience.",
+      "It has been claimed that the Hungarians under Ferenc Deák directed revolutionary civil disobedience against the Austrian government.",
+      "Thoreau also wrote of civil disobedience accomplishing \"peaceable revolution.\" Howard Zinn, Harvey Wheeler, and others have identified the right espoused in The Declaration of Independence to \"alter or abolish\" an unjust government to be a principle of civil disobedience."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a2eccc9a83784001a7d24a2",
+    "title": "Black_Death",
+    "question": "Who came up with the term Black Death?",
+    "sentences": [
+      "The plague theory was first significantly challenged by the work of British bacteriologist J.",
+      "F.",
+      "D.",
+      "Shrewsbury in 1970, who noted that the reported rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague, leading him to conclude that contemporary accounts were exaggerations.",
+      "In 1984 zoologist Graham Twigg produced the first major work to challenge the bubonic plague theory directly, and his doubts about the identity of the Black Death have been taken up by a number of authors, including Samuel K.",
+      "Cohn, Jr.",
+      "(2002), David Herlihy (1997), and Susan Scott and Christopher Duncan (2001)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572905ce1d04691400778f85",
+    "title": "Immune_system",
+    "question": "When a pathogen has been eaten by a phagocyte it becomes trapped in what vesicle?",
+    "sentences": [
+      "Phagocytosis is an important feature of cellular innate immunity performed by cells called 'phagocytes' that engulf, or eat, pathogens or particles.",
+      "Phagocytes generally patrol the body searching for pathogens, but can be called to specific locations by cytokines.",
+      "Once a pathogen has been engulfed by a phagocyte, it becomes trapped in an intracellular vesicle called a phagosome, which subsequently fuses with another vesicle called a lysosome to form a phagolysosome.",
+      "The pathogen is killed by the activity of digestive enzymes or following a respiratory burst that releases free radicals into the phagolysosome.",
+      "Phagocytosis evolved as a means of acquiring nutrients, but this role was extended in phagocytes to include engulfment of pathogens as a defense mechanism.",
+      "Phagocytosis probably represents the oldest form of host defense, as phagocytes have been identified in both vertebrate and invertebrate animals."
+    ],
+    "accepted": [
+      [
+        "phagosome",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5ad4081b604f3c001a3ffed9",
+    "title": "Yuan_dynasty",
+    "question": "The Yuan was the first time all of Japan was ruled by whom?",
+    "sentences": [
+      "The Yuan dynasty was the first time that non-native Chinese people ruled all of China.",
+      "In the historiography of Mongolia, it is generally considered to be the continuation of the Mongol Empire.",
+      "Mongols are widely known to worship the Eternal Heaven, and according to the traditional Mongolian ideology Yuan is considered to be \"the beginning of an infinite number of beings, the foundation of peace and happiness, state power, the dream of many peoples, besides it there is nothing great or precious.\" In traditional historiography of China, on the other hand, the Yuan dynasty is usually considered to be the legitimate dynasty between the Song dynasty and the Ming dynasty.",
+      "Note, however, Yuan dynasty is traditionally often extended to cover the Mongol Empire before Kublai Khan's formal establishment of the Yuan in 1271, partly because Kublai had his grandfather Genghis Khan placed on the official record as the founder of the dynasty or Taizu (Chinese: 太祖).",
+      "Despite the traditional historiography as well as the official views (including the government of the Ming dynasty which overthrew the Yuan dynasty), there also exist Chinese people[who?] who did not consider the Yuan dynasty as a legitimate dynasty of China, but rather as a period of foreign domination.",
+      "The latter believe that Han Chinese were treated as second-class citizens,[citation needed] and that China stagnated economically and scientifically."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5727aec03acd2414000de992",
+    "title": "Harvard_University",
+    "question": "What is the size of the school's endowment?",
+    "sentences": [
+      "The University is organized into eleven separate academic units—ten faculties and the Radcliffe Institute for Advanced Study—with campuses throughout the Boston metropolitan area: its 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, approximately 3 miles (5 km) northwest of Boston; the business school and athletics facilities, including Harvard Stadium, are located across the Charles River in the Allston neighborhood of Boston and the medical, dental, and public health schools are in the Longwood Medical Area.",
+      "Harvard's $37.6 billion financial endowment is the largest of any academic institution."
+    ],
+    "accepted": [
+      [
+        "$37.6 billion",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57265e11708984140094c3bc",
+    "title": "1973_oil_crisis",
+    "question": "Which year did the price of oil drop to $10 per barrel?",
+    "sentences": [
+      "OPEC soon lost its preeminent position, and in 1981, its production was surpassed by that of other countries.",
+      "Additionally, its own member nations were divided.",
+      "Saudi Arabia, trying to recover market share, increased production, pushing prices down, shrinking or eliminating profits for high-cost producers.",
+      "The world price, which had peaked during the 1979 energy crisis at nearly $40 per barrel, decreased during the 1980s to less than $10 per barrel.",
+      "Adjusted for inflation, oil briefly fell back to pre-1973 levels.",
+      "This \"sale\" price was a windfall for oil-importing nations, both developing and developed."
+    ],
+    "accepted": [
+      [
+        "1980s",
+        3
+      ],
+      [
+        "during the 1980s",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5ad407de604f3c001a3ffebb",
+    "title": "Yuan_dynasty",
+    "question": "What astronomer hated Kublai?",
+    "sentences": [
+      "The Yuan undertook extensive public works.",
+      "Among Kublai Khan's top engineers and scientists was the astronomer Guo Shoujing, who was tasked with many public works projects and helped the Yuan reform the lunisolar calendar to provide an accuracy of 365.2425 days of the year, which was only 26 seconds off the modern Gregorian calendar's measurement.",
+      "Road and water communications were reorganized and improved.",
+      "To provide against possible famines, granaries were ordered built throughout the empire.",
+      "The city of Beijing was rebuilt with new palace grounds that included artificial lakes, hills and mountains, and parks.",
+      "During the Yuan period, Beijing became the terminus of the Grand Canal of China, which was completely renovated.",
+      "These commercially oriented improvements encouraged overland and maritime commerce throughout Asia and facilitated direct Chinese contacts with Europe.",
+      "Chinese travelers to the West were able to provide assistance in such areas as hydraulic engineering.",
+      "Contacts with the West also brought the introduction to China of a major food crop, sorghum, along with other foreign food products and methods of preparation."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fc6f204bcaa1900d76cf5",
+    "title": "Scottish_Parliament",
+    "question": "Where is much of the work of the Scottish Parliament done?",
+    "sentences": [
+      "Much of the work of the Scottish Parliament is done in committee.",
+      "The role of committees is stronger in the Scottish Parliament than in other parliamentary systems, partly as a means of strengthening the role of backbenchers in their scrutiny of the government and partly to compensate for the fact that there is no revising chamber.",
+      "The principal role of committees in the Scottish Parliament is to take evidence from witnesses, conduct inquiries and scrutinise legislation.",
+      "Committee meetings take place on Tuesday, Wednesday and Thursday morning when Parliament is sitting.",
+      "Committees can also meet at other locations throughout Scotland."
+    ],
+    "accepted": [
+      [
+        "committee",
+        0
+      ],
+      [
+        "in committee",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad53b9d5b96ef001a10abcc",
+    "title": "Computational_complexity_theory",
+    "question": "What answer denotes that a solution has accepted an input string?",
+    "sentences": [
+      "Decision problems are one of the central objects of study in computational complexity theory.",
+      "A decision problem is a special type of computational problem whose answer is either yes or no, or alternately either 1 or 0.",
+      "A decision problem can be viewed as a formal language, where the members of the language are instances whose output is yes, and the non-members are those instances whose output is no.",
+      "The objective is to decide, with the aid of an algorithm, whether a given input string is a member of the formal language under consideration.",
+      "If the algorithm deciding this problem returns the answer yes, the algorithm is said to accept the input string, otherwise it is said to reject the input."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728f3724b864d1900165118",
+    "title": "Immune_system",
+    "question": "What virus did Walter Reed discover?",
+    "sentences": [
+      "Immunology is a science that examines the structure and function of the immune system.",
+      "It originates from medicine and early studies on the causes of immunity to disease.",
+      "The earliest known reference to immunity was during the plague of Athens in 430 BC.",
+      "Thucydides noted that people who had recovered from a previous bout of the disease could nurse the sick without contracting the illness a second time.",
+      "In the 18th century, Pierre-Louis Moreau de Maupertuis made experiments with scorpion venom and observed that certain dogs and mice were immune to this venom.",
+      "This and other observations of acquired immunity were later exploited by Louis Pasteur in his development of vaccination and his proposed germ theory of disease.",
+      "Pasteur's theory was in direct opposition to contemporary theories of disease, such as the miasma theory.",
+      "It was not until Robert Koch's 1891 proofs, for which he was awarded a Nobel Prize in 1905, that microorganisms were confirmed as the cause of infectious disease.",
+      "Viruses were confirmed as human pathogens in 1901, with the discovery of the yellow fever virus by Walter Reed."
+    ],
+    "accepted": [
+      [
+        "yellow fever virus",
+        8
+      ],
+      [
+        "yellow fever",
+        8
+      ]
+    ]
+  },
+  {
+    "id": "5a82458131013a001a33538b",
+    "title": "Harvard_University",
+    "question": "What Union is Antonis Samaras a part of?",
+    "sentences": [
+      "Politics: U.N.",
+      "Secretary General Ban Ki-moon; American political leaders John Hancock, John Adams, John Quincy Adams, Rutherford B.",
+      "Hayes, Theodore Roosevelt, Franklin D.",
+      "Roosevelt, John F.",
+      "Kennedy, Al Gore, George W.",
+      "Bush and Barack Obama; Chilean President Sebastián Piñera; Colombian President Juan Manuel Santos; Costa Rican President José María Figueres; Mexican Presidents Felipe Calderón, Carlos Salinas de Gortari and Miguel de la Madrid; Mongolian President Tsakhiagiin Elbegdorj; Peruvian President Alejandro Toledo; Taiwanese President Ma Ying-jeou; Canadian Governor General David Lloyd Johnston; Indian Member of Parliament Jayant Sinha; Albanian Prime Minister Fan S.",
+      "Noli; Canadian Prime Ministers Mackenzie King and Pierre Trudeau; Greek Prime Minister Antonis Samaras; Israeli Prime Minister Benjamin Netanyahu; former Pakistani Prime Minister Benazir Bhutto; U.",
+      "S.",
+      "Secretary of Housing and Urban Development Shaun Donovan; Canadian political leader Michael Ignatieff; Pakistani Members of Provincial Assembly Murtaza Bhutto and Sanam Bhutto; Bangladesh Minister of Finance Abul Maal Abdul Muhith; President of Puntland Abdiweli Mohamed Ali; U.S.",
+      "Ambassador to the European Union Anthony Luzzatto Gardner."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67986af038b7001ab0c311",
+    "title": "Private_school",
+    "question": "What are most public schools not a part of?",
+    "sentences": [
+      "Ergänzungsschulen are secondary or post-secondary (non-tertiary) schools, which are run by private individuals, private organizations or rarely, religious groups and offer a type of education which is not available at public schools.",
+      "Most of these schools are vocational schools.",
+      "However, these vocational schools are not part of the German dual education system.",
+      "Ergänzungsschulen have the freedom to operate outside of government regulation and are funded in whole by charging their students tuition fees."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6cb89e4eec6b001a80a642",
+    "title": "Pharmacy",
+    "question": "What is the name of the German translation of Dioscorides' book?",
+    "sentences": [
+      "In Ancient Greece, Diocles of Carystus (4th century BC) was one of several men studying the medicinal properties of plants.",
+      "He wrote several treatises on the topic.",
+      "The Greek physician Pedanius Dioscorides is famous for writing a five volume book in his native Greek Περί ύλης ιατρικής in the 1st century AD.",
+      "The Latin translation De Materia Medica (Concerning medical substances) was used a basis for many medieval texts, and was built upon by many middle eastern scientists during the Islamic Golden Age.",
+      "The title coined the term materia medica."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a82458131013a001a33538a",
+    "title": "Harvard_University",
+    "question": "Where did Barack Obama give his last speech in 2016?",
+    "sentences": [
+      "Politics: U.N.",
+      "Secretary General Ban Ki-moon; American political leaders John Hancock, John Adams, John Quincy Adams, Rutherford B.",
+      "Hayes, Theodore Roosevelt, Franklin D.",
+      "Roosevelt, John F.",
+      "Kennedy, Al Gore, George W.",
+      "Bush and Barack Obama; Chilean President Sebastián Piñera; Colombian President Juan Manuel Santos; Costa Rican President José María Figueres; Mexican Presidents Felipe Calderón, Carlos Salinas de Gortari and Miguel de la Madrid; Mongolian President Tsakhiagiin Elbegdorj; Peruvian President Alejandro Toledo; Taiwanese President Ma Ying-jeou; Canadian Governor General David Lloyd Johnston; Indian Member of Parliament Jayant Sinha; Albanian Prime Minister Fan S.",
+      "Noli; Canadian Prime Ministers Mackenzie King and Pierre Trudeau; Greek Prime Minister Antonis Samaras; Israeli Prime Minister Benjamin Netanyahu; former Pakistani Prime Minister Benazir Bhutto; U.",
+      "S.",
+      "Secretary of Housing and Urban Development Shaun Donovan; Canadian political leader Michael Ignatieff; Pakistani Members of Provincial Assembly Murtaza Bhutto and Sanam Bhutto; Bangladesh Minister of Finance Abul Maal Abdul Muhith; President of Puntland Abdiweli Mohamed Ali; U.S.",
+      "Ambassador to the European Union Anthony Luzzatto Gardner."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5727c8863acd2414000dec4b",
+    "title": "Harvard_University",
+    "question": "Along what geographic feature are nine residential houses located?",
+    "sentences": [
+      "Harvard's 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, about 3 miles (5 km) west-northwest of the State House in downtown Boston, and extends into the surrounding Harvard Square neighborhood.",
+      "Harvard Yard itself contains the central administrative offices and main libraries of the university, academic buildings including Sever Hall and University Hall, Memorial Church, and the majority of the freshman dormitories.",
+      "Sophomore, junior, and senior undergraduates live in twelve residential Houses, nine of which are south of Harvard Yard along or near the Charles River.",
+      "The other three are located in a residential neighborhood half a mile northwest of the Yard at the Quadrangle (commonly referred to as the Quad), which formerly housed Radcliffe College students until Radcliffe merged its residential system with Harvard.",
+      "Each residential house contains rooms for undergraduates, House masters, and resident tutors, as well as a dining hall and library.",
+      "The facilities were made possible by a gift from Yale University alumnus Edward Harkness."
+    ],
+    "accepted": [
+      [
+        "Charles River",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5727aec03acd2414000de995",
+    "title": "Harvard_University",
+    "question": "What is the name of the area that the main campus is centered in Cambridge?",
+    "sentences": [
+      "The University is organized into eleven separate academic units—ten faculties and the Radcliffe Institute for Advanced Study—with campuses throughout the Boston metropolitan area: its 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, approximately 3 miles (5 km) northwest of Boston; the business school and athletics facilities, including Harvard Stadium, are located across the Charles River in the Allston neighborhood of Boston and the medical, dental, and public health schools are in the Longwood Medical Area.",
+      "Harvard's $37.6 billion financial endowment is the largest of any academic institution."
+    ],
+    "accepted": [
+      [
+        "Harvard Yard",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad0403c77cf76001a686eee",
+    "title": "Scottish_Parliament",
+    "question": "The acts of what government begin with a conventional enacting formula?",
+    "sentences": [
+      "Royal assent: After the bill has been passed, the Presiding Officer submits it to the Monarch for royal assent and it becomes an Act of the Scottish Parliament.",
+      "However he cannot do so until a 4-week period has elapsed, during which the Law Officers of the Scottish Government or UK Government can refer the bill to the Supreme Court of the United Kingdom for a ruling on whether it is within the powers of the Parliament.",
+      "Acts of the Scottish Parliament do not begin with a conventional enacting formula.",
+      "Instead they begin with a phrase that reads: \"The Bill for this Act of the Scottish Parliament was passed by the Parliament on [Date] and received royal assent on [Date]\"."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5729fd111d046914007796a8",
+    "title": "Immune_system",
+    "question": "What is a kind of defense response that makes the entire plant resistant to a particular agent?",
+    "sentences": [
+      "Unlike animals, plants lack phagocytic cells, but many plant immune responses involve systemic chemical signals that are sent through a plant.",
+      "Individual plant cells respond to molecules associated with pathogens known as Pathogen-associated molecular patterns or PAMPs.",
+      "When a part of a plant becomes infected, the plant produces a localized hypersensitive response, whereby cells at the site of infection undergo rapid apoptosis to prevent the spread of the disease to other parts of the plant.",
+      "Systemic acquired resistance (SAR) is a type of defensive response used by plants that renders the entire plant resistant to a particular infectious agent.",
+      "RNA silencing mechanisms are particularly important in this systemic response as they can block virus replication."
+    ],
+    "accepted": [
+      [
+        "Systemic acquired resistance (SAR)",
+        3
+      ],
+      [
+        "Systemic acquired resistance",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572878942ca10214002da3a2",
+    "title": "Yuan_dynasty",
+    "question": "What encouraged trade under the Yuan?",
+    "sentences": [
+      "A rich cultural diversity developed during the Yuan dynasty.",
+      "The major cultural achievements were the development of drama and the novel and the increased use of the written vernacular.",
+      "The political unity of China and much of central Asia promoted trade between East and West.",
+      "The Mongols' extensive West Asian and European contacts produced a fair amount of cultural exchange.",
+      "The other cultures and peoples in the Mongol World Empire also very much influenced China.",
+      "It had significantly eased trade and commerce across Asia until its decline; the communications between Yuan dynasty and its ally and subordinate in Persia, the Ilkhanate, encouraged this development.",
+      "Buddhism had a great influence in the Yuan government, and the Tibetan-rite Tantric Buddhism had significantly influenced China during this period.",
+      "The Muslims of the Yuan dynasty introduced Middle Eastern cartography, astronomy, medicine, clothing, and diet in East Asia.",
+      "Eastern crops such as carrots, turnips, new varieties of lemons, eggplants, and melons, high-quality granulated sugar, and cotton were all either introduced or successfully popularized during the Yuan dynasty."
+    ],
+    "accepted": [
+      [
+        "The political unity of China and much of central Asia",
+        2
+      ],
+      [
+        "political unity of China and much of central Asia",
+        2
+      ],
+      [
+        "political unity",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57264845f1498d1400e8db0c",
+    "title": "Black_Death",
+    "question": "What did the Mongol army throw in their catapults?",
+    "sentences": [
+      "Plague was reportedly first introduced to Europe via Genoese traders at the port city of Kaffa in the Crimea in 1347.",
+      "After a protracted siege, during which the Mongol army under Jani Beg was suffering from the disease, the army catapulted the infected corpses over the city walls of Kaffa to infect the inhabitants.",
+      "The Genoese traders fled, taking the plague by ship into Sicily and the south of Europe, whence it spread north.",
+      "Whether or not this hypothesis is accurate, it is clear that several existing conditions such as war, famine, and weather contributed to the severity of the Black Death."
+    ],
+    "accepted": [
+      [
+        "infected corpses",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5733f1784776f41900661577",
+    "title": "French_and_Indian_War",
+    "question": "What was the fort that was being built to be named?",
+    "sentences": [
+      "Even before Washington returned, Dinwiddie had sent a company of 40 men under William Trent to that point, where in the early months of 1754 they began construction of a small stockaded fort.",
+      "Governor Duquesne sent additional French forces under Claude-Pierre Pecaudy de Contrecœur to relieve Saint-Pierre during the same period, and Contrecœur led 500 men south from Fort Venango on April 5, 1754.",
+      "When these forces arrived at the fort on April 16, Contrecœur generously allowed Trent's small company to withdraw.",
+      "He purchased their construction tools to continue building what became Fort Duquesne."
+    ],
+    "accepted": [
+      [
+        "Fort Duquesne.",
+        3
+      ],
+      [
+        "Fort Duquesne",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5726f48df1498d1400e8f0de",
+    "title": "Pharmacy",
+    "question": "What are pharmacists forbidden to do?",
+    "sentences": [
+      "In most jurisdictions (such as the United States), pharmacists are regulated separately from physicians.",
+      "These jurisdictions also usually specify that only pharmacists may supply scheduled pharmaceuticals to the public, and that pharmacists cannot form business partnerships with physicians or give them \"kickback\" payments.",
+      "However, the American Medical Association (AMA) Code of Ethics provides that physicians may dispense drugs within their office practices as long as there is no patient exploitation and patients have the right to a written prescription that can be filled elsewhere.",
+      "7 to 10 percent of American physicians practices reportedly dispense drugs on their own."
+    ],
+    "accepted": [
+      [
+        "form business partnerships with physicians or give them \"kickback\" payments",
+        1
+      ],
+      [
+        "form business partnerships with physicians",
+        1
+      ],
+      [
+        "pharmacists cannot form business partnerships with physicians or give them \"kickback\" payments",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad02cfc77cf76001a686ce2",
+    "title": "Scottish_Parliament",
+    "question": "Which parliament has seating arranged in a straight line?",
+    "sentences": [
+      "The debating chamber of the Scottish Parliament has seating arranged in a hemicycle, which reflects the desire to encourage consensus amongst elected members.",
+      "There are 131 seats in the debating chamber.",
+      "Of the total 131 seats, 129 are occupied by the Parliament's elected MSPs and 2 are seats for the Scottish Law Officers – the Lord Advocate and the Solicitor General for Scotland, who are not elected members of the Parliament but are members of the Scottish Government.",
+      "As such the Law Officers may attend and speak in the plenary meetings of the Parliament but, as they are not elected MSPs, cannot vote.",
+      "Members are able to sit anywhere in the debating chamber, but typically sit in their party groupings.",
+      "The First Minister, Scottish cabinet ministers and Law officers sit in the front row, in the middle section of the chamber.",
+      "The largest party in the Parliament sits in the middle of the semicircle, with opposing parties on either side.",
+      "The Presiding Officer, parliamentary clerks and officials sit opposite members at the front of the debating chamber."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad292f0d7d075001a429ad7",
+    "title": "Rhine",
+    "question": "What produces a lot of sedimentation that flows into the surrounding rivers?",
+    "sentences": [
+      "The Rhine-Meuse Delta is a tidal delta, shaped not only by the sedimentation of the rivers, but also by tidal currents.",
+      "This meant that high tide formed a serious risk because strong tidal currents could tear huge areas of land into the sea.",
+      "Before the construction of the Delta Works, tidal influence was palpable up to Nijmegen, and even today, after the regulatory action of the Delta Works, the tide acts far inland.",
+      "At the Waal, for example, the most landward tidal influence can be detected between Brakel and Zaltbommel."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57264845f1498d1400e8db0d",
+    "title": "Black_Death",
+    "question": "Where did the genoese traders bring the plague?",
+    "sentences": [
+      "Plague was reportedly first introduced to Europe via Genoese traders at the port city of Kaffa in the Crimea in 1347.",
+      "After a protracted siege, during which the Mongol army under Jani Beg was suffering from the disease, the army catapulted the infected corpses over the city walls of Kaffa to infect the inhabitants.",
+      "The Genoese traders fled, taking the plague by ship into Sicily and the south of Europe, whence it spread north.",
+      "Whether or not this hypothesis is accurate, it is clear that several existing conditions such as war, famine, and weather contributed to the severity of the Black Death."
+    ],
+    "accepted": [
+      [
+        "Sicily",
+        2
+      ],
+      [
+        "Sicily and the south of Europe",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5727cd0f4b864d1900163d74",
+    "title": "Harvard_University",
+    "question": "What additional benefits are there to surrounding community of expansion?",
+    "sentences": [
+      "Harvard has purchased tracts of land in Allston, a walk across the Charles River from Cambridge, with the intent of major expansion southward.",
+      "The university now owns approximately fifty percent more land in Allston than in Cambridge.",
+      "Proposals to connect the Cambridge campus with the new Allston campus include new and enlarged bridges, a shuttle service and/or a tram.",
+      "Plans also call for sinking part of Storrow Drive (at Harvard's expense) for replacement with park land and pedestrian access to the Charles River, as well as the construction of bike paths, and buildings throughout the Allston campus.",
+      "The institution asserts that such expansion will benefit not only the school, but surrounding community, pointing to such features as the enhanced transit infrastructure, possible shuttles open to the public, and park space which will also be publicly accessible."
+    ],
+    "accepted": [
+      [
+        "enhanced transit infrastructure, possible shuttles open to the public, and park space which will also be publicly accessible.",
+        4
+      ],
+      [
+        "enhanced transit infrastructure, possible shuttles open to the public, and park space which will also be publicly accessible",
+        4
+      ],
+      [
+        "enhanced transit infrastructure, possible shuttles open to the public, and park space",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5ad27d5dd7d075001a4296bc",
+    "title": "Rhine",
+    "question": "In what year was \"the Romantic Rhine\" site built?",
+    "sentences": [
+      "Between Bingen and Bonn, the Middle Rhine flows through the Rhine Gorge, a formation which was created by erosion.",
+      "The rate of erosion equaled the uplift in the region, such that the river was left at about its original level while the surrounding lands raised.",
+      "The gorge is quite deep and is the stretch of the river which is known for its many castles and vineyards.",
+      "It is a UNESCO World Heritage Site (2002) and known as \"the Romantic Rhine\", with more than 40 castles and fortresses from the Middle Ages and many quaint and lovely country villages."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a38bf63a4b263001a8c18fb",
+    "title": "1973_oil_crisis",
+    "question": "What speed did the National Highway Designation Act prevent you from going beyond?",
+    "sentences": [
+      "To help reduce consumption, in 1974 a national maximum speed limit of 55 mph (about 88 km/h) was imposed through the Emergency Highway Energy Conservation Act.",
+      "Development of the Strategic Petroleum Reserve began in 1975, and in 1977 the cabinet-level Department of Energy was created, followed by the National Energy Act of 1978.[citation needed] On November 28, 1995, Bill Clinton signed the National Highway Designation Act, ending the federal 55 mph (89 km/h) speed limit, allowing states to restore their prior maximum speed limit."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad40ac5604f3c001a3fffcb",
+    "title": "Yuan_dynasty",
+    "question": "Why did Confucians hate the medical field?",
+    "sentences": [
+      "The physicians of the Yuan court came from diverse cultures.",
+      "Healers were divided into non-Mongol physicians called otachi and traditional Mongol shamans.",
+      "The Mongols characterized otachi doctors by their use of herbal remedies, which was distinguished from the spiritual cures of Mongol shamanism.",
+      "Physicians received official support from the Yuan government and were given special legal privileges.",
+      "Kublai created the Imperial Academy of Medicine to manage medical treatises and the education of new doctors.",
+      "Confucian scholars were attracted to the medical profession because it ensured a high income and medical ethics were compatible with Confucian virtues."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728e07e3acd2414000e00eb",
+    "title": "Civil_disobedience",
+    "question": "What is the goal of individual civil disobedience?",
+    "sentences": [
+      "Non-revolutionary civil disobedience is a simple disobedience of laws on the grounds that they are judged \"wrong\" by an individual conscience, or as part of an effort to render certain laws ineffective, to cause their repeal, or to exert pressure to get one's political wishes on some other issue.",
+      "Revolutionary civil disobedience is more of an active attempt to overthrow a government (or to change cultural traditions, social customs, religious beliefs, etc...revolution doesn't have to be political, i.e.",
+      "\"cultural revolution\", it simply implies sweeping and widespread change to a section of the social fabric).",
+      "Gandhi's acts have been described as revolutionary civil disobedience.",
+      "It has been claimed that the Hungarians under Ferenc Deák directed revolutionary civil disobedience against the Austrian government.",
+      "Thoreau also wrote of civil disobedience accomplishing \"peaceable revolution.\" Howard Zinn, Harvey Wheeler, and others have identified the right espoused in The Declaration of Independence to \"alter or abolish\" an unjust government to be a principle of civil disobedience."
+    ],
+    "accepted": [
+      [
+        "render certain laws ineffective",
+        0
+      ],
+      [
+        "to render certain laws ineffective, to cause their repeal, or to exert pressure to get one's political wishes on some other issue",
+        0
+      ],
+      [
+        "render certain laws ineffective, to cause their repeal",
+        0
+      ],
+      [
+        "t to render certain laws ineffective, to cause their repeal, or to exert pressure to get one's political wishes on some other issue",
+        0
+      ],
+      [
+        "to render certain laws ineffective,",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5726e5c95951b619008f81ce",
+    "title": "Pharmacy",
+    "question": "What are some other factors a pharmacist must monitor?",
+    "sentences": [
+      "The clinical pharmacist's role involves creating a comprehensive drug therapy plan for patient-specific problems, identifying goals of therapy, and reviewing all prescribed medications prior to dispensing and administration to the patient.",
+      "The review process often involves an evaluation of the appropriateness of the drug therapy (e.g., drug choice, dose, route, frequency, and duration of therapy) and its efficacy.",
+      "The pharmacist must also monitor for potential drug interactions, adverse drug reactions, and assess patient drug allergies while designing and initiating a drug therapy plan."
+    ],
+    "accepted": [
+      [
+        "potential drug interactions, adverse drug reactions",
+        2
+      ],
+      [
+        "potential drug interactions",
+        2
+      ],
+      [
+        "potential drug interactions, adverse drug reactions, and assess patient drug allergies",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5ad54a375b96ef001a10ac4a",
+    "title": "Computational_complexity_theory",
+    "question": "What is the expression used to identify any given series of solutions capable of being solved within time on a deterministic Turing machine?",
+    "sentences": [
+      "For a precise definition of what it means to solve a problem using a given amount of time and space, a computational model such as the deterministic Turing machine is used.",
+      "The time required by a deterministic Turing machine M on input x is the total number of state transitions, or steps, the machine makes before it halts and outputs the answer (\"yes\" or \"no\").",
+      "A Turing machine M is said to operate within time f(n), if the time required by M on each input of length n is at most f(n).",
+      "A decision problem A can be solved in time f(n) if there exists a Turing machine operating in time f(n) that solves the problem.",
+      "Since complexity theory is interested in classifying problems based on their difficulty, one defines sets of problems based on some criteria.",
+      "For instance, the set of problems solvable within time f(n) on a deterministic Turing machine is then denoted by DTIME(f(n))."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572881022ca10214002da419",
+    "title": "Yuan_dynasty",
+    "question": "What department did Kublai create to train doctors?",
+    "sentences": [
+      "The physicians of the Yuan court came from diverse cultures.",
+      "Healers were divided into non-Mongol physicians called otachi and traditional Mongol shamans.",
+      "The Mongols characterized otachi doctors by their use of herbal remedies, which was distinguished from the spiritual cures of Mongol shamanism.",
+      "Physicians received official support from the Yuan government and were given special legal privileges.",
+      "Kublai created the Imperial Academy of Medicine to manage medical treatises and the education of new doctors.",
+      "Confucian scholars were attracted to the medical profession because it ensured a high income and medical ethics were compatible with Confucian virtues."
+    ],
+    "accepted": [
+      [
+        "Imperial Academy of Medicine",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5a2eccc9a83784001a7d249f",
+    "title": "Black_Death",
+    "question": "Who first came up with the bubonic plague theory?",
+    "sentences": [
+      "The plague theory was first significantly challenged by the work of British bacteriologist J.",
+      "F.",
+      "D.",
+      "Shrewsbury in 1970, who noted that the reported rates of mortality in rural areas during the 14th-century pandemic were inconsistent with the modern bubonic plague, leading him to conclude that contemporary accounts were exaggerations.",
+      "In 1984 zoologist Graham Twigg produced the first major work to challenge the bubonic plague theory directly, and his doubts about the identity of the Black Death have been taken up by a number of authors, including Samuel K.",
+      "Cohn, Jr.",
+      "(2002), David Herlihy (1997), and Susan Scott and Christopher Duncan (2001)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6683d5f038b7001ab0bf20",
+    "title": "Civil_disobedience",
+    "question": "Who do some tax agents want to make and impression on during an arrest?",
+    "sentences": [
+      "Many of the same decisions and principles that apply in other criminal investigations and arrests arise also in civil disobedience cases.",
+      "For example, the suspect may need to decide whether or not to grant a consent search of his property, and whether or not to talk to police officers.",
+      "It is generally agreed within the legal community, and is often believed within the activist community, that a suspect's talking to criminal investigators can serve no useful purpose, and may be harmful.",
+      "However, some civil disobedients have nonetheless found it hard to resist responding to investigators' questions, sometimes due to a lack of understanding of the legal ramifications, or due to a fear of seeming rude.",
+      "Also, some civil disobedients seek to use the arrest as an opportunity to make an impression on the officers.",
+      "Thoreau wrote, \"My civil neighbor, the tax-gatherer, is the very man I have to deal with--for it is, after all, with men and not with parchment that I quarrel--and he has voluntarily chosen to be an agent of the government.",
+      "How shall he ever know well that he is and does as an officer of the government, or as a man, until he is obliged to consider whether he will treat me, his neighbor, for whom he has respect, as a neighbor and well-disposed man, or as a maniac and disturber of the peace, and see if he can get over this obstruction to his neighborliness without a ruder and more impetuous thought or speech corresponding with his action.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a0c8ba8f5590b0018dab461",
+    "title": "Amazon_rainforest",
+    "question": "What was unsuccessful in opening the rain forced Emily to decrease settlement?",
+    "sentences": [
+      "The needs of soy farmers have been used to justify many of the controversial transportation projects that are currently developing in the Amazon.",
+      "The first two highways successfully opened up the rainforest and led to increased settlement and deforestation.",
+      "The mean annual deforestation rate from 2000 to 2005 (22,392 km2 or 8,646 sq mi per year) was 18% higher than in the previous five years (19,018 km2 or 7,343 sq mi per year).",
+      "Although deforestation has declined significantly in the Brazilian Amazon between 2004 and 2014, there has been an increase to the present day."
+    ],
+    "accepted": []
+  }
+]

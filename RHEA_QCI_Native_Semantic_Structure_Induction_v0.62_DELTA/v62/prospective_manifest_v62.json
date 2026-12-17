@@ -1,0 +1,29 @@
+{
+  "freeze_utc": "2026-12-13T04:12:57.638037+00:00",
+  "status": "Frozen before candidate fitting; do not tune on this set after unblinding.",
+  "schema": "list-of-cases; citation indices are zero-based; expected is exact extracted date string",
+  "cases": 48,
+  "answerable": 24,
+  "unsupported": 24,
+  "source_pages": 8,
+  "agencies": [
+    "NARA",
+    "NASA",
+    "NOAA",
+    "NPS",
+    "USGS"
+  ],
+  "sha256": {
+    "prospective_v62.json": "d67ced34881bbc2edacdbf39280c4acc704773d15ccc488ea627f6498fbeabae",
+    "prospective_sources_v62.json": "3bb5d003df4f51d2f12bca7a49e463105daca210c16e2d6a7965c77fa1befa34"
+  },
+  "provenance": {
+    "positive_prose": "Human-authored text retrieved from federal agency pages; selected complete sentences, sometimes from nonadjacent paragraphs; whitespace normalization only. Titles and page metadata are not inference input.",
+    "questions": "Assistant-authored from the retrieved passages; not independently human-authored benchmark questions.",
+    "negatives": "Assistant-constructed swaps, absent predicates, hypothetical-scope wrappers and explicit date withdrawals. They are not quotes from the external pages.",
+    "scope": "Answerability is judged from the supplied excerpt only, not external world knowledge.",
+    "independence": "Candidate implementation team has not been shown the source identities, passage text, questions or labels at freeze time. Corpus is outside previously used Wikipedia/SQuAD. Exact overlap with every historical fixture must still be checked before evaluation.",
+    "copyright": "Text is original material on United States federal agency sites and is treated as public-domain U.S. Government work; no third-party images or quoted third-party passages are included."
+  },
+  "scoring": "Strict answer-and-citation exact match, source span check, plus abstention on null expected. Report positive accuracy and unsupported-output rates separately. Do not silently relax month/day, full-date or citation requirements after running."
+}

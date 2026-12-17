@@ -1,0 +1,116 @@
+{
+  "backend": "NumPy CPU (AVX2 available)",
+  "seed": 20261207,
+  "checkpoints": 1440,
+  "decisions": 658,
+  "near_ties": 782,
+  "max_amplitude_error": 5.594315114139762e-16,
+  "max_probability_error": 8.881784197001252e-16,
+  "cat_phase": [
+    {
+      "qubits": 4,
+      "probabilities": [
+        0.0,
+        0.14644660940672616,
+        0.4999999999999998,
+        0.8535533905932733,
+        0.9999999999999993,
+        0.853553390593273,
+        0.4999999999999996,
+        0.14644660940672613
+      ],
+      "peak_terms": 2,
+      "max_error": 7.771561172376096e-16,
+      "identical_without_reseal": true,
+      "seconds": 0.0019138889999794628
+    },
+    {
+      "qubits": 12,
+      "probabilities": [
+        0.0,
+        0.14644660940672616,
+        0.4999999999999998,
+        0.8535533905932733,
+        0.9999999999999993,
+        0.853553390593273,
+        0.4999999999999996,
+        0.14644660940672613
+      ],
+      "peak_terms": 2,
+      "max_error": 7.771561172376096e-16,
+      "identical_without_reseal": true,
+      "seconds": 0.003120783999975174
+    },
+    {
+      "qubits": 32,
+      "probabilities": [
+        0.0,
+        0.14644660940672616,
+        0.4999999999999998,
+        0.8535533905932733,
+        0.9999999999999993,
+        0.853553390593273,
+        0.4999999999999996,
+        0.14644660940672613
+      ],
+      "peak_terms": 2,
+      "max_error": 7.771561172376096e-16,
+      "identical_without_reseal": true,
+      "seconds": 0.005720338000173797
+    },
+    {
+      "qubits": 63,
+      "probabilities": [
+        0.0,
+        0.14644660940672616,
+        0.4999999999999998,
+        0.8535533905932733,
+        0.9999999999999993,
+        0.853553390593273,
+        0.4999999999999996,
+        0.14644660940672613
+      ],
+      "peak_terms": 2,
+      "max_error": 7.771561172376096e-16,
+      "identical_without_reseal": true,
+      "seconds": 0.010202994999872317
+    }
+  ],
+  "support_growth": [
+    {
+      "qubits": 4,
+      "terms": 16,
+      "persistent_array_bytes": 384,
+      "max_candidate_terms": 16,
+      "seconds": 9.151499989457079e-05
+    },
+    {
+      "qubits": 8,
+      "terms": 256,
+      "persistent_array_bytes": 6144,
+      "max_candidate_terms": 256,
+      "seconds": 0.0002328040000065812
+    },
+    {
+      "qubits": 12,
+      "terms": 4096,
+      "persistent_array_bytes": 98304,
+      "max_candidate_terms": 4096,
+      "seconds": 0.0006574419999196834
+    },
+    {
+      "qubits": 16,
+      "terms": 65536,
+      "persistent_array_bytes": 1572864,
+      "max_candidate_terms": 65536,
+      "seconds": 0.015323837000096319
+    },
+    {
+      "qubits": 20,
+      "terms": 1048576,
+      "persistent_array_bytes": 25165824,
+      "max_candidate_terms": 1048576,
+      "seconds": 0.1672222800000327
+    }
+  ]
+}

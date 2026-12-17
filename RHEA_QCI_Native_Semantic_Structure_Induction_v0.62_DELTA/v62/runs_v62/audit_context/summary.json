@@ -1,0 +1,77 @@
+{
+  "mode": "audit",
+  "run": "audit_context",
+  "range": [
+    0,
+    43
+  ],
+  "records": 43,
+  "positives": 13,
+  "negatives": 30,
+  "methods": {
+    "parent": {
+      "correct": 27,
+      "positive_correct": 12,
+      "unsupported": 15,
+      "wrong_positive": 1,
+      "emitted": 28,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": []
+    },
+    "exact": {
+      "correct": 27,
+      "positive_correct": 12,
+      "unsupported": 15,
+      "wrong_positive": 1,
+      "emitted": 28,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": []
+    },
+    "untyped": {
+      "correct": 26,
+      "positive_correct": 12,
+      "unsupported": 16,
+      "wrong_positive": 1,
+      "emitted": 29,
+      "new_correct": 0,
+      "lost_correct": 1,
+      "newly_wrong": [
+        13
+      ]
+    },
+    "typed": {
+      "correct": 27,
+      "positive_correct": 12,
+      "unsupported": 15,
+      "wrong_positive": 1,
+      "emitted": 28,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": []
+    },
+    "partial": {
+      "correct": 27,
+      "positive_correct": 12,
+      "unsupported": 15,
+      "wrong_positive": 1,
+      "emitted": 28,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": []
+    }
+  },
+  "code_sha256": {
+    "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+    "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+    "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+  },
+  "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "median_ms": 85.206435,
+  "mean_ms": 131.27197860465117,
+  "p95_ms": 203.508401,
+  "parent_mean_ms": 121.10472265116279,
+  "extra_mean_ms": 10.167255953488372,
+  "peak_rss_kib": 837496
+}

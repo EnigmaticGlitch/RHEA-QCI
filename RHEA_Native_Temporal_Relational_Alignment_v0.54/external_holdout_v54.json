@@ -1,0 +1,793 @@
+[
+  {
+    "id": "572968cf1d046914007793ce",
+    "title": "Chloroplast",
+    "question": "When was the first plastome sequenced?",
+    "sentences": [
+      "Chloroplasts have their own DNA, often abbreviated as ctDNA, or cpDNA.",
+      "It is also known as the plastome.",
+      "Its existence was first proved in 1962, and first sequenced in 1986—when two Japanese research teams sequenced the chloroplast DNA of liverwort and tobacco.",
+      "Since then, hundreds of chloroplast DNAs from various species have been sequenced, but they're mostly those of land plants and green algae—glaucophytes, red algae, and other algal groups are extremely underrepresented, potentially introducing some bias in views of \"typical\" chloroplast DNA structure and content."
+    ],
+    "accepted": [
+      [
+        "1986",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5729293d3f37b319004780a1",
+    "title": "Kenya",
+    "question": "When did Kenya reach the semi-finals?",
+    "sentences": [
+      "Kenya has been a dominant force in women's volleyball within Africa, with both the clubs and the national team winning various continental championships in the past decade.[citation needed] The women's team has competed at the Olympics and World Championships but without any notable success.",
+      "Cricket is another popular and the most successful team sport.",
+      "Kenya has competed in the Cricket World Cup since 1996.",
+      "They upset some of the World's best teams and reached semi-finals of the 2003 tournament.",
+      "They won the inaugural World Cricket League Division 1 hosted in Nairobi and participated in the World T20.",
+      "Their current captain is Rakep Patel.",
+      "They participated in the ICC Cricket World Cup 2011.",
+      "Kenya is represented by Lucas Onyango as a professional rugby league player who plays with Oldham Roughyeds.",
+      "Besides the former European Super League team, he has played for Widnes Vikings and rugby union with Sale Sharks.",
+      "Rugby union is increasing in popularity, especially with the annual Safari Sevens tournament.",
+      "Kenya sevens team ranked 9th in IRB Sevens World Series for the 2006 season.",
+      "Kenya was also a regional powerhouse in soccer.",
+      "However, its dominance has been eroded by wrangles within the now defunct Kenya Football Federation, leading to a suspension by FIFA which was lifted in March 2007."
+    ],
+    "accepted": [
+      [
+        "2003",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57268341f1498d1400e8e23d",
+    "title": "Newcastle_upon_Tyne",
+    "question": "When does the largest traveling fair in Europe take place?",
+    "sentences": [
+      "The Hoppings, reputedly the largest travelling fair in Europe, takes place on Newcastle Town Moor every June.",
+      "The event has its origins in the Temperance Movement during the early 1880s and coincides with the annual race week at High Gosforth Park.",
+      "Newcastle Community Green Festival, which claims to be the UK's biggest free community environmental festival, also takes place every June, in Leazes Park.",
+      "The Northern Rock Cyclone, a cycling festival, takes place within, or starting from, Newcastle in June.",
+      "The Northern Pride Festival and Parade is held in Leazes Park and in the city's Gay Community in mid July.",
+      "The Ouseburn Festival, a family oriented weekend festival near the city centre, incorporating a \"Family Fun Day\" and \"Carnival Day\", is held in late July."
+    ],
+    "accepted": [
+      [
+        "every June",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572836732ca10214002da0dd",
+    "title": "Doctor_Who",
+    "question": "When were the earliest Doctor Who books available?",
+    "sentences": [
+      "Doctor Who books have been published from the mid-sixties through to the present day.",
+      "From 1965 to 1991 the books published were primarily novelised adaptations of broadcast episodes; beginning in 1991 an extensive line of original fiction was launched, the Virgin New Adventures and Virgin Missing Adventures.",
+      "Since the relaunch of the programme in 2005, a new range of novels have been published by BBC Books.",
+      "Numerous non-fiction books about the series, including guidebooks and critical studies, have also been published, and a dedicated Doctor Who Magazine with newsstand circulation has been published regularly since 1979.",
+      "This is published by Panini, as is the Doctor Who Adventures magazine for younger fans."
+    ],
+    "accepted": [
+      [
+        "the mid-sixties",
+        0
+      ],
+      [
+        "1965",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572835854b864d1900164731",
+    "title": "Doctor_Who",
+    "question": "What year were the first Doctor Who stories available on CD?",
+    "sentences": [
+      "Since 1999, Big Finish Productions has released several different series of Doctor Who audios on CD.",
+      "The earliest of these featured the Fifth, Sixth and Seventh Doctors, with Paul McGann's Eight Doctor joining the line in 2001.",
+      "Tom Baker's Fourth Doctor began appearing for Big Finish in 2012.",
+      "Along with the main range, adventures of the First, Second and Third Doctors have been produced in both limited cast and full cast formats, as well as audiobooks.",
+      "The 2013 series Destiny of the Doctor, produced as part of the series' 50th Anniversary celebrations, marked the first time Big Finish created stories (in this case audiobooks) featuring the Doctors from the revived show."
+    ],
+    "accepted": [
+      [
+        "1999",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f8c7029e9bad19000a04a2",
+    "title": "Martin_Luther",
+    "question": "When did Luther travel to Mansfeld twice?",
+    "sentences": [
+      "Luther's final journey, to Mansfeld, was taken because of his concern for his siblings' families continuing in their father Hans Luther's copper mining trade.",
+      "Their livelihood was threatened by Count Albrecht of Mansfeld bringing the industry under his own control.",
+      "The controversy that ensued involved all four Mansfeld counts: Albrecht, Philip, John George, and Gerhard.",
+      "Luther journeyed to Mansfeld twice in late 1545 to participate in the negotiations for a settlement, and a third visit was needed in early 1546 for their completion."
+    ],
+    "accepted": [
+      [
+        "late 1545",
+        3
+      ],
+      [
+        "1545",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56beb3083aeaaa14008c923d",
+    "title": "Super_Bowl_50",
+    "question": "In what year did the NFL switch to a 16-game regular season?",
+    "sentences": [
+      "Despite waiving longtime running back DeAngelo Williams and losing top wide receiver Kelvin Benjamin to a torn ACL in the preseason, the Carolina Panthers had their best regular season in franchise history, becoming the seventh team to win at least 15 regular season games since the league expanded to a 16-game schedule in 1978.",
+      "Carolina started the season 14–0, not only setting franchise records for the best start and the longest single-season winning streak, but also posting the best start to a season by an NFC team in NFL history, breaking the 13–0 record previously shared with the 2009 New Orleans Saints and the 2011 Green Bay Packers.",
+      "With their NFC-best 15–1 regular season record, the Panthers clinched home-field advantage throughout the NFC playoffs for the first time in franchise history.",
+      "Ten players were selected to the Pro Bowl (the most in franchise history) along with eight All-Pro selections."
+    ],
+    "accepted": [
+      [
+        "1978",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f884cba6d7ea1400e1770a",
+    "title": "Martin_Luther",
+    "question": "When did Gerhard Lessing reach his conclusions about Luther?",
+    "sentences": [
+      "The Lutheran theologian Franz Pieper observed that Luther's teaching about the state of the Christian's soul after death differed from the later Lutheran theologians such as Johann Gerhard.",
+      "Lessing (1755) had earlier reached the same conclusion in his analysis of Lutheran orthodoxy on this issue."
+    ],
+    "accepted": [
+      [
+        "1755",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56beafca3aeaaa14008c9208",
+    "title": "Super_Bowl_50",
+    "question": "When did he make the quoted remarks about Super Bowl 50?",
+    "sentences": [
+      "In early 2012, NFL Commissioner Roger Goodell stated that the league planned to make the 50th Super Bowl \"spectacular\" and that it would be \"an important game for us as a league\"."
+    ],
+    "accepted": [
+      [
+        "early 2012",
+        0
+      ],
+      [
+        "In early 2012",
+        0
+      ],
+      [
+        "2012",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e0fc3f7aa994140058e87a",
+    "title": "Nikola_Tesla",
+    "question": "When were Tesla's patents restored?",
+    "sentences": [
+      "In 1900, Tesla was granted patents for a \"system of transmitting electrical energy\" and \"an electrical transmitter.\" When Guglielmo Marconi made his famous first-ever transatlantic radio transmission in 1901, Tesla quipped that it was done with 17 Tesla patents, though there is little to support this claim.",
+      "This was the beginning of years of patent battles over radio with Tesla's patents being upheld in 1903, followed by a reverse decision in favor of Marconi in 1904.",
+      "In 1943, a Supreme Court of the United States decision restored the prior patents of Tesla, Oliver Lodge, and John Stone.",
+      "The court declared that their decision had no bearing on Marconi's claim as the first to achieve radio transmission, just that since Marconi's claim to certain patents were questionable, he could not claim infringement on those same patents (there are claims the high court was trying to nullify a World War I claim against the U.S. government by the Marconi Company via simply restoring Tesla's prior patent)."
+    ],
+    "accepted": [
+      [
+        "1943",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e0dc667aa994140058e784",
+    "title": "Nikola_Tesla",
+    "question": "When did the deal between Peck, Brown and Westinghouse take place?",
+    "sentences": [
+      "In July 1888, Brown and Peck negotiated a licensing deal with George Westinghouse for Tesla's polyphase induction motor and transformer designs for $60,000 in cash and stock and a royalty of $2.50 per AC horsepower produced by each motor.",
+      "Westinghouse also hired Tesla for one year for the large fee of $2,000 ($52,700 in today's dollars) per month to be a consultant at the Westinghouse Electric & Manufacturing Company's Pittsburgh labs."
+    ],
+    "accepted": [
+      [
+        "1888",
+        0
+      ],
+      [
+        "In July 1888,",
+        0
+      ],
+      [
+        "July 1888",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5725c948ec44d21400f3d57a",
+    "title": "Apollo_program",
+    "question": "In what year was the Lunar Module (LM) dropped because it wasn't seen as useful?",
+    "sentences": [
+      "The LOR method had the advantage of allowing the lander spacecraft to be used as a \"lifeboat\" in the event of a failure of the command ship.",
+      "Some documents prove this theory was discussed before and after the method was chosen.",
+      "A 1964 MSC study concluded, \"The LM [as lifeboat] ... was finally dropped, because no single reasonable CSM failure could be identified that would prohibit use of the SPS.\" Ironically, just such a failure happened on Apollo 13 when an oxygen tank explosion left the command ship without electrical power.",
+      "The Lunar Module provided propulsion, electrical power and life support to get the crew home safely."
+    ],
+    "accepted": [
+      [
+        "1964",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e0f5a6231d4119001ac4d4",
+    "title": "Nikola_Tesla",
+    "question": "When did Tesla start deliberately experimenting with X-ray imaging?",
+    "sentences": [
+      "In March 1896, after hearing of Wilhelm Röntgen's discovery of X-ray and X-ray imaging (radiography), Tesla proceeded to do his own experiments in X-ray imaging, developing a high energy single terminal vacuum tube of his own design that had no target electrode and that worked from the output of the Tesla Coil (the modern term for the phenomenon produced by this device is bremsstrahlung or braking radiation).",
+      "In his research, Tesla devised several experimental setups to produce X-rays.",
+      "Tesla held that, with his circuits, the \"instrument will ... enable one to generate Roentgen rays of much greater power than obtainable with ordinary apparatus.\""
+    ],
+    "accepted": [
+      [
+        "1896",
+        0
+      ],
+      [
+        "In March 1896",
+        0
+      ],
+      [
+        "March 1896",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f827caa6d7ea1400e1743a",
+    "title": "Martin_Luther",
+    "question": "When was the Edict of Worms presented?",
+    "sentences": [
+      "Over the next five days, private conferences were held to determine Luther's fate.",
+      "The Emperor presented the final draft of the Edict of Worms on 25 May 1521, declaring Luther an outlaw, banning his literature, and requiring his arrest: \"We want him to be apprehended and punished as a notorious heretic.\" It also made it a crime for anyone in Germany to give Luther food or shelter.",
+      "It permitted anyone to kill Luther without legal consequence."
+    ],
+    "accepted": [
+      [
+        "25 May 1521",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e10043e3433e1400422a88",
+    "title": "Nikola_Tesla",
+    "question": "When did Marconi transmit similar signals to those Tesla received?",
+    "sentences": [
+      "During his time at his lab, Tesla observed unusual signals from his receiver which he concluded may be communications from another planet.",
+      "He mentioned them in a letter to reporter Julian Hawthorne at the Philadelphia North American on 8 December 1899 and in a December 1900 letter about possible discoveries in the new century to the Red Cross Society where he referred to messages \"from another world\" that read \"1...",
+      "2...",
+      "3...\".",
+      "Reporters treated it as a sensational story and jumped to the conclusion Tesla was hearing signals from Mars.",
+      "He expanded on the signals he heard in a 9 February 1901 Collier's Weekly article \"Talking With Planets\" where he said it had not been immediately apparent to him that he was hearing \"intelligently controlled signals\" and that the signals could come from Mars, Venus, or other planets.",
+      "It has been hypothesized that he may have intercepted Marconi's European experiments in July 1899—Marconi may have transmitted the letter S (dot/dot/dot) in a naval demonstration, the same three impulses that Tesla hinted at hearing in Colorado—or signals from another experimenter in wireless transmission."
+    ],
+    "accepted": [
+      [
+        "July 1899",
+        6
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e7721500c9c71400d77142",
+    "title": "Teacher",
+    "question": "When was the Teaching Council Act passed?",
+    "sentences": [
+      "Teachers are required to be registered with the Teaching Council; under Section 30 of the Teaching Council Act 2001, a person employed in any capacity in a recognised teaching post - who is not registered with the Teaching Council - may not be paid from Oireachtas funds."
+    ],
+    "accepted": [
+      [
+        "2001",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f88c37aef2371900626176",
+    "title": "Martin_Luther",
+    "question": "When did Philip I convene an assembly to set doctrine in the Protestant states?",
+    "sentences": [
+      "In October 1529, Philip I, Landgrave of Hesse, convoked an assembly of German and Swiss theologians at the Marburg Colloquy, to establish doctrinal unity in the emerging Protestant states.",
+      "Agreement was achieved on fourteen points out of fifteen, the exception being the nature of the Eucharist – the sacrament of the Lord's Supper—an issue crucial to Luther."
+    ],
+    "accepted": [
+      [
+        "October 1529",
+        0
+      ],
+      [
+        "1529",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e0bab7231d4119001ac35c",
+    "title": "Nikola_Tesla",
+    "question": "When did he first mention wireless communication?",
+    "sentences": [
+      "Tesla went on to pursue his ideas of wireless lighting and electricity distribution in his high-voltage, high-frequency power experiments in New York and Colorado Springs, and made early (1893) pronouncements on the possibility of wireless communication with his devices.",
+      "He tried to put these ideas to practical use in an ill-fated attempt at intercontinental wireless transmission, his unfinished Wardenclyffe Tower project.",
+      "In his lab he also conducted a range of experiments with mechanical oscillators/generators, electrical discharge tubes, and early X-ray imaging.",
+      "He also built a wireless controlled boat, one of the first ever exhibited."
+    ],
+    "accepted": [
+      [
+        "1893",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e12477e3433e1400422c60",
+    "title": "Nikola_Tesla",
+    "question": "When was the article published?",
+    "sentences": [
+      "Tesla made predictions about the relevant issues of a post-World War I environment in a printed article, \"Science and Discovery are the great Forces which will lead to the Consummation of the War\" (20 December 1914).",
+      "Tesla believed that the League of Nations was not a remedy for the times and issues.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "20 December 1914",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726c4b5dd62a815002e8fd9",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "In which year did the gallery of Japanese art open?",
+    "sentences": [
+      "The Toshiba gallery of Japanese art opened in December 1986.",
+      "The majority of exhibits date from 1550 to 1900, but one of the oldest pieces displayed is the 13th-century sculpture of Amida Nyorai.",
+      "Examples of classic Japanese armour from the mid-19th century, steel sword blades (Katana), Inrō, lacquerware including the Mazarin Chest dated c1640 is one of the finest surviving pieces from Kyoto, porcelain including Imari, Netsuke, woodblock prints including the work of Ando Hiroshige, graphic works include printed books, as well as a few paintings, scrolls and screens, textiles and dress including kimonos are some of the objects on display.",
+      "One of the finest objects displayed is Suzuki Chokichi's bronze incense burner (koro) dated 1875, standing at over 2.25 metres high and 1.25 metres in diameter it is also one of the largest examples made.",
+      "The museum also holds some cloisonné pieces from the Japanese art production company, Ando Cloisonné."
+    ],
+    "accepted": [
+      [
+        "1986",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572768d9708984140094dd15",
+    "title": "American_Broadcasting_Company",
+    "question": "When did Hulu begin offering ABC's programs for streaming?",
+    "sentences": [
+      "ABC maintains several video on demand services for delayed viewing of the network's programming, including a traditional VOD service called ABC on Demand, which is carried on most traditional cable and IPTV providers.",
+      "The Walt Disney Company is also a part-owner of Hulu (as part of a consortium that includes, among other parties, the respective parent companies of NBC and Fox, NBCUniversal and 21st Century Fox), and has offered full-length episodes of most of ABC's programming through the streaming service since July 6, 2009 (which are available for viewing on Hulu's website and mobile app), as part of an agreement reached in April that year that also allowed Disney to acquire a 27% ownership stake in Hulu."
+    ],
+    "accepted": [
+      [
+        "July 6, 2009",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572699b55951b619008f7790",
+    "title": "Newcastle_upon_Tyne",
+    "question": "What year was St. Nicholas' lantern tower made?",
+    "sentences": [
+      "Newcastle has three cathedrals, the Anglican St.",
+      "Nicholas, with its elegant lantern tower of 1474, the Roman Catholic St.",
+      "Mary's designed by Augustus Welby Pugin and the Coptic Cathedral located in Fenham.",
+      "All three cathedrals began their lives as parish churches.",
+      "St Mary's became a cathedral in 1850 and St Nicholas' in 1882.",
+      "Another prominent church in the city centre is the Church of St Thomas the Martyr which is the only parish church in the Church of England without a parish and which is not a peculiar."
+    ],
+    "accepted": [
+      [
+        "1474",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57269120708984140094ca59",
+    "title": "Newcastle_upon_Tyne",
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998.",
+      "As of 2012, the local council social aims and objectives for cycling include: highlighting the usage of cycling to cut city congestion; educating that cycling promotes healthy living… The authority also has infrastructure aims and objectives which include: developing on road cycle networks on quieter streets; making safer routes on busier streets; innovating and implementing contraflows on one way streets; developing the existing off road cycle route networks and improve signage; joining up routes that are partially or completely isolated; Increase the number of cycle parking facilities; working with employers to integrate cycling into workplace travel plans; link the local networks to national networks."
+    ],
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "mismatch-572968cf1d046914007793ce",
+    "title": "Nikola_Tesla",
+    "question": "When was the first plastome sequenced?",
+    "sentences": [
+      "Tesla went on to pursue his ideas of wireless lighting and electricity distribution in his high-voltage, high-frequency power experiments in New York and Colorado Springs, and made early (1893) pronouncements on the possibility of wireless communication with his devices.",
+      "He tried to put these ideas to practical use in an ill-fated attempt at intercontinental wireless transmission, his unfinished Wardenclyffe Tower project.",
+      "In his lab he also conducted a range of experiments with mechanical oscillators/generators, electrical discharge tubes, and early X-ray imaging.",
+      "He also built a wireless controlled boat, one of the first ever exhibited."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572968cf1d046914007793ce",
+    "context_source": "56e0bab7231d4119001ac35c"
+  },
+  {
+    "id": "mismatch-5729293d3f37b319004780a1",
+    "title": "Nikola_Tesla",
+    "question": "When did Kenya reach the semi-finals?",
+    "sentences": [
+      "In March 1896, after hearing of Wilhelm Röntgen's discovery of X-ray and X-ray imaging (radiography), Tesla proceeded to do his own experiments in X-ray imaging, developing a high energy single terminal vacuum tube of his own design that had no target electrode and that worked from the output of the Tesla Coil (the modern term for the phenomenon produced by this device is bremsstrahlung or braking radiation).",
+      "In his research, Tesla devised several experimental setups to produce X-rays.",
+      "Tesla held that, with his circuits, the \"instrument will ... enable one to generate Roentgen rays of much greater power than obtainable with ordinary apparatus.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5729293d3f37b319004780a1",
+    "context_source": "56e0f5a6231d4119001ac4d4"
+  },
+  {
+    "id": "mismatch-57268341f1498d1400e8e23d",
+    "title": "Nikola_Tesla",
+    "question": "When does the largest traveling fair in Europe take place?",
+    "sentences": [
+      "In March 1896, after hearing of Wilhelm Röntgen's discovery of X-ray and X-ray imaging (radiography), Tesla proceeded to do his own experiments in X-ray imaging, developing a high energy single terminal vacuum tube of his own design that had no target electrode and that worked from the output of the Tesla Coil (the modern term for the phenomenon produced by this device is bremsstrahlung or braking radiation).",
+      "In his research, Tesla devised several experimental setups to produce X-rays.",
+      "Tesla held that, with his circuits, the \"instrument will ... enable one to generate Roentgen rays of much greater power than obtainable with ordinary apparatus.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57268341f1498d1400e8e23d",
+    "context_source": "56e0f5a6231d4119001ac4d4"
+  },
+  {
+    "id": "mismatch-572836732ca10214002da0dd",
+    "title": "Nikola_Tesla",
+    "question": "When were the earliest Doctor Who books available?",
+    "sentences": [
+      "In March 1896, after hearing of Wilhelm Röntgen's discovery of X-ray and X-ray imaging (radiography), Tesla proceeded to do his own experiments in X-ray imaging, developing a high energy single terminal vacuum tube of his own design that had no target electrode and that worked from the output of the Tesla Coil (the modern term for the phenomenon produced by this device is bremsstrahlung or braking radiation).",
+      "In his research, Tesla devised several experimental setups to produce X-rays.",
+      "Tesla held that, with his circuits, the \"instrument will ... enable one to generate Roentgen rays of much greater power than obtainable with ordinary apparatus.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572836732ca10214002da0dd",
+    "context_source": "56e0f5a6231d4119001ac4d4"
+  },
+  {
+    "id": "mismatch-572835854b864d1900164731",
+    "title": "Newcastle_upon_Tyne",
+    "question": "What year were the first Doctor Who stories available on CD?",
+    "sentences": [
+      "The Hoppings, reputedly the largest travelling fair in Europe, takes place on Newcastle Town Moor every June.",
+      "The event has its origins in the Temperance Movement during the early 1880s and coincides with the annual race week at High Gosforth Park.",
+      "Newcastle Community Green Festival, which claims to be the UK's biggest free community environmental festival, also takes place every June, in Leazes Park.",
+      "The Northern Rock Cyclone, a cycling festival, takes place within, or starting from, Newcastle in June.",
+      "The Northern Pride Festival and Parade is held in Leazes Park and in the city's Gay Community in mid July.",
+      "The Ouseburn Festival, a family oriented weekend festival near the city centre, incorporating a \"Family Fun Day\" and \"Carnival Day\", is held in late July."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572835854b864d1900164731",
+    "context_source": "57268341f1498d1400e8e23d"
+  },
+  {
+    "id": "mismatch-56f8c7029e9bad19000a04a2",
+    "title": "Newcastle_upon_Tyne",
+    "question": "When did Luther travel to Mansfeld twice?",
+    "sentences": [
+      "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998.",
+      "As of 2012, the local council social aims and objectives for cycling include: highlighting the usage of cycling to cut city congestion; educating that cycling promotes healthy living… The authority also has infrastructure aims and objectives which include: developing on road cycle networks on quieter streets; making safer routes on busier streets; innovating and implementing contraflows on one way streets; developing the existing off road cycle route networks and improve signage; joining up routes that are partially or completely isolated; Increase the number of cycle parking facilities; working with employers to integrate cycling into workplace travel plans; link the local networks to national networks."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f8c7029e9bad19000a04a2",
+    "context_source": "57269120708984140094ca59"
+  },
+  {
+    "id": "mismatch-56beb3083aeaaa14008c923d",
+    "title": "Martin_Luther",
+    "question": "In what year did the NFL switch to a 16-game regular season?",
+    "sentences": [
+      "Over the next five days, private conferences were held to determine Luther's fate.",
+      "The Emperor presented the final draft of the Edict of Worms on 25 May 1521, declaring Luther an outlaw, banning his literature, and requiring his arrest: \"We want him to be apprehended and punished as a notorious heretic.\" It also made it a crime for anyone in Germany to give Luther food or shelter.",
+      "It permitted anyone to kill Luther without legal consequence."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56beb3083aeaaa14008c923d",
+    "context_source": "56f827caa6d7ea1400e1743a"
+  },
+  {
+    "id": "mismatch-56f884cba6d7ea1400e1770a",
+    "title": "Newcastle_upon_Tyne",
+    "question": "When did Gerhard Lessing reach his conclusions about Luther?",
+    "sentences": [
+      "Newcastle has three cathedrals, the Anglican St.",
+      "Nicholas, with its elegant lantern tower of 1474, the Roman Catholic St.",
+      "Mary's designed by Augustus Welby Pugin and the Coptic Cathedral located in Fenham.",
+      "All three cathedrals began their lives as parish churches.",
+      "St Mary's became a cathedral in 1850 and St Nicholas' in 1882.",
+      "Another prominent church in the city centre is the Church of St Thomas the Martyr which is the only parish church in the Church of England without a parish and which is not a peculiar."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f884cba6d7ea1400e1770a",
+    "context_source": "572699b55951b619008f7790"
+  },
+  {
+    "id": "mismatch-56beafca3aeaaa14008c9208",
+    "title": "Martin_Luther",
+    "question": "When did he make the quoted remarks about Super Bowl 50?",
+    "sentences": [
+      "The Lutheran theologian Franz Pieper observed that Luther's teaching about the state of the Christian's soul after death differed from the later Lutheran theologians such as Johann Gerhard.",
+      "Lessing (1755) had earlier reached the same conclusion in his analysis of Lutheran orthodoxy on this issue."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56beafca3aeaaa14008c9208",
+    "context_source": "56f884cba6d7ea1400e1770a"
+  },
+  {
+    "id": "mismatch-56e0fc3f7aa994140058e87a",
+    "title": "Chloroplast",
+    "question": "When were Tesla's patents restored?",
+    "sentences": [
+      "Chloroplasts have their own DNA, often abbreviated as ctDNA, or cpDNA.",
+      "It is also known as the plastome.",
+      "Its existence was first proved in 1962, and first sequenced in 1986—when two Japanese research teams sequenced the chloroplast DNA of liverwort and tobacco.",
+      "Since then, hundreds of chloroplast DNAs from various species have been sequenced, but they're mostly those of land plants and green algae—glaucophytes, red algae, and other algal groups are extremely underrepresented, potentially introducing some bias in views of \"typical\" chloroplast DNA structure and content."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e0fc3f7aa994140058e87a",
+    "context_source": "572968cf1d046914007793ce"
+  },
+  {
+    "id": "mismatch-56e0dc667aa994140058e784",
+    "title": "Apollo_program",
+    "question": "When did the deal between Peck, Brown and Westinghouse take place?",
+    "sentences": [
+      "The LOR method had the advantage of allowing the lander spacecraft to be used as a \"lifeboat\" in the event of a failure of the command ship.",
+      "Some documents prove this theory was discussed before and after the method was chosen.",
+      "A 1964 MSC study concluded, \"The LM [as lifeboat] ... was finally dropped, because no single reasonable CSM failure could be identified that would prohibit use of the SPS.\" Ironically, just such a failure happened on Apollo 13 when an oxygen tank explosion left the command ship without electrical power.",
+      "The Lunar Module provided propulsion, electrical power and life support to get the crew home safely."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e0dc667aa994140058e784",
+    "context_source": "5725c948ec44d21400f3d57a"
+  },
+  {
+    "id": "mismatch-5725c948ec44d21400f3d57a",
+    "title": "Nikola_Tesla",
+    "question": "In what year was the Lunar Module (LM) dropped because it wasn't seen as useful?",
+    "sentences": [
+      "In 1900, Tesla was granted patents for a \"system of transmitting electrical energy\" and \"an electrical transmitter.\" When Guglielmo Marconi made his famous first-ever transatlantic radio transmission in 1901, Tesla quipped that it was done with 17 Tesla patents, though there is little to support this claim.",
+      "This was the beginning of years of patent battles over radio with Tesla's patents being upheld in 1903, followed by a reverse decision in favor of Marconi in 1904.",
+      "In 1943, a Supreme Court of the United States decision restored the prior patents of Tesla, Oliver Lodge, and John Stone.",
+      "The court declared that their decision had no bearing on Marconi's claim as the first to achieve radio transmission, just that since Marconi's claim to certain patents were questionable, he could not claim infringement on those same patents (there are claims the high court was trying to nullify a World War I claim against the U.S. government by the Marconi Company via simply restoring Tesla's prior patent)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5725c948ec44d21400f3d57a",
+    "context_source": "56e0fc3f7aa994140058e87a"
+  },
+  {
+    "id": "mismatch-56e0f5a6231d4119001ac4d4",
+    "title": "Martin_Luther",
+    "question": "When did Tesla start deliberately experimenting with X-ray imaging?",
+    "sentences": [
+      "In October 1529, Philip I, Landgrave of Hesse, convoked an assembly of German and Swiss theologians at the Marburg Colloquy, to establish doctrinal unity in the emerging Protestant states.",
+      "Agreement was achieved on fourteen points out of fifteen, the exception being the nature of the Eucharist – the sacrament of the Lord's Supper—an issue crucial to Luther."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e0f5a6231d4119001ac4d4",
+    "context_source": "56f88c37aef2371900626176"
+  },
+  {
+    "id": "mismatch-56f827caa6d7ea1400e1743a",
+    "title": "Super_Bowl_50",
+    "question": "When was the Edict of Worms presented?",
+    "sentences": [
+      "Despite waiving longtime running back DeAngelo Williams and losing top wide receiver Kelvin Benjamin to a torn ACL in the preseason, the Carolina Panthers had their best regular season in franchise history, becoming the seventh team to win at least 15 regular season games since the league expanded to a 16-game schedule in 1978.",
+      "Carolina started the season 14–0, not only setting franchise records for the best start and the longest single-season winning streak, but also posting the best start to a season by an NFC team in NFL history, breaking the 13–0 record previously shared with the 2009 New Orleans Saints and the 2011 Green Bay Packers.",
+      "With their NFC-best 15–1 regular season record, the Panthers clinched home-field advantage throughout the NFC playoffs for the first time in franchise history.",
+      "Ten players were selected to the Pro Bowl (the most in franchise history) along with eight All-Pro selections."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f827caa6d7ea1400e1743a",
+    "context_source": "56beb3083aeaaa14008c923d"
+  },
+  {
+    "id": "mismatch-56e10043e3433e1400422a88",
+    "title": "Teacher",
+    "question": "When did Marconi transmit similar signals to those Tesla received?",
+    "sentences": [
+      "Teachers are required to be registered with the Teaching Council; under Section 30 of the Teaching Council Act 2001, a person employed in any capacity in a recognised teaching post - who is not registered with the Teaching Council - may not be paid from Oireachtas funds."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e10043e3433e1400422a88",
+    "context_source": "56e7721500c9c71400d77142"
+  },
+  {
+    "id": "mismatch-56e7721500c9c71400d77142",
+    "title": "Nikola_Tesla",
+    "question": "When was the Teaching Council Act passed?",
+    "sentences": [
+      "Tesla went on to pursue his ideas of wireless lighting and electricity distribution in his high-voltage, high-frequency power experiments in New York and Colorado Springs, and made early (1893) pronouncements on the possibility of wireless communication with his devices.",
+      "He tried to put these ideas to practical use in an ill-fated attempt at intercontinental wireless transmission, his unfinished Wardenclyffe Tower project.",
+      "In his lab he also conducted a range of experiments with mechanical oscillators/generators, electrical discharge tubes, and early X-ray imaging.",
+      "He also built a wireless controlled boat, one of the first ever exhibited."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e7721500c9c71400d77142",
+    "context_source": "56e0bab7231d4119001ac35c"
+  },
+  {
+    "id": "mismatch-56f88c37aef2371900626176",
+    "title": "Nikola_Tesla",
+    "question": "When did Philip I convene an assembly to set doctrine in the Protestant states?",
+    "sentences": [
+      "In 1900, Tesla was granted patents for a \"system of transmitting electrical energy\" and \"an electrical transmitter.\" When Guglielmo Marconi made his famous first-ever transatlantic radio transmission in 1901, Tesla quipped that it was done with 17 Tesla patents, though there is little to support this claim.",
+      "This was the beginning of years of patent battles over radio with Tesla's patents being upheld in 1903, followed by a reverse decision in favor of Marconi in 1904.",
+      "In 1943, a Supreme Court of the United States decision restored the prior patents of Tesla, Oliver Lodge, and John Stone.",
+      "The court declared that their decision had no bearing on Marconi's claim as the first to achieve radio transmission, just that since Marconi's claim to certain patents were questionable, he could not claim infringement on those same patents (there are claims the high court was trying to nullify a World War I claim against the U.S. government by the Marconi Company via simply restoring Tesla's prior patent)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f88c37aef2371900626176",
+    "context_source": "56e0fc3f7aa994140058e87a"
+  },
+  {
+    "id": "mismatch-56e0bab7231d4119001ac35c",
+    "title": "Doctor_Who",
+    "question": "When did he first mention wireless communication?",
+    "sentences": [
+      "Doctor Who books have been published from the mid-sixties through to the present day.",
+      "From 1965 to 1991 the books published were primarily novelised adaptations of broadcast episodes; beginning in 1991 an extensive line of original fiction was launched, the Virgin New Adventures and Virgin Missing Adventures.",
+      "Since the relaunch of the programme in 2005, a new range of novels have been published by BBC Books.",
+      "Numerous non-fiction books about the series, including guidebooks and critical studies, have also been published, and a dedicated Doctor Who Magazine with newsstand circulation has been published regularly since 1979.",
+      "This is published by Panini, as is the Doctor Who Adventures magazine for younger fans."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e0bab7231d4119001ac35c",
+    "context_source": "572836732ca10214002da0dd"
+  },
+  {
+    "id": "mismatch-56e12477e3433e1400422c60",
+    "title": "Newcastle_upon_Tyne",
+    "question": "When was the article published?",
+    "sentences": [
+      "The Hoppings, reputedly the largest travelling fair in Europe, takes place on Newcastle Town Moor every June.",
+      "The event has its origins in the Temperance Movement during the early 1880s and coincides with the annual race week at High Gosforth Park.",
+      "Newcastle Community Green Festival, which claims to be the UK's biggest free community environmental festival, also takes place every June, in Leazes Park.",
+      "The Northern Rock Cyclone, a cycling festival, takes place within, or starting from, Newcastle in June.",
+      "The Northern Pride Festival and Parade is held in Leazes Park and in the city's Gay Community in mid July.",
+      "The Ouseburn Festival, a family oriented weekend festival near the city centre, incorporating a \"Family Fun Day\" and \"Carnival Day\", is held in late July."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e12477e3433e1400422c60",
+    "context_source": "57268341f1498d1400e8e23d"
+  },
+  {
+    "id": "mismatch-5726c4b5dd62a815002e8fd9",
+    "title": "Doctor_Who",
+    "question": "In which year did the gallery of Japanese art open?",
+    "sentences": [
+      "Doctor Who books have been published from the mid-sixties through to the present day.",
+      "From 1965 to 1991 the books published were primarily novelised adaptations of broadcast episodes; beginning in 1991 an extensive line of original fiction was launched, the Virgin New Adventures and Virgin Missing Adventures.",
+      "Since the relaunch of the programme in 2005, a new range of novels have been published by BBC Books.",
+      "Numerous non-fiction books about the series, including guidebooks and critical studies, have also been published, and a dedicated Doctor Who Magazine with newsstand circulation has been published regularly since 1979.",
+      "This is published by Panini, as is the Doctor Who Adventures magazine for younger fans."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726c4b5dd62a815002e8fd9",
+    "context_source": "572836732ca10214002da0dd"
+  },
+  {
+    "id": "mismatch-572768d9708984140094dd15",
+    "title": "Newcastle_upon_Tyne",
+    "question": "When did Hulu begin offering ABC's programs for streaming?",
+    "sentences": [
+      "Newcastle has three cathedrals, the Anglican St.",
+      "Nicholas, with its elegant lantern tower of 1474, the Roman Catholic St.",
+      "Mary's designed by Augustus Welby Pugin and the Coptic Cathedral located in Fenham.",
+      "All three cathedrals began their lives as parish churches.",
+      "St Mary's became a cathedral in 1850 and St Nicholas' in 1882.",
+      "Another prominent church in the city centre is the Church of St Thomas the Martyr which is the only parish church in the Church of England without a parish and which is not a peculiar."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572768d9708984140094dd15",
+    "context_source": "572699b55951b619008f7790"
+  },
+  {
+    "id": "mismatch-572699b55951b619008f7790",
+    "title": "Apollo_program",
+    "question": "What year was St. Nicholas' lantern tower made?",
+    "sentences": [
+      "The LOR method had the advantage of allowing the lander spacecraft to be used as a \"lifeboat\" in the event of a failure of the command ship.",
+      "Some documents prove this theory was discussed before and after the method was chosen.",
+      "A 1964 MSC study concluded, \"The LM [as lifeboat] ... was finally dropped, because no single reasonable CSM failure could be identified that would prohibit use of the SPS.\" Ironically, just such a failure happened on Apollo 13 when an oxygen tank explosion left the command ship without electrical power.",
+      "The Lunar Module provided propulsion, electrical power and life support to get the crew home safely."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572699b55951b619008f7790",
+    "context_source": "5725c948ec44d21400f3d57a"
+  },
+  {
+    "id": "mismatch-57269120708984140094ca59",
+    "title": "Apollo_program",
+    "question": "What year did Newcastle first develop its cycling strategy?",
+    "sentences": [
+      "The LOR method had the advantage of allowing the lander spacecraft to be used as a \"lifeboat\" in the event of a failure of the command ship.",
+      "Some documents prove this theory was discussed before and after the method was chosen.",
+      "A 1964 MSC study concluded, \"The LM [as lifeboat] ... was finally dropped, because no single reasonable CSM failure could be identified that would prohibit use of the SPS.\" Ironically, just such a failure happened on Apollo 13 when an oxygen tank explosion left the command ship without electrical power.",
+      "The Lunar Module provided propulsion, electrical power and life support to get the crew home safely."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57269120708984140094ca59",
+    "context_source": "5725c948ec44d21400f3d57a"
+  }
+]

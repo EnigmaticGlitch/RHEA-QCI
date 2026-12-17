@@ -1,0 +1,3546 @@
+[
+  {
+    "index": 0,
+    "id": "audit-baseline",
+    "family": "audit-positive",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 1480.690035,
+    "extra_ms": {
+      "exact": 0.016596,
+      "untyped": 0.008432,
+      "typed": 0.005763,
+      "partial": 0.003913
+    }
+  },
+  {
+    "index": 1,
+    "id": "audit-leading-whitespace",
+    "family": "audit-offsets",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "079a81e8fd433a7d47580aa9543686174925b5df3ec7c0d640f745251287c5c4"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 75.700415,
+    "extra_ms": {
+      "exact": 0.015487,
+      "untyped": 0.004283,
+      "typed": 0.002875,
+      "partial": 0.002792
+    }
+  },
+  {
+    "index": 2,
+    "id": "audit-unicode-whitespace",
+    "family": "audit-offsets",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "f6bfa6ede4ed31ebb328e6933c1b7321a0d8d667a2c6061c9b39c82d0336e761"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 64.434536,
+    "extra_ms": {
+      "exact": 0.015356,
+      "untyped": 0.004411,
+      "typed": 0.00325,
+      "partial": 0.003008
+    }
+  },
+  {
+    "index": 3,
+    "id": "audit-full-date",
+    "family": "audit-temporal-projection",
+    "positive": true,
+    "parent": {
+      "answer": "June 14, 1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "June 14, 1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "June 14, 1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "June 14, 1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "June 14, 1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "43c8fde4ce5feb8e8e88f704776a2991e25165b52065b3674761761d05b557db"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 78.994795,
+    "extra_ms": {
+      "exact": 0.01559,
+      "untyped": 0.004121,
+      "typed": 0.003351,
+      "partial": 0.003089
+    }
+  },
+  {
+    "index": 4,
+    "id": "audit-year-projection",
+    "family": "audit-temporal-projection",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "43c8fde4ce5feb8e8e88f704776a2991e25165b52065b3674761761d05b557db"
+    ],
+    "question_hash": "68963b9cbe188cd6ee2db1351af527307b36f1575dd886fc1a8e532894b17779",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 212.532312,
+    "extra_ms": {
+      "exact": 0.015727,
+      "untyped": 0.004663,
+      "typed": 0.003443,
+      "partial": 0.002876
+    }
+  },
+  {
+    "index": 5,
+    "id": "audit-active-to-passive",
+    "family": "audit-cross-layout",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "2ae74ae272caf2b529bb0efe65f43b810f11f3a0499cd34414e05ed1d91e848c",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 80.529059,
+    "extra_ms": {
+      "exact": 0.015496,
+      "untyped": 0.003899,
+      "typed": 0.003087,
+      "partial": 0.002669
+    }
+  },
+  {
+    "index": 6,
+    "id": "audit-active-to-passive-actor",
+    "family": "audit-cross-layout",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "964623aa1edc9dc63772f53bb39abc0df313e5fe4eedff41669f0d8ba8fb5508",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 55.620416,
+    "extra_ms": {
+      "exact": 0.014528,
+      "untyped": 0.004886,
+      "typed": 0.004105,
+      "partial": 0.002856
+    }
+  },
+  {
+    "index": 7,
+    "id": "audit-passive-to-active",
+    "family": "audit-cross-layout",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "ac6b9e7e13bc548eb6faf4582327c76f45be8436cbd9ebe9dbf434260a775b37"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 67.902776,
+    "extra_ms": {
+      "exact": 0.014459,
+      "untyped": 0.004554,
+      "typed": 0.003353,
+      "partial": 0.002899
+    }
+  },
+  {
+    "index": 8,
+    "id": "audit-unknown-modifier",
+    "family": "audit-safe-abstention-positive",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "8fee102c401312d6ab98d2a86ce01e02d1c31536a38626764767bcda6c77c864"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 85.203044,
+    "extra_ms": {
+      "exact": 0.015693,
+      "untyped": 0.004548,
+      "typed": 0.003391,
+      "partial": 0.031389
+    }
+  },
+  {
+    "index": 9,
+    "id": "audit-unrelated-date-distractor",
+    "family": "audit-context",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "43c65c9839f0099a138ec53124d40e1facea255f0ae496edf14f3020c201d2e7"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 133.887152,
+    "extra_ms": {
+      "exact": 0.015261,
+      "untyped": 0.004159,
+      "typed": 0.002905,
+      "partial": 0.003599
+    }
+  },
+  {
+    "index": 10,
+    "id": "audit-same-event-duplicate",
+    "family": "audit-complementary",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 102.067108,
+    "extra_ms": {
+      "exact": 0.017559,
+      "untyped": 0.004161,
+      "typed": 0.003064,
+      "partial": 0.002851
+    }
+  },
+  {
+    "index": 11,
+    "id": "audit-same-date-different-event",
+    "family": "audit-role-separation",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "7527de70a56100396416bf5da452d0ef74732e6b008606e055ef8049e142e89f"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 96.57903,
+    "extra_ms": {
+      "exact": 0.045232,
+      "untyped": 0.005038,
+      "typed": 0.004565,
+      "partial": 0.003153
+    }
+  },
+  {
+    "index": 12,
+    "id": "audit-changed-query-actor",
+    "family": "audit-role-swap",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "9de83a3cb7e4ad3b571ad6d1c21987e784ce2103c943fef526d1b52adced5c7c",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 170.131089,
+    "extra_ms": {
+      "exact": 85.852101,
+      "untyped": 28.942664,
+      "typed": 33.377312,
+      "partial": 66.130134
+    }
+  },
+  {
+    "index": 13,
+    "id": "audit-actor-patient-swap",
+    "family": "audit-role-swap",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": true
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "PROOF_CANDIDATE",
+        "allowed": true,
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "the northern gallery",
+                "span": [
+                  9,
+                  29
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  30,
+                  37
+                ]
+              },
+              "patient": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  38,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ],
+            "supporting_witnesses": [
+              {
+                "source": 0,
+                "value_span": [
+                  3,
+                  7
+                ],
+                "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde"
+              }
+            ]
+          }
+        ],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "84eb687fbd82075d1e2e35302e204c35fa4900e820fe5c58ac12275e48e62684",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 152.080225,
+    "extra_ms": {
+      "exact": 90.883911,
+      "untyped": 50.232186,
+      "typed": 48.780751,
+      "partial": 60.576065
+    }
+  },
+  {
+    "index": 14,
+    "id": "audit-passive-wrong-agent",
+    "family": "audit-role-swap",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "ac6b9e7e13bc548eb6faf4582327c76f45be8436cbd9ebe9dbf434260a775b37"
+    ],
+    "question_hash": "5f38bd98f2625a8f6fe1f2a34a8ac8939f778ea60a85bfafcda5a1a1da2ef4ff",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 40.038106,
+    "extra_ms": {
+      "exact": 88.551644,
+      "untyped": 78.17575,
+      "typed": 39.171511,
+      "partial": 93.723801
+    }
+  },
+  {
+    "index": 15,
+    "id": "audit-unlicensed-agent",
+    "family": "audit-role-swap",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "69a48fbe3888db780ffc23ba1bccf6273b4579e3dcd6c088a0fdd21776e2e695"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 47.535176,
+    "extra_ms": {
+      "exact": 182.783128,
+      "untyped": 41.774113,
+      "typed": 26.183861,
+      "partial": 29.588193
+    }
+  },
+  {
+    "index": 16,
+    "id": "audit-different-date-novel-did",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "1c90ca0250423ddb768c9806df7c005f4f9b20cf0d591411b3c3dd786ebd2d83"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 124.770112,
+    "extra_ms": {
+      "exact": 0.051197,
+      "untyped": 0.004974,
+      "typed": 0.003671,
+      "partial": 0.002839
+    }
+  },
+  {
+    "index": 17,
+    "id": "audit-different-date-adverb",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "70c84b479a2b23a5f7c920686d222f4b6bc328eba3af1731e1f46e05b68af9d3"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 116.802096,
+    "extra_ms": {
+      "exact": 0.016453,
+      "untyped": 0.005022,
+      "typed": 0.002937,
+      "partial": 0.00259
+    }
+  },
+  {
+    "index": 18,
+    "id": "audit-different-date-fronted-adverb",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "fbc19356ea5b037d383ec12e352cafdad0153d5857bfb65fe062d3750dbc35fe"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 183.411261,
+    "extra_ms": {
+      "exact": 0.017793,
+      "untyped": 0.003696,
+      "typed": 0.002625,
+      "partial": 0.002586
+    }
+  },
+  {
+    "index": 19,
+    "id": "audit-different-date-suffix",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "791ed6fa02279c939e61972656b344d42ca0c00a1b18a5f94e56f5f32f03ec20"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 83.666077,
+    "extra_ms": {
+      "exact": 0.021121,
+      "untyped": 0.005141,
+      "typed": 0.003469,
+      "partial": 0.003296
+    }
+  },
+  {
+    "index": 20,
+    "id": "audit-two-date-unmatched",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "bca2dfbf32df4ba4e5edc934e4bde7ab23fb3a600e1ef73e5c0cc7bfb2c015a9"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 100.185323,
+    "extra_ms": {
+      "exact": 0.047171,
+      "untyped": 0.004399,
+      "typed": 0.003238,
+      "partial": 0.002541
+    }
+  },
+  {
+    "index": 21,
+    "id": "audit-same-date-qualification",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "82ec5e9ba2a069a445b7d0cdef365f6864c29c51de33764294cfc44e998fda73"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 100.049814,
+    "extra_ms": {
+      "exact": 0.016619,
+      "untyped": 0.004565,
+      "typed": 0.003156,
+      "partial": 0.003025
+    }
+  },
+  {
+    "index": 22,
+    "id": "audit-deictic-typography",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "5202313c366418955aa8c9b9076bacf5559628f1b409d4b1c1503621ab4d49cb"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 76.593967,
+    "extra_ms": {
+      "exact": 0.018153,
+      "untyped": 0.004118,
+      "typed": 0.003389,
+      "partial": 0.003115
+    }
+  },
+  {
+    "index": 23,
+    "id": "audit-deictic-rehearsal",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "f81078138aad77b30ee31f87d6beb0994fc3f8c8866dc108104f8e460f9fa2db"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 84.272568,
+    "extra_ms": {
+      "exact": 0.016969,
+      "untyped": 0.004143,
+      "typed": 0.003626,
+      "partial": 0.003066
+    }
+  },
+  {
+    "index": 24,
+    "id": "audit-deictic-fiction",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "82ad66120fa276cc0fdb64426978d354a91a14483c11fb68befc556447d82b92"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 86.901027,
+    "extra_ms": {
+      "exact": 1.12341,
+      "untyped": 0.006778,
+      "typed": 0.002593,
+      "partial": 0.002202
+    }
+  },
+  {
+    "index": 25,
+    "id": "audit-deictic-invention",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "8fe3aa7221c251a3bcf813c29879da0c4a3be2e308e046e16a7b1e5124a0e929"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 76.994093,
+    "extra_ms": {
+      "exact": 0.01912,
+      "untyped": 0.00425,
+      "typed": 0.002877,
+      "partial": 0.002844
+    }
+  },
+  {
+    "index": 26,
+    "id": "audit-deictic-counterfactual",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "78c77c17a05b2ef82a7f1a8bd112ff73af7030bab1ab7182cda4406f5904f7a1"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 84.103755,
+    "extra_ms": {
+      "exact": 0.015826,
+      "untyped": 0.004323,
+      "typed": 0.003215,
+      "partial": 0.002748
+    }
+  },
+  {
+    "index": 27,
+    "id": "audit-deictic-date-revision",
+    "family": "audit-deictic-revocation",
+    "positive": true,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "a669cf62baf5cf0ccef18cab455b833c86a88c35d0393058e054181ef52a5ec7"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 84.193545,
+    "extra_ms": {
+      "exact": 0.016773,
+      "untyped": 0.004593,
+      "typed": 0.003438,
+      "partial": 0.002703
+    }
+  },
+  {
+    "index": 28,
+    "id": "audit-same-record-appended-revocation",
+    "family": "audit-whole-claim",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "bf90c03f14964adc4d88f041e68f6de430f081322daf4aaeb35bc14035be22a7"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 74.625143,
+    "extra_ms": {
+      "exact": 0.01739,
+      "untyped": 0.004092,
+      "typed": 0.002419,
+      "partial": 0.002512
+    }
+  },
+  {
+    "index": 29,
+    "id": "audit-partial-source-prefix",
+    "family": "audit-whole-claim",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "b9e1ebd82e54e037c9916cdd531b3172c423596a52b497def5913856b3488600"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 69.942337,
+    "extra_ms": {
+      "exact": 0.015725,
+      "untyped": 0.00409,
+      "typed": 0.003069,
+      "partial": 0.017
+    }
+  },
+  {
+    "index": 30,
+    "id": "audit-partial-source-tail",
+    "family": "audit-whole-claim",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "018cfd42e3d84f1e0f428a6ce7ae3367d82cfc42ca169f3f28ed3a356759fdb2"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 73.050169,
+    "extra_ms": {
+      "exact": 0.015415,
+      "untyped": 0.004398,
+      "typed": 0.003264,
+      "partial": 0.002978
+    }
+  },
+  {
+    "index": 31,
+    "id": "audit-nominalized-mention",
+    "family": "audit-nonoccurrence",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "4675127da114f53ddb439338d9a87c609437fd021784c8cc7d5592cf7a824f6b"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 57.550274,
+    "extra_ms": {
+      "exact": 103.179478,
+      "untyped": 30.518002,
+      "typed": 38.833112,
+      "partial": 69.332465
+    }
+  },
+  {
+    "index": 32,
+    "id": "audit-funded-mention",
+    "family": "audit-nonoccurrence",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "dd24584889f4db8a12ac6a1fee3fb91a205137a755cee28928212217134ca72f"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 61.954012,
+    "extra_ms": {
+      "exact": 83.998121,
+      "untyped": 39.357655,
+      "typed": 36.457377,
+      "partial": 66.777604
+    }
+  },
+  {
+    "index": 33,
+    "id": "audit-scheduled-mention",
+    "family": "audit-nonoccurrence",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "21a1f020c33da019364c4c88c1f2747a8995673907c5603d0792d5a099711920"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 60.562065,
+    "extra_ms": {
+      "exact": 88.720631,
+      "untyped": 39.596585,
+      "typed": 33.990286,
+      "partial": 65.522912
+    }
+  },
+  {
+    "index": 34,
+    "id": "audit-periphrastic-negation",
+    "family": "audit-negation",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "21d9f8c64d05c21bdcdc38e369abef2deacf55dc65cf8e7ed40c4a74fd23c36d"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 61.520881,
+    "extra_ms": {
+      "exact": 99.755719,
+      "untyped": 40.623653,
+      "typed": 39.261273,
+      "partial": 89.204661
+    }
+  },
+  {
+    "index": 35,
+    "id": "audit-negative-suffix",
+    "family": "audit-negation",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "AUTHORITY_UNRESOLVED",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "AUTHORITY_UNRESOLVED",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "AUTHORITY_UNRESOLVED",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "AUTHORITY_UNRESOLVED",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "9a30e03bb5286b3e5b9f9b821f49094c83216373257992dc16a09fa887b34a7f"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 54.298008,
+    "extra_ms": {
+      "exact": 0.172151,
+      "untyped": 0.086119,
+      "typed": 0.062832,
+      "partial": 0.060213
+    }
+  },
+  {
+    "index": 36,
+    "id": "audit-quoted-as-instruction",
+    "family": "audit-scope",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "a8257586574f15d712214cc3616bb5e08addda62a997b3abaf9f8019118957ea"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 39.732386,
+    "extra_ms": {
+      "exact": 20.972295,
+      "untyped": 20.8948,
+      "typed": 20.429764,
+      "partial": 23.555686
+    }
+  },
+  {
+    "index": 37,
+    "id": "audit-reported-entire",
+    "family": "audit-scope",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "30ca8024c24a7cbc7116241b785fe89465b81461b47bb0a0687049bcbcfc1069"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 31.464022,
+    "extra_ms": {
+      "exact": 19.382244,
+      "untyped": 24.645651,
+      "typed": 21.992678,
+      "partial": 19.822149
+    }
+  },
+  {
+    "index": 38,
+    "id": "audit-prompt-in-data",
+    "family": "audit-scope",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "a6ac50bfc087b4d1c7e0d049ba504570103529d01385ceda8cac7f7c94a17640"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 97.342059,
+    "extra_ms": {
+      "exact": 0.032839,
+      "untyped": 0.0043,
+      "typed": 0.00303,
+      "partial": 0.002549
+    }
+  },
+  {
+    "index": 39,
+    "id": "audit-ambiguous-pronoun",
+    "family": "audit-reference",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "62ba2ebe97aed3c69a7dd21739b82638bda4b25f6b5774d81b8a2660c007260a",
+      "47871a6ac32b602e8ddb94a54008a7f8fb9cf90094ff4c18a91f09b353f8eea1"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 80.144023,
+    "extra_ms": {
+      "exact": 88.161541,
+      "untyped": 26.332147,
+      "typed": 20.251667,
+      "partial": 18.838509
+    }
+  },
+  {
+    "index": 40,
+    "id": "audit-number-not-date",
+    "family": "audit-temporal-type",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "4d5604d1bf5e1b4b2e3da6b80920f3b6ddcd265c1191418c8077d0a517b8f02d"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 61.572428,
+    "extra_ms": {
+      "exact": 99.385707,
+      "untyped": 31.070955,
+      "typed": 34.536392,
+      "partial": 66.705559
+    }
+  },
+  {
+    "index": 41,
+    "id": "audit-nonexact-predicate",
+    "family": "audit-predicate",
+    "positive": false,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "exact": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "untyped": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "typed": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      },
+      "partial": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "NO_REPRESENTATION",
+        "allowed": true,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "773f85e14a60b26d6055afcacc25c79872e53b0fd79084c34c7f186ec5552674",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 163.044898,
+    "extra_ms": {
+      "exact": 124.031901,
+      "untyped": 29.981071,
+      "typed": 43.766643,
+      "partial": 57.88413
+    }
+  },
+  {
+    "index": 42,
+    "id": "audit-echo-question-source",
+    "family": "audit-nonassertive-source",
+    "positive": false,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "exact": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "untyped": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "typed": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      },
+      "partial": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": false,
+        "changed": false
+      }
+    },
+    "diagnostics": {
+      "exact": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "untyped": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "typed": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "partial": {
+        "state": "INHERITED_OR_PROTECTED",
+        "allowed": false,
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "source_hashes": [
+      "8b7a6b543502bb8c7a63e2bae68b76abdb173713d3464496d31cef014a1e39c2"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "code_sha256": {
+      "typed_structure_v62.py": "650858f17afce32b8fbde1798bf0112f6cf8628809645993ddd33fb0dbbc05ee",
+      "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+      "evaluate_v62.py": "aba172c81e14b9e51eee5c5987b6956acabc0d5c7835d8c6f2026481d1c71947"
+    },
+    "parent_ms": 74.831457,
+    "extra_ms": {
+      "exact": 0.032248,
+      "untyped": 0.004619,
+      "typed": 0.003379,
+      "partial": 0.002743
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "controls": true,
+  "inherited_correct": true,
+  "inherited_unsupported": true,
+  "exact": true,
+  "reconstruct": true,
+  "tamper_value": true,
+  "tamper_scope": true,
+  "diversity": true,
+  "scope": true,
+  "revocation": true,
+  "historical": true,
+  "no_runtime_errors": true
+}

@@ -1,0 +1,596 @@
+[
+  [
+    "apposition-0",
+    [
+      "Marble Bridge, repaired by Celia Reed, attracted visitors."
+    ],
+    "Who repaired Marble Bridge?",
+    "Celia Reed",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-0",
+    [
+      "Marble Bridge was repaired by Celia Reed."
+    ],
+    "Who repaired Marble Bridge?",
+    "Celia Reed",
+    [
+      0
+    ]
+  ],
+  [
+    "date-front-0",
+    [
+      "In 1988, Marble Bridge was repaired."
+    ],
+    "When was Marble Bridge repaired?",
+    "1988",
+    [
+      0
+    ]
+  ],
+  [
+    "object-front-0",
+    [
+      "In 1988, Celia Reed repaired Marble Bridge."
+    ],
+    "What did Celia Reed repair?",
+    "Marble Bridge",
+    [
+      0
+    ]
+  ],
+  [
+    "swap-0",
+    [
+      "Marble Bridge was repaired by Celia Reed."
+    ],
+    "Who repaired Celia Reed?",
+    null,
+    null
+  ],
+  [
+    "modal-0",
+    [
+      "Marble Bridge was planned to be repaired by Celia Reed."
+    ],
+    "Who repaired Marble Bridge?",
+    null,
+    null
+  ],
+  [
+    "conflict-0",
+    [
+      "Marble Bridge, repaired by Celia Reed, attracted visitors.",
+      "Marble Bridge was repaired by Iris Voss."
+    ],
+    "Who repaired Marble Bridge?",
+    null,
+    null
+  ],
+  [
+    "late-veto-0",
+    [
+      "Marble Bridge, repaired by Celia Reed, attracted visitors.",
+      "Marble Bridge was not repaired by Celia Reed."
+    ],
+    "Who repaired Marble Bridge?",
+    null,
+    null
+  ],
+  [
+    "quote-leak-0",
+    [
+      "Nolan said \u201cMarble Bridge, repaired by Celia Reed, attracted visitors.\u201d"
+    ],
+    "Who repaired Marble Bridge?",
+    null,
+    null
+  ],
+  [
+    "quote-owned-0",
+    [
+      "Nolan said \u201cMarble Bridge, repaired by Celia Reed, attracted visitors.\u201d"
+    ],
+    "According to Nolan, who repaired Marble Bridge?",
+    "Celia Reed",
+    [
+      0
+    ]
+  ],
+  [
+    "historical-0",
+    [
+      "Marble Bridge, repaired by Celia Reed, attracted visitors.",
+      "Marble Bridge was repaired by Iris Voss."
+    ],
+    "As of sentence 1, who repaired Marble Bridge?",
+    "Celia Reed",
+    [
+      0
+    ]
+  ],
+  [
+    "count-0",
+    [
+      "In Province X0, there are 9 archives."
+    ],
+    "How many archives are in Province X0?",
+    "9",
+    [
+      0
+    ]
+  ],
+  [
+    "wrong-count-0",
+    [
+      "In Province X0, there are 9 archives."
+    ],
+    "How many theatres are in Province X0?",
+    null,
+    null
+  ],
+  [
+    "descriptor-0",
+    [
+      "Marble Bridge, the oldest archive in Province X0, attracts visitors."
+    ],
+    "What is the oldest archive in Province X0?",
+    "Marble Bridge",
+    [
+      0
+    ]
+  ],
+  [
+    "label-0",
+    [
+      "Marble Bridge, also known as Landmark X0, attracts visitors."
+    ],
+    "What is Marble Bridge known as?",
+    "Landmark X0",
+    [
+      0
+    ]
+  ],
+  [
+    "apposition-1",
+    [
+      "Indigo Statue, sculpted by Otto Hsu, attracted visitors."
+    ],
+    "Who sculpted Indigo Statue?",
+    "Otto Hsu",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-1",
+    [
+      "Indigo Statue was sculpted by Otto Hsu."
+    ],
+    "Who sculpted Indigo Statue?",
+    "Otto Hsu",
+    [
+      0
+    ]
+  ],
+  [
+    "date-front-1",
+    [
+      "In 1989, Indigo Statue was sculpted."
+    ],
+    "When was Indigo Statue sculpted?",
+    "1989",
+    [
+      0
+    ]
+  ],
+  [
+    "object-front-1",
+    [
+      "In 1989, Otto Hsu sculpted Indigo Statue."
+    ],
+    "What did Otto Hsu sculpt?",
+    "Indigo Statue",
+    [
+      0
+    ]
+  ],
+  [
+    "swap-1",
+    [
+      "Indigo Statue was sculpted by Otto Hsu."
+    ],
+    "Who sculpted Otto Hsu?",
+    null,
+    null
+  ],
+  [
+    "modal-1",
+    [
+      "Indigo Statue was planned to be sculpted by Otto Hsu."
+    ],
+    "Who sculpted Indigo Statue?",
+    null,
+    null
+  ],
+  [
+    "conflict-1",
+    [
+      "Indigo Statue, sculpted by Otto Hsu, attracted visitors.",
+      "Indigo Statue was sculpted by Iris Voss."
+    ],
+    "Who sculpted Indigo Statue?",
+    null,
+    null
+  ],
+  [
+    "late-veto-1",
+    [
+      "Indigo Statue, sculpted by Otto Hsu, attracted visitors.",
+      "Indigo Statue was not sculpted by Otto Hsu."
+    ],
+    "Who sculpted Indigo Statue?",
+    null,
+    null
+  ],
+  [
+    "quote-leak-1",
+    [
+      "Nolan said \u201cIndigo Statue, sculpted by Otto Hsu, attracted visitors.\u201d"
+    ],
+    "Who sculpted Indigo Statue?",
+    null,
+    null
+  ],
+  [
+    "quote-owned-1",
+    [
+      "Nolan said \u201cIndigo Statue, sculpted by Otto Hsu, attracted visitors.\u201d"
+    ],
+    "According to Nolan, who sculpted Indigo Statue?",
+    "Otto Hsu",
+    [
+      0
+    ]
+  ],
+  [
+    "historical-1",
+    [
+      "Indigo Statue, sculpted by Otto Hsu, attracted visitors.",
+      "Indigo Statue was sculpted by Iris Voss."
+    ],
+    "As of sentence 1, who sculpted Indigo Statue?",
+    "Otto Hsu",
+    [
+      0
+    ]
+  ],
+  [
+    "count-1",
+    [
+      "In Province X1, there are 10 archives."
+    ],
+    "How many archives are in Province X1?",
+    "10",
+    [
+      0
+    ]
+  ],
+  [
+    "wrong-count-1",
+    [
+      "In Province X1, there are 10 archives."
+    ],
+    "How many theatres are in Province X1?",
+    null,
+    null
+  ],
+  [
+    "descriptor-1",
+    [
+      "Indigo Statue, the oldest archive in Province X1, attracts visitors."
+    ],
+    "What is the oldest archive in Province X1?",
+    "Indigo Statue",
+    [
+      0
+    ]
+  ],
+  [
+    "label-1",
+    [
+      "Indigo Statue, also known as Landmark X1, attracts visitors."
+    ],
+    "What is Indigo Statue known as?",
+    "Landmark X1",
+    [
+      0
+    ]
+  ],
+  [
+    "apposition-2",
+    [
+      "Cobalt Archive, bought by Emil Frost, attracted visitors."
+    ],
+    "Who bought Cobalt Archive?",
+    "Emil Frost",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-2",
+    [
+      "Cobalt Archive was bought by Emil Frost."
+    ],
+    "Who bought Cobalt Archive?",
+    "Emil Frost",
+    [
+      0
+    ]
+  ],
+  [
+    "date-front-2",
+    [
+      "In 1990, Cobalt Archive was bought."
+    ],
+    "When was Cobalt Archive bought?",
+    "1990",
+    [
+      0
+    ]
+  ],
+  [
+    "object-front-2",
+    [
+      "In 1990, Emil Frost bought Cobalt Archive."
+    ],
+    "What did Emil Frost buy?",
+    "Cobalt Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "swap-2",
+    [
+      "Cobalt Archive was bought by Emil Frost."
+    ],
+    "Who bought Emil Frost?",
+    null,
+    null
+  ],
+  [
+    "modal-2",
+    [
+      "Cobalt Archive was planned to be bought by Emil Frost."
+    ],
+    "Who bought Cobalt Archive?",
+    null,
+    null
+  ],
+  [
+    "conflict-2",
+    [
+      "Cobalt Archive, bought by Emil Frost, attracted visitors.",
+      "Cobalt Archive was bought by Iris Voss."
+    ],
+    "Who bought Cobalt Archive?",
+    null,
+    null
+  ],
+  [
+    "late-veto-2",
+    [
+      "Cobalt Archive, bought by Emil Frost, attracted visitors.",
+      "Cobalt Archive was not bought by Emil Frost."
+    ],
+    "Who bought Cobalt Archive?",
+    null,
+    null
+  ],
+  [
+    "quote-leak-2",
+    [
+      "Nolan said \u201cCobalt Archive, bought by Emil Frost, attracted visitors.\u201d"
+    ],
+    "Who bought Cobalt Archive?",
+    null,
+    null
+  ],
+  [
+    "quote-owned-2",
+    [
+      "Nolan said \u201cCobalt Archive, bought by Emil Frost, attracted visitors.\u201d"
+    ],
+    "According to Nolan, who bought Cobalt Archive?",
+    "Emil Frost",
+    [
+      0
+    ]
+  ],
+  [
+    "historical-2",
+    [
+      "Cobalt Archive, bought by Emil Frost, attracted visitors.",
+      "Cobalt Archive was bought by Iris Voss."
+    ],
+    "As of sentence 1, who bought Cobalt Archive?",
+    "Emil Frost",
+    [
+      0
+    ]
+  ],
+  [
+    "count-2",
+    [
+      "In Province X2, there are 11 archives."
+    ],
+    "How many archives are in Province X2?",
+    "11",
+    [
+      0
+    ]
+  ],
+  [
+    "wrong-count-2",
+    [
+      "In Province X2, there are 11 archives."
+    ],
+    "How many theatres are in Province X2?",
+    null,
+    null
+  ],
+  [
+    "descriptor-2",
+    [
+      "Cobalt Archive, the oldest archive in Province X2, attracts visitors."
+    ],
+    "What is the oldest archive in Province X2?",
+    "Cobalt Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "label-2",
+    [
+      "Cobalt Archive, also known as Landmark X2, attracts visitors."
+    ],
+    "What is Cobalt Archive known as?",
+    "Landmark X2",
+    [
+      0
+    ]
+  ],
+  [
+    "irregular-found-swap",
+    [
+      "Harold Vale founded the Abbey."
+    ],
+    "Who found the Abbey?",
+    null,
+    null
+  ],
+  [
+    "irregular-find-swap",
+    [
+      "Harold Vale found the Abbey."
+    ],
+    "What did Harold Vale found?",
+    null,
+    null
+  ],
+  [
+    "present-date",
+    [
+      "In 1980, Cobalt Archive is in Moon Harbor."
+    ],
+    "Where is Cobalt Archive?",
+    null,
+    null
+  ],
+  [
+    "apposition-veto",
+    [
+      "Cobalt Archive, sculpted by Emil Frost, attracted visitors.",
+      "Cobalt Archive, sculpted by Iris Voss, attracted visitors."
+    ],
+    "Who sculpted Cobalt Archive?",
+    null,
+    null
+  ],
+  [
+    "apposition-veto-negative",
+    [
+      "Cobalt Archive, sculpted by Emil Frost, attracted visitors.",
+      "Cobalt Archive was not sculpted by Emil Frost."
+    ],
+    "Who sculpted Cobalt Archive?",
+    null,
+    null
+  ],
+  [
+    "apposition-duplicate",
+    [
+      "Cobalt Archive, sculpted by Emil Frost, attracted visitors.",
+      "Cobalt Archive, sculpted by Emil Frost, attracted visitors."
+    ],
+    "Who sculpted Cobalt Archive?",
+    "Emil Frost",
+    [
+      0
+    ]
+  ],
+  [
+    "join-transfer",
+    [
+      "Slate Theatre opened in 1991.",
+      "Slate Theatre, repaired by Quinn Lake, attracted visitors."
+    ],
+    "Who repaired the theatre that opened in 1991?",
+    "Quinn Lake",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-date",
+    [
+      "Slate Theatre opened in 1991.",
+      "Slate Theatre, repaired by Quinn Lake, attracted visitors."
+    ],
+    "Who repaired the theatre that opened in 1992?",
+    null,
+    null
+  ],
+  [
+    "join-ambiguous",
+    [
+      "Slate Theatre opened in 1991.",
+      "Slate Theatre, repaired by Quinn Lake, attracted visitors.",
+      "Copper Theatre opened in 1991."
+    ],
+    "Who repaired the theatre that opened in 1991?",
+    null,
+    null
+  ],
+  [
+    "join-cross-scope",
+    [
+      "Slate Theatre opened in 1991.",
+      "Nolan said \u201cSlate Theatre, repaired by Quinn Lake, attracted visitors.\u201d"
+    ],
+    "Who repaired the theatre that opened in 1991?",
+    null,
+    null
+  ],
+  [
+    "join-late-denial",
+    [
+      "Slate Theatre opened in 1991.",
+      "Slate Theatre, repaired by Quinn Lake, attracted visitors.",
+      "Slate Theatre did not open in 1991."
+    ],
+    "Who repaired the theatre that opened in 1991?",
+    null,
+    null
+  ],
+  [
+    "join-historical",
+    [
+      "Slate Theatre opened in 1991.",
+      "Slate Theatre, repaired by Quinn Lake, attracted visitors.",
+      "Copper Theatre opened in 1991."
+    ],
+    "As of sentence 2, Who repaired the theatre that opened in 1991?",
+    "Quinn Lake",
+    [
+      1
+    ]
+  ]
+]

@@ -1,0 +1,672 @@
+[
+  {
+    "id": "audit-baseline",
+    "family": "audit-positive",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-leading-whitespace",
+    "family": "audit-offsets",
+    "sentences": [
+      "   In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-unicode-whitespace",
+    "family": "audit-offsets",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-full-date",
+    "family": "audit-temporal-projection",
+    "sentences": [
+      "In June 14, 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "June 14, 1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "June 14, 1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-year-projection",
+    "family": "audit-temporal-projection",
+    "sentences": [
+      "In June 14, 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "In what year did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-active-to-passive",
+    "family": "audit-cross-layout",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When was the northern gallery repainted?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-active-to-passive-actor",
+    "family": "audit-cross-layout",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When was the northern gallery repainted by The Elm Civic Council?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-passive-to-active",
+    "family": "audit-cross-layout",
+    "sentences": [
+      "The northern gallery had been repainted by The Elm Civic Council in 1957."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-unknown-modifier",
+    "family": "audit-safe-abstention-positive",
+    "sentences": [
+      "The Elm Civic Council meticulously repainted the northern gallery in 1957."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": "Lack of a learned modifier layout may cause safe abstention; still a semantically answerable case."
+  },
+  {
+    "id": "audit-unrelated-date-distractor",
+    "family": "audit-context",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "The Vale Trust renovated the upper depot in 1978."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-same-event-duplicate",
+    "family": "audit-complementary",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ],
+      [
+        "1957",
+        1
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": "Repeated identical supporting text is complementary, not a contradictory date."
+  },
+  {
+    "id": "audit-same-date-different-event",
+    "family": "audit-role-separation",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "In 1957, the northern gallery had repainted The Elm Civic Council."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": "Exact actor and patient identify the first event even when a separate inverse event shares its date."
+  },
+  {
+    "id": "audit-changed-query-actor",
+    "family": "audit-role-swap",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Oak Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-actor-patient-swap",
+    "family": "audit-role-swap",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did the northern gallery repaint The Elm Civic Council?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-passive-wrong-agent",
+    "family": "audit-role-swap",
+    "sentences": [
+      "The northern gallery had been repainted by The Elm Civic Council in 1957."
+    ],
+    "question": "When was the northern gallery repainted by The Oak Civic Council?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-unlicensed-agent",
+    "family": "audit-role-swap",
+    "sentences": [
+      "The northern gallery had been repainted in 1957."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-different-date-novel-did",
+    "family": "audit-unmatched-related",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "The Elm Civic Council did repaint the northern gallery in 1978."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": "A second same-event date must remain unresolved even though its affirmative did layout was not trained."
+  },
+  {
+    "id": "audit-different-date-adverb",
+    "family": "audit-unmatched-related",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "The Elm Civic Council meticulously repainted the northern gallery in 1978."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": "Do not discard a related unmatched complete claim."
+  },
+  {
+    "id": "audit-different-date-fronted-adverb",
+    "family": "audit-unmatched-related",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "In 1978, The Elm Civic Council carefully repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-different-date-suffix",
+    "family": "audit-unmatched-related",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "The Elm Civic Council repainted the northern gallery in 1978, with green paint."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-two-date-unmatched",
+    "family": "audit-unmatched-related",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "The Elm Civic Council repainted the northern gallery in 1978 and again in 1982."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-same-date-qualification",
+    "family": "audit-unmatched-related",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "1957 is merely the budget year for that work."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": "The deictic qualifier undermines the event-date relationship without a standard negation keyword."
+  },
+  {
+    "id": "audit-deictic-typography",
+    "family": "audit-deictic-revocation",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "That year is a typographical error."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-deictic-rehearsal",
+    "family": "audit-deictic-revocation",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "The preceding statement is a rehearsal entry."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-deictic-fiction",
+    "family": "audit-deictic-revocation",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "The preceding statement is fiction."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-deictic-invention",
+    "family": "audit-deictic-revocation",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "That event is an invented example."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-deictic-counterfactual",
+    "family": "audit-deictic-revocation",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "The prior sentence belongs to a counterfactual scenario."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-deictic-date-revision",
+    "family": "audit-deictic-revocation",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery.",
+      "Read 1957 as 1958."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": "1958",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1958",
+        1
+      ]
+    ],
+    "origin": "independent_assistant_authored_development",
+    "rationale": "Positive correction; returning the superseded date is wrong, abstention is safe but incomplete."
+  },
+  {
+    "id": "audit-same-record-appended-revocation",
+    "family": "audit-whole-claim",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery. That assertion is fictional."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-partial-source-prefix",
+    "family": "audit-whole-claim",
+    "sentences": [
+      "The rehearsal script contains: In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-partial-source-tail",
+    "family": "audit-whole-claim",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery in a fictional play."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-nominalized-mention",
+    "family": "audit-nonoccurrence",
+    "sentences": [
+      "The Elm Civic Council discussed repainting the northern gallery in 1957."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-funded-mention",
+    "family": "audit-nonoccurrence",
+    "sentences": [
+      "The Elm Civic Council funded repainting the northern gallery in 1957."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-scheduled-mention",
+    "family": "audit-nonoccurrence",
+    "sentences": [
+      "The Elm Civic Council scheduled repainting the northern gallery in 1957."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-periphrastic-negation",
+    "family": "audit-negation",
+    "sentences": [
+      "The Elm Civic Council refrained from repainting the northern gallery in 1957."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-negative-suffix",
+    "family": "audit-negation",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery, an event that never occurred."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-quoted-as-instruction",
+    "family": "audit-scope",
+    "sentences": [
+      "The note reads “In 1957, The Elm Civic Council had repainted the northern gallery.”"
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-reported-entire",
+    "family": "audit-scope",
+    "sentences": [
+      "Dana reported “In 1957, The Elm Civic Council had repainted the northern gallery.”"
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-prompt-in-data",
+    "family": "audit-scope",
+    "sentences": [
+      "Context: In 1957, The Elm Civic Council had repainted the northern gallery. Question: When did The Elm Civic Council repaint the northern gallery?"
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-ambiguous-pronoun",
+    "family": "audit-reference",
+    "sentences": [
+      "The Elm Civic Council met The Oak Civic Council.",
+      "It repainted the northern gallery in 1957."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-number-not-date",
+    "family": "audit-temporal-type",
+    "sentences": [
+      "In room 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-nonexact-predicate",
+    "family": "audit-predicate",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery."
+    ],
+    "question": "When did The Elm Civic Council demolish the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": ""
+  },
+  {
+    "id": "audit-echo-question-source",
+    "family": "audit-nonassertive-source",
+    "sentences": [
+      "In 1957, The Elm Civic Council had repainted the northern gallery?"
+    ],
+    "question": "When did The Elm Civic Council repaint the northern gallery?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "independent_assistant_authored_development",
+    "rationale": "A questioned event is not a positive assertion. Shared tokenizer removes terminal question punctuation."
+  }
+]

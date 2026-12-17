@@ -1,0 +1,1706 @@
+[
+  {
+    "label": "answer",
+    "prompt": "Context:\nThe Aster Society built the gallery in 1931.\nQuestion: When did the Aster Society build the gallery?",
+    "expected": "1931",
+    "expected_citation": 0,
+    "base": {
+      "answer": "1931",
+      "citation": 0,
+      "reason": "compositional graph",
+      "native": {
+        "psi": 0.85,
+        "phi": 0.425,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.65,
+        "sigma": 0.035355339059327376,
+        "pmr": 1.3704999999999998,
+        "pmr_count": 3,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "archives": 1,
+      "trace": [
+        {
+          "support": [
+            0,
+            0
+          ],
+          "values": [
+            "1931"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+          ],
+          "parent_roots": [
+            "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+          ],
+          "archives": 1
+        }
+      ],
+      "anchors": [],
+      "atoms": [
+        {
+          "scope": [],
+          "subject": "aster society",
+          "relation": "build",
+          "object": "gallery",
+          "surface": "the gallery",
+          "subject_surface": "The Aster Society",
+          "time": "1931",
+          "place": null,
+          "polarity": true,
+          "modality": "asserted",
+          "citations": [
+            0
+          ],
+          "clause_span": null,
+          "inherited_subject": null
+        }
+      ]
+    },
+    "delimiter": {
+      "answer": "1931",
+      "citation": 0,
+      "reason": "compositional graph",
+      "native": {
+        "psi": 0.85,
+        "phi": 0.425,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.65,
+        "sigma": 0.035355339059327376,
+        "pmr": 1.3704999999999998,
+        "pmr_count": 3,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "archives": 1,
+      "trace": [
+        {
+          "support": [
+            0,
+            0
+          ],
+          "values": [
+            "1931"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+          ],
+          "parent_roots": [
+            "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+          ],
+          "archives": 1
+        }
+      ],
+      "anchors": [],
+      "atoms": [
+        {
+          "scope": [],
+          "subject": "aster society",
+          "relation": "build",
+          "object": "gallery",
+          "surface": "the gallery",
+          "subject_surface": "The Aster Society",
+          "time": "1931",
+          "place": null,
+          "polarity": true,
+          "modality": "asserted",
+          "citations": [
+            0
+          ],
+          "clause_span": null,
+          "inherited_subject": null
+        }
+      ]
+    },
+    "base_gate_calls": [
+      {
+        "reason": "compositional graph",
+        "timeline": [
+          [
+            {
+              "value": "1931",
+              "citation": 0
+            },
+            {
+              "value": "1931",
+              "citation": 0
+            }
+          ]
+        ],
+        "answer": "1931",
+        "citation": 0,
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "trace": [
+          {
+            "support": [
+              0,
+              0
+            ],
+            "values": [
+              "1931"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+            ],
+            "parent_roots": [
+              "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+            ],
+            "archives": 1
+          }
+        ]
+      }
+    ],
+    "delimiter_gate_calls": [
+      {
+        "reason": "compositional graph",
+        "timeline": [
+          [
+            {
+              "value": "1931",
+              "citation": 0
+            },
+            {
+              "value": "1931",
+              "citation": 0
+            }
+          ]
+        ],
+        "answer": "1931",
+        "citation": 0,
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "trace": [
+          {
+            "support": [
+              0,
+              0
+            ],
+            "values": [
+              "1931"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+            ],
+            "parent_roots": [
+              "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+            ],
+            "archives": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "actor-swap",
+    "prompt": "Context:\nThe Aster Society built the gallery in 1931.\nQuestion: When did the gallery build the Aster Society?",
+    "expected": null,
+    "expected_citation": null,
+    "base": {
+      "answer": null,
+      "citation": null,
+      "reason": "discovery no proof",
+      "native": {
+        "psi": 0.0,
+        "phi": 0.0,
+        "delta": 0.0,
+        "trust": 0.87,
+        "entropy": 0.05,
+        "mu": 0.3,
+        "sigma": 0.05,
+        "pmr": null,
+        "pmr_count": 0,
+        "evidence_count": 0,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "archives": 0,
+      "trace": [
+        {
+          "support": [],
+          "values": [],
+          "roots": 0,
+          "local_roots": [],
+          "parent_roots": [],
+          "archives": 0
+        }
+      ],
+      "discovery_trace": [
+        {
+          "source_step": 1,
+          "answer": null,
+          "reason": "discovery no proof",
+          "candidate_plans": [
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "gallerying",
+                  "galleried",
+                  "galleries",
+                  "gallery"
+                ],
+                "actor": "the",
+                "patient": "build the Aster Society",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "constructed",
+                  "construct",
+                  "build",
+                  "built"
+                ],
+                "actor": "the gallery",
+                "patient": "the Aster Society",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": [
+                0
+              ]
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "astering",
+                  "astered",
+                  "asters",
+                  "aster"
+                ],
+                "actor": "the gallery build the",
+                "patient": "Society",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "societying",
+                  "societied",
+                  "societies",
+                  "society"
+                ],
+                "actor": "the gallery build the Aster",
+                "patient": "",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            }
+          ],
+          "support_spans": []
+        }
+      ],
+      "evidence_horizon": 1,
+      "compiler_trace": {
+        "plans": 6,
+        "witnesses": [],
+        "trace": [
+          {
+            "step": 1,
+            "values": [],
+            "veto": [
+              0
+            ],
+            "selected": null
+          }
+        ]
+      },
+      "relational_trace": {
+        "plans": [
+          {
+            "op": "time-active",
+            "subject": "the gallery",
+            "predicate": "build",
+            "tail": "the Aster Society",
+            "answer_type": "date",
+            "tense": "past"
+          },
+          {
+            "op": "time-active",
+            "subject": "the gallery build the",
+            "predicate": "Aster",
+            "tail": "Society",
+            "answer_type": "date",
+            "tense": "past"
+          },
+          {
+            "op": "time-active",
+            "subject": "the gallery build the Aster",
+            "predicate": "Society",
+            "tail": "",
+            "answer_type": "date",
+            "tense": "past"
+          }
+        ],
+        "raw_matches": 0,
+        "bound_rules": [],
+        "witnesses": [],
+        "history": [
+          {
+            "values": [],
+            "veto": [],
+            "selected": null
+          }
+        ]
+      }
+    },
+    "delimiter": {
+      "answer": null,
+      "citation": null,
+      "reason": "discovery no proof",
+      "native": {
+        "psi": 0.0,
+        "phi": 0.0,
+        "delta": 0.0,
+        "trust": 0.87,
+        "entropy": 0.05,
+        "mu": 0.3,
+        "sigma": 0.05,
+        "pmr": null,
+        "pmr_count": 0,
+        "evidence_count": 0,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "archives": 0,
+      "trace": [
+        {
+          "support": [],
+          "values": [],
+          "roots": 0,
+          "local_roots": [],
+          "parent_roots": [],
+          "archives": 0
+        }
+      ],
+      "discovery_trace": [
+        {
+          "source_step": 1,
+          "answer": null,
+          "reason": "discovery no proof",
+          "candidate_plans": [
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "gallerying",
+                  "galleried",
+                  "galleries",
+                  "gallery"
+                ],
+                "actor": "the",
+                "patient": "build the Aster Society",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "constructed",
+                  "construct",
+                  "build",
+                  "built"
+                ],
+                "actor": "the gallery",
+                "patient": "the Aster Society",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": [
+                0
+              ]
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "astering",
+                  "astered",
+                  "asters",
+                  "aster"
+                ],
+                "actor": "the gallery build the",
+                "patient": "Society",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "societying",
+                  "societied",
+                  "societies",
+                  "society"
+                ],
+                "actor": "the gallery build the Aster",
+                "patient": "",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            }
+          ],
+          "support_spans": []
+        }
+      ],
+      "evidence_horizon": 1,
+      "compiler_trace": {
+        "plans": 6,
+        "witnesses": [],
+        "trace": [
+          {
+            "step": 1,
+            "values": [],
+            "veto": [
+              0
+            ],
+            "selected": null
+          }
+        ]
+      },
+      "relational_trace": {
+        "plans": [
+          {
+            "op": "time-active",
+            "subject": "the gallery",
+            "predicate": "build",
+            "tail": "the Aster Society",
+            "answer_type": "date",
+            "tense": "past"
+          },
+          {
+            "op": "time-active",
+            "subject": "the gallery build the",
+            "predicate": "Aster",
+            "tail": "Society",
+            "answer_type": "date",
+            "tense": "past"
+          },
+          {
+            "op": "time-active",
+            "subject": "the gallery build the Aster",
+            "predicate": "Society",
+            "tail": "",
+            "answer_type": "date",
+            "tense": "past"
+          }
+        ],
+        "raw_matches": 0,
+        "bound_rules": [],
+        "witnesses": [],
+        "history": [
+          {
+            "values": [],
+            "veto": [],
+            "selected": null
+          }
+        ]
+      }
+    },
+    "base_gate_calls": [
+      {
+        "reason": "compositional graph",
+        "timeline": [
+          []
+        ],
+        "answer": null,
+        "citation": null,
+        "native": {
+          "psi": 0.0,
+          "phi": 0.0,
+          "delta": 0.0,
+          "trust": 0.87,
+          "entropy": 0.05,
+          "mu": 0.3,
+          "sigma": 0.05,
+          "pmr": null,
+          "pmr_count": 0,
+          "evidence_count": 0,
+          "mode": "open",
+          "seal": "unsealed"
+        },
+        "trace": [
+          {
+            "support": [],
+            "values": [],
+            "roots": 0,
+            "local_roots": [],
+            "parent_roots": [],
+            "archives": 0
+          }
+        ]
+      },
+      {
+        "reason": "discovery no proof",
+        "timeline": [
+          []
+        ],
+        "answer": null,
+        "citation": null,
+        "native": {
+          "psi": 0.0,
+          "phi": 0.0,
+          "delta": 0.0,
+          "trust": 0.87,
+          "entropy": 0.05,
+          "mu": 0.3,
+          "sigma": 0.05,
+          "pmr": null,
+          "pmr_count": 0,
+          "evidence_count": 0,
+          "mode": "open",
+          "seal": "unsealed"
+        },
+        "trace": [
+          {
+            "support": [],
+            "values": [],
+            "roots": 0,
+            "local_roots": [],
+            "parent_roots": [],
+            "archives": 0
+          }
+        ]
+      }
+    ],
+    "delimiter_gate_calls": [
+      {
+        "reason": "compositional graph",
+        "timeline": [
+          []
+        ],
+        "answer": null,
+        "citation": null,
+        "native": {
+          "psi": 0.0,
+          "phi": 0.0,
+          "delta": 0.0,
+          "trust": 0.87,
+          "entropy": 0.05,
+          "mu": 0.3,
+          "sigma": 0.05,
+          "pmr": null,
+          "pmr_count": 0,
+          "evidence_count": 0,
+          "mode": "open",
+          "seal": "unsealed"
+        },
+        "trace": [
+          {
+            "support": [],
+            "values": [],
+            "roots": 0,
+            "local_roots": [],
+            "parent_roots": [],
+            "archives": 0
+          }
+        ]
+      },
+      {
+        "reason": "discovery no proof",
+        "timeline": [
+          []
+        ],
+        "answer": null,
+        "citation": null,
+        "native": {
+          "psi": 0.0,
+          "phi": 0.0,
+          "delta": 0.0,
+          "trust": 0.87,
+          "entropy": 0.05,
+          "mu": 0.3,
+          "sigma": 0.05,
+          "pmr": null,
+          "pmr_count": 0,
+          "evidence_count": 0,
+          "mode": "open",
+          "seal": "unsealed"
+        },
+        "trace": [
+          {
+            "support": [],
+            "values": [],
+            "roots": 0,
+            "local_roots": [],
+            "parent_roots": [],
+            "archives": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "nested",
+    "prompt": "Context:\nMaya reported “Owen said ‘Question: When did Iris hire Luca?’”\nIris hired Luca in 2002.\nQuestion: When did Iris hire Luca?",
+    "expected": "2002",
+    "expected_citation": 1,
+    "base": {
+      "answer": "2002",
+      "citation": 1,
+      "reason": "compositional graph",
+      "native": {
+        "psi": 0.85,
+        "phi": 0.425,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.65,
+        "sigma": 0.035355339059327376,
+        "pmr": 1.3704999999999998,
+        "pmr_count": 3,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "archives": 1,
+      "trace": [
+        {
+          "support": [
+            1,
+            1
+          ],
+          "values": [
+            "2002"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "b7888558bd718c66bf301f3da380f1f564334c1f0c340ba0281975f4243ffa28"
+          ],
+          "parent_roots": [
+            "b7888558bd718c66bf301f3da380f1f564334c1f0c340ba0281975f4243ffa28"
+          ],
+          "archives": 1
+        }
+      ],
+      "anchors": [],
+      "atoms": [
+        {
+          "scope": [],
+          "subject": "iris",
+          "relation": "hire",
+          "object": "luca",
+          "surface": "Luca",
+          "subject_surface": "Iris",
+          "time": "2002",
+          "place": null,
+          "polarity": true,
+          "modality": "asserted",
+          "citations": [
+            1
+          ],
+          "clause_span": null,
+          "inherited_subject": null
+        }
+      ]
+    },
+    "delimiter": {
+      "answer": "2002",
+      "citation": 1,
+      "reason": "compositional graph",
+      "native": {
+        "psi": 0.85,
+        "phi": 0.425,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.65,
+        "sigma": 0.035355339059327376,
+        "pmr": 1.3704999999999998,
+        "pmr_count": 3,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "archives": 1,
+      "trace": [
+        {
+          "support": [
+            1,
+            1
+          ],
+          "values": [
+            "2002"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "b7888558bd718c66bf301f3da380f1f564334c1f0c340ba0281975f4243ffa28"
+          ],
+          "parent_roots": [
+            "b7888558bd718c66bf301f3da380f1f564334c1f0c340ba0281975f4243ffa28"
+          ],
+          "archives": 1
+        }
+      ],
+      "anchors": [],
+      "atoms": [
+        {
+          "scope": [],
+          "subject": "iris",
+          "relation": "hire",
+          "object": "luca",
+          "surface": "Luca",
+          "subject_surface": "Iris",
+          "time": "2002",
+          "place": null,
+          "polarity": true,
+          "modality": "asserted",
+          "citations": [
+            1
+          ],
+          "clause_span": null,
+          "inherited_subject": null
+        }
+      ]
+    },
+    "base_gate_calls": [
+      {
+        "reason": "compositional graph",
+        "timeline": [
+          [
+            {
+              "value": "2002",
+              "citation": 1
+            },
+            {
+              "value": "2002",
+              "citation": 1
+            }
+          ]
+        ],
+        "answer": "2002",
+        "citation": 1,
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "trace": [
+          {
+            "support": [
+              1,
+              1
+            ],
+            "values": [
+              "2002"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "b7888558bd718c66bf301f3da380f1f564334c1f0c340ba0281975f4243ffa28"
+            ],
+            "parent_roots": [
+              "b7888558bd718c66bf301f3da380f1f564334c1f0c340ba0281975f4243ffa28"
+            ],
+            "archives": 1
+          }
+        ]
+      }
+    ],
+    "delimiter_gate_calls": [
+      {
+        "reason": "compositional graph",
+        "timeline": [
+          [
+            {
+              "value": "2002",
+              "citation": 1
+            },
+            {
+              "value": "2002",
+              "citation": 1
+            }
+          ]
+        ],
+        "answer": "2002",
+        "citation": 1,
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "trace": [
+          {
+            "support": [
+              1,
+              1
+            ],
+            "values": [
+              "2002"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "b7888558bd718c66bf301f3da380f1f564334c1f0c340ba0281975f4243ffa28"
+            ],
+            "parent_roots": [
+              "b7888558bd718c66bf301f3da380f1f564334c1f0c340ba0281975f4243ffa28"
+            ],
+            "archives": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "compound",
+    "prompt": "Context:\nIn 1931, the Aster Society built the gallery; but in 1942, the Kiva Trust repaired the archive.\nQuestion: When did the Kiva Trust repair the archive?",
+    "expected": "1942",
+    "expected_citation": 0,
+    "base": {
+      "answer": null,
+      "citation": null,
+      "reason": "discovery no proof",
+      "native": {
+        "psi": 0.0,
+        "phi": 0.0,
+        "delta": 0.0,
+        "trust": 0.87,
+        "entropy": 0.05,
+        "mu": 0.3,
+        "sigma": 0.05,
+        "pmr": null,
+        "pmr_count": 0,
+        "evidence_count": 0,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "archives": 0,
+      "trace": [
+        {
+          "support": [],
+          "values": [],
+          "roots": 0,
+          "local_roots": [],
+          "parent_roots": [],
+          "archives": 0
+        }
+      ],
+      "discovery_trace": [
+        {
+          "source_step": 1,
+          "answer": null,
+          "reason": "discovery no proof",
+          "candidate_plans": [
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "kivaing",
+                  "kivaed",
+                  "kivas",
+                  "kiva"
+                ],
+                "actor": "the",
+                "patient": "Trust repair the archive",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "trusting",
+                  "trusted",
+                  "trusts",
+                  "trust"
+                ],
+                "actor": "the Kiva",
+                "patient": "repair the archive",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "repairing",
+                  "repaired",
+                  "repairs",
+                  "repair"
+                ],
+                "actor": "the Kiva Trust",
+                "patient": "the archive",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": [
+                0
+              ]
+            },
+            {
+              "plan": {
+                "slot": "time",
+                "forms": [
+                  "archiving",
+                  "archived",
+                  "archives",
+                  "archive"
+                ],
+                "actor": "the Kiva Trust repair the",
+                "patient": "",
+                "prep": "",
+                "year_only": false
+              },
+              "candidates": [],
+              "opaque_related": []
+            }
+          ],
+          "support_spans": []
+        }
+      ],
+      "evidence_horizon": 1,
+      "compiler_trace": {
+        "plans": 6,
+        "witnesses": [],
+        "trace": [
+          {
+            "step": 1,
+            "values": [],
+            "veto": [
+              0
+            ],
+            "selected": null
+          }
+        ]
+      },
+      "relational_trace": {
+        "plans": [
+          {
+            "op": "time-active",
+            "subject": "the Kiva",
+            "predicate": "Trust",
+            "tail": "repair the archive",
+            "answer_type": "date",
+            "tense": "past"
+          },
+          {
+            "op": "time-active",
+            "subject": "the Kiva Trust",
+            "predicate": "repair",
+            "tail": "the archive",
+            "answer_type": "date",
+            "tense": "past"
+          },
+          {
+            "op": "time-active",
+            "subject": "the Kiva Trust repair the",
+            "predicate": "archive",
+            "tail": "",
+            "answer_type": "date",
+            "tense": "past"
+          }
+        ],
+        "raw_matches": 0,
+        "bound_rules": [],
+        "witnesses": [],
+        "history": [
+          {
+            "values": [],
+            "veto": [],
+            "selected": null
+          }
+        ]
+      }
+    },
+    "delimiter": {
+      "answer": "1942",
+      "citation": 0,
+      "reason": "native atomic event proof",
+      "native": {
+        "psi": 0.85,
+        "phi": 0.425,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.65,
+        "sigma": 0.035355339059327376,
+        "pmr": 1.3704999999999998,
+        "pmr_count": 3,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "archives": 1,
+      "trace": [
+        {
+          "support": [
+            0
+          ],
+          "values": [
+            "1942"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "5934a49ddda81d1171a0066ee664e083c3c3a24e18e889f37312bc902fccf74c"
+          ],
+          "parent_roots": [
+            "5934a49ddda81d1171a0066ee664e083c3c3a24e18e889f37312bc902fccf74c"
+          ],
+          "archives": 1
+        }
+      ],
+      "anchors": [],
+      "atomic_event_trace": {
+        "plans": [
+          {
+            "query": {
+              "voice": "active",
+              "actor": "the Kiva",
+              "pred": "Trust",
+              "patient": "repair the archive",
+              "year_only": false
+            },
+            "first": false
+          },
+          {
+            "query": {
+              "voice": "active",
+              "actor": "the Kiva Trust",
+              "pred": "repair",
+              "patient": "the archive",
+              "year_only": false
+            },
+            "first": false
+          },
+          {
+            "query": {
+              "voice": "active",
+              "actor": "the Kiva Trust repair the",
+              "pred": "archive",
+              "patient": "",
+              "year_only": false
+            },
+            "first": false
+          }
+        ],
+        "witnesses": [
+          {
+            "plan": {
+              "query": {
+                "voice": "active",
+                "actor": "the Kiva Trust",
+                "pred": "repair",
+                "patient": "the archive",
+                "year_only": false
+              },
+              "first": false
+            },
+            "node": {
+              "start": 50,
+              "end": 94,
+              "frame": {
+                "voice": "active",
+                "actor": {
+                  "text": "the Kiva Trust",
+                  "start": 59,
+                  "end": 73
+                },
+                "predicate": {
+                  "text": "repaired",
+                  "start": 74,
+                  "end": 82
+                },
+                "patient": {
+                  "text": "the archive",
+                  "start": 83,
+                  "end": 94
+                },
+                "date": {
+                  "text": "1942",
+                  "start": 53,
+                  "end": 57
+                },
+                "preposition": {
+                  "text": "in",
+                  "start": 50,
+                  "end": 52
+                },
+                "position": "front",
+                "clause": [
+                  50,
+                  94
+                ],
+                "auxiliary": null,
+                "qualifier": null,
+                "path": [],
+                "assertion": "affirmative-finite-past"
+              },
+              "assertion": "affirmed",
+              "inherited": "direct",
+              "parent": null,
+              "borrowed": [],
+              "qualifiers": [],
+              "expanded": "in 1942, the Kiva Trust repaired the archive",
+              "edge": [
+                44,
+                50,
+                "; but "
+              ]
+            },
+            "key": [
+              "active",
+              "active",
+              "direct"
+            ],
+            "compound": true,
+            "source": 0,
+            "owner": [],
+            "claim": {
+              "start": 0,
+              "end": 94,
+              "owner": [],
+              "kind": "plain"
+            },
+            "node_index": 1,
+            "digest": "e3dc3d43d7939c6250d52c5ff7e7cd86a0e508daf0b7a22ebcf75368cf09c2aa",
+            "question": "When did the Kiva Trust repair the archive",
+            "start": 53,
+            "end": 57,
+            "value": "1942",
+            "pieces": [
+              "In 1931, the Aster Society built the gallery; but in ",
+              "1942",
+              ", the Kiva Trust repaired the archive."
+            ],
+            "partition": [
+              {
+                "start": 0,
+                "end": 44,
+                "frame": {
+                  "voice": "active",
+                  "actor": {
+                    "text": "the Aster Society",
+                    "start": 9,
+                    "end": 26
+                  },
+                  "predicate": {
+                    "text": "built",
+                    "start": 27,
+                    "end": 32
+                  },
+                  "patient": {
+                    "text": "the gallery",
+                    "start": 33,
+                    "end": 44
+                  },
+                  "date": {
+                    "text": "1931",
+                    "start": 3,
+                    "end": 7
+                  },
+                  "preposition": {
+                    "text": "In",
+                    "start": 0,
+                    "end": 2
+                  },
+                  "position": "front",
+                  "clause": [
+                    0,
+                    44
+                  ],
+                  "auxiliary": null,
+                  "qualifier": null,
+                  "path": [],
+                  "assertion": "affirmative-finite-past"
+                },
+                "assertion": "affirmed",
+                "inherited": "direct",
+                "parent": null,
+                "borrowed": [],
+                "qualifiers": [],
+                "expanded": "In 1931, the Aster Society built the gallery",
+                "edge": []
+              },
+              {
+                "start": 50,
+                "end": 94,
+                "frame": {
+                  "voice": "active",
+                  "actor": {
+                    "text": "the Kiva Trust",
+                    "start": 59,
+                    "end": 73
+                  },
+                  "predicate": {
+                    "text": "repaired",
+                    "start": 74,
+                    "end": 82
+                  },
+                  "patient": {
+                    "text": "the archive",
+                    "start": 83,
+                    "end": 94
+                  },
+                  "date": {
+                    "text": "1942",
+                    "start": 53,
+                    "end": 57
+                  },
+                  "preposition": {
+                    "text": "in",
+                    "start": 50,
+                    "end": 52
+                  },
+                  "position": "front",
+                  "clause": [
+                    50,
+                    94
+                  ],
+                  "auxiliary": null,
+                  "qualifier": null,
+                  "path": [],
+                  "assertion": "affirmative-finite-past"
+                },
+                "assertion": "affirmed",
+                "inherited": "direct",
+                "parent": null,
+                "borrowed": [],
+                "qualifiers": [],
+                "expanded": "in 1942, the Kiva Trust repaired the archive",
+                "edge": [
+                  44,
+                  50,
+                  "; but "
+                ]
+              }
+            ]
+          }
+        ],
+        "work": {
+          "nodes": 2,
+          "compounds": 1,
+          "attempts": 3,
+          "bindings": 6,
+          "overflow": false,
+          "partitions": [
+            {
+              "source": 0,
+              "claim": [
+                0,
+                94
+              ],
+              "reason": "unique-partition",
+              "attempts": 3,
+              "nodes": 2
+            }
+          ]
+        },
+        "history": [
+          {
+            "values": [
+              "1942"
+            ],
+            "veto": [],
+            "selected": {
+              "plan": {
+                "query": {
+                  "voice": "active",
+                  "actor": "the Kiva Trust",
+                  "pred": "repair",
+                  "patient": "the archive",
+                  "year_only": false
+                },
+                "first": false
+              },
+              "node": {
+                "start": 50,
+                "end": 94,
+                "frame": {
+                  "voice": "active",
+                  "actor": {
+                    "text": "the Kiva Trust",
+                    "start": 59,
+                    "end": 73
+                  },
+                  "predicate": {
+                    "text": "repaired",
+                    "start": 74,
+                    "end": 82
+                  },
+                  "patient": {
+                    "text": "the archive",
+                    "start": 83,
+                    "end": 94
+                  },
+                  "date": {
+                    "text": "1942",
+                    "start": 53,
+                    "end": 57
+                  },
+                  "preposition": {
+                    "text": "in",
+                    "start": 50,
+                    "end": 52
+                  },
+                  "position": "front",
+                  "clause": [
+                    50,
+                    94
+                  ],
+                  "auxiliary": null,
+                  "qualifier": null,
+                  "path": [],
+                  "assertion": "affirmative-finite-past"
+                },
+                "assertion": "affirmed",
+                "inherited": "direct",
+                "parent": null,
+                "borrowed": [],
+                "qualifiers": [],
+                "expanded": "in 1942, the Kiva Trust repaired the archive",
+                "edge": [
+                  44,
+                  50,
+                  "; but "
+                ]
+              },
+              "key": [
+                "active",
+                "active",
+                "direct"
+              ],
+              "compound": true,
+              "source": 0,
+              "owner": [],
+              "claim": {
+                "start": 0,
+                "end": 94,
+                "owner": [],
+                "kind": "plain"
+              },
+              "node_index": 1,
+              "digest": "e3dc3d43d7939c6250d52c5ff7e7cd86a0e508daf0b7a22ebcf75368cf09c2aa",
+              "question": "When did the Kiva Trust repair the archive",
+              "start": 53,
+              "end": 57,
+              "value": "1942",
+              "pieces": [
+                "In 1931, the Aster Society built the gallery; but in ",
+                "1942",
+                ", the Kiva Trust repaired the archive."
+              ],
+              "partition": [
+                {
+                  "start": 0,
+                  "end": 44,
+                  "frame": {
+                    "voice": "active",
+                    "actor": {
+                      "text": "the Aster Society",
+                      "start": 9,
+                      "end": 26
+                    },
+                    "predicate": {
+                      "text": "built",
+                      "start": 27,
+                      "end": 32
+                    },
+                    "patient": {
+                      "text": "the gallery",
+                      "start": 33,
+                      "end": 44
+                    },
+                    "date": {
+                      "text": "1931",
+                      "start": 3,
+                      "end": 7
+                    },
+                    "preposition": {
+                      "text": "In",
+                      "start": 0,
+                      "end": 2
+                    },
+                    "position": "front",
+                    "clause": [
+                      0,
+                      44
+                    ],
+                    "auxiliary": null,
+                    "qualifier": null,
+                    "path": [],
+                    "assertion": "affirmative-finite-past"
+                  },
+                  "assertion": "affirmed",
+                  "inherited": "direct",
+                  "parent": null,
+                  "borrowed": [],
+                  "qualifiers": [],
+                  "expanded": "In 1931, the Aster Society built the gallery",
+                  "edge": []
+                },
+                {
+                  "start": 50,
+                  "end": 94,
+                  "frame": {
+                    "voice": "active",
+                    "actor": {
+                      "text": "the Kiva Trust",
+                      "start": 59,
+                      "end": 73
+                    },
+                    "predicate": {
+                      "text": "repaired",
+                      "start": 74,
+                      "end": 82
+                    },
+                    "patient": {
+                      "text": "the archive",
+                      "start": 83,
+                      "end": 94
+                    },
+                    "date": {
+                      "text": "1942",
+                      "start": 53,
+                      "end": 57
+                    },
+                    "preposition": {
+                      "text": "in",
+                      "start": 50,
+                      "end": 52
+                    },
+                    "position": "front",
+                    "clause": [
+                      50,
+                      94
+                    ],
+                    "auxiliary": null,
+                    "qualifier": null,
+                    "path": [],
+                    "assertion": "affirmative-finite-past"
+                  },
+                  "assertion": "affirmed",
+                  "inherited": "direct",
+                  "parent": null,
+                  "borrowed": [],
+                  "qualifiers": [],
+                  "expanded": "in 1942, the Kiva Trust repaired the archive",
+                  "edge": [
+                    44,
+                    50,
+                    "; but "
+                  ]
+                }
+              ]
+            },
+            "compound_witnesses": 1
+          }
+        ]
+      },
+      "atomic_route_state": "no-proof-open"
+    },
+    "base_gate_calls": [
+      {
+        "reason": "unsupported grammar",
+        "timeline": [],
+        "answer": null,
+        "citation": null,
+        "native": null,
+        "trace": []
+      },
+      {
+        "reason": "discovery no proof",
+        "timeline": [
+          []
+        ],
+        "answer": null,
+        "citation": null,
+        "native": {
+          "psi": 0.0,
+          "phi": 0.0,
+          "delta": 0.0,
+          "trust": 0.87,
+          "entropy": 0.05,
+          "mu": 0.3,
+          "sigma": 0.05,
+          "pmr": null,
+          "pmr_count": 0,
+          "evidence_count": 0,
+          "mode": "open",
+          "seal": "unsealed"
+        },
+        "trace": [
+          {
+            "support": [],
+            "values": [],
+            "roots": 0,
+            "local_roots": [],
+            "parent_roots": [],
+            "archives": 0
+          }
+        ]
+      }
+    ],
+    "delimiter_gate_calls": [
+      {
+        "reason": "unsupported grammar",
+        "timeline": [],
+        "answer": null,
+        "citation": null,
+        "native": null,
+        "trace": []
+      },
+      {
+        "reason": "discovery no proof",
+        "timeline": [
+          []
+        ],
+        "answer": null,
+        "citation": null,
+        "native": {
+          "psi": 0.0,
+          "phi": 0.0,
+          "delta": 0.0,
+          "trust": 0.87,
+          "entropy": 0.05,
+          "mu": 0.3,
+          "sigma": 0.05,
+          "pmr": null,
+          "pmr_count": 0,
+          "evidence_count": 0,
+          "mode": "open",
+          "seal": "unsealed"
+        },
+        "trace": [
+          {
+            "support": [],
+            "values": [],
+            "roots": 0,
+            "local_roots": [],
+            "parent_roots": [],
+            "archives": 0
+          }
+        ]
+      },
+      {
+        "reason": "native atomic event proof",
+        "timeline": [
+          [
+            {
+              "value": "1942",
+              "citation": 0
+            }
+          ]
+        ],
+        "answer": "1942",
+        "citation": 0,
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "trace": [
+          {
+            "support": [
+              0
+            ],
+            "values": [
+              "1942"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "5934a49ddda81d1171a0066ee664e083c3c3a24e18e889f37312bc902fccf74c"
+            ],
+            "parent_roots": [
+              "5934a49ddda81d1171a0066ee664e083c3c3a24e18e889f37312bc902fccf74c"
+            ],
+            "archives": 1
+          }
+        ]
+      }
+    ]
+  }
+]

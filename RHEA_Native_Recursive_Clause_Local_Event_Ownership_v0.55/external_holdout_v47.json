@@ -1,0 +1,2078 @@
+[
+  {
+    "id": "5a63981168151a001a9223b4",
+    "title": "Victoria_(Australia)",
+    "question": "Who owns the rail cars in Victoria?",
+    "sentences": [
+      "Rail transport in Victoria is provided by several private and public railway operators who operate over government-owned lines.",
+      "Major operators include: Metro Trains Melbourne which runs an extensive, electrified, passenger system throughout Melbourne and suburbs; V/Line which is now owned by the Victorian Government, operates a concentrated service to major regional centres, as well as long distance services on other lines; Pacific National, CFCL Australia which operate freight services; Great Southern Rail which operates The Overland Melbourne—Adelaide; and NSW TrainLink which operates XPTs Melbourne—Sydney."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57337ddc4776f41900660bba",
+    "title": "Warsaw",
+    "question": "How many natural reserves are in Warsaw?",
+    "sentences": [
+      "There are 13 natural reserves in Warsaw – among others, Bielany Forest, Kabaty Woods, Czerniaków Lake.",
+      "About 15 kilometres (9 miles) from Warsaw, the Vistula river's environment changes strikingly and features a perfectly preserved ecosystem, with a habitat of animals that includes the otter, beaver and hundreds of bird species.",
+      "There are also several lakes in Warsaw – mainly the oxbow lakes, like Czerniaków Lake, the lakes in the Łazienki or Wilanów Parks, Kamionek Lake.",
+      "There are lot of small lakes in the parks, but only a few are permanent – the majority are emptied before winter to clean them of plants and sediments."
+    ],
+    "accepted": [
+      [
+        "13",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad537a15b96ef001a10ab9c",
+    "title": "Computational_complexity_theory",
+    "question": "What is one example of an instance that the qualitative answer to the traveling salesman fails to answer?",
+    "sentences": [
+      "To further highlight the difference between a problem and an instance, consider the following instance of the decision version of the traveling salesman problem: Is there a route of at most 2000 kilometres passing through all of Germany's 15 largest cities?",
+      "The quantitative answer to this particular problem instance is of little use for solving other instances of the problem, such as asking for a round trip through all sites in Milan whose total length is at most 10 km.",
+      "For this reason, complexity theory addresses computational problems and not particular problem instances."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728f7774b864d1900165132",
+    "title": "Immune_system",
+    "question": "Antigens bind to what in order to elicit a response of the immune system?",
+    "sentences": [
+      "Both innate and adaptive immunity depend on the ability of the immune system to distinguish between self and non-self molecules.",
+      "In immunology, self molecules are those components of an organism's body that can be distinguished from foreign substances by the immune system.",
+      "Conversely, non-self molecules are those recognized as foreign molecules.",
+      "One class of non-self molecules are called antigens (short for antibody generators) and are defined as substances that bind to specific immune receptors and elicit an immune response."
+    ],
+    "accepted": [
+      [
+        "specific immune receptors",
+        3
+      ],
+      [
+        "receptors",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a58dd513e1742001a15ce62",
+    "title": "Geology",
+    "question": "What is the size of the mantle?",
+    "sentences": [
+      "Seismologists can use the arrival times of seismic waves in reverse to image the interior of the Earth.",
+      "Early advances in this field showed the existence of a liquid outer core (where shear waves were not able to propagate) and a dense solid inner core.",
+      "These advances led to the development of a layered model of the Earth, with a crust and lithosphere on top, the mantle below (separated within itself by seismic discontinuities at 410 and 660 kilometers), and the outer core and inner core below that.",
+      "More recently, seismologists have been able to create detailed images of wave speeds inside the earth in the same way a doctor images a body in a CT scan.",
+      "These images have led to a much more detailed view of the interior of the Earth, and have replaced the simplified layered model with a much more dynamic model."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733f410d058e614000b6665",
+    "title": "French_and_Indian_War",
+    "question": "How did King Louis XV respond to British plans?",
+    "sentences": [
+      "News of the two battles reached England in August.",
+      "After several months of negotiations, the government of the Duke of Newcastle decided to send an army expedition the following year to dislodge the French.",
+      "They chose Major General Edward Braddock to lead the expedition.",
+      "Word of the British military plans leaked to France well before Braddock's departure for North America.",
+      "In response, King Louis XV dispatched six regiments to New France under the command of Baron Dieskau in 1755.",
+      "The British, intending to blockade French ports, sent out their fleet in February 1755, but the French fleet had already sailed.",
+      "Admiral Edward Hawke detached a fast squadron to North America in an attempt to intercept the French."
+    ],
+    "accepted": [
+      [
+        "dispatched six regiments to New France under the command of Baron Dieskau in 1755.",
+        4
+      ],
+      [
+        "dispatched six regiments to New France",
+        4
+      ],
+      [
+        "dispatched six regiments to New France under the command of Baron Dieskau in 1755",
+        4
+      ],
+      [
+        "six regiments to New France",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "572ff673b2c2fd1400568669",
+    "title": "Rhine",
+    "question": "What is the name of the Delta in the Netherlands? ",
+    "sentences": [
+      "The Rhine-Meuse Delta, the most important natural region of the Netherlands begins near Millingen aan de Rijn, close to the Dutch-German border with the division of the Rhine into Waal and Nederrijn.",
+      "Since the Rhine contributes most of the water, the shorter term Rhine Delta is commonly used.",
+      "However, this name is also used for the river delta where the Rhine flows into Lake Constance, so it is clearer to call the larger one Rhine-Meuse delta, or even Rhine–Meuse–Scheldt delta, as the Scheldt ends in the same delta."
+    ],
+    "accepted": [
+      [
+        "Rhine-Meuse",
+        0
+      ],
+      [
+        "Rhine-Meuse Delta",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "573399b54776f41900660e66",
+    "title": "Warsaw",
+    "question": "Why has Warsaw seen many improvements over the past decade?",
+    "sentences": [
+      "Like many cities in Central and Eastern Europe, infrastructure in Warsaw suffered considerably during its time as an Eastern Bloc economy – though it is worth mentioning that the initial Three-Year Plan to rebuild Poland (especially Warsaw) was a major success, but what followed was very much the opposite.",
+      "However, over the past decade Warsaw has seen many improvements due to solid economic growth, an increase in foreign investment as well as funding from the European Union.",
+      "In particular, the city's metro, roads, sidewalks, health care facilities and sanitation facilities have improved markedly."
+    ],
+    "accepted": [
+      [
+        "solid economic growth",
+        1
+      ],
+      [
+        "economic growth",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a5929d33e1742001a15cfc5",
+    "title": "Geology",
+    "question": "What are well logs?",
+    "sentences": [
+      "In the laboratory, stratigraphers analyze samples of stratigraphic sections that can be returned from the field, such as those from drill cores.",
+      "Stratigraphers also analyze data from geophysical surveys that show the locations of stratigraphic units in the subsurface.",
+      "Geophysical data and well logs can be combined to produce a better view of the subsurface, and stratigraphers often use computer programs to do this in three dimensions.",
+      "Stratigraphers can then use these data to reconstruct ancient processes occurring on the surface of the Earth, interpret past environments, and locate areas for water, coal, and hydrocarbon extraction."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733f410d058e614000b6664",
+    "title": "French_and_Indian_War",
+    "question": "When did French learn about Braddock's plans?",
+    "sentences": [
+      "News of the two battles reached England in August.",
+      "After several months of negotiations, the government of the Duke of Newcastle decided to send an army expedition the following year to dislodge the French.",
+      "They chose Major General Edward Braddock to lead the expedition.",
+      "Word of the British military plans leaked to France well before Braddock's departure for North America.",
+      "In response, King Louis XV dispatched six regiments to New France under the command of Baron Dieskau in 1755.",
+      "The British, intending to blockade French ports, sent out their fleet in February 1755, but the French fleet had already sailed.",
+      "Admiral Edward Hawke detached a fast squadron to North America in an attempt to intercept the French."
+    ],
+    "accepted": [
+      [
+        "plans leaked to France well before Braddock's departure",
+        3
+      ],
+      [
+        "before Braddock's departure",
+        3
+      ],
+      [
+        "well before Braddock's departure for North America",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5ad3b567604f3c001a3fedb3",
+    "title": "French_and_Indian_War",
+    "question": "Where wasn't there a weakness in British supply chain?",
+    "sentences": [
+      "Governor Vaudreuil, who harboured ambitions to become the French commander in chief (in addition to his role as governor), acted during the winter of 1756 before those reinforcements arrived.",
+      "Scouts had reported the weakness of the British supply chain, so he ordered an attack against the forts Shirley had erected at the Oneida Carry.",
+      "In the March Battle of Fort Bull, French forces destroyed the fort and large quantities of supplies, including 45,000 pounds of gunpowder.",
+      "They set back any British hopes for campaigns on Lake Ontario, and endangered the Oswego garrison, already short on supplies.",
+      "French forces in the Ohio valley also continued to intrigue with Indians throughout the area, encouraging them to raid frontier settlements.",
+      "This led to ongoing alarms along the western frontiers, with streams of refugees returning east to get away from the action."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d1785b96ef001a10a1b3",
+    "title": "Warsaw",
+    "question": "How many miles east of Berlin is Vistula?",
+    "sentences": [
+      "Warsaw lies in east-central Poland about 300 km (190 mi) from the Carpathian Mountains and about 260 km (160 mi) from the Baltic Sea, 523 km (325 mi) east of Berlin, Germany.",
+      "The city straddles the Vistula River.",
+      "It is located in the heartland of the Masovian Plain, and its average elevation is 100 metres (330 ft) above sea level.",
+      "The highest point on the left side of the city lies at a height of 115.7 metres (379.6 ft) (\"Redutowa\" bus depot, district of Wola), on the right side – 122.1 metres (400.6 ft) (\"Groszówka\" estate, district of Wesoła, by the eastern border).",
+      "The lowest point lies at a height 75.6 metres (248.0 ft) (at the right bank of the Vistula, by the eastern border of Warsaw).",
+      "There are some hills (mostly artificial) located within the confines of the city – e.g.",
+      "Warsaw Uprising Hill (121 metres (397.0 ft)), Szczęśliwice hill (138 metres (452.8 ft) – the highest point of Warsaw in general)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0457b77cf76001a686f6b",
+    "title": "Scottish_Parliament",
+    "question": "Following the Liberal victory in 2015, standing orders were changed to do what?",
+    "sentences": [
+      "A procedural consequence of the establishment of the Scottish Parliament is that Scottish MPs sitting in the UK House of Commons are able to vote on domestic legislation that applies only to England, Wales and Northern Ireland – whilst English, Scottish, Welsh and Northern Irish Westminster MPs are unable to vote on the domestic legislation of the Scottish Parliament.",
+      "This phenomenon is known as the West Lothian question and has led to criticism.",
+      "Following the Conservative victory in the 2015 UK election, standing orders of the House of Commons were changed to give MPs representing English constituencies a new \"veto\" over laws only affecting England."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57274971708984140094dbbc",
+    "title": "Private_school",
+    "question": "What denomination operates St Joseph's College?",
+    "sentences": [
+      "Although most are non-aligned, some of the best known independent schools also belong to the large, long-established religious foundations, such as the Anglican Church, Uniting Church and Presbyterian Church, but in most cases, they do not insist on their students’ religious allegiance.",
+      "These schools are typically viewed as 'elite schools'.",
+      "Many of the 'grammar schools' also fall in this category.",
+      "They are usually expensive schools that tend to be up-market and traditional in style, some Catholic schools fall into this category as well, e.g.",
+      "St Joseph's College, Gregory Terrace, Saint Ignatius' College, Riverview, St Gregory's College, Campbelltown, St Aloysius' College (Sydney) and St Joseph's College, Hunters Hill, as well as Loreto Kirribilli, Monte Sant Angelo Mercy College, St Ursula's College and Loreto Normanhurst for girls."
+    ],
+    "accepted": [
+      [
+        "Catholic",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a63981168151a001a9223b5",
+    "title": "Victoria_(Australia)",
+    "question": "Which rail line operates Around the island?",
+    "sentences": [
+      "Rail transport in Victoria is provided by several private and public railway operators who operate over government-owned lines.",
+      "Major operators include: Metro Trains Melbourne which runs an extensive, electrified, passenger system throughout Melbourne and suburbs; V/Line which is now owned by the Victorian Government, operates a concentrated service to major regional centres, as well as long distance services on other lines; Pacific National, CFCL Australia which operate freight services; Great Southern Rail which operates The Overland Melbourne—Adelaide; and NSW TrainLink which operates XPTs Melbourne—Sydney."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fcc43b2c2fd140056847d",
+    "title": "Scottish_Parliament",
+    "question": "What is the name of matters outside the legislative ability of the Scottish Parliament?",
+    "sentences": [
+      "Reserved matters are subjects that are outside the legislative competence of the Scotland Parliament.",
+      "The Scottish Parliament is unable to legislate on such issues that are reserved to, and dealt with at, Westminster (and where Ministerial functions usually lie with UK Government ministers).",
+      "These include abortion, broadcasting policy, civil service, common markets for UK goods and services, constitution, electricity, coal, oil, gas, nuclear energy, defence and national security, drug policy, employment, foreign policy and relations with Europe, most aspects of transport safety and regulation, National Lottery, protection of borders, social security and stability of UK's fiscal, economic and monetary system."
+    ],
+    "accepted": [
+      [
+        "Reserved",
+        0
+      ],
+      [
+        "Reserved matters",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57264c42dd62a815002e80c6",
+    "title": "Black_Death",
+    "question": "What was considered responsible for the black death as well as the epidemic in southern China?",
+    "sentences": [
+      "The dominant explanation for the Black Death is the plague theory, which attributes the outbreak to Yersinia pestis, also responsible for an epidemic that began in southern China in 1865, eventually spreading to India.",
+      "The investigation of the pathogen that caused the 19th-century plague was begun by teams of scientists who visited Hong Kong in 1894, among whom was the French-Swiss bacteriologist Alexandre Yersin, after whom the pathogen was named Yersinia pestis.",
+      "The mechanism by which Y. pestis was usually transmitted was established in 1898 by Paul-Louis Simond and was found to involve the bites of fleas whose midguts had become obstructed by replicating Y. pestis several days after feeding on an infected host.",
+      "This blockage results in starvation and aggressive feeding behaviour by the fleas, which repeatedly attempt to clear their blockage by regurgitation, resulting in thousands of plague bacteria being flushed into the feeding site, infecting the host.",
+      "The bubonic plague mechanism was also dependent on two populations of rodents: one resistant to the disease, which act as hosts, keeping the disease endemic, and a second that lack resistance.",
+      "When the second population dies, the fleas move on to other hosts, including people, thus creating a human epidemic."
+    ],
+    "accepted": [
+      [
+        "Yersinia pestis",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5733f410d058e614000b6666",
+    "title": "French_and_Indian_War",
+    "question": "What were British plans against French?",
+    "sentences": [
+      "News of the two battles reached England in August.",
+      "After several months of negotiations, the government of the Duke of Newcastle decided to send an army expedition the following year to dislodge the French.",
+      "They chose Major General Edward Braddock to lead the expedition.",
+      "Word of the British military plans leaked to France well before Braddock's departure for North America.",
+      "In response, King Louis XV dispatched six regiments to New France under the command of Baron Dieskau in 1755.",
+      "The British, intending to blockade French ports, sent out their fleet in February 1755, but the French fleet had already sailed.",
+      "Admiral Edward Hawke detached a fast squadron to North America in an attempt to intercept the French."
+    ],
+    "accepted": [
+      [
+        "blockade French ports, sent out their fleet in February 1755",
+        5
+      ],
+      [
+        "blockade French ports",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "5ad3a16d604f3c001a3fe9e4",
+    "title": "French_and_Indian_War",
+    "question": "In 1755 what fort did British surrender?",
+    "sentences": [
+      "In 1755, six colonial governors in North America met with General Edward Braddock, the newly arrived British Army commander, and planned a four-way attack on the French.",
+      "None succeeded and the main effort by Braddock was a disaster; he was defeated in the Battle of the Monongahela on July 9, 1755 and died a few days later.",
+      "British operations in 1755, 1756 and 1757 in the frontier areas of Pennsylvania and New York all failed, due to a combination of poor management, internal divisions, and effective Canadian scouts, French regular forces, and Indian warrior allies.",
+      "In 1755, the British captured Fort Beauséjour on the border separating Nova Scotia from Acadia; soon afterward they ordered the expulsion of the Acadians.",
+      "Orders for the deportation were given by William Shirley, Commander-in-Chief, North America, without direction from Great Britain.",
+      "The Acadians, both those captured in arms and those who had sworn the loyalty oath to His Britannic Majesty, were expelled.",
+      "Native Americans were likewise driven off their land to make way for settlers from New England."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fffb404bcaa1900d76fef",
+    "title": "Rhine",
+    "question": "When did Europe slowly begin to warm up from the last Ice Age?",
+    "sentences": [
+      "As northwest Europe slowly began to warm up from 22,000 years ago onward, frozen subsoil and expanded alpine glaciers began to thaw and fall-winter snow covers melted in spring.",
+      "Much of the discharge was routed to the Rhine and its downstream extension.",
+      "Rapid warming and changes of vegetation, to open forest, began about 13,000 BP.",
+      "By 9000 BP, Europe was fully forested.",
+      "With globally shrinking ice-cover, ocean water levels rose and the English Channel and North Sea re-inundated.",
+      "Meltwater, adding to the ocean and land subsidence, drowned the former coasts of Europe transgressionally."
+    ],
+    "accepted": [
+      [
+        "22,000 years ago",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a66978af038b7001ab0c028",
+    "title": "Civil_disobedience",
+    "question": "What defense was used by Steven Barkan?",
+    "sentences": [
+      "Steven Barkan writes that if defendants plead not guilty, \"they must decide whether their primary goal will be to win an acquittal and avoid imprisonment or a fine, or to use the proceedings as a forum to inform the jury and the public of the political circumstances surrounding the case and their reasons for breaking the law via civil disobedience.\" A technical defense may enhance the chances for acquittal but make for more boring proceedings and reduced press coverage.",
+      "During the Vietnam War era, the Chicago Eight used a political defense, while Benjamin Spock used a technical defense.",
+      "In countries such as the United States whose laws guarantee the right to a jury trial but do not excuse lawbreaking for political purposes, some civil disobedients seek jury nullification.",
+      "Over the years, this has been made more difficult by court decisions such as Sparf v.",
+      "United States, which held that the judge need not inform jurors of their nullification prerogative, and United States v.",
+      "Dougherty, which held that the judge need not allow defendants to openly seek jury nullification."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad56aea5b96ef001a10ae4b",
+    "title": "Computational_complexity_theory",
+    "question": "What problem would have polynomial time hierarchy that would collapse to its second level?",
+    "sentences": [
+      "The integer factorization problem is the computational problem of determining the prime factorization of a given integer.",
+      "Phrased as a decision problem, it is the problem of deciding whether the input has a factor less than k.",
+      "No efficient integer factorization algorithm is known, and this fact forms the basis of several modern cryptographic systems, such as the RSA algorithm.",
+      "The integer factorization problem is in NP and in co-NP (and even in UP and co-UP).",
+      "If the problem is NP-complete, the polynomial time hierarchy will collapse to its first level (i.e., NP will equal co-NP).",
+      "The best known algorithm for integer factorization is the general number field sieve, which takes time O(e(64/9)1/3(n.log 2)1/3(log (n.log 2))2/3) to factor an n-bit integer.",
+      "However, the best known quantum algorithm for this problem, Shor's algorithm, does run in polynomial time.",
+      "Unfortunately, this fact doesn't say much about where the problem lies with respect to non-quantum complexity classes."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad49faaba00c4001a268e27",
+    "title": "Immune_system",
+    "question": "What is not a condition that causes immunodeficiency?",
+    "sentences": [
+      "Disorders of the immune system can result in autoimmune diseases, inflammatory diseases and cancer.",
+      "Immunodeficiency occurs when the immune system is less active than normal, resulting in recurring and life-threatening infections.",
+      "In humans, immunodeficiency can either be the result of a genetic disease such as severe combined immunodeficiency, acquired conditions such as HIV/AIDS, or the use of immunosuppressive medication.",
+      "In contrast, autoimmunity results from a hyperactive immune system attacking normal tissues as if they were foreign organisms.",
+      "Common autoimmune diseases include Hashimoto's thyroiditis, rheumatoid arthritis, diabetes mellitus type 1, and systemic lupus erythematosus.",
+      "Immunology covers the study of all aspects of the immune system."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a678dcef038b7001ab0c2be",
+    "title": "Private_school",
+    "question": "What method do Muslim run schools use in their curriculum?",
+    "sentences": [
+      "Religiously affiliated and denominational schools form a subcategory of private schools.",
+      "Some such schools teach religious education, together with the usual academic subjects to impress their particular faith's beliefs and traditions in the students who attend.",
+      "Others use the denomination as more of a general label to describe on what the founders based their belief, while still maintaining a fine distinction between academics and religion.",
+      "They include parochial schools, a term which is often used to denote Roman Catholic schools.",
+      "Other religious groups represented in the K-12 private education sector include Protestants, Jews, Muslims and the Orthodox Christians."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "570d32e4fed7b91900d45d03",
+    "title": "Victoria_(Australia)",
+    "question": "Since students do not pay tuition, what do they have to pay for schooling in Victoria?",
+    "sentences": [
+      "Victorian schools are either publicly or privately funded.",
+      "Public schools, also known as state or government schools, are funded and run directly by the Victoria Department of Education .",
+      "Students do not pay tuition fees, but some extra costs are levied.",
+      "Private fee-paying schools include parish schools run by the Roman Catholic Church and independent schools similar to British public schools.",
+      "Independent schools are usually affiliated with Protestant churches.",
+      "Victoria also has several private Jewish and Islamic primary and secondary schools.",
+      "Private schools also receive some public funding.",
+      "All schools must comply with government-set curriculum standards.",
+      "In addition, Victoria has four government selective schools, Melbourne High School for boys, MacRobertson Girls' High School for girls, the coeducational schools John Monash Science School, Nossal High School and Suzanne Cory High School, and The Victorian College of the Arts Secondary School.",
+      "Students at these schools are exclusively admitted on the basis of an academic selective entry test."
+    ],
+    "accepted": [
+      [
+        "some extra costs",
+        2
+      ],
+      [
+        "some extra costs are levied",
+        2
+      ],
+      [
+        "extra costs",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5ad537a15b96ef001a10ab9a",
+    "title": "Computational_complexity_theory",
+    "question": "How many miles does the traveling salesman problem seek to classify a route between the 15 smallest cities in Germany?",
+    "sentences": [
+      "To further highlight the difference between a problem and an instance, consider the following instance of the decision version of the traveling salesman problem: Is there a route of at most 2000 kilometres passing through all of Germany's 15 largest cities?",
+      "The quantitative answer to this particular problem instance is of little use for solving other instances of the problem, such as asking for a round trip through all sites in Milan whose total length is at most 10 km.",
+      "For this reason, complexity theory addresses computational problems and not particular problem instances."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572647d0708984140094c14b",
+    "title": "Ctenophora",
+    "question": "What is the jelly-like susbtance called?",
+    "sentences": [
+      "Like sponges and cnidarians, ctenophores have two main layers of cells that sandwich a middle layer of jelly-like material, which is called the mesoglea in cnidarians and ctenophores; more complex animals have three main cell layers and no intermediate jelly-like layer.",
+      "Hence ctenophores and cnidarians have traditionally been labelled diploblastic, along with sponges.",
+      "Both ctenophores and cnidarians have a type of muscle that, in more complex animals, arises from the middle cell layer, and as a result some recent text books classify ctenophores as triploblastic, while others still regard them as diploblastic."
+    ],
+    "accepted": [
+      [
+        "mesoglea",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad508665b96ef001a10aa68",
+    "title": "Warsaw",
+    "question": "Who was one of the most famous people born in Wola?",
+    "sentences": [
+      "One of the most famous people born in Warsaw was Maria Skłodowska-Curie, who achieved international recognition for her research on radioactivity and was the first female recipient of the Nobel Prize.",
+      "Famous musicians include Władysław Szpilman and Frédéric Chopin.",
+      "Though Chopin was born in the village of Żelazowa Wola, about 60 km (37 mi) from Warsaw, he moved to the city with his family when he was seven months old.",
+      "Casimir Pulaski, a Polish general and hero of the American Revolutionary War, was born here in 1745."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0457b77cf76001a686f6c",
+    "title": "Scottish_Parliament",
+    "question": "Who was victorious in the 2005 UK election?",
+    "sentences": [
+      "A procedural consequence of the establishment of the Scottish Parliament is that Scottish MPs sitting in the UK House of Commons are able to vote on domestic legislation that applies only to England, Wales and Northern Ireland – whilst English, Scottish, Welsh and Northern Irish Westminster MPs are unable to vote on the domestic legislation of the Scottish Parliament.",
+      "This phenomenon is known as the West Lothian question and has led to criticism.",
+      "Following the Conservative victory in the 2015 UK election, standing orders of the House of Commons were changed to give MPs representing English constituencies a new \"veto\" over laws only affecting England."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad406e9604f3c001a3ffe7d",
+    "title": "Yuan_dynasty",
+    "question": " When did the Yuan people suffer a series of unnatural disasters?",
+    "sentences": [
+      "From the late 1340s onwards, people in the countryside suffered from frequent natural disasters such as droughts, floods and the resulting famines, and the government's lack of effective policy led to a loss of popular support.",
+      "In 1351, the Red Turban Rebellion started and grew into a nationwide uprising.",
+      "In 1354, when Toghtogha led a large army to crush the Red Turban rebels, Toghun Temür suddenly dismissed him for fear of betrayal.",
+      "This resulted in Toghun Temür's restoration of power on the one hand and a rapid weakening of the central government on the other.",
+      "He had no choice but to rely on local warlords' military power, and gradually lost his interest in politics and ceased to intervene in political struggles.",
+      "He fled north to Shangdu from Khanbaliq (present-day Beijing) in 1368 after the approach of the forces of the Míng dynasty (1368–1644), founded by Zhu Yuanzhang in the south.",
+      "He had tried to regain Khanbaliq, which eventually failed; he died in Yingchang (located in present-day Inner Mongolia) two years later (1370).",
+      "Yingchang was seized by the Ming shortly after his death.",
+      "Some royal family members still lived in Henan today."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "573399b54776f41900660e67",
+    "title": "Warsaw",
+    "question": "Warsaw's sidewalks and sanitation facilities are some examples of things which have what?",
+    "sentences": [
+      "Like many cities in Central and Eastern Europe, infrastructure in Warsaw suffered considerably during its time as an Eastern Bloc economy – though it is worth mentioning that the initial Three-Year Plan to rebuild Poland (especially Warsaw) was a major success, but what followed was very much the opposite.",
+      "However, over the past decade Warsaw has seen many improvements due to solid economic growth, an increase in foreign investment as well as funding from the European Union.",
+      "In particular, the city's metro, roads, sidewalks, health care facilities and sanitation facilities have improved markedly."
+    ],
+    "accepted": [
+      [
+        "improved markedly",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5a668d4ef038b7001ab0bfc3",
+    "title": "Civil_disobedience",
+    "question": "What does following the rules help to preserve with a protest?",
+    "sentences": [
+      "Howard Zinn writes, \"There may be many times when protesters choose to go to jail, as a way of continuing their protest, as a way of reminding their countrymen of injustice.",
+      "But that is different than the notion that they must go to jail as part of a rule connected with civil disobedience.",
+      "The key point is that the spirit of protest should be maintained all the way, whether it is done by remaining in jail, or by evading it.",
+      "To accept jail penitently as an accession to 'the rules' is to switch suddenly to a spirit of subservience, to demean the seriousness of the protest...In particular, the neo-conservative insistence on a guilty plea should be eliminated.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad40219604f3c001a3ffd49",
+    "title": "Yuan_dynasty",
+    "question": " What Chinese era name did Kublai reject?",
+    "sentences": [
+      "Möngke Khan commenced a military campaign against the Chinese Song dynasty in southern China.",
+      "The Mongol force that invaded southern China was far greater than the force they sent to invade the Middle East in 1256.",
+      "He died in 1259 without a successor.",
+      "Kublai returned from fighting the Song in 1260 when he learned that his brother, Ariq Böke, was challenging his claim to the throne.",
+      "Kublai convened a kurultai in Kaiping that elected him Great Khan.",
+      "A rival kurultai in Mongolia proclaimed Ariq Böke Great Khan, beginning a civil war.",
+      "Kublai depended on the cooperation of his Chinese subjects to ensure that his army received ample resources.",
+      "He bolstered his popularity among his subjects by modeling his government on the bureaucracy of traditional Chinese dynasties and adopting the Chinese era name of Zhongtong.",
+      "Ariq Böke was hampered by inadequate supplies and surrendered in 1264.",
+      "All of the three western khanates (Golden Horde, Chagatai Khanate and Ilkhanate) became functionally autonomous, although only the Ilkhans truly recognized Kublai as Great Khan.",
+      "Civil strife had permanently divided the Mongol Empire."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5725cbb289a1e219009abed3",
+    "title": "Amazon_rainforest",
+    "question": "During what time did civilization in the Amazon was flourishing when Orellana made his observations?",
+    "sentences": [
+      "The first European to travel the length of the Amazon River was Francisco de Orellana in 1542.",
+      "The BBC's Unnatural Histories presents evidence that Orellana, rather than exaggerating his claims as previously thought, was correct in his observations that a complex civilization was flourishing along the Amazon in the 1540s.",
+      "It is believed that the civilization was later devastated by the spread of diseases from Europe, such as smallpox.",
+      "Since the 1970s, numerous geoglyphs have been discovered on deforested land dating between AD 0–1250, furthering claims about Pre-Columbian civilizations.",
+      "Ondemar Dias is accredited with first discovering the geoglyphs in 1977 and Alceu Ranzi with furthering their discovery after flying over Acre.",
+      "The BBC's Unnatural Histories presented evidence that the Amazon rainforest, rather than being a pristine wilderness, has been shaped by man for at least 11,000 years through practices such as forest gardening and terra preta."
+    ],
+    "accepted": [
+      [
+        "1540s",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5725c69738643c19005accbc",
+    "title": "Ctenophora",
+    "question": "Where do ctenophores be found in large numbers?",
+    "sentences": [
+      "Ctenophores may be abundant during the summer months in some coastal locations, but in other places they are uncommon and difficult to find.",
+      "In bays where they occur in very high numbers, predation by ctenophores may control the populations of small zooplanktonic organisms such as copepods, which might otherwise wipe out the phytoplankton (planktonic plants), which are a vital part of marine food chains.",
+      "One ctenophore, Mnemiopsis, has accidentally been introduced into the Black Sea, where it is blamed for causing fish stocks to collapse by eating both fish larvae and organisms that would otherwise have fed the fish.",
+      "The situation was aggravated by other factors, such as over-fishing and long-term environmental changes that promoted the growth of the Mnemiopsis population.",
+      "The later accidental introduction of Beroe helped to mitigate the problem, as Beroe preys on other ctenophores."
+    ],
+    "accepted": [
+      [
+        "In bays",
+        1
+      ],
+      [
+        "bays",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad4d1785b96ef001a10a1b5",
+    "title": "Warsaw",
+    "question": "How high is the highest point in Berlin?",
+    "sentences": [
+      "Warsaw lies in east-central Poland about 300 km (190 mi) from the Carpathian Mountains and about 260 km (160 mi) from the Baltic Sea, 523 km (325 mi) east of Berlin, Germany.",
+      "The city straddles the Vistula River.",
+      "It is located in the heartland of the Masovian Plain, and its average elevation is 100 metres (330 ft) above sea level.",
+      "The highest point on the left side of the city lies at a height of 115.7 metres (379.6 ft) (\"Redutowa\" bus depot, district of Wola), on the right side – 122.1 metres (400.6 ft) (\"Groszówka\" estate, district of Wesoła, by the eastern border).",
+      "The lowest point lies at a height 75.6 metres (248.0 ft) (at the right bank of the Vistula, by the eastern border of Warsaw).",
+      "There are some hills (mostly artificial) located within the confines of the city – e.g.",
+      "Warsaw Uprising Hill (121 metres (397.0 ft)), Szczęśliwice hill (138 metres (452.8 ft) – the highest point of Warsaw in general)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fcc43b2c2fd140056847e",
+    "title": "Scottish_Parliament",
+    "question": "Issues dealt with at Westminster are not ones who is able to deal with?",
+    "sentences": [
+      "Reserved matters are subjects that are outside the legislative competence of the Scotland Parliament.",
+      "The Scottish Parliament is unable to legislate on such issues that are reserved to, and dealt with at, Westminster (and where Ministerial functions usually lie with UK Government ministers).",
+      "These include abortion, broadcasting policy, civil service, common markets for UK goods and services, constitution, electricity, coal, oil, gas, nuclear energy, defence and national security, drug policy, employment, foreign policy and relations with Europe, most aspects of transport safety and regulation, National Lottery, protection of borders, social security and stability of UK's fiscal, economic and monetary system."
+    ],
+    "accepted": [
+      [
+        "Scottish Parliament",
+        1
+      ],
+      [
+        "The Scottish Parliament",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5725cbb289a1e219009abed2",
+    "title": "Amazon_rainforest",
+    "question": "Who was the first European to travel the Amazon River?",
+    "sentences": [
+      "The first European to travel the length of the Amazon River was Francisco de Orellana in 1542.",
+      "The BBC's Unnatural Histories presents evidence that Orellana, rather than exaggerating his claims as previously thought, was correct in his observations that a complex civilization was flourishing along the Amazon in the 1540s.",
+      "It is believed that the civilization was later devastated by the spread of diseases from Europe, such as smallpox.",
+      "Since the 1970s, numerous geoglyphs have been discovered on deforested land dating between AD 0–1250, furthering claims about Pre-Columbian civilizations.",
+      "Ondemar Dias is accredited with first discovering the geoglyphs in 1977 and Alceu Ranzi with furthering their discovery after flying over Acre.",
+      "The BBC's Unnatural Histories presented evidence that the Amazon rainforest, rather than being a pristine wilderness, has been shaped by man for at least 11,000 years through practices such as forest gardening and terra preta."
+    ],
+    "accepted": [
+      [
+        "Francisco de Orellana",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a63981168151a001a9223b7",
+    "title": "Victoria_(Australia)",
+    "question": "What operator transports cargo in Melbourne?",
+    "sentences": [
+      "Rail transport in Victoria is provided by several private and public railway operators who operate over government-owned lines.",
+      "Major operators include: Metro Trains Melbourne which runs an extensive, electrified, passenger system throughout Melbourne and suburbs; V/Line which is now owned by the Victorian Government, operates a concentrated service to major regional centres, as well as long distance services on other lines; Pacific National, CFCL Australia which operate freight services; Great Southern Rail which operates The Overland Melbourne—Adelaide; and NSW TrainLink which operates XPTs Melbourne—Sydney."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "56e17e6ee3433e1400422f7f",
+    "title": "Computational_complexity_theory",
+    "question": "By how many kilometers does the traveling salesman problem seek to classify a route between the 15 largest cities in Germany?",
+    "sentences": [
+      "To further highlight the difference between a problem and an instance, consider the following instance of the decision version of the traveling salesman problem: Is there a route of at most 2000 kilometres passing through all of Germany's 15 largest cities?",
+      "The quantitative answer to this particular problem instance is of little use for solving other instances of the problem, such as asking for a round trip through all sites in Milan whose total length is at most 10 km.",
+      "For this reason, complexity theory addresses computational problems and not particular problem instances."
+    ],
+    "accepted": [
+      [
+        "2000",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a2eced7a83784001a7d24b2",
+    "title": "Black_Death",
+    "question": "Is the weather of southern Europe survivable for fleas?",
+    "sentences": [
+      "In addition to arguing that the rat population was insufficient to account for a bubonic plague pandemic, sceptics of the bubonic plague theory point out that the symptoms of the Black Death are not unique (and arguably in some accounts may differ from bubonic plague); that transference via fleas in goods was likely to be of marginal significance; and that the DNA results may be flawed and might not have been repeated elsewhere, despite extensive samples from other mass graves.",
+      "Other arguments include the lack of accounts of the death of rats before outbreaks of plague between the 14th and 17th centuries; temperatures that are too cold in northern Europe for the survival of fleas; that, despite primitive transport systems, the spread of the Black Death was much faster than that of modern bubonic plague; that mortality rates of the Black Death appear to be very high; that, while modern bubonic plague is largely endemic as a rural disease, the Black Death indiscriminately struck urban and rural areas; and that the pattern of the Black Death, with major outbreaks in the same areas separated by 5 to 15 years, differs from modern bubonic plague—which often becomes endemic for decades with annual flare-ups."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad40c62604f3c001a400066",
+    "title": "Yuan_dynasty",
+    "question": " Who didn't the Mongols send to Bukhara as administrators?",
+    "sentences": [
+      "At the same time the Mongols imported Central Asian Muslims to serve as administrators in China, the Mongols also sent Han Chinese and Khitans from China to serve as administrators over the Muslim population in Bukhara in Central Asia, using foreigners to curtail the power of the local peoples of both lands.",
+      "Han Chinese were moved to Central Asian areas like Besh Baliq, Almaliq, and Samarqand by the Mongols where they worked as artisans and farmers.",
+      "Alans were recruited into the Mongol forces with one unit called \"Right Alan Guard\" which was combined with \"recently surrendered\" soldiers, Mongols, and Chinese soldiers stationed in the area of the former Kingdom of Qocho and in Besh Balikh the Mongols established a Chinese military colony led by Chinese general Qi Kongzhi (Ch'i Kung-chih).",
+      "After the Mongol conquest of Central Asia by Genghis Khan, foreigners were chosen as administrators and co-management with Chinese and Qara-Khitays (Khitans) of gardens and fields in Samarqand was put upon the Muslims as a requirement since Muslims were not allowed to manage without them.",
+      "The Mongol appointed Governor of Samarqand was a Qara-Khitay (Khitan), held the title Taishi, familiar with Chinese culture his name was Ahai"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a82025a31013a001a3350b5",
+    "title": "Harvard_University",
+    "question": "In what year did Henry Ware die?",
+    "sentences": [
+      "Throughout the 18th century, Enlightenment ideas of the power of reason and free will became widespread among Congregationalist ministers, putting those ministers and their congregations in tension with more traditionalist, Calvinist parties.:1–4 When the Hollis Professor of Divinity David Tappan died in 1803 and the president of Harvard Joseph Willard died a year later, in 1804, a struggle broke out over their replacements.",
+      "Henry Ware was elected to the chair in 1805, and the liberal Samuel Webber was appointed to the presidency of Harvard two years later, which signaled the changing of the tide from the dominance of traditional ideas at Harvard to the dominance of liberal, Arminian ideas (defined by traditionalists as Unitarian ideas).:4–5:24"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5727db85ff5b5019007d96fd",
+    "title": "Harvard_University",
+    "question": "In what year did Harvard Stadium become the first ever concrete reinforced stadium in the country?",
+    "sentences": [
+      "Harvard's athletic rivalry with Yale is intense in every sport in which they meet, coming to a climax each fall in the annual football meeting, which dates back to 1875 and is usually called simply \"The Game\".",
+      "While Harvard's football team is no longer one of the country's best as it often was a century ago during football's early days (it won the Rose Bowl in 1920), both it and Yale have influenced the way the game is played.",
+      "In 1903, Harvard Stadium introduced a new era into football with the first-ever permanent reinforced concrete stadium of its kind in the country.",
+      "The stadium's structure actually played a role in the evolution of the college game.",
+      "Seeking to reduce the alarming number of deaths and serious injuries in the sport, Walter Camp (former captain of the Yale football team), suggested widening the field to open up the game.",
+      "But the stadium was too narrow to accommodate a wider playing surface.",
+      "So, other steps had to be taken.",
+      "Camp would instead support revolutionary new rules for the 1906 season.",
+      "These included legalizing the forward pass, perhaps the most significant rule change in the sport's history."
+    ],
+    "accepted": [
+      [
+        "1903",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5726415bec44d21400f3dcd5",
+    "title": "Ctenophora",
+    "question": "Which group has young that are born with no tentacles and a large mouth?",
+    "sentences": [
+      "Most species are hermaphrodites—a single animal can produce both eggs and sperm, meaning it can fertilize its own egg, not needing a mate.",
+      "Some are simultaneous hermaphrodites, which can produce both eggs and sperm at the same time.",
+      "Others are sequential hermaphrodites, in which the eggs and sperm mature at different times.",
+      "Fertilization is generally external, although platyctenids' eggs are fertilized inside their parents' bodies and kept there until they hatch.",
+      "The young are generally planktonic and in most species look like miniature cydippids, gradually changing into their adult shapes as they grow.",
+      "The exceptions are the beroids, whose young are miniature beroids with large mouths and no tentacles, and the platyctenids, whose young live as cydippid-like plankton until they reach near-adult size, but then sink to the bottom and rapidly metamorphose into the adult form.",
+      "In at least some species, juveniles are capable of reproduction before reaching the adult size and shape.",
+      "The combination of hermaphroditism and early reproduction enables small populations to grow at an explosive rate."
+    ],
+    "accepted": [
+      [
+        "beroids",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "5729f799af94a219006aa70a",
+    "title": "Immune_system",
+    "question": "Long-lived memory cells can remember previous encounters with what?",
+    "sentences": [
+      "When B cells and T cells are activated and begin to replicate, some of their offspring become long-lived memory cells.",
+      "Throughout the lifetime of an animal, these memory cells remember each specific pathogen encountered and can mount a strong response if the pathogen is detected again.",
+      "This is \"adaptive\" because it occurs during the lifetime of an individual as an adaptation to infection with that pathogen and prepares the immune system for future challenges.",
+      "Immunological memory can be in the form of either passive short-term memory or active long-term memory."
+    ],
+    "accepted": [
+      [
+        "specific pathogen",
+        1
+      ],
+      [
+        "pathogen",
+        1
+      ],
+      [
+        "each specific pathogen",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a638e4468151a001a92237b",
+    "title": "Victoria_(Australia)",
+    "question": "What percentage of Australia's veal is comes from Victoria?",
+    "sentences": [
+      "Victoria is the centre of dairy farming in Australia.",
+      "It is home to 60% of Australia's 3 million dairy cattle and produces nearly two-thirds of the nation's milk, almost 6.4 billion litres.",
+      "The state also has 2.4 million beef cattle, with more than 2.2 million cattle and calves slaughtered each year.",
+      "In 2003–04, Victorian commercial fishing crews and aquaculture industry produced 11,634 tonnes of seafood valued at nearly A$109 million.",
+      "Blacklipped abalone is the mainstay of the catch, bringing in A$46 million, followed by southern rock lobster worth A$13.7 million.",
+      "Most abalone and rock lobster is exported to Asia."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5726f96ddd62a815002e969c",
+    "title": "Pharmacy",
+    "question": "What degree is now mandatory in the U.S. in order to be a licensed pharmacist?",
+    "sentences": [
+      "This shift has already commenced in some countries; for instance, pharmacists in Australia receive remuneration from the Australian Government for conducting comprehensive Home Medicines Reviews.",
+      "In Canada, pharmacists in certain provinces have limited prescribing rights (as in Alberta and British Columbia) or are remunerated by their provincial government for expanded services such as medications reviews (Medschecks in Ontario).",
+      "In the United Kingdom, pharmacists who undertake additional training are obtaining prescribing rights and this is because of pharmacy education.",
+      "They are also being paid for by the government for medicine use reviews.",
+      "In Scotland the pharmacist can write prescriptions for Scottish registered patients of their regular medications, for the majority of drugs, except for controlled drugs, when the patient is unable to see their doctor, as could happen if they are away from home or the doctor is unavailable.",
+      "In the United States, pharmaceutical care or clinical pharmacy has had an evolving influence on the practice of pharmacy.",
+      "Moreover, the Doctor of Pharmacy (Pharm.",
+      "D.) degree is now required before entering practice and some pharmacists now complete one or two years of residency or fellowship training following graduation.",
+      "In addition, consultant pharmacists, who traditionally operated primarily in nursing homes are now expanding into direct consultation with patients, under the banner of \"senior care pharmacy.\""
+    ],
+    "accepted": [
+      [
+        "Doctor of Pharmacy",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "573399b54776f41900660e65",
+    "title": "Warsaw",
+    "question": "What was a major success, especially in rebuilding Warsaw?",
+    "sentences": [
+      "Like many cities in Central and Eastern Europe, infrastructure in Warsaw suffered considerably during its time as an Eastern Bloc economy – though it is worth mentioning that the initial Three-Year Plan to rebuild Poland (especially Warsaw) was a major success, but what followed was very much the opposite.",
+      "However, over the past decade Warsaw has seen many improvements due to solid economic growth, an increase in foreign investment as well as funding from the European Union.",
+      "In particular, the city's metro, roads, sidewalks, health care facilities and sanitation facilities have improved markedly."
+    ],
+    "accepted": [
+      [
+        "Three-Year Plan",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "56e1b00ce3433e140042309f",
+    "title": "Computational_complexity_theory",
+    "question": "What are two factors that directly effect how powerful a Turing machine may or may not be?",
+    "sentences": [
+      "Many types of Turing machines are used to define complexity classes, such as deterministic Turing machines, probabilistic Turing machines, non-deterministic Turing machines, quantum Turing machines, symmetric Turing machines and alternating Turing machines.",
+      "They are all equally powerful in principle, but when resources (such as time or space) are bounded, some of these may be more powerful than others."
+    ],
+    "accepted": [
+      [
+        "time or space",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5729f5a03f37b31900478606",
+    "title": "Immune_system",
+    "question": "Gamma delta T cells have a different version of what receptor?",
+    "sentences": [
+      "Gamma delta T cells (γδ T cells) possess an alternative T cell receptor (TCR) as opposed to CD4+ and CD8+ (αβ) T cells and share the characteristics of helper T cells, cytotoxic T cells and NK cells.",
+      "The conditions that produce responses from γδ T cells are not fully understood.",
+      "Like other 'unconventional' T cell subsets bearing invariant TCRs, such as CD1d-restricted Natural Killer T cells, γδ T cells straddle the border between innate and adaptive immunity.",
+      "On one hand, γδ T cells are a component of adaptive immunity as they rearrange TCR genes to produce receptor diversity and can also develop a memory phenotype.",
+      "On the other hand, the various subsets are also part of the innate immune system, as restricted TCR or NK receptors may be used as pattern recognition receptors.",
+      "For example, large numbers of human Vγ9/Vδ2 T cells respond within hours to common molecules produced by microbes, and highly restricted Vδ1+ T cells in epithelia respond to stressed epithelial cells."
+    ],
+    "accepted": [
+      [
+        "alternative T cell receptor (TCR)",
+        0
+      ],
+      [
+        "T cell",
+        0
+      ],
+      [
+        "T cell receptor (TCR)",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad56e5c5b96ef001a10aea0",
+    "title": "Computational_complexity_theory",
+    "question": "What states that only problems that cannot be solved in polynomial time can be feasibly computed on some computational device?",
+    "sentences": [
+      "Problems that can be solved in theory (e.g., given large but finite time), but which in practice take too long for their solutions to be useful, are known as intractable problems.",
+      "In complexity theory, problems that lack polynomial-time solutions are considered to be intractable for more than the smallest inputs.",
+      "In fact, the Cobham–Edmonds thesis states that only those problems that can be solved in polynomial time can be feasibly computed on some computational device.",
+      "Problems that are known to be intractable in this sense include those that are EXPTIME-hard.",
+      "If NP is not the same as P, then the NP-complete problems are also intractable in this sense.",
+      "To see why exponential-time algorithms might be unusable in practice, consider a program that makes 2n operations before halting.",
+      "For small n, say 100, and assuming for the sake of example that the computer does 1012 operations each second, the program would run for about 4 × 1010 years, which is the same order of magnitude as the age of the universe.",
+      "Even with a much faster computer, the program would only be useful for very small instances and in that sense the intractability of a problem is somewhat independent of technological progress.",
+      "Nevertheless, a polynomial time algorithm is not always practical.",
+      "If its running time is, say, n15, it is unreasonable to consider it efficient and it is still useless except on small instances."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57274971708984140094dbbb",
+    "title": "Private_school",
+    "question": "Along with the Anglican Church and Uniting Church, what religious denomination operates private schools in Australia?",
+    "sentences": [
+      "Although most are non-aligned, some of the best known independent schools also belong to the large, long-established religious foundations, such as the Anglican Church, Uniting Church and Presbyterian Church, but in most cases, they do not insist on their students’ religious allegiance.",
+      "These schools are typically viewed as 'elite schools'.",
+      "Many of the 'grammar schools' also fall in this category.",
+      "They are usually expensive schools that tend to be up-market and traditional in style, some Catholic schools fall into this category as well, e.g.",
+      "St Joseph's College, Gregory Terrace, Saint Ignatius' College, Riverview, St Gregory's College, Campbelltown, St Aloysius' College (Sydney) and St Joseph's College, Hunters Hill, as well as Loreto Kirribilli, Monte Sant Angelo Mercy College, St Ursula's College and Loreto Normanhurst for girls."
+    ],
+    "accepted": [
+      [
+        "Presbyterian",
+        0
+      ],
+      [
+        "Presbyterian Church",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5729f5a03f37b31900478607",
+    "title": "Immune_system",
+    "question": "What type of T cells help with both innnate and adaptive immunity?",
+    "sentences": [
+      "Gamma delta T cells (γδ T cells) possess an alternative T cell receptor (TCR) as opposed to CD4+ and CD8+ (αβ) T cells and share the characteristics of helper T cells, cytotoxic T cells and NK cells.",
+      "The conditions that produce responses from γδ T cells are not fully understood.",
+      "Like other 'unconventional' T cell subsets bearing invariant TCRs, such as CD1d-restricted Natural Killer T cells, γδ T cells straddle the border between innate and adaptive immunity.",
+      "On one hand, γδ T cells are a component of adaptive immunity as they rearrange TCR genes to produce receptor diversity and can also develop a memory phenotype.",
+      "On the other hand, the various subsets are also part of the innate immune system, as restricted TCR or NK receptors may be used as pattern recognition receptors.",
+      "For example, large numbers of human Vγ9/Vδ2 T cells respond within hours to common molecules produced by microbes, and highly restricted Vδ1+ T cells in epithelia respond to stressed epithelial cells."
+    ],
+    "accepted": [
+      [
+        "γδ T cells",
+        2
+      ],
+      [
+        "γδ",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5ad4f7235b96ef001a10a7dc",
+    "title": "Warsaw",
+    "question": "When was Berlin's first stock exchange established?",
+    "sentences": [
+      "Warsaw's first stock exchange was established in 1817 and continued trading until World War II.",
+      "It was re-established in April 1991, following the end of the post-war communist control of the country and the reintroduction of a free-market economy.",
+      "Today, the Warsaw Stock Exchange (WSE) is, according to many indicators, the largest market in the region, with 374 companies listed and total capitalization of 162 584 mln EUR as of 31 August 2009.",
+      "From 1991 until 2000, the stock exchange was, ironically, located in the building previously used as the headquarters of the Polish United Workers' Party (PZPR)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "56e1c4fce3433e140042314e",
+    "title": "Computational_complexity_theory",
+    "question": "What are three examples of complexity classes associated with definitions established by probabilistic Turing machines?",
+    "sentences": [
+      "Other important complexity classes include BPP, ZPP and RP, which are defined using probabilistic Turing machines; AC and NC, which are defined using Boolean circuits; and BQP and QMA, which are defined using quantum Turing machines. #P is an important complexity class of counting problems (not decision problems).",
+      "Classes like IP and AM are defined using Interactive proof systems.",
+      "ALL is the class of all decision problems."
+    ],
+    "accepted": [
+      [
+        "BPP, ZPP and RP",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57274971708984140094dbbe",
+    "title": "Private_school",
+    "question": "Who attends Loreto Normanhurst?",
+    "sentences": [
+      "Although most are non-aligned, some of the best known independent schools also belong to the large, long-established religious foundations, such as the Anglican Church, Uniting Church and Presbyterian Church, but in most cases, they do not insist on their students’ religious allegiance.",
+      "These schools are typically viewed as 'elite schools'.",
+      "Many of the 'grammar schools' also fall in this category.",
+      "They are usually expensive schools that tend to be up-market and traditional in style, some Catholic schools fall into this category as well, e.g.",
+      "St Joseph's College, Gregory Terrace, Saint Ignatius' College, Riverview, St Gregory's College, Campbelltown, St Aloysius' College (Sydney) and St Joseph's College, Hunters Hill, as well as Loreto Kirribilli, Monte Sant Angelo Mercy College, St Ursula's College and Loreto Normanhurst for girls."
+    ],
+    "accepted": [
+      [
+        "girls",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5a38c34ea4b263001a8c190b",
+    "title": "1973_oil_crisis",
+    "question": "What action did the US plan to take in 2004 due to rising oil prices?",
+    "sentences": [
+      "In 2004, declassified documents revealed that the U.S. was so distraught by the rise in oil prices and being challenged by under-developed countries that they briefly considered military action to forcibly seize Middle Eastern oilfields in late 1973.",
+      "Although no explicit plan was mentioned, a conversation between U.S.",
+      "Secretary of Defense James Schlesinger and British Ambassador to the United States Lord Cromer revealed Schlesinger had told him that \"it was no longer obvious to him that the U.S. could not use force.\" British Prime Minister Edward Heath was so worried by this prospect that he ordered a British intelligence estimate of U.S. intentions, which concluded America \"might consider it could not tolerate a situation in which the U.S. and its allies were at the mercy of a small group of unreasonable countries,\" and that they would prefer a rapid operation to seize oilfields in Saudi Arabia and Kuwait, and possibly Abu Dhabi in military action was decided upon.",
+      "Although the Soviet response to such an act would likely not involve force, intelligence warned \"the American occupation would need to last 10 years as the West developed alternative energy sources, and would result in the ‘total alienation’ of the Arabs and much of the rest of the Third World.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57300c67947a6a140053cff2",
+    "title": "Rhine",
+    "question": "in 1932 what was the Rhine measurement changed to?",
+    "sentences": [
+      "Until 1932 the generally accepted length of the Rhine was 1,230 kilometres (764 miles).",
+      "In 1932 the German encyclopedia Knaurs Lexikon stated the length as 1,320 kilometres (820 miles), presumably a typographical error.",
+      "After this number was placed into the authoritative Brockhaus Enzyklopädie, it became generally accepted and found its way into numerous textbooks and official publications.",
+      "The error was discovered in 2010, and the Dutch Rijkswaterstaat confirms the length at 1,232 kilometres (766 miles).[note 1]"
+    ],
+    "accepted": [
+      [
+        "1,320 kilometres (820 miles)",
+        1
+      ],
+      [
+        "1,320 kilometres",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5726516a708984140094c223",
+    "title": "Black_Death",
+    "question": "What is as important as identifying plague symptoms?",
+    "sentences": [
+      "It is recognised that an epidemiological account of the plague is as important as an identification of symptoms, but researchers are hampered by the lack of reliable statistics from this period.",
+      "Most work has been done on the spread of the plague in England, and even estimates of overall population at the start vary by over 100% as no census was undertaken between the time of publication of the Domesday Book and the year 1377.",
+      "Estimates of plague victims are usually extrapolated from figures from the clergy."
+    ],
+    "accepted": [
+      [
+        "epidemiological account of the plague",
+        0
+      ],
+      [
+        "an epidemiological account",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad40219604f3c001a3ffd47",
+    "title": "Yuan_dynasty",
+    "question": " When was Mongke Khan born?",
+    "sentences": [
+      "Möngke Khan commenced a military campaign against the Chinese Song dynasty in southern China.",
+      "The Mongol force that invaded southern China was far greater than the force they sent to invade the Middle East in 1256.",
+      "He died in 1259 without a successor.",
+      "Kublai returned from fighting the Song in 1260 when he learned that his brother, Ariq Böke, was challenging his claim to the throne.",
+      "Kublai convened a kurultai in Kaiping that elected him Great Khan.",
+      "A rival kurultai in Mongolia proclaimed Ariq Böke Great Khan, beginning a civil war.",
+      "Kublai depended on the cooperation of his Chinese subjects to ensure that his army received ample resources.",
+      "He bolstered his popularity among his subjects by modeling his government on the bureaucracy of traditional Chinese dynasties and adopting the Chinese era name of Zhongtong.",
+      "Ariq Böke was hampered by inadequate supplies and surrendered in 1264.",
+      "All of the three western khanates (Golden Horde, Chagatai Khanate and Ilkhanate) became functionally autonomous, although only the Ilkhans truly recognized Kublai as Great Khan.",
+      "Civil strife had permanently divided the Mongol Empire."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad40639604f3c001a3ffe4b",
+    "title": "Yuan_dynasty",
+    "question": " What was Tugh Temur not known for?",
+    "sentences": [
+      "Due to the fact that the bureaucracy was dominated by El Temür, Tugh Temür is known for his cultural contribution instead.",
+      "He adopted many measures honoring Confucianism and promoting Chinese cultural values.",
+      "His most concrete effort to patronize Chinese learning was founding the Academy of the Pavilion of the Star of Literature (Chinese: 奎章閣學士院), first established in the spring of 1329 and designed to undertake \"a number of tasks relating to the transmission of Confucian high culture to the Mongolian imperial establishment\".",
+      "The academy was responsible for compiling and publishing a number of books, but its most important achievement was its compilation of a vast institutional compendium named Jingshi Dadian (Chinese: 經世大典).",
+      "Tugh Temür supported Zhu Xi's Neo-Confucianism and also devoted himself in Buddhism."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728f2e26aef051400154898",
+    "title": "Immune_system",
+    "question": "What field involves the study of the immune system?",
+    "sentences": [
+      "Disorders of the immune system can result in autoimmune diseases, inflammatory diseases and cancer.",
+      "Immunodeficiency occurs when the immune system is less active than normal, resulting in recurring and life-threatening infections.",
+      "In humans, immunodeficiency can either be the result of a genetic disease such as severe combined immunodeficiency, acquired conditions such as HIV/AIDS, or the use of immunosuppressive medication.",
+      "In contrast, autoimmunity results from a hyperactive immune system attacking normal tissues as if they were foreign organisms.",
+      "Common autoimmune diseases include Hashimoto's thyroiditis, rheumatoid arthritis, diabetes mellitus type 1, and systemic lupus erythematosus.",
+      "Immunology covers the study of all aspects of the immune system."
+    ],
+    "accepted": [
+      [
+        "Immunology",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "5ad4e90e5b96ef001a10a609",
+    "title": "Immune_system",
+    "question": "What do increased hormone levels cause in aging adults?",
+    "sentences": [
+      "It is conjectured that a progressive decline in hormone levels with age is partially responsible for weakened immune responses in aging individuals.",
+      "Conversely, some hormones are regulated by the immune system, notably thyroid hormone activity.",
+      "The age-related decline in immune function is also related to decreasing vitamin D levels in the elderly.",
+      "As people age, two things happen that negatively affect their vitamin D levels.",
+      "First, they stay indoors more due to decreased activity levels.",
+      "This means that they get less sun and therefore produce less cholecalciferol via UVB radiation.",
+      "Second, as a person ages the skin becomes less adept at producing vitamin D."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a83878de60761001a2eb77a",
+    "title": "Ctenophora",
+    "question": "How do cilia and aboral escape from danger?",
+    "sentences": [
+      "Lobates have eight comb-rows, originating at the aboral pole and usually not extending beyond the body to the lobes; in species with (four) auricles, the cilia edging the auricles are extensions of cilia in four of the comb rows.",
+      "Most lobates are quite passive when moving through the water, using the cilia on their comb rows for propulsion, although Leucothea has long and active auricles whose movements also contribute to propulsion.",
+      "Members of the lobate genera Bathocyroe and Ocyropsis can escape from danger by clapping their lobes, so that the jet of expelled water drives them backwards very quickly.",
+      "Unlike cydippids, the movements of lobates' combs are coordinated by nerves rather than by water disturbances created by the cilia, yet combs on the same row beat in the same Mexican wave style as the mechanically coordinated comb rows of cydippids and beroids.",
+      "This may have enabled lobates to grow larger than cydippids and to have shapes that are less egg-like."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "56e1a564cd28a01900c67a49",
+    "title": "Computational_complexity_theory",
+    "question": "If input size is is equal to n, what can respectively be assumed is the function of n?",
+    "sentences": [
+      "If the input size is n, the time taken can be expressed as a function of n.",
+      "Since the time taken on different inputs of the same size can be different, the worst-case time complexity T(n) is defined to be the maximum time taken over all inputs of size n.",
+      "If T(n) is a polynomial in n, then the algorithm is said to be a polynomial time algorithm.",
+      "Cobham's thesis says that a problem can be solved with a feasible amount of resources if it admits a polynomial time algorithm."
+    ],
+    "accepted": [
+      [
+        "the time taken",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad3b3dc604f3c001a3fed6b",
+    "title": "French_and_Indian_War",
+    "question": "What other clashes weren't involved in taking Louisbourg?",
+    "sentences": [
+      "Colonel Monckton, in the sole British success that year, captured Fort Beauséjour in June 1755, cutting the French fortress at Louisbourg off from land-based reinforcements.",
+      "To cut vital supplies to Louisbourg, Nova Scotia's Governor Charles Lawrence ordered the deportation of the French-speaking Acadian population from the area.",
+      "Monckton's forces, including companies of Rogers' Rangers, forcibly removed thousands of Acadians, chasing down many who resisted, and sometimes committing atrocities.",
+      "More than any other factor, the cutting off of supplies to Louisbourg led to its demise.",
+      "The Acadian resistance, in concert with native allies, including the Mi'kmaq, was sometimes quite stiff, with ongoing frontier raids (against Dartmouth and Lunenburg among others).",
+      "Other than the campaigns to expel the Acadians (ranging around the Bay of Fundy, on the Petitcodiac and St.",
+      "John rivers, and Île Saint-Jean), the only clashes of any size were at Petitcodiac in 1755 and at Bloody Creek near Annapolis Royal in 1757."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5726577f708984140094c301",
+    "title": "Black_Death",
+    "question": "During which years was the plague present in Islamic countries?",
+    "sentences": [
+      "The Black Death ravaged much of the Islamic world.",
+      "Plague was present in at least one location in the Islamic world virtually every year between 1500 and 1850.",
+      "Plague repeatedly struck the cities of North Africa.",
+      "Algiers lost 30 to 50 thousand inhabitants to it in 1620–21, and again in 1654–57, 1665, 1691, and 1740–42.",
+      "Plague remained a major event in Ottoman society until the second quarter of the 19th century.",
+      "Between 1701 and 1750, thirty-seven larger and smaller epidemics were recorded in Constantinople, and an additional thirty-one between 1751 and 1800.",
+      "Baghdad has suffered severely from visitations of the plague, and sometimes two-thirds of its population has been wiped out."
+    ],
+    "accepted": [
+      [
+        "between 1500 and 1850",
+        1
+      ],
+      [
+        "1500 and 1850",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a638e4468151a001a922379",
+    "title": "Victoria_(Australia)",
+    "question": "How many spotted dairy cows are there in Australia?",
+    "sentences": [
+      "Victoria is the centre of dairy farming in Australia.",
+      "It is home to 60% of Australia's 3 million dairy cattle and produces nearly two-thirds of the nation's milk, almost 6.4 billion litres.",
+      "The state also has 2.4 million beef cattle, with more than 2.2 million cattle and calves slaughtered each year.",
+      "In 2003–04, Victorian commercial fishing crews and aquaculture industry produced 11,634 tonnes of seafood valued at nearly A$109 million.",
+      "Blacklipped abalone is the mainstay of the catch, bringing in A$46 million, followed by southern rock lobster worth A$13.7 million.",
+      "Most abalone and rock lobster is exported to Asia."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a58dd513e1742001a15ce63",
+    "title": "Geology",
+    "question": "How quickly to wave speeds inside the earth move?",
+    "sentences": [
+      "Seismologists can use the arrival times of seismic waves in reverse to image the interior of the Earth.",
+      "Early advances in this field showed the existence of a liquid outer core (where shear waves were not able to propagate) and a dense solid inner core.",
+      "These advances led to the development of a layered model of the Earth, with a crust and lithosphere on top, the mantle below (separated within itself by seismic discontinuities at 410 and 660 kilometers), and the outer core and inner core below that.",
+      "More recently, seismologists have been able to create detailed images of wave speeds inside the earth in the same way a doctor images a body in a CT scan.",
+      "These images have led to a much more detailed view of the interior of the Earth, and have replaced the simplified layered model with a much more dynamic model."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad2b5ddd7d075001a429ff5",
+    "title": "Rhine",
+    "question": "Where did the hero Siegfried discover the rock?",
+    "sentences": [
+      "Germanic tribes crossed the Rhine in the Migration period, by the 5th century establishing the kingdoms of Francia on the Lower Rhine, Burgundy on the Upper Rhine and Alemannia on the High Rhine.",
+      "This \"Germanic Heroic Age\" is reflected in medieval legend, such as the Nibelungenlied which tells of the hero Siegfried killing a dragon on the Drachenfels (Siebengebirge) (\"dragons rock\"), near Bonn at the Rhine and of the Burgundians and their court at Worms, at the Rhine and Kriemhild's golden treasure, which was thrown into the Rhine by Hagen."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57337ddc4776f41900660bbe",
+    "title": "Warsaw",
+    "question": "Why are the small lakes in the parks emptied before winter?",
+    "sentences": [
+      "There are 13 natural reserves in Warsaw – among others, Bielany Forest, Kabaty Woods, Czerniaków Lake.",
+      "About 15 kilometres (9 miles) from Warsaw, the Vistula river's environment changes strikingly and features a perfectly preserved ecosystem, with a habitat of animals that includes the otter, beaver and hundreds of bird species.",
+      "There are also several lakes in Warsaw – mainly the oxbow lakes, like Czerniaków Lake, the lakes in the Łazienki or Wilanów Parks, Kamionek Lake.",
+      "There are lot of small lakes in the parks, but only a few are permanent – the majority are emptied before winter to clean them of plants and sediments."
+    ],
+    "accepted": [
+      [
+        "to clean them",
+        3
+      ],
+      [
+        "clean them",
+        3
+      ],
+      [
+        "to clean them of plants and sediments",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a38d6e6a4b263001a8c1952",
+    "title": "1973_oil_crisis",
+    "question": "When did Dodge end production of their full size sedans?",
+    "sentences": [
+      "Federal safety standards, such as NHTSA Federal Motor Vehicle Safety Standard 215 (pertaining to safety bumpers), and compacts like the 1974 Mustang I were a prelude to the DOT \"downsize\" revision of vehicle categories.",
+      "By 1977, GM's full-sized cars reflected the crisis.",
+      "By 1979, virtually all \"full-size\" American cars had shrunk, featuring smaller engines and smaller outside dimensions.",
+      "Chrysler ended production of their full-sized luxury sedans at the end of the 1981 model year, moving instead to a full front-wheel drive lineup for 1982 (except for the M-body Dodge Diplomat/Plymouth Gran Fury and Chrysler New Yorker Fifth Avenue sedans)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "573361404776f4190066093c",
+    "title": "Warsaw",
+    "question": "What type of architecture is represented in the majestic churches?",
+    "sentences": [
+      "Gothic architecture is represented in the majestic churches but also at the burgher houses and fortifications.",
+      "The most significant buildings are St.",
+      "John's Cathedral (14th century), the temple is a typical example of the so-called Masovian gothic style, St.",
+      "Mary's Church (1411), a town house of Burbach family (14th century), Gunpowder Tower (after 1379) and the Royal Castle Curia Maior (1407–1410).",
+      "The most notable examples of Renaissance architecture in the city are the house of Baryczko merchant family (1562), building called \"The Negro\" (early 17th century) and Salwator tenement (1632).",
+      "The most interesting examples of mannerist architecture are the Royal Castle (1596–1619) and the Jesuit Church (1609–1626) at Old Town.",
+      "Among the first structures of the early baroque the most important are St.",
+      "Hyacinth's Church (1603–1639) and Sigismund's Column (1644)."
+    ],
+    "accepted": [
+      [
+        "Gothic",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "56e1a564cd28a01900c67a48",
+    "title": "Computational_complexity_theory",
+    "question": "Whose thesis states that the solution to a problem is solvable with reasonable resources assuming it allows for a polynomial time algorithm?",
+    "sentences": [
+      "If the input size is n, the time taken can be expressed as a function of n.",
+      "Since the time taken on different inputs of the same size can be different, the worst-case time complexity T(n) is defined to be the maximum time taken over all inputs of size n.",
+      "If T(n) is a polynomial in n, then the algorithm is said to be a polynomial time algorithm.",
+      "Cobham's thesis says that a problem can be solved with a feasible amount of resources if it admits a polynomial time algorithm."
+    ],
+    "accepted": [
+      [
+        "Cobham's thesis",
+        3
+      ],
+      [
+        "Cobham's",
+        3
+      ],
+      [
+        "Cobham",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5ad3a16d604f3c001a3fe9e2",
+    "title": "French_and_Indian_War",
+    "question": "How unsuccessful was initial effort by Braddock?",
+    "sentences": [
+      "In 1755, six colonial governors in North America met with General Edward Braddock, the newly arrived British Army commander, and planned a four-way attack on the French.",
+      "None succeeded and the main effort by Braddock was a disaster; he was defeated in the Battle of the Monongahela on July 9, 1755 and died a few days later.",
+      "British operations in 1755, 1756 and 1757 in the frontier areas of Pennsylvania and New York all failed, due to a combination of poor management, internal divisions, and effective Canadian scouts, French regular forces, and Indian warrior allies.",
+      "In 1755, the British captured Fort Beauséjour on the border separating Nova Scotia from Acadia; soon afterward they ordered the expulsion of the Acadians.",
+      "Orders for the deportation were given by William Shirley, Commander-in-Chief, North America, without direction from Great Britain.",
+      "The Acadians, both those captured in arms and those who had sworn the loyalty oath to His Britannic Majesty, were expelled.",
+      "Native Americans were likewise driven off their land to make way for settlers from New England."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5726516a708984140094c225",
+    "title": "Black_Death",
+    "question": "How much do estimations of the population during the plague vary?",
+    "sentences": [
+      "It is recognised that an epidemiological account of the plague is as important as an identification of symptoms, but researchers are hampered by the lack of reliable statistics from this period.",
+      "Most work has been done on the spread of the plague in England, and even estimates of overall population at the start vary by over 100% as no census was undertaken between the time of publication of the Domesday Book and the year 1377.",
+      "Estimates of plague victims are usually extrapolated from figures from the clergy."
+    ],
+    "accepted": [
+      [
+        "by over 100%",
+        1
+      ],
+      [
+        "over 100%",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a58e9133e1742001a15ceaa",
+    "title": "Geology",
+    "question": "What can you say about a fault that penetrates the top rocks but not the lower formations?",
+    "sentences": [
+      "The principle of cross-cutting relationships pertains to the formation of faults and the age of the sequences through which they cut.",
+      "Faults are younger than the rocks they cut; accordingly, if a fault is found that penetrates some formations but not those on top of it, then the formations that were cut are older than the fault, and the ones that are not cut must be younger than the fault.",
+      "Finding the key bed in these situations may help determine whether the fault is a normal fault or a thrust fault."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad49faaba00c4001a268e24",
+    "title": "Immune_system",
+    "question": "What is not caused by disorders of the immune system?",
+    "sentences": [
+      "Disorders of the immune system can result in autoimmune diseases, inflammatory diseases and cancer.",
+      "Immunodeficiency occurs when the immune system is less active than normal, resulting in recurring and life-threatening infections.",
+      "In humans, immunodeficiency can either be the result of a genetic disease such as severe combined immunodeficiency, acquired conditions such as HIV/AIDS, or the use of immunosuppressive medication.",
+      "In contrast, autoimmunity results from a hyperactive immune system attacking normal tissues as if they were foreign organisms.",
+      "Common autoimmune diseases include Hashimoto's thyroiditis, rheumatoid arthritis, diabetes mellitus type 1, and systemic lupus erythematosus.",
+      "Immunology covers the study of all aspects of the immune system."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a38d4b9a4b263001a8c1947",
+    "title": "1973_oil_crisis",
+    "question": "What did oil price increases force GM, Ford and Chrysler to do?",
+    "sentences": [
+      "An increase in imported cars into North America forced General Motors, Ford and Chrysler to introduce smaller and fuel-efficient models for domestic sales.",
+      "The Dodge Omni / Plymouth Horizon from Chrysler, the Ford Fiesta and the Chevrolet Chevette all had four-cylinder engines and room for at least four passengers by the late 1970s.",
+      "By 1985, the average American vehicle moved 17.4 miles per gallon, compared to 13.5 in 1970.",
+      "The improvements stayed even though the price of a barrel of oil remained constant at $12 from 1974 to 1979.",
+      "Sales of large sedans for most makes (except Chrysler products) recovered within two model years of the 1973 crisis.",
+      "The Cadillac DeVille and Fleetwood, Buick Electra, Oldsmobile 98, Lincoln Continental, Mercury Marquis, and various other luxury oriented sedans became popular again in the mid-1970s.",
+      "The only full-size models that did not recover were lower price models such as the Chevrolet Bel Air, and Ford Galaxie 500.",
+      "Slightly smaller, mid-size models such as the Oldsmobile Cutlass, Chevrolet Monte Carlo, Ford Thunderbird and various other models sold well."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad56aea5b96ef001a10ae4c",
+    "title": "Computational_complexity_theory",
+    "question": "What is the least well known algorithm associated with the the integer factorization problem?",
+    "sentences": [
+      "The integer factorization problem is the computational problem of determining the prime factorization of a given integer.",
+      "Phrased as a decision problem, it is the problem of deciding whether the input has a factor less than k.",
+      "No efficient integer factorization algorithm is known, and this fact forms the basis of several modern cryptographic systems, such as the RSA algorithm.",
+      "The integer factorization problem is in NP and in co-NP (and even in UP and co-UP).",
+      "If the problem is NP-complete, the polynomial time hierarchy will collapse to its first level (i.e., NP will equal co-NP).",
+      "The best known algorithm for integer factorization is the general number field sieve, which takes time O(e(64/9)1/3(n.log 2)1/3(log (n.log 2))2/3) to factor an n-bit integer.",
+      "However, the best known quantum algorithm for this problem, Shor's algorithm, does run in polynomial time.",
+      "Unfortunately, this fact doesn't say much about where the problem lies with respect to non-quantum complexity classes."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad49faaba00c4001a268e28",
+    "title": "Immune_system",
+    "question": "What is a rare autoimmune disease?",
+    "sentences": [
+      "Disorders of the immune system can result in autoimmune diseases, inflammatory diseases and cancer.",
+      "Immunodeficiency occurs when the immune system is less active than normal, resulting in recurring and life-threatening infections.",
+      "In humans, immunodeficiency can either be the result of a genetic disease such as severe combined immunodeficiency, acquired conditions such as HIV/AIDS, or the use of immunosuppressive medication.",
+      "In contrast, autoimmunity results from a hyperactive immune system attacking normal tissues as if they were foreign organisms.",
+      "Common autoimmune diseases include Hashimoto's thyroiditis, rheumatoid arthritis, diabetes mellitus type 1, and systemic lupus erythematosus.",
+      "Immunology covers the study of all aspects of the immune system."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57300c67947a6a140053cff0",
+    "title": "Rhine",
+    "question": "What was the accepted length of the Rhine prior to 1932?",
+    "sentences": [
+      "Until 1932 the generally accepted length of the Rhine was 1,230 kilometres (764 miles).",
+      "In 1932 the German encyclopedia Knaurs Lexikon stated the length as 1,320 kilometres (820 miles), presumably a typographical error.",
+      "After this number was placed into the authoritative Brockhaus Enzyklopädie, it became generally accepted and found its way into numerous textbooks and official publications.",
+      "The error was discovered in 2010, and the Dutch Rijkswaterstaat confirms the length at 1,232 kilometres (766 miles).[note 1]"
+    ],
+    "accepted": [
+      [
+        "1,230 kilometres (764 miles)",
+        0
+      ],
+      [
+        "1,230 kilometres",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a38c34ea4b263001a8c190f",
+    "title": "1973_oil_crisis",
+    "question": "What would be a Kuwaiti response to US actions be?",
+    "sentences": [
+      "In 2004, declassified documents revealed that the U.S. was so distraught by the rise in oil prices and being challenged by under-developed countries that they briefly considered military action to forcibly seize Middle Eastern oilfields in late 1973.",
+      "Although no explicit plan was mentioned, a conversation between U.S.",
+      "Secretary of Defense James Schlesinger and British Ambassador to the United States Lord Cromer revealed Schlesinger had told him that \"it was no longer obvious to him that the U.S. could not use force.\" British Prime Minister Edward Heath was so worried by this prospect that he ordered a British intelligence estimate of U.S. intentions, which concluded America \"might consider it could not tolerate a situation in which the U.S. and its allies were at the mercy of a small group of unreasonable countries,\" and that they would prefer a rapid operation to seize oilfields in Saudi Arabia and Kuwait, and possibly Abu Dhabi in military action was decided upon.",
+      "Although the Soviet response to such an act would likely not involve force, intelligence warned \"the American occupation would need to last 10 years as the West developed alternative energy sources, and would result in the ‘total alienation’ of the Arabs and much of the rest of the Third World.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "56e19724cd28a01900c679f7",
+    "title": "Computational_complexity_theory",
+    "question": "How many outputs are expected for each input in a function problem?",
+    "sentences": [
+      "A function problem is a computational problem where a single output (of a total function) is expected for every input, but the output is more complex than that of a decision problem, that is, it isn't just yes or no.",
+      "Notable examples include the traveling salesman problem and the integer factorization problem."
+    ],
+    "accepted": [
+      [
+        "a single output",
+        0
+      ],
+      [
+        "single",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a38d6e6a4b263001a8c1954",
+    "title": "1973_oil_crisis",
+    "question": "What type of vehicle did Chrysler change to in 1977?",
+    "sentences": [
+      "Federal safety standards, such as NHTSA Federal Motor Vehicle Safety Standard 215 (pertaining to safety bumpers), and compacts like the 1974 Mustang I were a prelude to the DOT \"downsize\" revision of vehicle categories.",
+      "By 1977, GM's full-sized cars reflected the crisis.",
+      "By 1979, virtually all \"full-size\" American cars had shrunk, featuring smaller engines and smaller outside dimensions.",
+      "Chrysler ended production of their full-sized luxury sedans at the end of the 1981 model year, moving instead to a full front-wheel drive lineup for 1982 (except for the M-body Dodge Diplomat/Plymouth Gran Fury and Chrysler New Yorker Fifth Avenue sedans)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3bb12604f3c001a3feebb",
+    "title": "French_and_Indian_War",
+    "question": "How unsuccessful was the French revised efforts?",
+    "sentences": [
+      "In the aftermath of generally poor French results in most theaters of the Seven Years' War in 1758, France's new foreign minister, the duc de Choiseul, decided to focus on an invasion of Britain, to draw British resources away from North America and the European mainland.",
+      "The invasion failed both militarily and politically, as Pitt again planned significant campaigns against New France, and sent funds to Britain's ally on the mainland, Prussia, and the French Navy failed in the 1759 naval battles at Lagos and Quiberon Bay.",
+      "In one piece of good fortune, some French supply ships managed to depart France, eluding the British blockade of the French coast."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733f7b9d058e614000b66aa",
+    "title": "French_and_Indian_War",
+    "question": "What difficulties was Shirly having?",
+    "sentences": [
+      "The French acquired a copy of the British war plans, including the activities of Shirley and Johnson.",
+      "Shirley's efforts to fortify Oswego were bogged down in logistical difficulties, exacerbated by Shirley's inexperience in managing large expeditions.",
+      "In conjunction, Shirley was made aware that the French were massing for an attack on Fort Oswego in his absence when he planned to attack Fort Niagara.",
+      "As a response, Shirley left garrisons at Oswego, Fort Bull, and Fort Williams (the latter two located on the Oneida Carry between the Mohawk River and Wood Creek at present-day Rome, New York).",
+      "Supplies for use in the projected attack on Niagara were cached at Fort Bull."
+    ],
+    "accepted": [
+      [
+        "efforts to fortify Oswego were bogged down in logistical difficulties, exacerbated by Shirley's inexperience",
+        1
+      ],
+      [
+        "logistical",
+        1
+      ],
+      [
+        "logistical difficulties",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a0c817df5590b0018dab45b",
+    "title": "Amazon_rainforest",
+    "question": "Who showed that blogging increases precipitation in the Amazon?",
+    "sentences": [
+      "Between 1991 and 2000, the total area of forest lost in the Amazon rose from 415,000 to 587,000 square kilometres (160,000 to 227,000 sq mi), with most of the lost forest becoming pasture for cattle.",
+      "Seventy percent of formerly forested land in the Amazon, and 91% of land deforested since 1970, is used for livestock pasture.",
+      "Currently, Brazil is the second-largest global producer of soybeans after the United States.",
+      "New research however, conducted by Leydimere Oliveira et al., has shown that the more rainforest is logged in the Amazon, the less precipitation reaches the area and so the lower the yield per hectare becomes.",
+      "So despite the popular perception, there has been no economical advantage for Brazil from logging rainforest zones and converting these to pastoral fields."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b3dc604f3c001a3fed6a",
+    "title": "French_and_Indian_War",
+    "question": "How were British unable to cut supplies to Louisbourg?",
+    "sentences": [
+      "Colonel Monckton, in the sole British success that year, captured Fort Beauséjour in June 1755, cutting the French fortress at Louisbourg off from land-based reinforcements.",
+      "To cut vital supplies to Louisbourg, Nova Scotia's Governor Charles Lawrence ordered the deportation of the French-speaking Acadian population from the area.",
+      "Monckton's forces, including companies of Rogers' Rangers, forcibly removed thousands of Acadians, chasing down many who resisted, and sometimes committing atrocities.",
+      "More than any other factor, the cutting off of supplies to Louisbourg led to its demise.",
+      "The Acadian resistance, in concert with native allies, including the Mi'kmaq, was sometimes quite stiff, with ongoing frontier raids (against Dartmouth and Lunenburg among others).",
+      "Other than the campaigns to expel the Acadians (ranging around the Bay of Fundy, on the Petitcodiac and St.",
+      "John rivers, and Île Saint-Jean), the only clashes of any size were at Petitcodiac in 1755 and at Bloody Creek near Annapolis Royal in 1757."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a5929d33e1742001a15cfc3",
+    "title": "Geology",
+    "question": "What shows the location of drill cores?",
+    "sentences": [
+      "In the laboratory, stratigraphers analyze samples of stratigraphic sections that can be returned from the field, such as those from drill cores.",
+      "Stratigraphers also analyze data from geophysical surveys that show the locations of stratigraphic units in the subsurface.",
+      "Geophysical data and well logs can be combined to produce a better view of the subsurface, and stratigraphers often use computer programs to do this in three dimensions.",
+      "Stratigraphers can then use these data to reconstruct ancient processes occurring on the surface of the Earth, interpret past environments, and locate areas for water, coal, and hydrocarbon extraction."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a2eced7a83784001a7d24b4",
+    "title": "Black_Death",
+    "question": "How many years did it take for the Black Death to spread throughout Europe?",
+    "sentences": [
+      "In addition to arguing that the rat population was insufficient to account for a bubonic plague pandemic, sceptics of the bubonic plague theory point out that the symptoms of the Black Death are not unique (and arguably in some accounts may differ from bubonic plague); that transference via fleas in goods was likely to be of marginal significance; and that the DNA results may be flawed and might not have been repeated elsewhere, despite extensive samples from other mass graves.",
+      "Other arguments include the lack of accounts of the death of rats before outbreaks of plague between the 14th and 17th centuries; temperatures that are too cold in northern Europe for the survival of fleas; that, despite primitive transport systems, the spread of the Black Death was much faster than that of modern bubonic plague; that mortality rates of the Black Death appear to be very high; that, while modern bubonic plague is largely endemic as a rural disease, the Black Death indiscriminately struck urban and rural areas; and that the pattern of the Black Death, with major outbreaks in the same areas separated by 5 to 15 years, differs from modern bubonic plague—which often becomes endemic for decades with annual flare-ups."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5725cbb289a1e219009abed6",
+    "title": "Amazon_rainforest",
+    "question": "What time period did the geoglyphs date back to?",
+    "sentences": [
+      "The first European to travel the length of the Amazon River was Francisco de Orellana in 1542.",
+      "The BBC's Unnatural Histories presents evidence that Orellana, rather than exaggerating his claims as previously thought, was correct in his observations that a complex civilization was flourishing along the Amazon in the 1540s.",
+      "It is believed that the civilization was later devastated by the spread of diseases from Europe, such as smallpox.",
+      "Since the 1970s, numerous geoglyphs have been discovered on deforested land dating between AD 0–1250, furthering claims about Pre-Columbian civilizations.",
+      "Ondemar Dias is accredited with first discovering the geoglyphs in 1977 and Alceu Ranzi with furthering their discovery after flying over Acre.",
+      "The BBC's Unnatural Histories presented evidence that the Amazon rainforest, rather than being a pristine wilderness, has been shaped by man for at least 11,000 years through practices such as forest gardening and terra preta."
+    ],
+    "accepted": [
+      [
+        "AD 0–1250",
+        3
+      ],
+      [
+        "between AD 0–1250",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "570d32e4fed7b91900d45d01",
+    "title": "Victoria_(Australia)",
+    "question": "What are public schools in Victoria?",
+    "sentences": [
+      "Victorian schools are either publicly or privately funded.",
+      "Public schools, also known as state or government schools, are funded and run directly by the Victoria Department of Education .",
+      "Students do not pay tuition fees, but some extra costs are levied.",
+      "Private fee-paying schools include parish schools run by the Roman Catholic Church and independent schools similar to British public schools.",
+      "Independent schools are usually affiliated with Protestant churches.",
+      "Victoria also has several private Jewish and Islamic primary and secondary schools.",
+      "Private schools also receive some public funding.",
+      "All schools must comply with government-set curriculum standards.",
+      "In addition, Victoria has four government selective schools, Melbourne High School for boys, MacRobertson Girls' High School for girls, the coeducational schools John Monash Science School, Nossal High School and Suzanne Cory High School, and The Victorian College of the Arts Secondary School.",
+      "Students at these schools are exclusively admitted on the basis of an academic selective entry test."
+    ],
+    "accepted": [
+      [
+        "state or government",
+        1
+      ],
+      [
+        "state or government schools",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57265bdfdd62a815002e82a1",
+    "title": "1973_oil_crisis",
+    "question": "Name a luxury model that became popular in the mid-1970s.",
+    "sentences": [
+      "An increase in imported cars into North America forced General Motors, Ford and Chrysler to introduce smaller and fuel-efficient models for domestic sales.",
+      "The Dodge Omni / Plymouth Horizon from Chrysler, the Ford Fiesta and the Chevrolet Chevette all had four-cylinder engines and room for at least four passengers by the late 1970s.",
+      "By 1985, the average American vehicle moved 17.4 miles per gallon, compared to 13.5 in 1970.",
+      "The improvements stayed even though the price of a barrel of oil remained constant at $12 from 1974 to 1979.",
+      "Sales of large sedans for most makes (except Chrysler products) recovered within two model years of the 1973 crisis.",
+      "The Cadillac DeVille and Fleetwood, Buick Electra, Oldsmobile 98, Lincoln Continental, Mercury Marquis, and various other luxury oriented sedans became popular again in the mid-1970s.",
+      "The only full-size models that did not recover were lower price models such as the Chevrolet Bel Air, and Ford Galaxie 500.",
+      "Slightly smaller, mid-size models such as the Oldsmobile Cutlass, Chevrolet Monte Carlo, Ford Thunderbird and various other models sold well."
+    ],
+    "accepted": [
+      [
+        "Lincoln Continental,",
+        5
+      ],
+      [
+        "Cadillac DeVille",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "5ad56e5c5b96ef001a10aea1",
+    "title": "Computational_complexity_theory",
+    "question": "When would a program not be useful for very small instances and in that sense the intractability of a problem is somewhat independent of technological progress?",
+    "sentences": [
+      "Problems that can be solved in theory (e.g., given large but finite time), but which in practice take too long for their solutions to be useful, are known as intractable problems.",
+      "In complexity theory, problems that lack polynomial-time solutions are considered to be intractable for more than the smallest inputs.",
+      "In fact, the Cobham–Edmonds thesis states that only those problems that can be solved in polynomial time can be feasibly computed on some computational device.",
+      "Problems that are known to be intractable in this sense include those that are EXPTIME-hard.",
+      "If NP is not the same as P, then the NP-complete problems are also intractable in this sense.",
+      "To see why exponential-time algorithms might be unusable in practice, consider a program that makes 2n operations before halting.",
+      "For small n, say 100, and assuming for the sake of example that the computer does 1012 operations each second, the program would run for about 4 × 1010 years, which is the same order of magnitude as the age of the universe.",
+      "Even with a much faster computer, the program would only be useful for very small instances and in that sense the intractability of a problem is somewhat independent of technological progress.",
+      "Nevertheless, a polynomial time algorithm is not always practical.",
+      "If its running time is, say, n15, it is unreasonable to consider it efficient and it is still useless except on small instances."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572647d0708984140094c14c",
+    "title": "Ctenophora",
+    "question": "Ctenophores and cnidarians are classified as what?",
+    "sentences": [
+      "Like sponges and cnidarians, ctenophores have two main layers of cells that sandwich a middle layer of jelly-like material, which is called the mesoglea in cnidarians and ctenophores; more complex animals have three main cell layers and no intermediate jelly-like layer.",
+      "Hence ctenophores and cnidarians have traditionally been labelled diploblastic, along with sponges.",
+      "Both ctenophores and cnidarians have a type of muscle that, in more complex animals, arises from the middle cell layer, and as a result some recent text books classify ctenophores as triploblastic, while others still regard them as diploblastic."
+    ],
+    "accepted": [
+      [
+        "diploblastic",
+        1
+      ],
+      [
+        "ctenophores",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5733f9fa4776f41900661621",
+    "title": "French_and_Indian_War",
+    "question": "What other clashes were involved in taking Louisbourg?",
+    "sentences": [
+      "Colonel Monckton, in the sole British success that year, captured Fort Beauséjour in June 1755, cutting the French fortress at Louisbourg off from land-based reinforcements.",
+      "To cut vital supplies to Louisbourg, Nova Scotia's Governor Charles Lawrence ordered the deportation of the French-speaking Acadian population from the area.",
+      "Monckton's forces, including companies of Rogers' Rangers, forcibly removed thousands of Acadians, chasing down many who resisted, and sometimes committing atrocities.",
+      "More than any other factor, the cutting off of supplies to Louisbourg led to its demise.",
+      "The Acadian resistance, in concert with native allies, including the Mi'kmaq, was sometimes quite stiff, with ongoing frontier raids (against Dartmouth and Lunenburg among others).",
+      "Other than the campaigns to expel the Acadians (ranging around the Bay of Fundy, on the Petitcodiac and St.",
+      "John rivers, and Île Saint-Jean), the only clashes of any size were at Petitcodiac in 1755 and at Bloody Creek near Annapolis Royal in 1757."
+    ],
+    "accepted": [
+      [
+        "Petitcodiac in 1755 and at Bloody Creek near Annapolis Royal in 1757",
+        6
+      ],
+      [
+        "deportation of the French-speaking Acadian population from the area",
+        1
+      ],
+      [
+        "Petitcodiac in 1755 and at Bloody Creek",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "5ad4d4795b96ef001a10a232",
+    "title": "Immune_system",
+    "question": "What cells do not possess an alternative T cell receptor?",
+    "sentences": [
+      "Gamma delta T cells (γδ T cells) possess an alternative T cell receptor (TCR) as opposed to CD4+ and CD8+ (αβ) T cells and share the characteristics of helper T cells, cytotoxic T cells and NK cells.",
+      "The conditions that produce responses from γδ T cells are not fully understood.",
+      "Like other 'unconventional' T cell subsets bearing invariant TCRs, such as CD1d-restricted Natural Killer T cells, γδ T cells straddle the border between innate and adaptive immunity.",
+      "On one hand, γδ T cells are a component of adaptive immunity as they rearrange TCR genes to produce receptor diversity and can also develop a memory phenotype.",
+      "On the other hand, the various subsets are also part of the innate immune system, as restricted TCR or NK receptors may be used as pattern recognition receptors.",
+      "For example, large numbers of human Vγ9/Vδ2 T cells respond within hours to common molecules produced by microbes, and highly restricted Vδ1+ T cells in epithelia respond to stressed epithelial cells."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4f5765b96ef001a10a7a6",
+    "title": "Warsaw",
+    "question": "What is the mayor of Menich called?",
+    "sentences": [
+      "The mayor of Warsaw is called President.",
+      "Generally, in Poland, the mayors of bigger cities are called presidents – i.e. such cities, which have over 100,000 people or these, where already was president before 1990.",
+      "The first Warsaw President was Jan Andrzej Menich (1695–1696).",
+      "Between 1975 and 1990 the Warsaw Presidents was simultaneously the Warsaw Voivode.",
+      "Since 1990 the President of Warsaw had been elected by the City council.",
+      "In the years of 1994–1999 the mayor of the district Centrum automatically was designated as the President of Warsaw: the mayor of Centrum was elected by the district council of Centrum and the council was elected only by the Centrum residents.",
+      "Since 2002 the President of Warsaw is elected by all of the citizens of Warsaw."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a2eced7a83784001a7d24b5",
+    "title": "Black_Death",
+    "question": "How long did it take to travel across Europe using primitive transport systems?",
+    "sentences": [
+      "In addition to arguing that the rat population was insufficient to account for a bubonic plague pandemic, sceptics of the bubonic plague theory point out that the symptoms of the Black Death are not unique (and arguably in some accounts may differ from bubonic plague); that transference via fleas in goods was likely to be of marginal significance; and that the DNA results may be flawed and might not have been repeated elsewhere, despite extensive samples from other mass graves.",
+      "Other arguments include the lack of accounts of the death of rats before outbreaks of plague between the 14th and 17th centuries; temperatures that are too cold in northern Europe for the survival of fleas; that, despite primitive transport systems, the spread of the Black Death was much faster than that of modern bubonic plague; that mortality rates of the Black Death appear to be very high; that, while modern bubonic plague is largely endemic as a rural disease, the Black Death indiscriminately struck urban and rural areas; and that the pattern of the Black Death, with major outbreaks in the same areas separated by 5 to 15 years, differs from modern bubonic plague—which often becomes endemic for decades with annual flare-ups."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4f7235b96ef001a10a7df",
+    "title": "Warsaw",
+    "question": "How many companies were listed on the WSE on April 2009?",
+    "sentences": [
+      "Warsaw's first stock exchange was established in 1817 and continued trading until World War II.",
+      "It was re-established in April 1991, following the end of the post-war communist control of the country and the reintroduction of a free-market economy.",
+      "Today, the Warsaw Stock Exchange (WSE) is, according to many indicators, the largest market in the region, with 374 companies listed and total capitalization of 162 584 mln EUR as of 31 August 2009.",
+      "From 1991 until 2000, the stock exchange was, ironically, located in the building previously used as the headquarters of the Polish United Workers' Party (PZPR)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a668d4ef038b7001ab0bfc0",
+    "title": "Civil_disobedience",
+    "question": "What are two reasons Conservatives went to jail?",
+    "sentences": [
+      "Howard Zinn writes, \"There may be many times when protesters choose to go to jail, as a way of continuing their protest, as a way of reminding their countrymen of injustice.",
+      "But that is different than the notion that they must go to jail as part of a rule connected with civil disobedience.",
+      "The key point is that the spirit of protest should be maintained all the way, whether it is done by remaining in jail, or by evading it.",
+      "To accept jail penitently as an accession to 'the rules' is to switch suddenly to a spirit of subservience, to demean the seriousness of the protest...In particular, the neo-conservative insistence on a guilty plea should be eliminated.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a5929d33e1742001a15cfc2",
+    "title": "Geology",
+    "question": "What are taken from the laboratory into the field?",
+    "sentences": [
+      "In the laboratory, stratigraphers analyze samples of stratigraphic sections that can be returned from the field, such as those from drill cores.",
+      "Stratigraphers also analyze data from geophysical surveys that show the locations of stratigraphic units in the subsurface.",
+      "Geophysical data and well logs can be combined to produce a better view of the subsurface, and stratigraphers often use computer programs to do this in three dimensions.",
+      "Stratigraphers can then use these data to reconstruct ancient processes occurring on the surface of the Earth, interpret past environments, and locate areas for water, coal, and hydrocarbon extraction."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572669a9dd62a815002e841a",
+    "title": "Geology",
+    "question": "The principle of faunal succession was developed 100 years before whose theory of evolution?",
+    "sentences": [
+      "The principle of faunal succession is based on the appearance of fossils in sedimentary rocks.",
+      "As organisms exist at the same time period throughout the world, their presence or (sometimes) absence may be used to provide a relative age of the formations in which they are found.",
+      "Based on principles laid out by William Smith almost a hundred years before the publication of Charles Darwin's theory of evolution, the principles of succession were developed independently of evolutionary thought.",
+      "The principle becomes quite complex, however, given the uncertainties of fossilization, the localization of fossil types due to lateral changes in habitat (facies change in sedimentary strata), and that not all fossils may be found globally at the same time."
+    ],
+    "accepted": [
+      [
+        "Charles Darwin",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5728f7774b864d1900165130",
+    "title": "Immune_system",
+    "question": "What molecules are recognized as foreign by the immune system?",
+    "sentences": [
+      "Both innate and adaptive immunity depend on the ability of the immune system to distinguish between self and non-self molecules.",
+      "In immunology, self molecules are those components of an organism's body that can be distinguished from foreign substances by the immune system.",
+      "Conversely, non-self molecules are those recognized as foreign molecules.",
+      "One class of non-self molecules are called antigens (short for antibody generators) and are defined as substances that bind to specific immune receptors and elicit an immune response."
+    ],
+    "accepted": [
+      [
+        "non-self molecules",
+        2
+      ],
+      [
+        "non-self",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5726577f708984140094c302",
+    "title": "Black_Death",
+    "question": "How many people were lost in Algiers during 1620-21?",
+    "sentences": [
+      "The Black Death ravaged much of the Islamic world.",
+      "Plague was present in at least one location in the Islamic world virtually every year between 1500 and 1850.",
+      "Plague repeatedly struck the cities of North Africa.",
+      "Algiers lost 30 to 50 thousand inhabitants to it in 1620–21, and again in 1654–57, 1665, 1691, and 1740–42.",
+      "Plague remained a major event in Ottoman society until the second quarter of the 19th century.",
+      "Between 1701 and 1750, thirty-seven larger and smaller epidemics were recorded in Constantinople, and an additional thirty-one between 1751 and 1800.",
+      "Baghdad has suffered severely from visitations of the plague, and sometimes two-thirds of its population has been wiped out."
+    ],
+    "accepted": [
+      [
+        "30 to 50 thousand inhabitants",
+        3
+      ],
+      [
+        "30 to 50 thousand",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a38c34ea4b263001a8c190c",
+    "title": "1973_oil_crisis",
+    "question": "What revealed the intentions of the British in the middle east regarding oil prices in 2004?",
+    "sentences": [
+      "In 2004, declassified documents revealed that the U.S. was so distraught by the rise in oil prices and being challenged by under-developed countries that they briefly considered military action to forcibly seize Middle Eastern oilfields in late 1973.",
+      "Although no explicit plan was mentioned, a conversation between U.S.",
+      "Secretary of Defense James Schlesinger and British Ambassador to the United States Lord Cromer revealed Schlesinger had told him that \"it was no longer obvious to him that the U.S. could not use force.\" British Prime Minister Edward Heath was so worried by this prospect that he ordered a British intelligence estimate of U.S. intentions, which concluded America \"might consider it could not tolerate a situation in which the U.S. and its allies were at the mercy of a small group of unreasonable countries,\" and that they would prefer a rapid operation to seize oilfields in Saudi Arabia and Kuwait, and possibly Abu Dhabi in military action was decided upon.",
+      "Although the Soviet response to such an act would likely not involve force, intelligence warned \"the American occupation would need to last 10 years as the West developed alternative energy sources, and would result in the ‘total alienation’ of the Arabs and much of the rest of the Third World.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fc8a904bcaa1900d76d21",
+    "title": "Scottish_Parliament",
+    "question": "Who decides how land or property is allowed to be used?",
+    "sentences": [
+      "A further type of committee is normally set up to scrutinise private bills submitted to the Scottish Parliament by an outside party or promoter who is not a member of the Scottish Parliament or Scottish Government.",
+      "Private bills normally relate to large-scale development projects such as infrastructure projects that require the use of land or property.",
+      "Private Bill Committees have been set up to consider legislation on issues such as the development of the Edinburgh Tram Network, the Glasgow Airport Rail Link, the Airdrie-Bathgate Rail Link and extensions to the National Gallery of Scotland."
+    ],
+    "accepted": [
+      [
+        "Scottish Government.",
+        0
+      ],
+      [
+        "Committees",
+        2
+      ],
+      [
+        "Private Bill Committees",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5a834dbde60761001a2eb555",
+    "title": "Ctenophora",
+    "question": "When are copepod populations abundant?",
+    "sentences": [
+      "Ctenophores may be abundant during the summer months in some coastal locations, but in other places they are uncommon and difficult to find.",
+      "In bays where they occur in very high numbers, predation by ctenophores may control the populations of small zooplanktonic organisms such as copepods, which might otherwise wipe out the phytoplankton (planktonic plants), which are a vital part of marine food chains.",
+      "One ctenophore, Mnemiopsis, has accidentally been introduced into the Black Sea, where it is blamed for causing fish stocks to collapse by eating both fish larvae and organisms that would otherwise have fed the fish.",
+      "The situation was aggravated by other factors, such as over-fishing and long-term environmental changes that promoted the growth of the Mnemiopsis population.",
+      "The later accidental introduction of Beroe helped to mitigate the problem, as Beroe preys on other ctenophores."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a834dbde60761001a2eb557",
+    "title": "Ctenophora",
+    "question": "How common are copepods in other places?",
+    "sentences": [
+      "Ctenophores may be abundant during the summer months in some coastal locations, but in other places they are uncommon and difficult to find.",
+      "In bays where they occur in very high numbers, predation by ctenophores may control the populations of small zooplanktonic organisms such as copepods, which might otherwise wipe out the phytoplankton (planktonic plants), which are a vital part of marine food chains.",
+      "One ctenophore, Mnemiopsis, has accidentally been introduced into the Black Sea, where it is blamed for causing fish stocks to collapse by eating both fish larvae and organisms that would otherwise have fed the fish.",
+      "The situation was aggravated by other factors, such as over-fishing and long-term environmental changes that promoted the growth of the Mnemiopsis population.",
+      "The later accidental introduction of Beroe helped to mitigate the problem, as Beroe preys on other ctenophores."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572756265951b619008f886d",
+    "title": "Private_school",
+    "question": "Up to what age do students in the United Kingdom attend preparatory schools?",
+    "sentences": [
+      "Private schools generally prefer to be called independent schools, because of their freedom to operate outside of government and local government control.",
+      "Some of these are also known as public schools.",
+      "Preparatory schools in the UK prepare pupils aged up to 13 years old to enter public schools.",
+      "The name \"public school\" is based on the fact that the schools were open to pupils from anywhere, and not merely to those from a certain locality, and of any religion or occupation.",
+      "According to The Good Schools Guide approximately 9 per cent of children being educated in the UK are doing so at fee-paying schools at GSCE level and 13 per cent at A-level.[citation needed] Many independent schools are single-sex (though this is becoming less common).",
+      "Fees range from under £3,000 to £21,000 and above per year for day pupils, rising to £27,000+ per year for boarders.",
+      "For details in Scotland, see \"Meeting the Cost\"."
+    ],
+    "accepted": [
+      [
+        "13",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5725c69738643c19005accbb",
+    "title": "Ctenophora",
+    "question": "What does  mnemiopsis eat?",
+    "sentences": [
+      "Ctenophores may be abundant during the summer months in some coastal locations, but in other places they are uncommon and difficult to find.",
+      "In bays where they occur in very high numbers, predation by ctenophores may control the populations of small zooplanktonic organisms such as copepods, which might otherwise wipe out the phytoplankton (planktonic plants), which are a vital part of marine food chains.",
+      "One ctenophore, Mnemiopsis, has accidentally been introduced into the Black Sea, where it is blamed for causing fish stocks to collapse by eating both fish larvae and organisms that would otherwise have fed the fish.",
+      "The situation was aggravated by other factors, such as over-fishing and long-term environmental changes that promoted the growth of the Mnemiopsis population.",
+      "The later accidental introduction of Beroe helped to mitigate the problem, as Beroe preys on other ctenophores."
+    ],
+    "accepted": [
+      [
+        "fish larvae and organisms",
+        2
+      ],
+      [
+        "fish larvae and organisms that would otherwise have fed the fish",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5733f9fa4776f41900661620",
+    "title": "French_and_Indian_War",
+    "question": "How were British able to cut supplies to Louisbourg?",
+    "sentences": [
+      "Colonel Monckton, in the sole British success that year, captured Fort Beauséjour in June 1755, cutting the French fortress at Louisbourg off from land-based reinforcements.",
+      "To cut vital supplies to Louisbourg, Nova Scotia's Governor Charles Lawrence ordered the deportation of the French-speaking Acadian population from the area.",
+      "Monckton's forces, including companies of Rogers' Rangers, forcibly removed thousands of Acadians, chasing down many who resisted, and sometimes committing atrocities.",
+      "More than any other factor, the cutting off of supplies to Louisbourg led to its demise.",
+      "The Acadian resistance, in concert with native allies, including the Mi'kmaq, was sometimes quite stiff, with ongoing frontier raids (against Dartmouth and Lunenburg among others).",
+      "Other than the campaigns to expel the Acadians (ranging around the Bay of Fundy, on the Petitcodiac and St.",
+      "John rivers, and Île Saint-Jean), the only clashes of any size were at Petitcodiac in 1755 and at Bloody Creek near Annapolis Royal in 1757."
+    ],
+    "accepted": [
+      [
+        "deportation of the French-speaking Acadian population from the area.",
+        1
+      ],
+      [
+        "deportation of the French-speaking Acadian population from the area",
+        1
+      ],
+      [
+        "captured Fort Beauséjour",
+        0
+      ],
+      [
+        "the deportation of the French-speaking Acadian population",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57300bf504bcaa1900d77089",
+    "title": "Rhine",
+    "question": "When was Operation Market Garden?",
+    "sentences": [
+      "In World War II, it was recognised that the Rhine would present a formidable natural obstacle to the invasion of Germany, by the Western Allies.",
+      "The Rhine bridge at Arnhem, immortalized in the book, A Bridge Too Far and the film, was a central focus of the battle for Arnhem, during the failed Operation Market Garden of September 1944.",
+      "The bridges at Nijmegen, over the Waal distributary of the Rhine, were also an objective of Operation Market Garden.",
+      "In a separate operation, the Ludendorff Bridge, crossing the Rhine at Remagen, became famous, when U.S. forces were able to capture it intact – much to their own surprise – after the Germans failed to demolish it.",
+      "This also became the subject of a film, The Bridge at Remagen.",
+      "Seven Days to the River Rhine was a Warsaw Pact war plan for an invasion of Western Europe during the Cold War."
+    ],
+    "accepted": [
+      [
+        "September 1944",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5726415bec44d21400f3dcd4",
+    "title": "Ctenophora",
+    "question": "Which group keep the eggs are fertilized and kept inside the parent's body until they hatch?",
+    "sentences": [
+      "Most species are hermaphrodites—a single animal can produce both eggs and sperm, meaning it can fertilize its own egg, not needing a mate.",
+      "Some are simultaneous hermaphrodites, which can produce both eggs and sperm at the same time.",
+      "Others are sequential hermaphrodites, in which the eggs and sperm mature at different times.",
+      "Fertilization is generally external, although platyctenids' eggs are fertilized inside their parents' bodies and kept there until they hatch.",
+      "The young are generally planktonic and in most species look like miniature cydippids, gradually changing into their adult shapes as they grow.",
+      "The exceptions are the beroids, whose young are miniature beroids with large mouths and no tentacles, and the platyctenids, whose young live as cydippid-like plankton until they reach near-adult size, but then sink to the bottom and rapidly metamorphose into the adult form.",
+      "In at least some species, juveniles are capable of reproduction before reaching the adult size and shape.",
+      "The combination of hermaphroditism and early reproduction enables small populations to grow at an explosive rate."
+    ],
+    "accepted": [
+      [
+        "platyctenids",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "57300911947a6a140053cfb9",
+    "title": "Rhine",
+    "question": "Who is the hero who killed a dragon on the Drachenfels?",
+    "sentences": [
+      "Germanic tribes crossed the Rhine in the Migration period, by the 5th century establishing the kingdoms of Francia on the Lower Rhine, Burgundy on the Upper Rhine and Alemannia on the High Rhine.",
+      "This \"Germanic Heroic Age\" is reflected in medieval legend, such as the Nibelungenlied which tells of the hero Siegfried killing a dragon on the Drachenfels (Siebengebirge) (\"dragons rock\"), near Bonn at the Rhine and of the Burgundians and their court at Worms, at the Rhine and Kriemhild's golden treasure, which was thrown into the Rhine by Hagen."
+    ],
+    "accepted": [
+      [
+        "Siegfried",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5726516a708984140094c224",
+    "title": "Black_Death",
+    "question": "Why are researchers struggling to identify the history of the plague?",
+    "sentences": [
+      "It is recognised that an epidemiological account of the plague is as important as an identification of symptoms, but researchers are hampered by the lack of reliable statistics from this period.",
+      "Most work has been done on the spread of the plague in England, and even estimates of overall population at the start vary by over 100% as no census was undertaken between the time of publication of the Domesday Book and the year 1377.",
+      "Estimates of plague victims are usually extrapolated from figures from the clergy."
+    ],
+    "accepted": [
+      [
+        "the lack of reliable statistics from this period",
+        0
+      ],
+      [
+        "the lack of reliable statistics",
+        0
+      ],
+      [
+        "lack of reliable statistics",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572756265951b619008f886f",
+    "title": "Private_school",
+    "question": "What percentage of British children are educated at GSCE level in fee-paying schools?",
+    "sentences": [
+      "Private schools generally prefer to be called independent schools, because of their freedom to operate outside of government and local government control.",
+      "Some of these are also known as public schools.",
+      "Preparatory schools in the UK prepare pupils aged up to 13 years old to enter public schools.",
+      "The name \"public school\" is based on the fact that the schools were open to pupils from anywhere, and not merely to those from a certain locality, and of any religion or occupation.",
+      "According to The Good Schools Guide approximately 9 per cent of children being educated in the UK are doing so at fee-paying schools at GSCE level and 13 per cent at A-level.[citation needed] Many independent schools are single-sex (though this is becoming less common).",
+      "Fees range from under £3,000 to £21,000 and above per year for day pupils, rising to £27,000+ per year for boarders.",
+      "For details in Scotland, see \"Meeting the Cost\"."
+    ],
+    "accepted": [
+      [
+        "9",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5727d3843acd2414000ded6a",
+    "title": "Harvard_University",
+    "question": "Post 2008 undergraduate students are required to complete how many general education classes towards degree?",
+    "sentences": [
+      "The four-year, full-time undergraduate program comprises a minority of enrollments at the university and emphasizes instruction with an \"arts and sciences focus\".",
+      "Between 1978 and 2008, entering students were required to complete a core curriculum of seven classes outside of their concentration.",
+      "Since 2008, undergraduate students have been required to complete courses in eight General Education categories: Aesthetic and Interpretive Understanding, Culture and Belief, Empirical and Mathematical Reasoning, Ethical Reasoning, Science of Living Systems, Science of the Physical Universe, Societies of the World, and United States in the World.",
+      "Harvard offers a comprehensive doctoral graduate program and there is a high level of coexistence between graduate and undergraduate degrees.",
+      "The Carnegie Foundation for the Advancement of Teaching, The New York Times, and some students have criticized Harvard for its reliance on teaching fellows for some aspects of undergraduate education; they consider this to adversely affect the quality of education."
+    ],
+    "accepted": [
+      [
+        "eight General Education categories",
+        2
+      ],
+      [
+        "eight",
+        2
+      ]
+    ]
+  }
+]

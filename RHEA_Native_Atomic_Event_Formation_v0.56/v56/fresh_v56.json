@@ -1,0 +1,840 @@
+[
+  {
+    "id": "57282036ff5b5019007d9d9f",
+    "title": "Doctor_Who",
+    "sentences": [
+      "Premiering the day after the assassination of John F.",
+      "Kennedy, the first episode of Doctor Who was repeated with the second episode the following week.",
+      "Doctor Who has always appeared initially on the BBC's mainstream BBC One channel, where it is regarded as a family show, drawing audiences of many millions of viewers; episodes are now repeated on BBC Three.",
+      "The programme's popularity has waxed and waned over the decades, with three notable periods of high ratings.",
+      "The first of these was the \"Dalekmania\" period (circa 1964–1965), when the popularity of the Daleks regularly brought Doctor Who ratings of between 9 and 14 million, even for stories which did not feature them.",
+      "The second was the late 1970s, when Tom Baker occasionally drew audiences of over 12 million."
+    ],
+    "question": "When was the \"Dalekmania\" period?",
+    "accepted": [
+      [
+        "circa 1964–1965",
+        4
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5726edeff1498d1400e8f024",
+    "title": "American_Broadcasting_Company",
+    "sentences": [
+      "The network's flagship owned-and-operated station, WJZ-TV in New York City (later re-called WABC-TV), signed on the air on August 10, 1948, with its first broadcast running for two hours that evening.",
+      "ABC's other owned-and-operated stations launched over the course of the next 13 months: WENR-TV in Chicago signed on the air on September 17, while WXYZ-TV in Detroit went on the air on October 9, 1948.",
+      "In October 1948, as a result of an influx of television station license applications that it had issued as well as a study it undertook on the use of the VHF spectrum for broadcasting purposes, the FCC implemented a freeze on new station applications.",
+      "However, KGO-TV in San Francisco, which had received its license prior to the freeze, made its debut on May 5, 1949.",
+      "On May 7, 1949, Billboard revealed that ABC had proposed an investment of $6.25 million, of which it would spend $2.5 million to convert 20 acres (80,937 m2) of land in Hollywood into what would become The Prospect Studios, and construct a transmitter on Mount Wilson, in anticipation of the launch of KECA-TV, which was scheduled to begin operations on August 1 (but would not actually sign on until September 16)."
+    ],
+    "question": "When did WJZ-TV in NYC begin broadcasting?",
+    "accepted": [
+      [
+        "August 10, 1948",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56e0fa5b7aa994140058e859",
+    "title": "Nikola_Tesla",
+    "sentences": [
+      "On 11 July 1934, the New York Herald Tribune published an article on Tesla, in which he recalled an event that would occasionally take place while experimenting with his single-electrode vacuum tubes; a minute particle would break off the cathode, pass out of the tube, and physically strike him.",
+      "\"Tesla said he could feel a sharp stinging pain where it entered his body, and again at the place where it passed out.\" In comparing these particles with the bits of metal projected by his \"electric gun,\" Tesla said, \"The particles in the beam of force ... will travel much faster than such particles ... and they will travel in concentrations.\""
+    ],
+    "question": "When did the Herald Tribune publish its Tesla article?",
+    "accepted": [
+      [
+        "1934",
+        0
+      ],
+      [
+        "On 11 July 1934",
+        0
+      ],
+      [
+        "11 July 1934",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56e772bf37bdd419002c3fbb",
+    "title": "Teacher",
+    "sentences": [
+      "From 2006 Garda vetting has been introduced for new entrants to the teaching profession.",
+      "These procedures apply to teaching and also to non-teaching posts and those who refuse vetting \"cannot be appointed or engaged by the school in any capacity including in a voluntary role\".",
+      "Existing staff will be vetted on a phased basis."
+    ],
+    "question": "When was vetting introduced?",
+    "accepted": [
+      [
+        "2006",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5726c9a4708984140094d173",
+    "title": "Victoria_and_Albert_Museum",
+    "sentences": [
+      "One of the great treasures in the library is the Codex Forster, some of Leonardo da Vinci's note books.",
+      "The Codex consists of three parchment-bound manuscripts, Forster I, Forster II, and Forster III, quite small in size, dated between 1490 and 1505.",
+      "Their contents include a large collection of sketches and references to the equestrian sculpture commissioned by the Duke of Milan Ludovico Sforza to commemorate his father Francesco Sforza.",
+      "These were bequeathed with over 18,000 books to the museum in 1876 by John Forster.",
+      "The Reverend Alexander Dyce was another benefactor of the library, leaving over 14,000 books to the museum in 1869.",
+      "Amongst the books he collected are early editions in Greek and Latin of the poets and playwrights Aeschylus, Aristotle, Homer, Livy, Ovid, Pindar, Sophocles and Virgil.",
+      "More recent authors include Giovanni Boccaccio, Dante, Racine, Rabelais and Molière."
+    ],
+    "question": "In which year did John Forster bequeathed his large collection of books to the museum?",
+    "accepted": [
+      [
+        "1876",
+        3
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56bebbbf3aeaaa14008c9315",
+    "title": "Super_Bowl_50",
+    "sentences": [
+      "On June 4, 2014, the NFL announced that the practice of branding Super Bowl games with Roman numerals, a practice established at Super Bowl V, would be temporarily suspended, and that the game would be named using Arabic numerals as Super Bowl 50 as opposed to Super Bowl L.",
+      "The use of Roman numerals will be reinstated for Super Bowl LI.",
+      "Jaime Weston, the league's vice president of brand and creative, explained that a primary reason for the change was the difficulty of designing an aesthetically pleasing logo with the letter \"L\" using the standardized logo template introduced at Super Bowl XLV.",
+      "The logo also deviates from the template by featuring large numerals, colored in gold, behind the Vince Lombardi Trophy, instead of underneath and in silver as in the standard logo."
+    ],
+    "question": "When did the NFL announce the suspension of using Roman numerals to brand the Super Bowl?",
+    "accepted": [
+      [
+        "June 4, 2014",
+        0
+      ],
+      [
+        "On June 4, 2014",
+        0
+      ],
+      [
+        "2014",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "57273abef1498d1400e8f4dd",
+    "title": "American_Broadcasting_Company",
+    "sentences": [
+      "On April 30, 2000, as a result of a carriage dispute with ABC, Time Warner Cable removed ABC owned-and-operated stations from the cable provider's systems in four markets (WABC-TV in New York City, KABC-TV in Los Angeles, KTRK in Houston and WTVD in Raleigh-Durham).",
+      "The network had earlier reached an eleventh-hour deal to renew its carriage agreement with the provider on December 31, 1999.",
+      "ABC filed an emergency petition to the Federal Communications Commission on May 1 to force TWC to restore the affected stations; the FCC ruled in favor of ABC, ordering Time Warner Cable to restore the stations, doing so on the afternoon of May 2.",
+      "ABC ended the 2000–01 season as the most-watched network, ahead of NBC."
+    ],
+    "question": "When was Time Warner cable forced to restore ABC stations to affected markets?",
+    "accepted": [
+      [
+        "afternoon of May 2.",
+        2
+      ],
+      [
+        "afternoon of May 2",
+        2
+      ],
+      [
+        "December 31, 1999",
+        1
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56dfb6d17aa994140058e054",
+    "title": "Nikola_Tesla",
+    "sentences": [
+      "One of the things Tesla developed at that laboratory in 1887 was an induction motor that ran on alternating current, a power system format that was starting to be built in Europe and the United States because of its advantages in long-distance, high-voltage transmission.",
+      "The motor used polyphase current which generated a rotating magnetic field to turn the motor (a principle Tesla claimed to have conceived in 1882).",
+      "This innovative electric motor, patented in May 1888, was a simple self-starting design that did not need a commutator, thus avoiding sparking and the high maintenance of constantly servicing and replacing mechanical brushes."
+    ],
+    "question": "When was Tesla's innovative motor patented?",
+    "accepted": [
+      [
+        "May 1888",
+        2
+      ],
+      [
+        "in May 1888",
+        2
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "57269344f1498d1400e8e43e",
+    "title": "American_Broadcasting_Company",
+    "sentences": [
+      "The idea was to create a network of wholly and partially owned channels, and affiliates to rebroadcast the network's programs.",
+      "In 1959, this rerun activity was completed with program syndication, with ABC Films selling programs to networks not owned by ABC.",
+      "The arrival of satellite television ended the need for ABC to hold interests in other countries; many governments also wanted to increase their independence and strengthen legislation to limit foreign ownership of broadcasting properties.",
+      "As a result, ABC was forced to sell all of its interests in international networks, mainly in Japan and Latin America, in the 1970s."
+    ],
+    "question": "When did ABC Films begin selling programs to other networks?",
+    "accepted": [
+      [
+        "1959",
+        1
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5730d597f6cb411900e244d6",
+    "title": "United_Methodist_Church",
+    "sentences": [
+      "At the 1996 General Conference the ordination order of transitional deacon was abolished.",
+      "This created new orders known as \"provisional elder\" or \"provisional deacon\" for those who seek to be ordained in the respective orders.",
+      "The provisional elder/deacon is a seminary graduate who serves a two-three-year term in a full-time appointment after being commissioned.",
+      "During this two or three-year period, the provisional elder is granted sacramental ministry in their local appointment.",
+      "For the first time in its history non-ordained pastors became a normal expectation, rather than an extraordinary provision for ministry."
+    ],
+    "question": "In what year was the ordination order of transitional deacon abolished?",
+    "accepted": [
+      [
+        "1996",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5726e671dd62a815002e9468",
+    "title": "American_Broadcasting_Company",
+    "sentences": [
+      "ABC's daytime schedule currently features talk shows The View and The Chew, and the soap opera General Hospital, the latter of which is the longest-running entertainment program in the history of the ABC television network, having aired since 1963.",
+      "ABC also broadcasts the morning news program Good Morning America and has done so since 1975, though that program is not considered to be part of the ABC Daytime block.",
+      "In addition to the long-running All My Children (1970–2011) and One Life to Live (1968–2012), notable past soap operas seen on the daytime lineup include Ryan's Hope, Dark Shadows, Loving, The City and Port Charles.",
+      "ABC also aired the last nine years of the Procter & Gamble-produced soap The Edge of Night, following its cancellation by CBS in 1975.",
+      "ABC Daytime has also aired a number of game shows, including The Dating Game, The Newlywed Game, Let's Make a Deal, Password, Split Second, The $10,000/$20,000 Pyramid, Family Feud, The Better Sex, Trivia Trap, All-Star Blitz and Hot Streak."
+    ],
+    "question": "When did General Hospital begin airing?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "572736fc5951b619008f86d9",
+    "title": "American_Broadcasting_Company",
+    "sentences": [
+      "The 1970s and 1980s saw the emergence of many graphical imaging packages for the network in which based the logo's setting mainly on special lighting effects then under development including white, blue, pink, rainbow neon and glittering dotted lines.",
+      "Among the \"ABC Circle\" logo's many variants was a 1977 ID sequence that featured a bubble on a black background representing the circle with glossy gold letters, and as such, was the first ABC identification card to have a three-dimensional appearance."
+    ],
+    "question": "In what year did the first ABC identification card have a 3D appearance?",
+    "accepted": [
+      [
+        "1977",
+        1
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5725c123271a42140099d132",
+    "title": "Apollo_program",
+    "sentences": [
+      "Administrator Webb realized that in order to keep Apollo costs under control, he had to develop greater project management skills in his organization, so he recruited Dr.",
+      "George E.",
+      "Mueller for a high management job.",
+      "Mueller accepted, on the condition that he have a say in NASA reorganization necessary to effectively administer Apollo.",
+      "Webb then worked with Associate Administrator (later Deputy Administrator) Robert Seamans to reorganize the Office of Manned Space Flight (OMSF).",
+      "On July 23, 1963, Webb announced Mueller's appointment as Deputy Associate Administrator for Manned Space Flight, to replace then Associate Administrator D.",
+      "Brainerd Holmes on his retirement effective September 1.",
+      "Under Webb's reorganization, the directors of the Manned Spacecraft Center (Gilruth) Marshall Space Flight Center (von Braun) and the Launch Operations Center (Debus) effectively reported to Mueller."
+    ],
+    "question": "When was Mueller announced and appointed as Deputy Associate Administrator?",
+    "accepted": [
+      [
+        "July 23, 1963",
+        5
+      ],
+      [
+        "1963",
+        5
+      ],
+      [
+        "July 23, 1963,",
+        5
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5725b888ec44d21400f3d456",
+    "title": "Apollo_program",
+    "sentences": [
+      "The Apollo program was conceived during the Eisenhower administration in early 1960, as a follow-up to Project Mercury.",
+      "While the Mercury capsule could only support one astronaut on a limited Earth orbital mission, Apollo would carry three astronauts.",
+      "Possible missions included ferrying crews to a space station, circumlunar flights, and eventual manned lunar landings.",
+      "The program was named after the Greek god of light, music, and the sun by NASA manager Abe Silverstein, who later said that \"I was naming the spacecraft like I'd name my baby.\" Silverstein chose the name at home one evening, early in 1960, because he felt \"Apollo riding his chariot across the Sun was appropriate to the grand scale of the proposed program.\""
+    ],
+    "question": "When was the Apollo project conceived?",
+    "accepted": [
+      [
+        "early 1960",
+        0
+      ],
+      [
+        "1960",
+        3
+      ],
+      [
+        "1960",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56e0ee12231d4119001ac45a",
+    "title": "Nikola_Tesla",
+    "sentences": [
+      "In 1893 Richard Dean Adams, who headed up the Niagara Falls Cataract Construction Company sought Tesla's opinion on what system would be best to transmit power generated at the falls.",
+      "Over several years there had been a series of proposals and open competitions on how best to utilize power generated by the falls with many systems being proposed by several US and European companies including two-phase and three-phase AC, high-voltage DC, and even compressed air.",
+      "Adams pumped Tesla for information about the current state of all the competing systems.",
+      "Tesla advised Adams that a two-phased system would be the most reliable and that there was a Westinghouse system to light incandescent bulbs using two-phase alternating current.",
+      "Based on Tesla's advice and Westinghouse's demonstration that they could build a complete AC system at the Columbian Exposition, a contract for building a two-phase AC generating system at the Niagara Falls was awarded to Westinghouse Electric.",
+      "A further contract to build the AC distribution system was awarded to General Electric."
+    ],
+    "question": "When did Richard Dean Adams make his inquiry?",
+    "accepted": [
+      [
+        "1893",
+        0
+      ],
+      [
+        "In 1893",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56bebc383aeaaa14008c9320",
+    "title": "Super_Bowl_50",
+    "sentences": [
+      "Various gold-themed promotions and initiatives were held throughout the 2015 NFL season to tie into the \"Golden Super Bowl\"; gold-tinted logos were implemented across the NFL's properties and painted on fields, the numbering of the 50-yard line on fields was colored gold, and beginning on week 7, all sideline jackets and hats featured gold-trimmed logos.",
+      "Gold footballs were given to each high school that has had a player or coach appear in the Super Bowl, and \"homecoming\" events were also held by Super Bowl-winning teams at games."
+    ],
+    "question": "When did sideline jackets and hats start to feature gold-trimmed logos?",
+    "accepted": [
+      [
+        "week 7",
+        0
+      ],
+      [
+        "2015",
+        0
+      ],
+      [
+        "week 7,",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56f848e0a6d7ea1400e1752f",
+    "title": "Martin_Luther",
+    "sentences": [
+      "Luther secretly returned to Wittenberg on 6 March 1522.",
+      "He wrote to the Elector: \"During my absence, Satan has entered my sheepfold, and committed ravages which I cannot repair by writing, but only by my personal presence and living word.\" For eight days in Lent, beginning on Invocavit Sunday, 9 March, Luther preached eight sermons, which became known as the \"Invocavit Sermons\".",
+      "In these sermons, he hammered home the primacy of core Christian values such as love, patience, charity, and freedom, and reminded the citizens to trust God's word rather than violence to bring about necessary change."
+    ],
+    "question": "When did Luther return to Wittenberg?",
+    "accepted": [
+      [
+        "6 March 1522",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5727f8342ca10214002d9a7e",
+    "title": "Doctor_Who",
+    "sentences": [
+      "The 2005 version of Doctor Who is a direct plot continuation of the original 1963–1989 series[note 2] and the 1996 telefilm.",
+      "This is similar to the 1988 continuation of Mission Impossible, but differs from most other series relaunches which have either been reboots (for example, Battlestar Galactica and Bionic Woman[citation needed]) or set in the same universe as the original but in a different time period and with different characters (for example, Star Trek: The Next Generation and spin-offs[citation needed])."
+    ],
+    "question": "What year was the only film version of Doctor Who shown?",
+    "accepted": [
+      [
+        "1996",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56dfa3394a1a83140091ebff",
+    "title": "Nikola_Tesla",
+    "sentences": [
+      "In 1874, Tesla evaded being drafted into the Austro-Hungarian Army in Smiljan by running away to Tomingaj, near Gračac.",
+      "There, he explored the mountains in hunter's garb.",
+      "Tesla said that this contact with nature made him stronger, both physically and mentally.",
+      "He read many books while in Tomingaj, and later said that Mark Twain's works had helped him to miraculously recover from his earlier illness."
+    ],
+    "question": "What year did Tesla avade the draft?",
+    "accepted": [
+      [
+        "1874",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "572925a81d046914007790ce",
+    "title": "Kenya",
+    "sentences": [
+      "Kenya's first system of education was introduced by British colonists.",
+      "After Kenya's independence on 12 December 1963, an authority named the Ominde Commission was formed to introduce changes that would reflect the nation's sovereignty.",
+      "The commission focused on identity and unity, which were critical issues at the time.",
+      "Changes in the subject content of history and geography were made to reflect national cohesion.",
+      "Between 1964 and 1985, the 7–4–2–3 system was adopted – seven years of primary, four years of lower secondary, two years of upper secondary, and three years of university.",
+      "All schools had a common curriculum."
+    ],
+    "question": "When did Kenya gain independance?",
+    "accepted": [
+      [
+        "12 December 1963",
+        1
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "57267383dd62a815002e8555",
+    "title": "Newcastle_upon_Tyne",
+    "sentences": [
+      "The climate in Newcastle is oceanic (Köppen Cfb) and significantly milder than some other locations in the world at a similar latitude, due to the warming influence of the Gulf Stream (via the North Atlantic Drift).",
+      "Being in the rain shadow of the North Pennines, it is among the driest cities in the UK.",
+      "Temperature extremes recorded at Newcastle Weather Centre include 32.5 °C (90.5 °F) during August 1990 down to −12.6 °C (9.3 °F) during January 1982.",
+      "In contrast to other areas influenced by the Gulf Stream, such as inland Scandinavia, Newcastle has milder winters and cooler summers, similar to the remainder of the British Isles."
+    ],
+    "question": "When was the coldest temperature in Newcastle recorded?",
+    "accepted": [
+      [
+        "January 1982",
+        2
+      ],
+      [
+        "1982",
+        2
+      ],
+      [
+        "−12.6 °C (9.3 °F)",
+        2
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5728ef8d2ca10214002daac6",
+    "title": "Kenya",
+    "sentences": [
+      "The African Great Lakes region, which Kenya is a part of, has been inhabited by humans since the Lower Paleolithic period.",
+      "By the first millennium AD, the Bantu expansion had reached the area from West-Central Africa.",
+      "The borders of the modern state consequently comprise the crossroads of the Niger-Congo, Nilo-Saharan and Afroasiatic areas of the continent, representing most major ethnolinguistic groups found in Africa.",
+      "Bantu and Nilotic populations together constitute around 97% of the nation's residents.",
+      "European and Arab presence in coastal Mombasa dates to the Early Modern period; European exploration of the interior began in the 19th century.",
+      "The British Empire established the East Africa Protectorate in 1895, which starting in 1920 gave way to the Kenya Colony.",
+      "Kenya obtained independence in December 1963.",
+      "Following a referendum in August 2010 and adoption of a new constitution, Kenya is now divided into 47 semi-autonomous counties, governed by elected governors."
+    ],
+    "question": "When did Kenya obtain independence?",
+    "accepted": [
+      [
+        "December 1963",
+        6
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56e1011ecd28a01900c6740d",
+    "title": "Nikola_Tesla",
+    "sentences": [
+      "On 7 January 1900, Tesla left Colorado Springs.[citation needed] His lab was torn down in 1904, and its contents were sold two years later to satisfy a debt."
+    ],
+    "question": "When was his lab destroyed?",
+    "accepted": [
+      [
+        "1904",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "57272ce1f1498d1400e8f43a",
+    "title": "Genghis_Khan",
+    "sentences": [
+      "In 1226, immediately after returning from the west, Genghis Khan began a retaliatory attack on the Tanguts.",
+      "His armies quickly took Heisui, Ganzhou, and Suzhou (not the Suzhou in Jiangsu province), and in the autumn he took Xiliang-fu[disambiguation needed].",
+      "One of the Tangut generals challenged the Mongols to a battle near Helan Mountains but was defeated.",
+      "In November, Genghis laid siege to the Tangut city Lingzhou and crossed the Yellow River, defeating the Tangut relief army.",
+      "According to legend, it was here that Genghis Khan reportedly saw a line of five stars arranged in the sky and interpreted it as an omen of his victory."
+    ],
+    "question": "In which year did Genghis Khan strike against the Tanguts?",
+    "accepted": [
+      [
+        "1226",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "572956c86aef051400154d1d",
+    "title": "Chloroplast",
+    "sentences": [
+      "Chloroplasts are one of many types of organelles in the plant cell.",
+      "They are considered to have originated from cyanobacteria through endosymbiosis—when a eukaryotic cell engulfed a photosynthesizing cyanobacterium that became a permanent resident in the cell.",
+      "Mitochondria are thought to have come from a similar event, where an aerobic prokaryote was engulfed.",
+      "This origin of chloroplasts was first suggested by the Russian biologist Konstantin Mereschkowski in 1905 after Andreas Schimper observed in 1883 that chloroplasts closely resemble cyanobacteria.",
+      "Chloroplasts are only found in plants and algae."
+    ],
+    "question": "When did Konstantin Mereschkowski suggest the origin of chloroplasts?",
+    "accepted": [
+      [
+        "1905",
+        3
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "572801823acd2414000df1fb",
+    "title": "Doctor_Who",
+    "sentences": [
+      "The serial format changed for the 2005 revival, with each series usually consisting of 13 45-minute, self-contained episodes (60 minutes with adverts, on overseas commercial channels), and an extended episode broadcast on Christmas Day.",
+      "Each series includes several standalone and multi-part stories, linked with a loose story arc that resolves in the series finale.",
+      "As in the early \"classic\" era, each episode, whether standalone or part of a larger story, has its own title.",
+      "Occasionally, regular-series episodes will exceed the 45-minute run time; notably, the episodes \"Journey's End\" from 2008 and \"The Eleventh Hour\" from 2010 exceeded an hour in length."
+    ],
+    "question": "In what year did the serial format change for the Doctor Who series?",
+    "accepted": [
+      [
+        "2005",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5730b5cc396df919000962d4",
+    "title": "United_Methodist_Church",
+    "sentences": [
+      "In addition, the United Methodist Church prohibits the celebration of same-sex unions.",
+      "Rev.",
+      "Jimmy Creech was defrocked after a highly publicized church trial in 1999 on account of his participation in same-sex union ceremonies.",
+      "It forbids any United Methodist board, agency, committee, commission, or council to give United Methodist funds to any gay organization or group, or otherwise use such funds to promote the acceptance of homosexuality.",
+      "Other ministers have been defrocked for officiating at same-sex weddings and several trials of others are scheduled.",
+      "Still, some congregations have sought other ways to recognize same-sex couples.",
+      "For example, one congregation hosted a proposal for a same-sex couple announcing their engagement.",
+      "Moreover, some churches, especially in 2016 after same-sex marriage was legalized nationwide, have provided blessings for same-sex marriages.",
+      "In April of 2016, a United Methodist bishop made a bold statement by performing a same-sex marriage in church as a clear sign of his advocacy for change."
+    ],
+    "question": "In what year was same-sex marriage legalized nationwide?",
+    "accepted": [
+      [
+        "2016",
+        7
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56f811bdaef2371900625da1",
+    "title": "Martin_Luther",
+    "sentences": [
+      "Pope Leo X was used to reformers and heretics, and he responded slowly, \"with great care as is proper.\" Over the next three years he deployed a series of papal theologians and envoys against Luther, which served only to harden the reformer's anti-papal theology.",
+      "First, the Dominican theologian Sylvester Mazzolini drafted a heresy case against Luther, whom Leo then summoned to Rome.",
+      "The Elector Frederick persuaded the pope to have Luther examined at Augsburg, where the Imperial Diet was held.",
+      "There, in October 1518, under questioning by papal legate Cardinal Cajetan Luther stated that he did not consider the papacy part of the biblical Church because historistical interpretation of Bible prophecy concluded that the papacy was the Antichrist.",
+      "The prophecies concerning the Antichrist soon became the center of controversy.",
+      "The hearings degenerated into a shouting match.",
+      "More than his writing the 95 Theses, Luther's confrontation with the church cast him as an enemy of the pope.",
+      "Cajetan's original instructions had been to arrest Luther if he failed to recant, but the legate desisted from doing so.",
+      "Luther slipped out of the city at night, unbeknownst to Cajetan."
+    ],
+    "question": "When was Luther examined at Augsburg by the papal legate?",
+    "accepted": [
+      [
+        "October 1518",
+        3
+      ],
+      [
+        "1518",
+        3
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5730b2ac2461fd1900a9cfb6",
+    "title": "United_Methodist_Church",
+    "sentences": [
+      "Historically, the Methodist Church has supported the temperance movement.",
+      "John Wesley warned against the dangers of drinking in his famous sermon, \"The Use of Money,\" and in his letter to an alcoholic.",
+      "At one time, Methodist ministers had to take a pledge not to drink and encouraged their congregations to do the same.",
+      "Today the United Methodist Church states that it \"affirms our long-standing support of abstinence from alcohol as a faithful witness to God's liberating and redeeming love for persons.\" In fact, the United Methodist Church uses unfermented grape juice in the sacrament of Holy Communion, thus \"expressing pastoral concern for recovering alcoholics, enabling the participation of children and youth, and supporting the church's witness of abstinence.\" Moreover, in 2011 and 2012, The United Methodist Church's General Board of Church and Society called on all United Methodists to abstain from alcohol for Lent."
+    ],
+    "question": "When did the UMC's General Board of Church and Society call on all United Methodists to abstain from alcohol for Lent?",
+    "accepted": [
+      [
+        "2011 and 2012",
+        3
+      ],
+      [
+        "in 2011 and 2012",
+        3
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "572674f6f1498d1400e8e03e",
+    "title": "Newcastle_upon_Tyne",
+    "sentences": [
+      "In 2010, Newcastle was positioned ninth in the retail centre expenditure league of the UK.",
+      "There are several major shopping areas in Newcastle City Centre.",
+      "The largest of these is the Eldon Square Shopping Centre, one of the largest city centre shopping complexes in the UK.",
+      "It incorporates a flagship Debenhams store as well as one of the largest John Lewis stores in the UK.",
+      "John Lewis is still known to many in Newcastle as Bainbridges.",
+      "Newcastle store Bainbridge's, opened in 1838, is often cited as the world’s first department store.",
+      "Emerson Bainbridge (1817–1892), a pioneer and the founder of Bainbridges, sold goods via department, a new for merchant custom for that time.",
+      "The Bainbridge’s official ledgers reported revenue by department, giving birth to the name department store.",
+      "Eldon Square is currently undergoing a full redevelopment.",
+      "A new bus station, replacing the old underground bus station, was officially opened in March 2007.",
+      "The wing of the centre, including the undercover Green Market, near Grainger Street was demolished in 2007 so that the area could be redeveloped.",
+      "This was completed in February 2010 with the opening of a flagship Debenhams department store as well as other major stores including Apple, Hollister and Guess."
+    ],
+    "question": "What year was the new bus station in Newcastle officially opened?",
+    "accepted": [
+      [
+        "2007",
+        9
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5726b0985951b619008f7a92",
+    "title": "Genghis_Khan",
+    "sentences": [
+      "The next direct threat to Temüjin was the Naimans (Naiman Mongols), with whom Jamukha and his followers took refuge.",
+      "The Naimans did not surrender, although enough sectors again voluntarily sided with Temüjin.",
+      "In 1201, a khuruldai elected Jamukha as Gür Khan, \"universal ruler\", a title used by the rulers of the Qara Khitai.",
+      "Jamukha's assumption of this title was the final breach with Temüjin, and Jamukha formed a coalition of tribes to oppose him.",
+      "Before the conflict, however, several generals abandoned Jamukha, including Subutai, Jelme's well-known younger brother.",
+      "After several battles, Jamukha was finally turned over to Temüjin by his own men in 1206."
+    ],
+    "question": "What year was Jamukha elected Gür Khan?",
+    "accepted": [
+      [
+        "1201",
+        2
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "57290f963f37b31900477fee",
+    "title": "Kenya",
+    "sentences": [
+      "The new office of the PM will have power and authority to co-ordinate and supervise the functions of the Government and will be occupied by an elected MP who will be the leader of the party or coalition with majority members in Parliament.",
+      "The world watched Annan and his UN-backed panel and African Union chairman Jakaya Kikwete as they brought together the former rivals to the signing ceremony, beamed live on national TV from the steps of Nairobi's Harambee House.",
+      "On 29 February 2008, representatives of PNU and ODM began working on the finer details of the power-sharing agreement.",
+      "Kenyan lawmakers unanimously approved a power-sharing deal 18 March 2008, aimed at salvaging a country usually seen as one of the most stable and prosperous in Africa.",
+      "The deal brought Kibaki's PNU and Odinga's ODM together and heralded the formation of the grand coalition, in which the two political parties would share power equally."
+    ],
+    "question": "When did representatives start working on the finer details of the deal?",
+    "accepted": [
+      [
+        "29 February 2008",
+        2
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56f7ffadaef2371900625d5e",
+    "title": "Martin_Luther",
+    "sentences": [
+      "On 31 October 1517, Luther wrote to his bishop, Albert of Mainz, protesting the sale of indulgences.",
+      "He enclosed in his letter a copy of his \"Disputation of Martin Luther on the Power and Efficacy of Indulgences\", which came to be known as The Ninety-Five Theses.",
+      "Hans Hillerbrand writes that Luther had no intention of confronting the church, but saw his disputation as a scholarly objection to church practices, and the tone of the writing is accordingly \"searching, rather than doctrinaire.\" Hillerbrand writes that there is nevertheless an undercurrent of challenge in several of the theses, particularly in Thesis 86, which asks: \"Why does the pope, whose wealth today is greater than the wealth of the richest Crassus, build the basilica of St.",
+      "Peter with the money of poor believers rather than with his own money?\""
+    ],
+    "question": "When did Martin Luther protest the sale of indulgences to his bishop?",
+    "accepted": [
+      [
+        "31 October 1517",
+        0
+      ],
+      [
+        "1517",
+        0
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56d728e00d65d21400198420",
+    "title": "Super_Bowl_50",
+    "sentences": [
+      "After each team punted, Panthers quarterback Cam Newton appeared to complete a 24-yard pass Jerricho Cotchery, but the call was ruled an incompletion and upheld after a replay challenge.",
+      "CBS analyst and retired referee Mike Carey stated he disagreed with the call and felt the review clearly showed the pass was complete.",
+      "A few plays later, on 3rd-and-10 from the 15-yard line, linebacker Von Miller knocked the ball out of Newton's hands while sacking him, and Malik Jackson recovered it in the end zone for a Broncos touchdown, giving the team a 10–0 lead.",
+      "This was the first fumble return touchdown in a Super Bowl since Super Bowl XXVIII at the end of the 1993 season."
+    ],
+    "question": "What year was the last time a fumble return touchdown like this occurred?",
+    "accepted": [
+      [
+        "1993",
+        3
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56f82b25a6d7ea1400e17459",
+    "title": "Martin_Luther",
+    "sentences": [
+      "In this work, one of his most emphatic statements on faith, he argued that every good work designed to attract God's favor is a sin.",
+      "All humans are sinners by nature, he explained, and God's grace (which cannot be earned) alone can make them just.",
+      "On 1 August 1521, Luther wrote to Melanchthon on the same theme: \"Be a sinner, and let your sins be strong, but let your trust in Christ be stronger, and rejoice in Christ who is the victor over sin, death, and the world.",
+      "We will commit sins while we are here, for this life is not a place where justice resides.\""
+    ],
+    "question": "When did Luther write to Melanchhon about God's grace?",
+    "accepted": [
+      [
+        "1 August 1521",
+        2
+      ],
+      [
+        "1521",
+        2
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "572914f46aef051400154a49",
+    "title": "Kenya",
+    "sentences": [
+      "With International Criminal Court trial dates in 2013 for both President Kenyatta and Deputy President William Ruto related to the 2007 election aftermath, US President Barack Obama chose not to visit the country during his mid-2013 African trip.",
+      "Later in the summer, Kenyatta visited China at the invitation of President Xi Jinping after a stop in Russia and not having visited the United States as president.",
+      "In July 2015 Obama visited Kenya, as the first American president to visit the country while in office."
+    ],
+    "question": "When did Obama finally visit Kenya?",
+    "accepted": [
+      [
+        "In July 2015",
+        2
+      ],
+      [
+        "July 2015",
+        2
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "5726a00d708984140094cc26",
+    "title": "Genghis_Khan",
+    "sentences": [
+      "Before Genghis Khan died, he assigned Ögedei Khan as his successor and split his empire into khanates among his sons and grandsons.",
+      "He died in 1227 after defeating the Western Xia.",
+      "He was buried in an unmarked grave somewhere in Mongolia at an unknown location.",
+      "His descendants extended the Mongol Empire across most of Eurasia by conquering or creating vassal states out of all of modern-day China, Korea, the Caucasus, Central Asia, and substantial portions of modern Eastern Europe, Russia, and Southwest Asia.",
+      "Many of these invasions repeated the earlier large-scale slaughters of local populations.",
+      "As a result, Genghis Khan and his empire have a fearsome reputation in local histories."
+    ],
+    "question": "What year did Genghis Khan die?",
+    "accepted": [
+      [
+        "1227",
+        1
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56f881e3a6d7ea1400e176f7",
+    "title": "Martin_Luther",
+    "sentences": [
+      "Luther's hymns inspired composers to write music.",
+      "Johann Sebastian Bach included several verses as chorales in his cantatas and based chorale cantatas entirely on them, namely Christ lag in Todes Banden, BWV 4, as early as possibly 1707, in his second annual cycle (1724 to 1725) Ach Gott, vom Himmel sieh darein, BWV 2, Christ unser Herr zum Jordan kam, BWV 7, Nun komm, der Heiden Heiland, BWV 62, Gelobet seist du, Jesu Christ, BWV 91, and Aus tiefer Not schrei ich zu dir, BWV 38, later Ein feste Burg ist unser Gott, BWV 80, and in 1735 Wär Gott nicht mit uns diese Zeit, BWV 14."
+    ],
+    "question": "When was the last use by Bach of Luther's work?",
+    "accepted": [
+      [
+        "1735",
+        1
+      ],
+      [
+        "Wär Gott nicht mit uns diese Zeit",
+        1
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "56be4e1facb8001400a502fa",
+    "title": "Super_Bowl_50",
+    "sentences": [
+      "The Panthers finished the regular season with a 15–1 record, and quarterback Cam Newton was named the NFL Most Valuable Player (MVP).",
+      "They defeated the Arizona Cardinals 49–15 in the NFC Championship Game and advanced to their second Super Bowl appearance since the franchise was founded in 1995.",
+      "The Broncos finished the regular season with a 12–4 record, and denied the New England Patriots a chance to defend their title from Super Bowl XLIX by defeating them 20–18 in the AFC Championship Game.",
+      "They joined the Patriots, Dallas Cowboys, and Pittsburgh Steelers as one of four teams that have made eight appearances in the Super Bowl."
+    ],
+    "question": "What year was the Carolina Panthers franchise founded?",
+    "accepted": [
+      [
+        "1995",
+        1
+      ]
+    ],
+    "origin": "human-answerable"
+  },
+  {
+    "id": "57273dccdd62a815002e99fd",
+    "title": "Genghis_Khan",
+    "sentences": [
+      "Contrary to popular belief, Genghis Khan did not conquer all the areas ultimately part of the Mongol Empire.",
+      "At the time of his death, the Mongol Empire stretched from the Caspian Sea to the Sea of Japan.",
+      "The empire's expansion continued for a generation or more after Genghis's death in 1227.",
+      "Under Genghis's successor Ögedei Khan the speed of expansion reached its peak.",
+      "Mongol armies pushed into Persia, finished off the Western Xia and the remnants of the Khwarezmids, and came into conflict with the imperial Song dynasty of China, starting a war that lasted until 1279 and that concluded with the Mongols gaining control of all of China.",
+      "They also pushed further into Russia and eastern Europe."
+    ],
+    "question": "What year was the conflict with the Song dynasty concluded?",
+    "accepted": [
+      [
+        "1279",
+        4
+      ]
+    ],
+    "origin": "human-answerable"
+  }
+]

@@ -1,0 +1,267 @@
+{
+  "total": 166,
+  "parent": 123,
+  "after": 161,
+  "gained": 38,
+  "lost": 0,
+  "new_unsupported": [],
+  "mean_ms": 22.693815060240965,
+  "groups": {
+    "alias-conflict": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "ambiguous-date": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "announced-not-actual": {
+      "total": 6,
+      "parent": 5,
+      "after": 5,
+      "fail_ids": [
+        "v60-142"
+      ]
+    },
+    "by-actor": {
+      "total": 6,
+      "parent": 0,
+      "after": 6,
+      "fail_ids": []
+    },
+    "cancelled-not-actual": {
+      "total": 6,
+      "parent": 5,
+      "after": 5,
+      "fail_ids": [
+        "v60-141"
+      ]
+    },
+    "context-quote": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "cross-entity-negative": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "date-correction": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "discussed-not-actual": {
+      "total": 6,
+      "parent": 5,
+      "after": 5,
+      "fail_ids": [
+        "v60-143"
+      ]
+    },
+    "fronted-time": {
+      "total": 6,
+      "parent": 1,
+      "after": 6,
+      "fail_ids": []
+    },
+    "funded-not-actual": {
+      "total": 6,
+      "parent": 5,
+      "after": 5,
+      "fail_ids": [
+        "v60-144"
+      ]
+    },
+    "hypothetical": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "misdated-sibling": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "named-alias": {
+      "total": 6,
+      "parent": 0,
+      "after": 6,
+      "fail_ids": []
+    },
+    "negation-across-clauses": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "negative": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "no-alias": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "parenthetical-alias": {
+      "total": 6,
+      "parent": 0,
+      "after": 6,
+      "fail_ids": []
+    },
+    "passive-query": {
+      "total": 6,
+      "parent": 0,
+      "after": 6,
+      "fail_ids": []
+    },
+    "planned": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "possessive-event": {
+      "total": 6,
+      "parent": 1,
+      "after": 6,
+      "fail_ids": []
+    },
+    "presupposition": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "proposed-not-actual": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "quoted": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "relative-ambiguous-antecedent": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-conditional": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-correction": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-explicit": {
+      "total": 1,
+      "parent": 0,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-intro": {
+      "total": 1,
+      "parent": 0,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-negative": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-noncompositional": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-other-date-in-sentence": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-preposition": {
+      "total": 1,
+      "parent": 0,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-quoted": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-swapped-patient": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-swapped-predicate": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-time": {
+      "total": 1,
+      "parent": 0,
+      "after": 1,
+      "fail_ids": []
+    },
+    "relative-two-dates": {
+      "total": 1,
+      "parent": 1,
+      "after": 1,
+      "fail_ids": []
+    },
+    "started-not-completed": {
+      "total": 6,
+      "parent": 5,
+      "after": 5,
+      "fail_ids": [
+        "v60-145"
+      ]
+    },
+    "wrong-actor": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    },
+    "wrong-patient": {
+      "total": 6,
+      "parent": 6,
+      "after": 6,
+      "fail_ids": []
+    }
+  }
+}

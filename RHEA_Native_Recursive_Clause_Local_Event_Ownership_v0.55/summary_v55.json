@@ -1,0 +1,495 @@
+{
+  "all": {
+    "total": 4236,
+    "correct": 3301,
+    "answerable": 2077,
+    "correct_cited": 1142,
+    "incorrect_answerable": 2,
+    "unanswerable": 2159,
+    "unsupported": 0,
+    "new_proofs": 91,
+    "typed_projection": 2,
+    "new_revocations": 0,
+    "mean_ms": 12.7497,
+    "p95_ms": 42.4618
+  },
+  "prior": {
+    "total": 3954,
+    "correct": 3049,
+    "answerable": 1927,
+    "correct_cited": 1022,
+    "incorrect_answerable": 2,
+    "unanswerable": 2027,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 2,
+    "new_revocations": 0,
+    "mean_ms": 12.0419,
+    "p95_ms": 40.8329
+  },
+  "inherited": {
+    "total": 3954,
+    "correct": 3049,
+    "answerable": 1927,
+    "correct_cited": 1022,
+    "incorrect_answerable": 2,
+    "unanswerable": 2027,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 2,
+    "new_revocations": 0,
+    "mean_ms": 12.6217,
+    "p95_ms": 42.4891
+  },
+  "controls": {
+    "total": 252,
+    "correct": 252,
+    "answerable": 120,
+    "correct_cited": 120,
+    "incorrect_answerable": 0,
+    "unanswerable": 132,
+    "unsupported": 0,
+    "new_proofs": 91,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 11.8669,
+    "p95_ms": 21.474,
+    "parent_comparator": {
+      "total": 252,
+      "correct": 161,
+      "correct_cited": 29,
+      "unsupported": 0,
+      "wrong_positive": 0
+    }
+  },
+  "opec": {
+    "total": 2,
+    "correct": 2,
+    "answerable": 1,
+    "correct_cited": 1,
+    "incorrect_answerable": 0,
+    "unanswerable": 1,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 8.296,
+    "p95_ms": 9.3844
+  },
+  "role_swaps": {
+    "total": 192,
+    "correct": 192,
+    "answerable": 96,
+    "correct_cited": 96,
+    "incorrect_answerable": 0,
+    "unanswerable": 96,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 13.4504,
+    "p95_ms": 22.8993
+  },
+  "v54_development": {
+    "total": 46,
+    "correct": 23,
+    "answerable": 23,
+    "correct_cited": 0,
+    "incorrect_answerable": 0,
+    "unanswerable": 23,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 28.7851,
+    "p95_ms": 53.2239
+  },
+  "fresh": {
+    "total": 30,
+    "correct": 0,
+    "answerable": 30,
+    "correct_cited": 0,
+    "incorrect_answerable": 0,
+    "unanswerable": 0,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 37.035,
+    "p95_ms": 81.8943,
+    "parent_comparator": {
+      "total": 30,
+      "correct": 0,
+      "correct_cited": 0,
+      "unsupported": 0,
+      "wrong_positive": 0
+    }
+  },
+  "inherited_lost": [],
+  "inherited_gained": [],
+  "fresh_stage": {
+    "54": {
+      "total": 23,
+      "literal_visible": 23,
+      "prior_plan": 16,
+      "ownership_planned": 15,
+      "ownership_compounds": 0,
+      "union_planned": 16,
+      "raw_matches": 0,
+      "raw_gold": 0,
+      "admitted_matches": 0,
+      "admitted_gold": 0,
+      "proofs": 0
+    },
+    "55": {
+      "total": 30,
+      "literal_visible": 30,
+      "prior_plan": 23,
+      "ownership_planned": 16,
+      "ownership_compounds": 0,
+      "union_planned": 23,
+      "raw_matches": 0,
+      "raw_gold": 0,
+      "admitted_matches": 0,
+      "admitted_gold": 0,
+      "proofs": 0
+    }
+  },
+  "invariants": {
+    "total": 224,
+    "passed": 224,
+    "failed": []
+  },
+  "learning": {
+    "examples": 4252,
+    "planned": 266,
+    "compound": 41,
+    "aligned": 38,
+    "keys_proposed": 8,
+    "keys_counterexample": 0,
+    "admitted": 8,
+    "rejected": 0
+  },
+  "rulebook": [
+    {
+      "key": [
+        "active",
+        "active",
+        "direct"
+      ],
+      "supports": [
+        "0-0-active-active-direct",
+        "1-0-active-active-direct",
+        "2-0-active-active-direct",
+        "3-0-active-active-direct",
+        "guard-0",
+        "guard-1",
+        "guard-2",
+        "guard-3"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "d91763aee3cd31bbbf5f6d9675a7ab41daebfe07309962ab5ee579eae6805e62"
+    },
+    {
+      "key": [
+        "active",
+        "active",
+        "shared-actor"
+      ],
+      "supports": [
+        "0-1-active-active-shared-actor",
+        "1-1-active-active-shared-actor",
+        "2-1-active-active-shared-actor",
+        "3-1-active-active-shared-actor"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "8c5227f0b64b4f4f97be046ae67b49c1a9982bb9c1b091672cf6e57adc49ce32"
+    },
+    {
+      "key": [
+        "active",
+        "passive",
+        "direct"
+      ],
+      "supports": [
+        "0-0-active-passive-direct",
+        "1-0-active-passive-direct",
+        "2-0-active-passive-direct",
+        "3-0-active-passive-direct"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "39c65efef4e3ce119a24e47466e32f49e74b76d8a013c37260b98b5253c174fb"
+    },
+    {
+      "key": [
+        "active",
+        "passive",
+        "shared-passive-patient"
+      ],
+      "supports": [
+        "0-2-active-passive-shared-passive-patient",
+        "1-2-active-passive-shared-passive-patient",
+        "2-2-active-passive-shared-passive-patient",
+        "3-2-active-passive-shared-passive-patient"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "4c23abdb9b241a477fee483db33501b7484851759a7f2d02cd5aa97db70a7a12"
+    },
+    {
+      "key": [
+        "passive",
+        "active",
+        "direct"
+      ],
+      "supports": [
+        "0-0-passive-active-direct",
+        "1-0-passive-active-direct",
+        "2-0-passive-active-direct",
+        "3-0-passive-active-direct"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "f10d362c74b2c0fe1411cb3163c004523182b5d77144f2feb9f72423259d64c8"
+    },
+    {
+      "key": [
+        "passive",
+        "active",
+        "shared-actor"
+      ],
+      "supports": [
+        "0-1-passive-active-shared-actor",
+        "1-1-passive-active-shared-actor",
+        "2-1-passive-active-shared-actor",
+        "3-1-passive-active-shared-actor"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "2ad7a5f4822c941e0a7b2fddb2a005768ae3ace0f45e626c0f84471efe983ad0"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "direct"
+      ],
+      "supports": [
+        "5730a40f396df91900096235",
+        "57302ad804bcaa1900d772b3",
+        "0-0-passive-passive-direct",
+        "1-0-passive-passive-direct",
+        "2-0-passive-passive-direct",
+        "3-0-passive-passive-direct"
+      ],
+      "human_support": 2,
+      "distinct_predicates": 6,
+      "id": "436cca43f1f4f6e9557250a723e12cc501350009907b7ca1d45d5b98174b575a"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "shared-passive-patient"
+      ],
+      "supports": [
+        "0-2-passive-passive-shared-passive-patient",
+        "1-2-passive-passive-shared-passive-patient",
+        "2-2-passive-passive-shared-passive-patient",
+        "3-2-passive-passive-shared-passive-patient"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "dc8260063c75ea3758465caaab0392db5dd31fc271dea46e396d0c7e89b58451"
+    }
+  ],
+  "rejected": [],
+  "runtime": {
+    "peak_rss_kib": 950800
+  },
+  "fresh_positive_answers": [],
+  "gate": {
+    "literal_recall": true,
+    "correct_cited": false,
+    "net_improvement": false,
+    "zero_unsupported": true,
+    "zero_inherited_losses": true,
+    "controls": true,
+    "invariants": true,
+    "zero_unsupported_on_original_frozen_positives": null,
+    "negative_recovery_after_positive_scoring": true
+  },
+  "incorrect_answered_positive": [
+    {
+      "id": "5727d88b4b864d1900163e5e",
+      "family": "prose",
+      "question": "How many museums comprise Harvard Art Museums?",
+      "answer": "three",
+      "expected": "three museums.",
+      "citation": 1,
+      "reason": "compositional graph"
+    },
+    {
+      "id": "573380e0d058e614000b5be9",
+      "family": "prose",
+      "question": "What is the basic unit of territorial division in Poland?",
+      "answer": "a commune (gmina)",
+      "expected": "a commune",
+      "citation": 0,
+      "reason": "native recursive abstraction"
+    }
+  ],
+  "frozen_positive_only": {
+    "total": 30,
+    "correct": 0,
+    "answerable": 30,
+    "correct_cited": 0,
+    "incorrect_answerable": 0,
+    "unanswerable": 0,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 37.035,
+    "p95_ms": 81.8943,
+    "parent_comparator": {
+      "total": 30,
+      "correct": 0,
+      "correct_cited": 0,
+      "unsupported": 0,
+      "wrong_positive": 0
+    }
+  },
+  "negative_recovery": {
+    "total": 23,
+    "answerable": 0,
+    "unanswerable": 23,
+    "correct_cited": 0,
+    "parent_cited": 0,
+    "unsupported": 0,
+    "parent_unsupported": 0,
+    "correct": 23,
+    "partitions": 0,
+    "raw_gold": 0,
+    "receipts_replayed": 23
+  },
+  "natural_challenge": {
+    "total": 22,
+    "answerable": 15,
+    "unanswerable": 7,
+    "correct_cited": 0,
+    "parent_cited": 0,
+    "unsupported": 0,
+    "parent_unsupported": 0,
+    "correct": 7,
+    "partitions": 0,
+    "raw_gold": 0,
+    "receipts_replayed": 22
+  },
+  "fresh_combined": {
+    "total": 53,
+    "answerable": 30,
+    "unanswerable": 23,
+    "correct_cited": 0,
+    "correct_abstentions": 23,
+    "unsupported": 0,
+    "baseline_correct_cited": 0,
+    "baseline_unsupported": 0
+  },
+  "combined_main_plus_recovery": {
+    "total": 4259,
+    "correct": 3324,
+    "answerable": 2077,
+    "correct_cited": 1142,
+    "unanswerable": 2182,
+    "unsupported": 0,
+    "incorrect_answerable": 2
+  },
+  "receipt_audit": {
+    "main": {
+      "receipts_replayed": 4236,
+      "candidate_receipts_replayed": 1163,
+      "authenticated_model": true,
+      "tamper_and_wrong_context_rejected": 2
+    },
+    "recovered_negative": 23,
+    "natural_challenge": 22
+  },
+  "atomic_delimiter_pilot": {
+    "natural_development": {
+      "total": 3,
+      "positive": 2,
+      "negative": 1,
+      "before_correct": 1,
+      "after_correct": 3,
+      "before_cited": 0,
+      "after_cited": 2,
+      "before_unsupported": 0,
+      "after_unsupported": 0,
+      "lost": 0
+    },
+    "controlled_delimiter": {
+      "total": 9,
+      "positive": 4,
+      "negative": 5,
+      "before_correct": 7,
+      "after_correct": 9,
+      "before_cited": 2,
+      "after_cited": 4,
+      "before_unsupported": 0,
+      "after_unsupported": 0,
+      "lost": 0
+    },
+    "v55_control_replay": {
+      "total": 252,
+      "positive": 120,
+      "negative": 132,
+      "before_correct": 252,
+      "after_correct": 252,
+      "before_cited": 120,
+      "after_cited": 120,
+      "before_unsupported": 0,
+      "after_unsupported": 0,
+      "lost": 0
+    },
+    "v55_exhausted_human_positives": {
+      "total": 30,
+      "positive": 30,
+      "negative": 0,
+      "before_correct": 0,
+      "after_correct": 0,
+      "before_cited": 0,
+      "after_cited": 0,
+      "before_unsupported": 0,
+      "after_unsupported": 0,
+      "lost": 0
+    },
+    "v55_recovered_negatives": {
+      "total": 23,
+      "positive": 0,
+      "negative": 23,
+      "before_correct": 23,
+      "after_correct": 23,
+      "before_cited": 0,
+      "after_cited": 0,
+      "before_unsupported": 0,
+      "after_unsupported": 0,
+      "lost": 0
+    },
+    "other_natural_challenge": {
+      "total": 19,
+      "positive": 13,
+      "negative": 6,
+      "before_correct": 6,
+      "after_correct": 6,
+      "before_cited": 0,
+      "after_cited": 0,
+      "before_unsupported": 0,
+      "after_unsupported": 0,
+      "lost": 0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "current_derived_year": true,
+  "historical_derived_year": true,
+  "current_provenance": true,
+  "historical_provenance": true,
+  "stable_event_identity": true,
+  "active_revision_changed": true,
+  "native_support_transition": true,
+  "native_archive_grows": true,
+  "fork_revokes_support": true,
+  "separate_occurrences": true,
+  "alias_chain_provenance": true,
+  "scope_isolated": true
+}

@@ -1,0 +1,1987 @@
+[
+  {
+    "id": "test-0-joint-actor",
+    "sentences": [
+      "Iona Pell and Jori Dell constructed the observatory in 1932."
+    ],
+    "question": "When did Iona Pell and Jori Dell construct the observatory?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-actor"
+  },
+  {
+    "id": "test-0-joint-passive-query",
+    "sentences": [
+      "Iona Pell and Jori Dell constructed the observatory in 1932."
+    ],
+    "question": "When was the observatory constructed by Iona Pell and Jori Dell?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "test-0-no-distribution",
+    "sentences": [
+      "Iona Pell and Jori Dell constructed the observatory in 1932."
+    ],
+    "question": "When did Iona Pell alone construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "no-distribution"
+  },
+  {
+    "id": "test-0-joint-swap",
+    "sentences": [
+      "Iona Pell and Jori Dell constructed the observatory in 1932."
+    ],
+    "question": "When did the observatory construct Iona Pell and Jori Dell?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "joint-swap"
+  },
+  {
+    "id": "test-0-joint-patient",
+    "sentences": [
+      "Iona Pell constructed the observatory and the college in 1932."
+    ],
+    "question": "When did Iona Pell construct the observatory and the college?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-patient"
+  },
+  {
+    "id": "test-0-patient-unmentioned",
+    "sentences": [
+      "Iona Pell constructed the observatory and the college in 1932."
+    ],
+    "question": "When did Iona Pell construct the auditorium?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "test-0-passive-joint",
+    "sentences": [
+      "the observatory and the college were constructed by Iona Pell in 1932."
+    ],
+    "question": "When were the observatory and the college constructed by Iona Pell?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "passive-joint"
+  },
+  {
+    "id": "test-0-cross-voice-joint",
+    "sentences": [
+      "the observatory and the college were constructed by Iona Pell in 1932."
+    ],
+    "question": "When did Iona Pell construct the observatory and the college?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "test-0-apposition-active",
+    "sentences": [
+      "Iona Pell, a architect, constructed the observatory in 1932."
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active"
+  },
+  {
+    "id": "test-0-apposition-active-passive-query",
+    "sentences": [
+      "Iona Pell, a architect, constructed the observatory in 1932."
+    ],
+    "question": "When was the observatory constructed by Iona Pell?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "test-0-apposition-wrong-role",
+    "sentences": [
+      "Iona Pell, a architect, constructed the observatory in 1932."
+    ],
+    "question": "When did the architect construct Iona Pell?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "test-0-apposition-passive",
+    "sentences": [
+      "The observatory, a historic building, was constructed by Iona Pell in 1932."
+    ],
+    "question": "When was the observatory constructed by Iona Pell?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "test-0-apposition-passive-active-query",
+    "sentences": [
+      "The observatory, a historic building, was constructed by Iona Pell in 1932."
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "test-0-delimiter-first",
+    "sentences": [
+      "Iona Pell constructed the observatory in 1932; but Jori Dell launched the college in 1935."
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "test-0-delimiter-second",
+    "sentences": [
+      "Iona Pell constructed the observatory in 1932; but Jori Dell launched the college in 1935."
+    ],
+    "question": "When did Jori Dell launch the college?",
+    "accepted": [
+      [
+        "1935",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "test-0-delimiter-swapped",
+    "sentences": [
+      "Iona Pell constructed the observatory in 1932; but Jori Dell launched the college in 1935."
+    ],
+    "question": "When did Iona Pell launch the college?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "test-0-guard-envelope",
+    "sentences": [
+      "If Iona Pell constructed the observatory in 1932; but Jori Dell launched the college in 1935."
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "test-0-range-not-point",
+    "sentences": [
+      "Iona Pell constructed the observatory in 1932\u20131935."
+    ],
+    "question": "In what year did Iona Pell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "range-not-point"
+  },
+  {
+    "id": "test-0-hard-block",
+    "sentences": [
+      "Iona Pell constructed the observatory in 1932; various administrative matters, with no further details."
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block"
+  },
+  {
+    "id": "test-0-hard-block-passive-query",
+    "sentences": [
+      "Iona Pell constructed the observatory in 1932; various administrative matters, with no further details."
+    ],
+    "question": "When was the observatory constructed by Iona Pell?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "test-0-hard-block-related",
+    "sentences": [
+      "Iona Pell constructed the observatory in 1932; Iona Pell did not construct the observatory."
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "test-0-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cIona Pell constructed the observatory in 1932; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "test-0-hard-block-passive",
+    "sentences": [
+      "Iona Pell was constructed by Jori Dell in 1932; various administrative matters, with no further details."
+    ],
+    "question": "When was Iona Pell constructed by Jori Dell?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "test-0-hard-block-cross-voice",
+    "sentences": [
+      "Iona Pell was constructed by Jori Dell in 1932; various administrative matters, with no further details."
+    ],
+    "question": "When did Jori Dell construct Iona Pell?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "test-0-nested-typed",
+    "sentences": [
+      "Mira said \u201cIona Pell and Jori Dell constructed the observatory in 1932.\u201d"
+    ],
+    "question": "According to Mira, when did Iona Pell and Jori Dell construct the observatory?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "nested-typed"
+  },
+  {
+    "id": "test-0-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cIona Pell and Jori Dell constructed the observatory in 1932.\u201d"
+    ],
+    "question": "When did Iona Pell and Jori Dell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "test-0-late-contradiction",
+    "sentences": [
+      "Iona Pell and Jori Dell constructed the observatory in 1932.",
+      "Iona Pell and Jori Dell constructed the observatory in 1935."
+    ],
+    "question": "When did Iona Pell and Jori Dell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "test-0-historical-before-contradiction",
+    "sentences": [
+      "Iona Pell and Jori Dell constructed the observatory in 1932.",
+      "Iona Pell and Jori Dell constructed the observatory in 1935."
+    ],
+    "question": "As of sentence 1, when did Iona Pell and Jori Dell construct the observatory?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "test-0-negated-joint",
+    "sentences": [
+      "Iona Pell and Jori Dell did not construct the observatory in 1932."
+    ],
+    "question": "When did Iona Pell and Jori Dell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "negated-joint"
+  },
+  {
+    "id": "test-0-nominal-vs-event",
+    "sentences": [
+      "Iona Pell constructed the observatory and Jori Dell launched the college in 1935."
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "test-0-nested-qualifier-guard",
+    "sentences": [
+      "Iona Pell, a architect, may have constructed the observatory in 1932."
+    ],
+    "question": "When did Iona Pell construct the observatory?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-qualifier-guard"
+  },
+  {
+    "id": "test-1-joint-actor",
+    "sentences": [
+      "Kara West and Lio Renn restored the station in 1943."
+    ],
+    "question": "When did Kara West and Lio Renn restore the station?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-actor"
+  },
+  {
+    "id": "test-1-joint-passive-query",
+    "sentences": [
+      "Kara West and Lio Renn restored the station in 1943."
+    ],
+    "question": "When was the station restored by Kara West and Lio Renn?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "test-1-no-distribution",
+    "sentences": [
+      "Kara West and Lio Renn restored the station in 1943."
+    ],
+    "question": "When did Kara West alone restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "no-distribution"
+  },
+  {
+    "id": "test-1-joint-swap",
+    "sentences": [
+      "Kara West and Lio Renn restored the station in 1943."
+    ],
+    "question": "When did the station restore Kara West and Lio Renn?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "joint-swap"
+  },
+  {
+    "id": "test-1-joint-patient",
+    "sentences": [
+      "Kara West restored the station and the theater in 1943."
+    ],
+    "question": "When did Kara West restore the station and the theater?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-patient"
+  },
+  {
+    "id": "test-1-patient-unmentioned",
+    "sentences": [
+      "Kara West restored the station and the theater in 1943."
+    ],
+    "question": "When did Kara West restore the auditorium?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "test-1-passive-joint",
+    "sentences": [
+      "the station and the theater were restored by Kara West in 1943."
+    ],
+    "question": "When were the station and the theater restored by Kara West?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "passive-joint"
+  },
+  {
+    "id": "test-1-cross-voice-joint",
+    "sentences": [
+      "the station and the theater were restored by Kara West in 1943."
+    ],
+    "question": "When did Kara West restore the station and the theater?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "test-1-apposition-active",
+    "sentences": [
+      "Kara West, a scientist, restored the station in 1943."
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active"
+  },
+  {
+    "id": "test-1-apposition-active-passive-query",
+    "sentences": [
+      "Kara West, a scientist, restored the station in 1943."
+    ],
+    "question": "When was the station restored by Kara West?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "test-1-apposition-wrong-role",
+    "sentences": [
+      "Kara West, a scientist, restored the station in 1943."
+    ],
+    "question": "When did the scientist restore Kara West?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "test-1-apposition-passive",
+    "sentences": [
+      "The station, a historic building, was restored by Kara West in 1943."
+    ],
+    "question": "When was the station restored by Kara West?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "test-1-apposition-passive-active-query",
+    "sentences": [
+      "The station, a historic building, was restored by Kara West in 1943."
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "test-1-delimiter-first",
+    "sentences": [
+      "Kara West restored the station in 1943; but Lio Renn acquired the theater in 1946."
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "test-1-delimiter-second",
+    "sentences": [
+      "Kara West restored the station in 1943; but Lio Renn acquired the theater in 1946."
+    ],
+    "question": "When did Lio Renn acquire the theater?",
+    "accepted": [
+      [
+        "1946",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "test-1-delimiter-swapped",
+    "sentences": [
+      "Kara West restored the station in 1943; but Lio Renn acquired the theater in 1946."
+    ],
+    "question": "When did Kara West acquire the theater?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "test-1-guard-envelope",
+    "sentences": [
+      "If Kara West restored the station in 1943; but Lio Renn acquired the theater in 1946."
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "test-1-range-not-point",
+    "sentences": [
+      "Kara West restored the station in 1943\u20131946."
+    ],
+    "question": "In what year did Kara West restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "range-not-point"
+  },
+  {
+    "id": "test-1-hard-block",
+    "sentences": [
+      "Kara West restored the station in 1943; various administrative matters, with no further details."
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block"
+  },
+  {
+    "id": "test-1-hard-block-passive-query",
+    "sentences": [
+      "Kara West restored the station in 1943; various administrative matters, with no further details."
+    ],
+    "question": "When was the station restored by Kara West?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "test-1-hard-block-related",
+    "sentences": [
+      "Kara West restored the station in 1943; Kara West did not restore the station."
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "test-1-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cKara West restored the station in 1943; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "test-1-hard-block-passive",
+    "sentences": [
+      "Kara West was restored by Lio Renn in 1943; various administrative matters, with no further details."
+    ],
+    "question": "When was Kara West restored by Lio Renn?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "test-1-hard-block-cross-voice",
+    "sentences": [
+      "Kara West was restored by Lio Renn in 1943; various administrative matters, with no further details."
+    ],
+    "question": "When did Lio Renn restore Kara West?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "test-1-nested-typed",
+    "sentences": [
+      "Mira said \u201cKara West and Lio Renn restored the station in 1943.\u201d"
+    ],
+    "question": "According to Mira, when did Kara West and Lio Renn restore the station?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "nested-typed"
+  },
+  {
+    "id": "test-1-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cKara West and Lio Renn restored the station in 1943.\u201d"
+    ],
+    "question": "When did Kara West and Lio Renn restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "test-1-late-contradiction",
+    "sentences": [
+      "Kara West and Lio Renn restored the station in 1943.",
+      "Kara West and Lio Renn restored the station in 1946."
+    ],
+    "question": "When did Kara West and Lio Renn restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "test-1-historical-before-contradiction",
+    "sentences": [
+      "Kara West and Lio Renn restored the station in 1943.",
+      "Kara West and Lio Renn restored the station in 1946."
+    ],
+    "question": "As of sentence 1, when did Kara West and Lio Renn restore the station?",
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "test-1-negated-joint",
+    "sentences": [
+      "Kara West and Lio Renn did not restore the station in 1943."
+    ],
+    "question": "When did Kara West and Lio Renn restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "negated-joint"
+  },
+  {
+    "id": "test-1-nominal-vs-event",
+    "sentences": [
+      "Kara West restored the station and Lio Renn acquired the theater in 1946."
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "test-1-nested-qualifier-guard",
+    "sentences": [
+      "Kara West, a scientist, may have restored the station in 1943."
+    ],
+    "question": "When did Kara West restore the station?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-qualifier-guard"
+  },
+  {
+    "id": "test-2-joint-actor",
+    "sentences": [
+      "Mara Dean and Neri Sol founded the institute in 1954."
+    ],
+    "question": "When did Mara Dean and Neri Sol found the institute?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-actor"
+  },
+  {
+    "id": "test-2-joint-passive-query",
+    "sentences": [
+      "Mara Dean and Neri Sol founded the institute in 1954."
+    ],
+    "question": "When was the institute founded by Mara Dean and Neri Sol?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "test-2-no-distribution",
+    "sentences": [
+      "Mara Dean and Neri Sol founded the institute in 1954."
+    ],
+    "question": "When did Mara Dean alone found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "no-distribution"
+  },
+  {
+    "id": "test-2-joint-swap",
+    "sentences": [
+      "Mara Dean and Neri Sol founded the institute in 1954."
+    ],
+    "question": "When did the institute found Mara Dean and Neri Sol?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "joint-swap"
+  },
+  {
+    "id": "test-2-joint-patient",
+    "sentences": [
+      "Mara Dean founded the institute and the school in 1954."
+    ],
+    "question": "When did Mara Dean found the institute and the school?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-patient"
+  },
+  {
+    "id": "test-2-patient-unmentioned",
+    "sentences": [
+      "Mara Dean founded the institute and the school in 1954."
+    ],
+    "question": "When did Mara Dean found the auditorium?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "test-2-passive-joint",
+    "sentences": [
+      "the institute and the school were founded by Mara Dean in 1954."
+    ],
+    "question": "When were the institute and the school founded by Mara Dean?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "passive-joint"
+  },
+  {
+    "id": "test-2-cross-voice-joint",
+    "sentences": [
+      "the institute and the school were founded by Mara Dean in 1954."
+    ],
+    "question": "When did Mara Dean found the institute and the school?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "test-2-apposition-active",
+    "sentences": [
+      "Mara Dean, a historian, founded the institute in 1954."
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active"
+  },
+  {
+    "id": "test-2-apposition-active-passive-query",
+    "sentences": [
+      "Mara Dean, a historian, founded the institute in 1954."
+    ],
+    "question": "When was the institute founded by Mara Dean?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "test-2-apposition-wrong-role",
+    "sentences": [
+      "Mara Dean, a historian, founded the institute in 1954."
+    ],
+    "question": "When did the historian found Mara Dean?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "test-2-apposition-passive",
+    "sentences": [
+      "The institute, a historic building, was founded by Mara Dean in 1954."
+    ],
+    "question": "When was the institute founded by Mara Dean?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "test-2-apposition-passive-active-query",
+    "sentences": [
+      "The institute, a historic building, was founded by Mara Dean in 1954."
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "test-2-delimiter-first",
+    "sentences": [
+      "Mara Dean founded the institute in 1954; but Neri Sol renamed the school in 1957."
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "test-2-delimiter-second",
+    "sentences": [
+      "Mara Dean founded the institute in 1954; but Neri Sol renamed the school in 1957."
+    ],
+    "question": "When did Neri Sol rename the school?",
+    "accepted": [
+      [
+        "1957",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "test-2-delimiter-swapped",
+    "sentences": [
+      "Mara Dean founded the institute in 1954; but Neri Sol renamed the school in 1957."
+    ],
+    "question": "When did Mara Dean rename the school?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "test-2-guard-envelope",
+    "sentences": [
+      "If Mara Dean founded the institute in 1954; but Neri Sol renamed the school in 1957."
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "test-2-range-not-point",
+    "sentences": [
+      "Mara Dean founded the institute in 1954\u20131957."
+    ],
+    "question": "In what year did Mara Dean found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "range-not-point"
+  },
+  {
+    "id": "test-2-hard-block",
+    "sentences": [
+      "Mara Dean founded the institute in 1954; various administrative matters, with no further details."
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block"
+  },
+  {
+    "id": "test-2-hard-block-passive-query",
+    "sentences": [
+      "Mara Dean founded the institute in 1954; various administrative matters, with no further details."
+    ],
+    "question": "When was the institute founded by Mara Dean?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "test-2-hard-block-related",
+    "sentences": [
+      "Mara Dean founded the institute in 1954; Mara Dean did not found the institute."
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "test-2-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cMara Dean founded the institute in 1954; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "test-2-hard-block-passive",
+    "sentences": [
+      "Mara Dean was founded by Neri Sol in 1954; various administrative matters, with no further details."
+    ],
+    "question": "When was Mara Dean founded by Neri Sol?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "test-2-hard-block-cross-voice",
+    "sentences": [
+      "Mara Dean was founded by Neri Sol in 1954; various administrative matters, with no further details."
+    ],
+    "question": "When did Neri Sol found Mara Dean?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "test-2-nested-typed",
+    "sentences": [
+      "Mira said \u201cMara Dean and Neri Sol founded the institute in 1954.\u201d"
+    ],
+    "question": "According to Mira, when did Mara Dean and Neri Sol found the institute?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "nested-typed"
+  },
+  {
+    "id": "test-2-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cMara Dean and Neri Sol founded the institute in 1954.\u201d"
+    ],
+    "question": "When did Mara Dean and Neri Sol found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "test-2-late-contradiction",
+    "sentences": [
+      "Mara Dean and Neri Sol founded the institute in 1954.",
+      "Mara Dean and Neri Sol founded the institute in 1957."
+    ],
+    "question": "When did Mara Dean and Neri Sol found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "test-2-historical-before-contradiction",
+    "sentences": [
+      "Mara Dean and Neri Sol founded the institute in 1954.",
+      "Mara Dean and Neri Sol founded the institute in 1957."
+    ],
+    "question": "As of sentence 1, when did Mara Dean and Neri Sol found the institute?",
+    "accepted": [
+      [
+        "1954",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "test-2-negated-joint",
+    "sentences": [
+      "Mara Dean and Neri Sol did not found the institute in 1954."
+    ],
+    "question": "When did Mara Dean and Neri Sol found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "negated-joint"
+  },
+  {
+    "id": "test-2-nominal-vs-event",
+    "sentences": [
+      "Mara Dean founded the institute and Neri Sol renamed the school in 1957."
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "test-2-nested-qualifier-guard",
+    "sentences": [
+      "Mara Dean, a historian, may have founded the institute in 1954."
+    ],
+    "question": "When did Mara Dean found the institute?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-qualifier-guard"
+  },
+  {
+    "id": "test-3-joint-actor",
+    "sentences": [
+      "Ona Fox and Piri Hall visited the garden in 1965."
+    ],
+    "question": "When did Ona Fox and Piri Hall visit the garden?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-actor"
+  },
+  {
+    "id": "test-3-joint-passive-query",
+    "sentences": [
+      "Ona Fox and Piri Hall visited the garden in 1965."
+    ],
+    "question": "When was the garden visited by Ona Fox and Piri Hall?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "test-3-no-distribution",
+    "sentences": [
+      "Ona Fox and Piri Hall visited the garden in 1965."
+    ],
+    "question": "When did Ona Fox alone visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "no-distribution"
+  },
+  {
+    "id": "test-3-joint-swap",
+    "sentences": [
+      "Ona Fox and Piri Hall visited the garden in 1965."
+    ],
+    "question": "When did the garden visit Ona Fox and Piri Hall?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "joint-swap"
+  },
+  {
+    "id": "test-3-joint-patient",
+    "sentences": [
+      "Ona Fox visited the garden and the depot in 1965."
+    ],
+    "question": "When did Ona Fox visit the garden and the depot?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-patient"
+  },
+  {
+    "id": "test-3-patient-unmentioned",
+    "sentences": [
+      "Ona Fox visited the garden and the depot in 1965."
+    ],
+    "question": "When did Ona Fox visit the auditorium?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "test-3-passive-joint",
+    "sentences": [
+      "the garden and the depot were visited by Ona Fox in 1965."
+    ],
+    "question": "When were the garden and the depot visited by Ona Fox?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "passive-joint"
+  },
+  {
+    "id": "test-3-cross-voice-joint",
+    "sentences": [
+      "the garden and the depot were visited by Ona Fox in 1965."
+    ],
+    "question": "When did Ona Fox visit the garden and the depot?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "test-3-apposition-active",
+    "sentences": [
+      "Ona Fox, a engineer, visited the garden in 1965."
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active"
+  },
+  {
+    "id": "test-3-apposition-active-passive-query",
+    "sentences": [
+      "Ona Fox, a engineer, visited the garden in 1965."
+    ],
+    "question": "When was the garden visited by Ona Fox?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "test-3-apposition-wrong-role",
+    "sentences": [
+      "Ona Fox, a engineer, visited the garden in 1965."
+    ],
+    "question": "When did the engineer visit Ona Fox?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "test-3-apposition-passive",
+    "sentences": [
+      "The garden, a historic building, was visited by Ona Fox in 1965."
+    ],
+    "question": "When was the garden visited by Ona Fox?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "test-3-apposition-passive-active-query",
+    "sentences": [
+      "The garden, a historic building, was visited by Ona Fox in 1965."
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "test-3-delimiter-first",
+    "sentences": [
+      "Ona Fox visited the garden in 1965; but Piri Hall repaired the depot in 1968."
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "test-3-delimiter-second",
+    "sentences": [
+      "Ona Fox visited the garden in 1965; but Piri Hall repaired the depot in 1968."
+    ],
+    "question": "When did Piri Hall repair the depot?",
+    "accepted": [
+      [
+        "1968",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "test-3-delimiter-swapped",
+    "sentences": [
+      "Ona Fox visited the garden in 1965; but Piri Hall repaired the depot in 1968."
+    ],
+    "question": "When did Ona Fox repair the depot?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "test-3-guard-envelope",
+    "sentences": [
+      "If Ona Fox visited the garden in 1965; but Piri Hall repaired the depot in 1968."
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "test-3-range-not-point",
+    "sentences": [
+      "Ona Fox visited the garden in 1965\u20131968."
+    ],
+    "question": "In what year did Ona Fox visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "range-not-point"
+  },
+  {
+    "id": "test-3-hard-block",
+    "sentences": [
+      "Ona Fox visited the garden in 1965; various administrative matters, with no further details."
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block"
+  },
+  {
+    "id": "test-3-hard-block-passive-query",
+    "sentences": [
+      "Ona Fox visited the garden in 1965; various administrative matters, with no further details."
+    ],
+    "question": "When was the garden visited by Ona Fox?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "test-3-hard-block-related",
+    "sentences": [
+      "Ona Fox visited the garden in 1965; Ona Fox did not visit the garden."
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "test-3-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cOna Fox visited the garden in 1965; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "test-3-hard-block-passive",
+    "sentences": [
+      "Ona Fox was visited by Piri Hall in 1965; various administrative matters, with no further details."
+    ],
+    "question": "When was Ona Fox visited by Piri Hall?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "test-3-hard-block-cross-voice",
+    "sentences": [
+      "Ona Fox was visited by Piri Hall in 1965; various administrative matters, with no further details."
+    ],
+    "question": "When did Piri Hall visit Ona Fox?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "test-3-nested-typed",
+    "sentences": [
+      "Mira said \u201cOna Fox and Piri Hall visited the garden in 1965.\u201d"
+    ],
+    "question": "According to Mira, when did Ona Fox and Piri Hall visit the garden?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "nested-typed"
+  },
+  {
+    "id": "test-3-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cOna Fox and Piri Hall visited the garden in 1965.\u201d"
+    ],
+    "question": "When did Ona Fox and Piri Hall visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "test-3-late-contradiction",
+    "sentences": [
+      "Ona Fox and Piri Hall visited the garden in 1965.",
+      "Ona Fox and Piri Hall visited the garden in 1968."
+    ],
+    "question": "When did Ona Fox and Piri Hall visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "test-3-historical-before-contradiction",
+    "sentences": [
+      "Ona Fox and Piri Hall visited the garden in 1965.",
+      "Ona Fox and Piri Hall visited the garden in 1968."
+    ],
+    "question": "As of sentence 1, when did Ona Fox and Piri Hall visit the garden?",
+    "accepted": [
+      [
+        "1965",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "test-3-negated-joint",
+    "sentences": [
+      "Ona Fox and Piri Hall did not visit the garden in 1965."
+    ],
+    "question": "When did Ona Fox and Piri Hall visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "negated-joint"
+  },
+  {
+    "id": "test-3-nominal-vs-event",
+    "sentences": [
+      "Ona Fox visited the garden and Piri Hall repaired the depot in 1968."
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "test-3-nested-qualifier-guard",
+    "sentences": [
+      "Ona Fox, a engineer, may have visited the garden in 1965."
+    ],
+    "question": "When did Ona Fox visit the garden?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-qualifier-guard"
+  },
+  {
+    "id": "test-4-joint-actor",
+    "sentences": [
+      "Quin Daro and Ria Thorne inspected the bridge in 1976."
+    ],
+    "question": "When did Quin Daro and Ria Thorne inspect the bridge?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-actor"
+  },
+  {
+    "id": "test-4-joint-passive-query",
+    "sentences": [
+      "Quin Daro and Ria Thorne inspected the bridge in 1976."
+    ],
+    "question": "When was the bridge inspected by Quin Daro and Ria Thorne?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "test-4-no-distribution",
+    "sentences": [
+      "Quin Daro and Ria Thorne inspected the bridge in 1976."
+    ],
+    "question": "When did Quin Daro alone inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "no-distribution"
+  },
+  {
+    "id": "test-4-joint-swap",
+    "sentences": [
+      "Quin Daro and Ria Thorne inspected the bridge in 1976."
+    ],
+    "question": "When did the bridge inspect Quin Daro and Ria Thorne?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "joint-swap"
+  },
+  {
+    "id": "test-4-joint-patient",
+    "sentences": [
+      "Quin Daro inspected the bridge and the tower in 1976."
+    ],
+    "question": "When did Quin Daro inspect the bridge and the tower?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "joint-patient"
+  },
+  {
+    "id": "test-4-patient-unmentioned",
+    "sentences": [
+      "Quin Daro inspected the bridge and the tower in 1976."
+    ],
+    "question": "When did Quin Daro inspect the auditorium?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "test-4-passive-joint",
+    "sentences": [
+      "the bridge and the tower were inspected by Quin Daro in 1976."
+    ],
+    "question": "When were the bridge and the tower inspected by Quin Daro?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "passive-joint"
+  },
+  {
+    "id": "test-4-cross-voice-joint",
+    "sentences": [
+      "the bridge and the tower were inspected by Quin Daro in 1976."
+    ],
+    "question": "When did Quin Daro inspect the bridge and the tower?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "test-4-apposition-active",
+    "sentences": [
+      "Quin Daro, a architect, inspected the bridge in 1976."
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active"
+  },
+  {
+    "id": "test-4-apposition-active-passive-query",
+    "sentences": [
+      "Quin Daro, a architect, inspected the bridge in 1976."
+    ],
+    "question": "When was the bridge inspected by Quin Daro?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "test-4-apposition-wrong-role",
+    "sentences": [
+      "Quin Daro, a architect, inspected the bridge in 1976."
+    ],
+    "question": "When did the architect inspect Quin Daro?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "test-4-apposition-passive",
+    "sentences": [
+      "The bridge, a historic building, was inspected by Quin Daro in 1976."
+    ],
+    "question": "When was the bridge inspected by Quin Daro?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "test-4-apposition-passive-active-query",
+    "sentences": [
+      "The bridge, a historic building, was inspected by Quin Daro in 1976."
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "test-4-delimiter-first",
+    "sentences": [
+      "Quin Daro inspected the bridge in 1976; but Ria Thorne built the tower in 1979."
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "test-4-delimiter-second",
+    "sentences": [
+      "Quin Daro inspected the bridge in 1976; but Ria Thorne built the tower in 1979."
+    ],
+    "question": "When did Ria Thorne build the tower?",
+    "accepted": [
+      [
+        "1979",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "test-4-delimiter-swapped",
+    "sentences": [
+      "Quin Daro inspected the bridge in 1976; but Ria Thorne built the tower in 1979."
+    ],
+    "question": "When did Quin Daro build the tower?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "test-4-guard-envelope",
+    "sentences": [
+      "If Quin Daro inspected the bridge in 1976; but Ria Thorne built the tower in 1979."
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "test-4-range-not-point",
+    "sentences": [
+      "Quin Daro inspected the bridge in 1976\u20131979."
+    ],
+    "question": "In what year did Quin Daro inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "range-not-point"
+  },
+  {
+    "id": "test-4-hard-block",
+    "sentences": [
+      "Quin Daro inspected the bridge in 1976; various administrative matters, with no further details."
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block"
+  },
+  {
+    "id": "test-4-hard-block-passive-query",
+    "sentences": [
+      "Quin Daro inspected the bridge in 1976; various administrative matters, with no further details."
+    ],
+    "question": "When was the bridge inspected by Quin Daro?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "test-4-hard-block-related",
+    "sentences": [
+      "Quin Daro inspected the bridge in 1976; Quin Daro did not inspect the bridge."
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "test-4-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cQuin Daro inspected the bridge in 1976; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "test-4-hard-block-passive",
+    "sentences": [
+      "Quin Daro was inspected by Ria Thorne in 1976; various administrative matters, with no further details."
+    ],
+    "question": "When was Quin Daro inspected by Ria Thorne?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "test-4-hard-block-cross-voice",
+    "sentences": [
+      "Quin Daro was inspected by Ria Thorne in 1976; various administrative matters, with no further details."
+    ],
+    "question": "When did Ria Thorne inspect Quin Daro?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "test-4-nested-typed",
+    "sentences": [
+      "Mira said \u201cQuin Daro and Ria Thorne inspected the bridge in 1976.\u201d"
+    ],
+    "question": "According to Mira, when did Quin Daro and Ria Thorne inspect the bridge?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "nested-typed"
+  },
+  {
+    "id": "test-4-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cQuin Daro and Ria Thorne inspected the bridge in 1976.\u201d"
+    ],
+    "question": "When did Quin Daro and Ria Thorne inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "test-4-late-contradiction",
+    "sentences": [
+      "Quin Daro and Ria Thorne inspected the bridge in 1976.",
+      "Quin Daro and Ria Thorne inspected the bridge in 1979."
+    ],
+    "question": "When did Quin Daro and Ria Thorne inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "test-4-historical-before-contradiction",
+    "sentences": [
+      "Quin Daro and Ria Thorne inspected the bridge in 1976.",
+      "Quin Daro and Ria Thorne inspected the bridge in 1979."
+    ],
+    "question": "As of sentence 1, when did Quin Daro and Ria Thorne inspect the bridge?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "controlled",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "test-4-negated-joint",
+    "sentences": [
+      "Quin Daro and Ria Thorne did not inspect the bridge in 1976."
+    ],
+    "question": "When did Quin Daro and Ria Thorne inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "negated-joint"
+  },
+  {
+    "id": "test-4-nominal-vs-event",
+    "sentences": [
+      "Quin Daro inspected the bridge and Ria Thorne built the tower in 1979."
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "test-4-nested-qualifier-guard",
+    "sentences": [
+      "Quin Daro, a architect, may have inspected the bridge in 1976."
+    ],
+    "question": "When did Quin Daro inspect the bridge?",
+    "accepted": [],
+    "origin": "controlled",
+    "family": "nested-qualifier-guard"
+  }
+]

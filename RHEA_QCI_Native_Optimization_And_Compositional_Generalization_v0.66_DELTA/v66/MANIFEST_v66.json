@@ -1,0 +1,134 @@
+{
+  "archive_format": "zip delta; release files under v66/",
+  "complete_parent_required": true,
+  "constructed_frozen_evaluation": {
+    "baseline_correct": 168,
+    "candidate_correct": 200,
+    "cases": 200,
+    "changed": 32,
+    "gain": 32,
+    "loss": 0,
+    "new_wrong": 0
+  },
+  "controlled_performance": {
+    "baseline": {
+      "mean_ms": 36.1599,
+      "median_ms": 29.0791,
+      "n": 160,
+      "p95_ms": 89.0674
+    },
+    "experimental": "same-process ABBA, warm interpreter, randomized per phase, 80 cases x4",
+    "hardware_backend": "CPU; no CUDA/Torch semantic kernels",
+    "mean_speedup_percent": 33.687,
+    "optimized": {
+      "mean_ms": 23.9786,
+      "median_ms": 24.9219,
+      "n": 160,
+      "p95_ms": 51.3157
+    },
+    "output_mismatches": 0,
+    "peak_rss_kib": 1086256
+  },
+  "encrypted_receipt_count": 5688,
+  "evidence": {
+    "answer_citation_changes": 0,
+    "authenticated_row_receipts": 5688,
+    "authenticated_segment_journal_entries": 14,
+    "inherited_correct": 4608,
+    "inherited_rows": 5688,
+    "lost_correct": 0,
+    "max_observed_worker_rss_mib": 1062.78,
+    "mean_inference_ms": 18.6027,
+    "median_inference_ms": 9.7002,
+    "model_authenticated": true,
+    "model_tamper_rejected": true,
+    "new_wrong_emissions": 0,
+    "row_tamper_and_wrong_context_rejected": true,
+    "status": "PASS",
+    "version": "0.66-experimental"
+  },
+  "external_parent_archive_sha256": {
+    "RHEA_QCI_Native_Lexical_Induction_Epistemic_Workspace_v0.65.0_DELTA.zip": "6313d5360252b67b59a1f0910fc0fbffd1fd5f31da747c2bbf98aae973a29124",
+    "RHEA_QCI_SRE_Runtime_Containment_v0.65.1_DELTA.zip": "4ffa570278a0eaef800d340a0d5892e7c3948b0c2fc0340f93c287e5fc2a1bf0"
+  },
+  "identity": "RHEA-QCI-v0.66-experimental",
+  "keys_separate_private": [
+    "RHEA_v66_Model_Key.bin",
+    "RHEA_v66_Receipt_Key.bin"
+  ],
+  "model_id": "4426f500c0db2f223d8ae12d0b72a6e3a11d513af101f2bef5c2239da3b077fe",
+  "model_json_sha256": "ae25954f7265e2402d5705ae741e43c8f3b0e22c5bc8b63783d04c099e44555d",
+  "model_sealed_sha256": "a8834110385de3d3af48c1818b26fd96fccd653395657353df8b57ab32acd93a",
+  "native_decision_module_sha256": {
+    "code_optimization_v66.py": "d4f9e94d5cf5d01db4ef7e618416c5c2f6f6a3e3c3b9f1be267487269f3cccef",
+    "compositional_induction_v66.py": "739a102594de3a8e51362680b6e9f2425849ec8dabdf1ae85840ad474b870945",
+    "probe_v66.py": "acb022c38e82c7ce719cd01a859ae0904c8bb2dd894fc606226bd6bb0c7338eb"
+  },
+  "no_secret_keys_in_archive": true,
+  "replay_journal_head": "1171c762ee9922200bcd138c6c0154fe0ff1aed1923d08e9d935dce5cb226cae",
+  "replay_segment_count": 14,
+  "replay_segment_windows": [
+    [
+      0,
+      512
+    ],
+    [
+      512,
+      1024
+    ],
+    [
+      1024,
+      1536
+    ],
+    [
+      1536,
+      2048
+    ],
+    [
+      2048,
+      2560
+    ],
+    [
+      2560,
+      3072
+    ],
+    [
+      3072,
+      3584
+    ],
+    [
+      3584,
+      4096
+    ],
+    [
+      4096,
+      4608
+    ],
+    [
+      4608,
+      4864
+    ],
+    [
+      4864,
+      5120
+    ],
+    [
+      5120,
+      5376
+    ],
+    [
+      5376,
+      5632
+    ],
+    [
+      5632,
+      5688
+    ]
+  ],
+  "research_date": "2026-12-13",
+  "status": "bounded experimental candidate; no upstream modifications",
+  "unit_tests": {
+    "fail": 0,
+    "pass": 41
+  }
+}

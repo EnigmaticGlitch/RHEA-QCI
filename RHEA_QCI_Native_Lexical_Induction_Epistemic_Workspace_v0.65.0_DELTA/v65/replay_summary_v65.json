@@ -1,0 +1,89 @@
+{
+  "version": "0.65.0",
+  "parent": "v0.64.1 selected research candidate",
+  "records": 5688,
+  "correct_before": 4608,
+  "correct_after": 4608,
+  "changed_outputs": 0,
+  "lost_correct": 0,
+  "gained_correct": 0,
+  "new_wrong_emissions": 0,
+  "mean_candidate_ms": 25.5158,
+  "peak_individual_worker_rss_kib": 1100448,
+  "by_set": {
+    "regression": {
+      "records": 4518,
+      "archived_correct": 3539,
+      "new_correct": 3539,
+      "changed": 0
+    },
+    "development": {
+      "records": 264,
+      "archived_correct": 264,
+      "new_correct": 264,
+      "changed": 0
+    },
+    "audit": {
+      "records": 43,
+      "archived_correct": 43,
+      "new_correct": 43,
+      "changed": 0
+    },
+    "legacy": {
+      "records": 478,
+      "archived_correct": 432,
+      "new_correct": 432,
+      "changed": 0
+    },
+    "prospective": {
+      "records": 48,
+      "archived_correct": 27,
+      "new_correct": 27,
+      "changed": 0
+    },
+    "v63_controls": {
+      "records": 89,
+      "archived_correct": 89,
+      "new_correct": 89,
+      "changed": 0
+    },
+    "v63_stress": {
+      "records": 26,
+      "archived_correct": 26,
+      "new_correct": 26,
+      "changed": 0
+    },
+    "v63_fresh": {
+      "records": 32,
+      "archived_correct": 21,
+      "new_correct": 21,
+      "changed": 0
+    },
+    "controls": {
+      "records": 87,
+      "archived_correct": 87,
+      "new_correct": 87,
+      "changed": 0
+    },
+    "stress": {
+      "records": 39,
+      "archived_correct": 39,
+      "new_correct": 39,
+      "changed": 0
+    },
+    "fresh": {
+      "records": 40,
+      "archived_correct": 25,
+      "new_correct": 25,
+      "changed": 0
+    },
+    "fresh_scheduler": {
+      "records": 24,
+      "archived_correct": 16,
+      "new_correct": 16,
+      "changed": 0
+    }
+  },
+  "data_sha256": "900b6ae089f7635e4169484e490a752cac2ab07af3e1c5d1b0e1252267c7fb61",
+  "provenance": "Exact 12 frozen inherited research sets, overlapping cases possible; not independent"
+}

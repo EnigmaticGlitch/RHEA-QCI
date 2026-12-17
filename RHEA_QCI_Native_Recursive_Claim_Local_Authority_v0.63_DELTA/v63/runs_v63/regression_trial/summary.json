@@ -1,0 +1,54 @@
+{
+  "mode": "regression",
+  "run": "regression_trial",
+  "range": [
+    0,
+    4518
+  ],
+  "records": 4518,
+  "positives": 2232,
+  "negatives": 2286,
+  "methods": {
+    "parent": {
+      "correct": 3539,
+      "positive_correct": 1253,
+      "unsupported": 0,
+      "wrong_positive": 2,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "lost_vs_v62": 0,
+      "new_wrong": []
+    },
+    "v62": {
+      "correct": 3538,
+      "positive_correct": 1252,
+      "unsupported": 0,
+      "wrong_positive": 2,
+      "new_correct": 0,
+      "lost_correct": 1,
+      "lost_vs_v62": 0,
+      "new_wrong": []
+    },
+    "dependency": {
+      "correct": 3539,
+      "positive_correct": 1253,
+      "unsupported": 0,
+      "wrong_positive": 2,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "lost_vs_v62": 0,
+      "new_wrong": []
+    }
+  },
+  "code_sha256": {
+    "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+    "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+    "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+  },
+  "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "base_mean_ms": 12.3952023499336,
+  "extra_mean_ms": {
+    "dependency": 1.3317189198760513
+  },
+  "peak_rss_kib": 918972
+}

@@ -1,0 +1,49 @@
+{
+  "mode": "legacy",
+  "run": "legacy_final",
+  "range": [
+    0,
+    478
+  ],
+  "records": 478,
+  "positives": 155,
+  "negatives": 323,
+  "methods": {
+    "parent": {
+      "correct": 432,
+      "positive_correct": 115,
+      "unsupported": 6,
+      "wrong_positive": 1,
+      "emitted": 122,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 0,
+      "representation_correct": null
+    },
+    "typed": {
+      "correct": 432,
+      "positive_correct": 115,
+      "unsupported": 6,
+      "wrong_positive": 1,
+      "emitted": 122,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 0,
+      "representation_correct": 0
+    }
+  },
+  "code_sha256": {
+    "typed_structure_v62.py": "e00744f932d3461d483868fc8c74aae507929e65835828d9a4121a2285b9a178",
+    "probe_v62.py": "fd553a8e3ad5b5032cedb44628fb763f241c7e076b1a0253ba771a8c198c486c",
+    "evaluate_v62.py": "ace3baca309a0c46427102ba2502169182700992102f5845b9b05be5f16b8443"
+  },
+  "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "median_ms": 62.1460145,
+  "mean_ms": 90.63748310878661,
+  "p95_ms": 241.873301,
+  "parent_mean_ms": 79.49770618828452,
+  "extra_mean_ms": 11.139776920502092,
+  "peak_rss_kib": 837976
+}

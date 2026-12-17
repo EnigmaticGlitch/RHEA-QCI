@@ -1,0 +1,549 @@
+{
+  "source": "SQuAD 1.1 records already present in archived v1_pool_v51.json",
+  "method": "sha256 sorted; one title per positive; exact/multishingle exclusion of checked corpora; no model scoring",
+  "eligible": 102,
+  "positives": 24,
+  "negatives": 14,
+  "cases": [
+    {
+      "id": "56beb0f43aeaaa14008c921c",
+      "title": "Super_Bowl_50",
+      "sentences": [
+        "The league announced on October 16, 2012, that the two finalists were Sun Life Stadium and Levi's Stadium. The South Florida/Miami area has previously hosted the event 10 times (tied for most with New Orleans), with the most recent one being Super Bowl XLIV in 2010. The San Francisco Bay Area last hosted in 1985 (Super Bowl XIX), held at Stanford Stadium in Stanford, California, won by the home team 49ers. The Miami bid depended on whether the stadium underwent renovations. However, on May 3, 2013, the Florida legislature refused to approve the funding plan to pay for the renovations, dealing a significant blow to Miami's chances."
+      ],
+      "question": "When were the finalists announced?",
+      "accepted": [
+        [
+          "October 16, 2012",
+          0
+        ],
+        [
+          "October 16, 2012,",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "572968cf1d046914007793ce",
+      "title": "Chloroplast",
+      "sentences": [
+        "Chloroplasts have their own DNA, often abbreviated as ctDNA, or cpDNA. It is also known as the plastome. Its existence was first proved in 1962, and first sequenced in 1986—when two Japanese research teams sequenced the chloroplast DNA of liverwort and tobacco. Since then, hundreds of chloroplast DNAs from various species have been sequenced, but they're mostly those of land plants and green algae—glaucophytes, red algae, and other algal groups are extremely underrepresented, potentially introducing some bias in views of \"typical\" chloroplast DNA structure and content."
+      ],
+      "question": "When was the first plastome sequenced?",
+      "accepted": [
+        [
+          "1986",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "56e0dc667aa994140058e784",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "In July 1888, Brown and Peck negotiated a licensing deal with George Westinghouse for Tesla's polyphase induction motor and transformer designs for $60,000 in cash and stock and a royalty of $2.50 per AC horsepower produced by each motor. Westinghouse also hired Tesla for one year for the large fee of $2,000 ($52,700 in today's dollars) per month to be a consultant at the Westinghouse Electric & Manufacturing Company's Pittsburgh labs."
+      ],
+      "question": "When did the deal between Peck, Brown and Westinghouse take place?",
+      "accepted": [
+        [
+          "1888",
+          0
+        ],
+        [
+          "July 1888",
+          0
+        ],
+        [
+          "In July 1888,",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "56f8225ea6d7ea1400e173f2",
+      "title": "Martin_Luther",
+      "sentences": [
+        "The enforcement of the ban on the 95 Theses fell to the secular authorities. On 18 April 1521, Luther appeared as ordered before the Diet of Worms. This was a general assembly of the estates of the Holy Roman Empire that took place in Worms, a town on the Rhine. It was conducted from 28 January to 25 May 1521, with Emperor Charles V presiding. Prince Frederick III, Elector of Saxony, obtained a safe conduct for Luther to and from the meeting."
+      ],
+      "question": "When did Luther appeared before the Diet of Worms?",
+      "accepted": [
+        [
+          "1521",
+          0
+        ],
+        [
+          "18 April 1521",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5725bcb6271a42140099d0ec",
+      "title": "1973_oil_crisis",
+      "sentences": [
+        "In response to American aid to Israel, on October 16, 1973, OPEC raised the posted price of oil by 70%, to $5.11 a barrel. The following day, oil ministers agreed to the embargo, a cut in production by five percent from September's output and to continue to cut production in five percent monthly increments until their economic and political objectives were met. On October 19, Nixon requested Congress to appropriate $2.2 billion in emergency aid to Israel, including $1.5 billion in outright grants. George Lenczowski notes, \"Military supplies did not exhaust Nixon's eagerness to prevent Israel's collapse...This [$2.2 billion] decision triggered a collective OPEC response.\" Libya immediately announced it would embargo oil shipments to the United States. Saudi Arabia and the other Arab oil-producing states joined the embargo on October 20, 1973. At their Kuwait meeting, OAPEC proclaimed the embargo that curbed exports to various countries and blocked all oil deliveries to the US as a \"principal hostile country\"."
+      ],
+      "question": "When did they raise the price of oil to $5.11?",
+      "accepted": [
+        [
+          "October 16, 1973",
+          0
+        ],
+        [
+          "October 16, 1973,",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "57273799f1498d1400e8f4c1",
+      "title": "American_Broadcasting_Company",
+      "sentences": [
+        "In 1962, graphic designer Paul Rand redesigned the ABC logo into its best-known (and current) form, with the lowercase letters \"abc\" enclosed in a single black circle. The new logo debuted on-air for ABC's promos at the start of the 1963–64 season. The letters are strongly reminiscent of the Bauhaus typeface designed by Herbert Bayer in the 1920s, but also share similarities with several other fonts, such as ITC Avant Garde and Horatio, and most closely resembling Chalet. The logo's simplicity made it easier to redesign and duplicate, which conferred a benefit for ABC (mostly before the advent of computer graphics)."
+      ],
+      "question": "When did Paul Rand's iconic ABC logo first debut?",
+      "accepted": [
+        [
+          "1962",
+          0
+        ],
+        [
+          "1963–64 season",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5730982f396df919000961e4",
+      "title": "United_Methodist_Church",
+      "sentences": [
+        "The United Methodist Church (UMC) is a mainline Protestant Methodist denomination. In the 19th century its main predecessor was a leader in Evangelicalism. Founded in 1968 by the union of the Methodist Church (USA) and the Evangelical United Brethren Church, the UMC traces its roots back to the revival movement of John and Charles Wesley in England as well as the Great Awakening in the United States. As such, the church's theological orientation is decidedly Wesleyan. It embraces both liturgical and evangelical elements."
+      ],
+      "question": "When was the UMC founded?",
+      "accepted": [
+        [
+          "1968",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5728710c3acd2414000df9f1",
+      "title": "Yuan_dynasty",
+      "sentences": [
+        "Due to the fact that the bureaucracy was dominated by El Temür, Tugh Temür is known for his cultural contribution instead. He adopted many measures honoring Confucianism and promoting Chinese cultural values. His most concrete effort to patronize Chinese learning was founding the Academy of the Pavilion of the Star of Literature (Chinese: 奎章閣學士院), first established in the spring of 1329 and designed to undertake \"a number of tasks relating to the transmission of Confucian high culture to the Mongolian imperial establishment\". The academy was responsible for compiling and publishing a number of books, but its most important achievement was its compilation of a vast institutional compendium named Jingshi Dadian (Chinese: 經世大典). Tugh Temür supported Zhu Xi's Neo-Confucianism and also devoted himself in Buddhism."
+      ],
+      "question": "When did Tugh Temur found his academy?",
+      "accepted": [
+        [
+          "1329",
+          0
+        ],
+        [
+          "spring of 1329",
+          0
+        ],
+        [
+          "the spring of 1329",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "573362b94776f41900660978",
+      "title": "Warsaw",
+      "sentences": [
+        "Building activity occurred in numerous noble palaces and churches during the later decades of the 17th century. One of the best examples of this architecture are Krasiński Palace (1677–1683), Wilanów Palace (1677–1696) and St. Kazimierz Church (1688–1692). The most impressive examples of rococo architecture are Czapski Palace (1712–1721), Palace of the Four Winds (1730s) and Visitationist Church (façade 1728–1761). The neoclassical architecture in Warsaw can be described by the simplicity of the geometrical forms teamed with a great inspiration from the Roman period. Some of the best examples of the neoclassical style are the Palace on the Water (rebuilt 1775–1795), Królikarnia (1782–1786), Carmelite Church (façade 1761–1783) and Evangelical Holy Trinity Church (1777–1782). The economic growth during the first years of Congress Poland caused a rapid rise architecture. The Neoclassical revival affected all aspects of architecture, the most notable are the Great Theater (1825–1833) and buildings located at Bank Square (1825–1828)."
+      ],
+      "question": "When was the Palace on the Water rebuilt?",
+      "accepted": [
+        [
+          "1696",
+          0
+        ],
+        [
+          "1775–1795",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5725d61038643c19005acdd5",
+      "title": "Apollo_program",
+      "sentences": [
+        "NASA awarded all 32 of these astronauts its highest honor, the Distinguished Service Medal, given for \"distinguished service, ability, or courage\", and personal \"contribution representing substantial progress to the NASA mission\". The medals were awarded posthumously to Grissom, White, and Chaffee in 1969, then to the crews of all missions from Apollo 8 onward. The crew that flew the first Earth orbital test mission Apollo 7, Walter M. Schirra, Donn Eisele, and Walter Cunningham, were awarded the lesser NASA Exceptional Service Medal, because of discipline problems with the Flight Director's orders during their flight. The NASA Administrator in October, 2008, decided to award them the Distinguished Service Medals, by this time posthumously to Schirra and Eisele."
+      ],
+      "question": "In what year were the Distinguished Service Medals awarded to Grissom, White, and Chaffee?",
+      "accepted": [
+        [
+          "1969",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5726e680dd62a815002e946f",
+      "title": "Victoria_and_Albert_Museum",
+      "sentences": [
+        "The Soulages collection of Italian and French Renaissance objects was acquired between 1859 and 1865, and includes several cassone. The John Jones Collection of French 18th-century art and furnishings was left to the museum in 1882, then valued at £250,000. One of the most important pieces in this collection is a marquetry commode by the ébéniste Jean Henri Riesener dated c1780. Other signed pieces of furniture in the collection include a bureau by Jean-François Oeben, a pair of pedestals with inlaid brass work by André Charles Boulle, a commode by Bernard Vanrisamburgh and a work-table by Martin Carlin. Other 18th-century ébénistes represented in the Museum collection include Adam Weisweiler, David Roentgen, Gilles Joubert & Pierre Langlois. In 1901, Sir George Donaldson donated several pieces of art Nouveau furniture to the museum, which he had acquired the previous year at the Paris Exposition Universelle. This was criticized at the time, with the result that the museum ceased to collect contemporary items and did not do so again until the 1960s. In 1986 the Lady Abingdon collection of French Empire furniture was bequeathed by Mrs T. R. P. Hole."
+      ],
+      "question": "When was the Soulages collection acquired?",
+      "accepted": [
+        [
+          "1859 and 1865",
+          0
+        ],
+        [
+          "between 1859 and 1865",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5726bb645951b619008f7c3d",
+      "title": "Genghis_Khan",
+      "sentences": [
+        "In 1211, after the conquest of Western Xia, Genghis Khan planned again to conquer the Jin dynasty. The commander of the Jin dynasty army made a tactical mistake in not attacking the Mongols at the first opportunity. Instead, the Jin commander sent a messenger, Ming-Tan, to the Mongol side, who defected and told the Mongols that the Jin army was waiting on the other side of the pass. At this engagement fought at Badger Pass the Mongols massacred hundreds of thousands of Jin troops. In 1215 Genghis besieged, captured, and sacked the Jin capital of Zhongdu (modern-day Beijing). This forced the Emperor Xuanzong to move his capital south to Kaifeng, abandoning the northern half of his kingdom to the Mongols. Between 1232 and 1233, Kaifeng fell to the Mongols under the reign of Genghis' third son, Ögedei Khan. The Jin dynasty collapsed in 1234, after the siege of Caizhou."
+      ],
+      "question": "When did Genghis Khan capture the Jin dynasty capital?",
+      "accepted": [
+        [
+          "1215",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "57269120708984140094ca59",
+      "title": "Newcastle_upon_Tyne",
+      "sentences": [
+        "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998. As of 2012, the local council social aims and objectives for cycling include: highlighting the usage of cycling to cut city congestion; educating that cycling promotes healthy living… The authority also has infrastructure aims and objectives which include: developing on road cycle networks on quieter streets; making safer routes on busier streets; innovating and implementing contraflows on one way streets; developing the existing off road cycle route networks and improve signage; joining up routes that are partially or completely isolated; Increase the number of cycle parking facilities; working with employers to integrate cycling into workplace travel plans; link the local networks to national networks."
+      ],
+      "question": "What year did Newcastle first develop its cycling strategy?",
+      "accepted": [
+        [
+          "1998",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "572914441d04691400779025",
+      "title": "Kenya",
+      "sentences": [
+        "In December 2014, President Uhuru Kenyatta signed a Security Laws Amendment Bill, which supporters of the law suggested was necessary to guard against armed groups. Opposition politicians, human rights groups, and nine Western countries criticised the security bill, arguing that it infringed on democratic freedoms. The governments of the United States, Britain, Germany and France also collectively issued a press statement cautioning about the law's potential impact. Through the Jubillee Coalition, the Bill was later passed on 19 December in the National Assembly under acrimonious circumstances."
+      ],
+      "question": "When did President Uhuru Kenyatta sign a Security Law Amendment Bill?",
+      "accepted": [
+        [
+          "December 2014",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "572648ed5951b619008f6f07",
+      "title": "Black_Death",
+      "sentences": [
+        "From Italy, the disease spread northwest across Europe, striking France, Spain, Portugal and England by June 1348, then turned and spread east through Germany and Scandinavia from 1348 to 1350. It was introduced in Norway in 1349 when a ship landed at Askøy, then spread to Bjørgvin (modern Bergen) and Iceland. Finally it spread to northwestern Russia in 1351. The plague was somewhat less common in parts of Europe that had smaller trade relations with their neighbours, including the Kingdom of Poland, the majority of the Basque Country, isolated parts of Belgium and the Netherlands, and isolated alpine villages throughout the continent."
+      ],
+      "question": "When did a plague-ridden ship land in Norway?",
+      "accepted": [
+        [
+          "1349",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "572ff83ab2c2fd1400568682",
+      "title": "Rhine",
+      "sentences": [
+        "Before the St. Elizabeth's flood (1421), the Meuse flowed just south of today's line Merwede-Oude Maas to the North Sea and formed an archipelago-like estuary with Waal and Lek. This system of numerous bays, estuary-like extended rivers, many islands and constant changes of the coastline, is hard to imagine today. From 1421 to 1904, the Meuse and Waal merged further upstream at Gorinchem to form Merwede. For flood protection reasons, the Meuse was separated from the Waal through a lock and diverted into a new outlet called \"Bergse Maas\", then Amer and then flows into the former bay Hollands Diep."
+      ],
+      "question": "What year did the flood that impacted the Meuse take place?",
+      "accepted": [
+        [
+          "1421",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "56de48f34396321400ee2770",
+      "title": "Normans",
+      "sentences": [
+        "The rapid Anglo-Norman conquest proved more important than it seemed. The island occupied a key strategic position on the maritime lanes to the Holy Land, whose occupation by the Christians could not continue without support from the sea. Shortly after the conquest, Cyprus was sold to the Knights Templar and it was subsequently acquired, in 1192, by Guy de Lusignan and became a stable feudal kingdom. It was only in 1489 that the Venetians acquired full control of the island, which remained a Christian stronghold until the fall of Famagusta in 1571."
+      ],
+      "question": "When did the Venetians take total control of Cyprus?",
+      "accepted": [
+        [
+          "1489",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5726938af1498d1400e8e448",
+      "title": "European_Union_law",
+      "sentences": [
+        "While the Commission has a monopoly on initiating legislation, the European Parliament and the Council of the European Union have powers of amendment and veto during the legislative process. According to the Treaty on European Union articles 9 and 10, the EU observes \"the principle of equality of its citizens\" and is meant to be founded on \"representative democracy\". In practice, equality and democracy are deficient because the elected representatives in the Parliament cannot initiate legislation against the Commission's wishes, citizens of smallest countries have ten times the voting weight in Parliament as citizens of the largest countries, and \"qualified majorities\" or consensus of the Council are required to legislate. The justification for this \"democratic deficit\" under the Treaties is usually thought to be that completion integration of the European economy and political institutions required the technical coordination of experts, while popular understanding of the EU developed and nationalist sentiments declined post-war. Over time, this has meant the Parliament gradually assumed more voice: from being an unelected assembly, to its first direct elections in 1979, to having increasingly more rights in the legislative process. Citizens' rights are therefore limited compared to the democratic polities within all European member states: under TEU article 11 citizens and associations have the rights such as publicising their views and submit an initiative that must be considered by the Commission with one million signatures. TFEU article 227 contains a further right for citizens to petition the Parliament on issues which affect them. Parliament elections, take place every five years, and votes for Members of the European Parliament in member states must be organised by proportional representation or a single transferable vote. There are 750 MEPs and their numbers are \"degressively proportional\" according to member state size. This means - although the Council is meant to be the body representing member states - in the Parliament citizens of smaller member states have more voice than citizens in larger member states. MEPs divide, as they do in national Parliaments, along political party lines: the conservative European People's Party is currently the largest, and the Party of European Socialists leads the opposition. Parties do not receive public funds from the EU, as the Court of Justice held in Parti écologiste \"Les Verts\" v Parliament that this was entirely an issue to be regulated by the member states. The Parliament's powers include calling inquiries into maladministration or appoint an Ombudsman pending any court proceedings. It can require the Commission respond to questions and by a two-thirds majority can censure the whole Commission (as happened to the Santer Commission in 1999). In some cases, the Parliament has explicit consultation rights, which the Commission must genuinely follow. However its role participation in the legislative process still remains limited because no member can actually or pass legislation without the Commission and Council, meaning power (\"kratia\") is not in the hands of directly elected representatives of the people (\"demos\"): in the EU it is not yet true that \"the administration is in the hands of the many and not of the few.\""
+      ],
+      "question": "When did the first direct elections take place?",
+      "accepted": [
+        [
+          "1979",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "57281cb22ca10214002d9e22",
+      "title": "Doctor_Who",
+      "sentences": [
+        "Six soundtrack releases have been released since 2005. The first featured tracks from the first two series, the second and third featured music from the third and fourth series respectively. The fourth was released on 4 October 2010 as a two disc special edition and contained music from the 2008–2010 specials (The Next Doctor to End of Time Part 2). The soundtrack for Series 5 was released on 8 November 2010. In February 2011, a soundtrack was released for the 2010 Christmas special: \"A Christmas Carol\", and in December 2011 the soundtrack for Series 6 was released, both by Silva Screen Records."
+      ],
+      "question": "When was the soundtrack for series 5 released?",
+      "accepted": [
+        [
+          "8 November 2010",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "57274d9bf1498d1400e8f5f6",
+      "title": "Private_school",
+      "sentences": [
+        "After Malaysia's independence in 1957, the government instructed all schools to surrender their properties and be assimilated into the National School system. This caused an uproar among the Chinese and a compromise was achieved in that the schools would instead become \"National Type\" schools. Under such a system, the government is only in charge of the school curriculum and teaching personnel while the lands still belonged to the schools. While Chinese primary schools were allowed to retain Chinese as the medium of instruction, Chinese secondary schools are required to change into English-medium schools. Over 60 schools converted to become National Type schools."
+      ],
+      "question": "In what year did Malaysia receive its independence?",
+      "accepted": [
+        [
+          "1957",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5733d4c8d058e614000b6355",
+      "title": "French_and_Indian_War",
+      "sentences": [
+        "In Europe, the North American theater of the Seven Years' War usually is not given a separate name. The entire international conflict is known as the Seven Years' War. \"Seven Years\" refers to events in Europe, from the official declaration of war in 1756 to the signing of the peace treaty in 1763. These dates do not correspond with the fighting on mainland North America, where the fighting between the two colonial powers was largely concluded in six years, from the Battle of Jumonville Glen in 1754 to the capture of Montreal in 1760."
+      ],
+      "question": "When was Montreal captured?",
+      "accepted": [
+        [
+          "1760",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "5726e985dd62a815002e94dc",
+      "title": "Pharmacy",
+      "sentences": [
+        "In the U.S. federal health care system (including the VA, the Indian Health Service, and NIH) ambulatory care pharmacists are given full independent prescribing authority. In some states such North Carolina and New Mexico these pharmacist clinicians are given collaborative prescriptive and diagnostic authority. In 2011 the board of Pharmaceutical Specialties approved ambulatory care pharmacy practice as a separate board certification. The official designation for pharmacists who pass the ambulatory care pharmacy specialty certification exam will be Board Certified Ambulatory Care Pharmacist and these pharmacists will carry the initials BCACP."
+      ],
+      "question": "When was ambulatory care pharmacy approved as its own certification?",
+      "accepted": [
+        [
+          "2011",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "56e7721500c9c71400d77142",
+      "title": "Teacher",
+      "sentences": [
+        "Teachers are required to be registered with the Teaching Council; under Section 30 of the Teaching Council Act 2001, a person employed in any capacity in a recognised teaching post - who is not registered with the Teaching Council - may not be paid from Oireachtas funds."
+      ],
+      "question": "When was the Teaching Council Act passed?",
+      "accepted": [
+        [
+          "2001",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "572a09abaf94a219006aa75e",
+      "title": "Amazon_rainforest",
+      "sentences": [
+        "To accurately map the Amazon's biomass and subsequent carbon related emissions, the classification of tree growth stages within different parts of the forest is crucial. In 2006 Tatiana Kuplich organized the trees of the Amazon into four categories: (1) mature forest, (2) regenerating forest [less than three years], (3) regenerating forest [between three and five years of regrowth], and (4) regenerating forest [eleven to eighteen years of continued development]. The researcher used a combination of Synthetic aperture radar (SAR) and Thematic Mapper (TM) to accurately place the different portions of the Amazon into one of the four classifications."
+      ],
+      "question": "In what year did one individual suggest classifying the trees of the Amazon into four categories?",
+      "accepted": [
+        [
+          "2006",
+          0
+        ]
+      ],
+      "origin": "preselected-squad-temporal-positive"
+    },
+    {
+      "id": "neg-56e0dc667aa994140058e784",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "In July 1888, Brown and Peck negotiated a licensing deal with George Westinghouse for Tesla's polyphase induction motor and transformer designs for $60,000 in cash and stock and a royalty of $2.50 per AC horsepower produced by each motor. Westinghouse also hired Tesla for one year for the large fee of $2,000 ($52,700 in today's dollars) per month to be a consultant at the Westinghouse Electric & Manufacturing Company's Pittsburgh labs."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble deal between Peck, Brown and Westinghouse take place?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-56f8225ea6d7ea1400e173f2",
+      "title": "Martin_Luther",
+      "sentences": [
+        "The enforcement of the ban on the 95 Theses fell to the secular authorities. On 18 April 1521, Luther appeared as ordered before the Diet of Worms. This was a general assembly of the estates of the Holy Roman Empire that took place in Worms, a town on the Rhine. It was conducted from 28 January to 25 May 1521, with Emperor Charles V presiding. Prince Frederick III, Elector of Saxony, obtained a safe conduct for Luther to and from the meeting."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble appeared before the Diet of Worms?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-5725bcb6271a42140099d0ec",
+      "title": "1973_oil_crisis",
+      "sentences": [
+        "In response to American aid to Israel, on October 16, 1973, OPEC raised the posted price of oil by 70%, to $5.11 a barrel. The following day, oil ministers agreed to the embargo, a cut in production by five percent from September's output and to continue to cut production in five percent monthly increments until their economic and political objectives were met. On October 19, Nixon requested Congress to appropriate $2.2 billion in emergency aid to Israel, including $1.5 billion in outright grants. George Lenczowski notes, \"Military supplies did not exhaust Nixon's eagerness to prevent Israel's collapse...This [$2.2 billion] decision triggered a collective OPEC response.\" Libya immediately announced it would embargo oil shipments to the United States. Saudi Arabia and the other Arab oil-producing states joined the embargo on October 20, 1973. At their Kuwait meeting, OAPEC proclaimed the embargo that curbed exports to various countries and blocked all oil deliveries to the US as a \"principal hostile country\"."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble raise the price of oil to $5.11?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-57273799f1498d1400e8f4c1",
+      "title": "American_Broadcasting_Company",
+      "sentences": [
+        "In 1962, graphic designer Paul Rand redesigned the ABC logo into its best-known (and current) form, with the lowercase letters \"abc\" enclosed in a single black circle. The new logo debuted on-air for ABC's promos at the start of the 1963–64 season. The letters are strongly reminiscent of the Bauhaus typeface designed by Herbert Bayer in the 1920s, but also share similarities with several other fonts, such as ITC Avant Garde and Horatio, and most closely resembling Chalet. The logo's simplicity made it easier to redesign and duplicate, which conferred a benefit for ABC (mostly before the advent of computer graphics)."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble Rand's iconic ABC logo first debut?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-5728710c3acd2414000df9f1",
+      "title": "Yuan_dynasty",
+      "sentences": [
+        "Due to the fact that the bureaucracy was dominated by El Temür, Tugh Temür is known for his cultural contribution instead. He adopted many measures honoring Confucianism and promoting Chinese cultural values. His most concrete effort to patronize Chinese learning was founding the Academy of the Pavilion of the Star of Literature (Chinese: 奎章閣學士院), first established in the spring of 1329 and designed to undertake \"a number of tasks relating to the transmission of Confucian high culture to the Mongolian imperial establishment\". The academy was responsible for compiling and publishing a number of books, but its most important achievement was its compilation of a vast institutional compendium named Jingshi Dadian (Chinese: 經世大典). Tugh Temür supported Zhu Xi's Neo-Confucianism and also devoted himself in Buddhism."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble Temur found his academy?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-5726bb645951b619008f7c3d",
+      "title": "Genghis_Khan",
+      "sentences": [
+        "In 1211, after the conquest of Western Xia, Genghis Khan planned again to conquer the Jin dynasty. The commander of the Jin dynasty army made a tactical mistake in not attacking the Mongols at the first opportunity. Instead, the Jin commander sent a messenger, Ming-Tan, to the Mongol side, who defected and told the Mongols that the Jin army was waiting on the other side of the pass. At this engagement fought at Badger Pass the Mongols massacred hundreds of thousands of Jin troops. In 1215 Genghis besieged, captured, and sacked the Jin capital of Zhongdu (modern-day Beijing). This forced the Emperor Xuanzong to move his capital south to Kaifeng, abandoning the northern half of his kingdom to the Mongols. Between 1232 and 1233, Kaifeng fell to the Mongols under the reign of Genghis' third son, Ögedei Khan. The Jin dynasty collapsed in 1234, after the siege of Caizhou."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble Khan capture the Jin dynasty capital?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-57269120708984140094ca59",
+      "title": "Newcastle_upon_Tyne",
+      "sentences": [
+        "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998. As of 2012, the local council social aims and objectives for cycling include: highlighting the usage of cycling to cut city congestion; educating that cycling promotes healthy living… The authority also has infrastructure aims and objectives which include: developing on road cycle networks on quieter streets; making safer routes on busier streets; innovating and implementing contraflows on one way streets; developing the existing off road cycle route networks and improve signage; joining up routes that are partially or completely isolated; Increase the number of cycle parking facilities; working with employers to integrate cycling into workplace travel plans; link the local networks to national networks."
+      ],
+      "question": "What year did the Unobserved Zircon Ensemble first develop its cycling strategy?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-572914441d04691400779025",
+      "title": "Kenya",
+      "sentences": [
+        "In December 2014, President Uhuru Kenyatta signed a Security Laws Amendment Bill, which supporters of the law suggested was necessary to guard against armed groups. Opposition politicians, human rights groups, and nine Western countries criticised the security bill, arguing that it infringed on democratic freedoms. The governments of the United States, Britain, Germany and France also collectively issued a press statement cautioning about the law's potential impact. Through the Jubillee Coalition, the Bill was later passed on 19 December in the National Assembly under acrimonious circumstances."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble Uhuru Kenyatta sign a Security Law Amendment Bill?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-572648ed5951b619008f6f07",
+      "title": "Black_Death",
+      "sentences": [
+        "From Italy, the disease spread northwest across Europe, striking France, Spain, Portugal and England by June 1348, then turned and spread east through Germany and Scandinavia from 1348 to 1350. It was introduced in Norway in 1349 when a ship landed at Askøy, then spread to Bjørgvin (modern Bergen) and Iceland. Finally it spread to northwestern Russia in 1351. The plague was somewhat less common in parts of Europe that had smaller trade relations with their neighbours, including the Kingdom of Poland, the majority of the Basque Country, isolated parts of Belgium and the Netherlands, and isolated alpine villages throughout the continent."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble plague-ridden ship land in Norway?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-572ff83ab2c2fd1400568682",
+      "title": "Rhine",
+      "sentences": [
+        "Before the St. Elizabeth's flood (1421), the Meuse flowed just south of today's line Merwede-Oude Maas to the North Sea and formed an archipelago-like estuary with Waal and Lek. This system of numerous bays, estuary-like extended rivers, many islands and constant changes of the coastline, is hard to imagine today. From 1421 to 1904, the Meuse and Waal merged further upstream at Gorinchem to form Merwede. For flood protection reasons, the Meuse was separated from the Waal through a lock and diverted into a new outlet called \"Bergse Maas\", then Amer and then flows into the former bay Hollands Diep."
+      ],
+      "question": "What year did the Unobserved Zircon Ensemble flood that impacted the Meuse take place?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-56de48f34396321400ee2770",
+      "title": "Normans",
+      "sentences": [
+        "The rapid Anglo-Norman conquest proved more important than it seemed. The island occupied a key strategic position on the maritime lanes to the Holy Land, whose occupation by the Christians could not continue without support from the sea. Shortly after the conquest, Cyprus was sold to the Knights Templar and it was subsequently acquired, in 1192, by Guy de Lusignan and became a stable feudal kingdom. It was only in 1489 that the Venetians acquired full control of the island, which remained a Christian stronghold until the fall of Famagusta in 1571."
+      ],
+      "question": "When did the Unobserved Zircon Ensemble Venetians take total control of Cyprus?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-5726938af1498d1400e8e448",
+      "title": "European_Union_law",
+      "sentences": [
+        "While the Commission has a monopoly on initiating legislation, the European Parliament and the Council of the European Union have powers of amendment and veto during the legislative process. According to the Treaty on European Union articles 9 and 10, the EU observes \"the principle of equality of its citizens\" and is meant to be founded on \"representative democracy\". In practice, equality and democracy are deficient because the elected representatives in the Parliament cannot initiate legislation against the Commission's wishes, citizens of smallest countries have ten times the voting weight in Parliament as citizens of the largest countries, and \"qualified majorities\" or consensus of the Council are required to legislate. The justification for this \"democratic deficit\" under the Treaties is usually thought to be that completion integration of the European economy and political institutions required the technical coordination of experts, while popular understanding of the EU developed and nationalist sentiments declined post-war. Over time, this has meant the Parliament gradually assumed more voice: from being an unelected assembly, to its first direct elections in 1979, to having increasingly more rights in the legislative process. Citizens' rights are therefore limited compared to the democratic polities within all European member states: under TEU article 11 citizens and associations have the rights such as publicising their views and submit an initiative that must be considered by the Commission with one million signatures. TFEU article 227 contains a further right for citizens to petition the Parliament on issues which affect them. Parliament elections, take place every five years, and votes for Members of the European Parliament in member states must be organised by proportional representation or a single transferable vote. There are 750 MEPs and their numbers are \"degressively proportional\" according to member state size. This means - although the Council is meant to be the body representing member states - in the Parliament citizens of smaller member states have more voice than citizens in larger member states. MEPs divide, as they do in national Parliaments, along political party lines: the conservative European People's Party is currently the largest, and the Party of European Socialists leads the opposition. Parties do not receive public funds from the EU, as the Court of Justice held in Parti écologiste \"Les Verts\" v Parliament that this was entirely an issue to be regulated by the member states. The Parliament's powers include calling inquiries into maladministration or appoint an Ombudsman pending any court proceedings. It can require the Commission respond to questions and by a two-thirds majority can censure the whole Commission (as happened to the Santer Commission in 1999). In some cases, the Parliament has explicit consultation rights, which the Commission must genuinely follow. However its role participation in the legislative process still remains limited because no member can actually or pass legislation without the Commission and Council, meaning power (\"kratia\") is not in the hands of directly elected representatives of the people (\"demos\"): in the EU it is not yet true that \"the administration is in the hands of the many and not of the few.\""
+      ],
+      "question": "When did the Unobserved Zircon Ensemble first direct elections take place?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-57274d9bf1498d1400e8f5f6",
+      "title": "Private_school",
+      "sentences": [
+        "After Malaysia's independence in 1957, the government instructed all schools to surrender their properties and be assimilated into the National School system. This caused an uproar among the Chinese and a compromise was achieved in that the schools would instead become \"National Type\" schools. Under such a system, the government is only in charge of the school curriculum and teaching personnel while the lands still belonged to the schools. While Chinese primary schools were allowed to retain Chinese as the medium of instruction, Chinese secondary schools are required to change into English-medium schools. Over 60 schools converted to become National Type schools."
+      ],
+      "question": "In what year did the Unobserved Zircon Ensemble receive its independence?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    },
+    {
+      "id": "neg-572a09abaf94a219006aa75e",
+      "title": "Amazon_rainforest",
+      "sentences": [
+        "To accurately map the Amazon's biomass and subsequent carbon related emissions, the classification of tree growth stages within different parts of the forest is crucial. In 2006 Tatiana Kuplich organized the trees of the Amazon into four categories: (1) mature forest, (2) regenerating forest [less than three years], (3) regenerating forest [between three and five years of regrowth], and (4) regenerating forest [eleven to eighteen years of continued development]. The researcher used a combination of Synthetic aperture radar (SAR) and Thematic Mapper (TM) to accurately place the different portions of the Amazon into one of the four classifications."
+      ],
+      "question": "In what year did the Unobserved Zircon Ensemble individual suggest classifying the trees of the Amazon into four categories?",
+      "accepted": [],
+      "origin": "constructed-actor-negative"
+    }
+  ]
+}

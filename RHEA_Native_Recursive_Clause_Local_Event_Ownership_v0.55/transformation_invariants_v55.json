@@ -1,0 +1,13 @@
+{
+  "controls": true,
+  "no_errors": true,
+  "retained": true,
+  "exact": true,
+  "reversible": true,
+  "tamper": true,
+  "recursive": true,
+  "conflict": true,
+  "duplicate": true,
+  "nested": true,
+  "historical": true
+}

@@ -1,0 +1,5 @@
+# Search budget sensitivity
+
+Run python study.py to regenerate results.json. The study selects 12 deterministic random graphs at each of 8, 10 and 12 wires, includes each possible edge with probability 0.45, then shuffles the gate sequence. The reference computes the exact optimum separately for every graph prefix using binary ranks and subset dynamic programming. The largest prefix optimum gives the smallest feasible bond cap for the sequence under freely changing layouts. The reference and planner share the graph model and toggle operation. The reference cost is additional and is excluded from planner counters. Each sequence is tested at its exact cap and twice that cap, at four evaluation budgets per edge.
+
+At the exact cap, 31 of 36 completed with budget 64, and all 36 completed at 256, 1024 and 4096. At twice the cap all completed even at 64. The five remaining outcomes at the smallest exact-cap budget reported budget_exhausted. These are small simulated instances, and the reference-derived caps are known only to the study driver. Counts are graph completions, not independent replications across all 288 parameter combinations.

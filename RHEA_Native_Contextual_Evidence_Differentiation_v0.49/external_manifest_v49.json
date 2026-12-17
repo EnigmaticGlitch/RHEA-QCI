@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v2.0.json",
+  "source_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "license": "SQuAD 2.0, Rajpurkar, Jia, Liang; CC BY-SA 4.0; https://rajpurkar.github.io/SQuAD-explorer/",
+  "selection": "SHA256 v49:id unused v48 pool, V44 excluded training topics; FNV1a rank v48:id, 1500 per class pool; overlap screen against prior evaluated and training sources; max 60/class and 6/class/topic",
+  "pool_sha256": "fe9035d4f57eda58541bebb3fe1aefcd420dacfc821b0991024715f552ab4841",
+  "cases_sha256": "dcd1e15032fff656d7bbb525deb9c8f7f12b72e9688cd6d9fcd37cc6c0ce2d0b",
+  "answerable": 60,
+  "unanswerable": 60,
+  "topics": 16,
+  "excluded": {
+    "overlap": 1636
+  },
+  "gate": {
+    "candidate_recall_min": 0.8,
+    "correct_cited_min": 6,
+    "unsupported_max": 0,
+    "inherited_losses_max": 0,
+    "control_failures_max": 0
+  },
+  "engine_sha256": "791366c613403d77894a863a16962caad2888da2f70f1d860e4e7ad7d5161577",
+  "evidence_fixture_sha256": "de5b519364db7f20b4aa09d1bb900183d7083409d1a6b46ceb0a75e8f49f10ed",
+  "visibility_recovery_min": 1.0,
+  "fresh_visibility_recall_min": 0.8
+}

@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "0-active-active-front",
+    "question": "In what year did Nara Institute launch the Sol Engine?",
+    "sentences": [
+      "In 1851, Nara Institute launched the Sol Engine."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-active-active-pre-predicate",
+    "question": "In what year did Nara Institute launch the Sol Engine?",
+    "sentences": [
+      "Nara Institute, in 1851, launched the Sol Engine."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-active-active-post-predicate",
+    "question": "In what year did Nara Institute launch the Sol Engine?",
+    "sentences": [
+      "Nara Institute launched in 1851 the Sol Engine."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-active-active-tail",
+    "question": "In what year did Nara Institute launch the Sol Engine?",
+    "sentences": [
+      "Nara Institute launched the Sol Engine in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-active-passive-front",
+    "question": "In what year did Nara Institute launch the Sol Engine?",
+    "sentences": [
+      "In 1851, the Sol Engine was launched by Nara Institute."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-active-passive-pre-predicate",
+    "question": "In what year did Nara Institute launch the Sol Engine?",
+    "sentences": [
+      "the Sol Engine, in 1851, was launched by Nara Institute."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-active-passive-post-predicate",
+    "question": "In what year did Nara Institute launch the Sol Engine?",
+    "sentences": [
+      "the Sol Engine was launched in 1851 by Nara Institute."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-active-passive-tail",
+    "question": "In what year did Nara Institute launch the Sol Engine?",
+    "sentences": [
+      "the Sol Engine was launched by Nara Institute in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-passive-active-front",
+    "question": "When was the Sol Engine launched by Nara Institute?",
+    "sentences": [
+      "In 1851, Nara Institute launched the Sol Engine."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-passive-active-pre-predicate",
+    "question": "When was the Sol Engine launched by Nara Institute?",
+    "sentences": [
+      "Nara Institute, in 1851, launched the Sol Engine."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-passive-active-post-predicate",
+    "question": "When was the Sol Engine launched by Nara Institute?",
+    "sentences": [
+      "Nara Institute launched in 1851 the Sol Engine."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-passive-active-tail",
+    "question": "When was the Sol Engine launched by Nara Institute?",
+    "sentences": [
+      "Nara Institute launched the Sol Engine in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-passive-passive-front",
+    "question": "When was the Sol Engine launched by Nara Institute?",
+    "sentences": [
+      "In 1851, the Sol Engine was launched by Nara Institute."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-passive-passive-pre-predicate",
+    "question": "When was the Sol Engine launched by Nara Institute?",
+    "sentences": [
+      "the Sol Engine, in 1851, was launched by Nara Institute."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-passive-passive-post-predicate",
+    "question": "When was the Sol Engine launched by Nara Institute?",
+    "sentences": [
+      "the Sol Engine was launched in 1851 by Nara Institute."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "0-passive-passive-tail",
+    "question": "When was the Sol Engine launched by Nara Institute?",
+    "sentences": [
+      "the Sol Engine was launched by Nara Institute in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-active-active-front",
+    "question": "In what year did Selby Museum design the Amber Lens?",
+    "sentences": [
+      "In 1864, Selby Museum designed the Amber Lens."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-active-active-pre-predicate",
+    "question": "In what year did Selby Museum design the Amber Lens?",
+    "sentences": [
+      "Selby Museum, in 1864, designed the Amber Lens."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-active-active-post-predicate",
+    "question": "In what year did Selby Museum design the Amber Lens?",
+    "sentences": [
+      "Selby Museum designed in 1864 the Amber Lens."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-active-active-tail",
+    "question": "In what year did Selby Museum design the Amber Lens?",
+    "sentences": [
+      "Selby Museum designed the Amber Lens in 1864."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-active-passive-front",
+    "question": "In what year did Selby Museum design the Amber Lens?",
+    "sentences": [
+      "In 1864, the Amber Lens was designed by Selby Museum."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-active-passive-pre-predicate",
+    "question": "In what year did Selby Museum design the Amber Lens?",
+    "sentences": [
+      "the Amber Lens, in 1864, was designed by Selby Museum."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-active-passive-post-predicate",
+    "question": "In what year did Selby Museum design the Amber Lens?",
+    "sentences": [
+      "the Amber Lens was designed in 1864 by Selby Museum."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-active-passive-tail",
+    "question": "In what year did Selby Museum design the Amber Lens?",
+    "sentences": [
+      "the Amber Lens was designed by Selby Museum in 1864."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-passive-active-front",
+    "question": "When was the Amber Lens designed by Selby Museum?",
+    "sentences": [
+      "In 1864, Selby Museum designed the Amber Lens."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-passive-active-pre-predicate",
+    "question": "When was the Amber Lens designed by Selby Museum?",
+    "sentences": [
+      "Selby Museum, in 1864, designed the Amber Lens."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-passive-active-post-predicate",
+    "question": "When was the Amber Lens designed by Selby Museum?",
+    "sentences": [
+      "Selby Museum designed in 1864 the Amber Lens."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-passive-active-tail",
+    "question": "When was the Amber Lens designed by Selby Museum?",
+    "sentences": [
+      "Selby Museum designed the Amber Lens in 1864."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-passive-passive-front",
+    "question": "When was the Amber Lens designed by Selby Museum?",
+    "sentences": [
+      "In 1864, the Amber Lens was designed by Selby Museum."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-passive-passive-pre-predicate",
+    "question": "When was the Amber Lens designed by Selby Museum?",
+    "sentences": [
+      "the Amber Lens, in 1864, was designed by Selby Museum."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-passive-passive-post-predicate",
+    "question": "When was the Amber Lens designed by Selby Museum?",
+    "sentences": [
+      "the Amber Lens was designed in 1864 by Selby Museum."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "1-passive-passive-tail",
+    "question": "When was the Amber Lens designed by Selby Museum?",
+    "sentences": [
+      "the Amber Lens was designed by Selby Museum in 1864."
+    ],
+    "accepted": [
+      [
+        "1864",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-active-active-front",
+    "question": "In what year did Vale Works acquire the Pavo Atlas?",
+    "sentences": [
+      "In 1877, Vale Works acquired the Pavo Atlas."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-active-active-pre-predicate",
+    "question": "In what year did Vale Works acquire the Pavo Atlas?",
+    "sentences": [
+      "Vale Works, in 1877, acquired the Pavo Atlas."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-active-active-post-predicate",
+    "question": "In what year did Vale Works acquire the Pavo Atlas?",
+    "sentences": [
+      "Vale Works acquired in 1877 the Pavo Atlas."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-active-active-tail",
+    "question": "In what year did Vale Works acquire the Pavo Atlas?",
+    "sentences": [
+      "Vale Works acquired the Pavo Atlas in 1877."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-active-passive-front",
+    "question": "In what year did Vale Works acquire the Pavo Atlas?",
+    "sentences": [
+      "In 1877, the Pavo Atlas was acquired by Vale Works."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-active-passive-pre-predicate",
+    "question": "In what year did Vale Works acquire the Pavo Atlas?",
+    "sentences": [
+      "the Pavo Atlas, in 1877, was acquired by Vale Works."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-active-passive-post-predicate",
+    "question": "In what year did Vale Works acquire the Pavo Atlas?",
+    "sentences": [
+      "the Pavo Atlas was acquired in 1877 by Vale Works."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-active-passive-tail",
+    "question": "In what year did Vale Works acquire the Pavo Atlas?",
+    "sentences": [
+      "the Pavo Atlas was acquired by Vale Works in 1877."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-passive-active-front",
+    "question": "When was the Pavo Atlas acquired by Vale Works?",
+    "sentences": [
+      "In 1877, Vale Works acquired the Pavo Atlas."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-passive-active-pre-predicate",
+    "question": "When was the Pavo Atlas acquired by Vale Works?",
+    "sentences": [
+      "Vale Works, in 1877, acquired the Pavo Atlas."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-passive-active-post-predicate",
+    "question": "When was the Pavo Atlas acquired by Vale Works?",
+    "sentences": [
+      "Vale Works acquired in 1877 the Pavo Atlas."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-passive-active-tail",
+    "question": "When was the Pavo Atlas acquired by Vale Works?",
+    "sentences": [
+      "Vale Works acquired the Pavo Atlas in 1877."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-passive-passive-front",
+    "question": "When was the Pavo Atlas acquired by Vale Works?",
+    "sentences": [
+      "In 1877, the Pavo Atlas was acquired by Vale Works."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-passive-passive-pre-predicate",
+    "question": "When was the Pavo Atlas acquired by Vale Works?",
+    "sentences": [
+      "the Pavo Atlas, in 1877, was acquired by Vale Works."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-passive-passive-post-predicate",
+    "question": "When was the Pavo Atlas acquired by Vale Works?",
+    "sentences": [
+      "the Pavo Atlas was acquired in 1877 by Vale Works."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "2-passive-passive-tail",
+    "question": "When was the Pavo Atlas acquired by Vale Works?",
+    "sentences": [
+      "the Pavo Atlas was acquired by Vale Works in 1877."
+    ],
+    "accepted": [
+      [
+        "1877",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-active-active-front",
+    "question": "In what year did Kora Archive inspect the Vega Bridge?",
+    "sentences": [
+      "In 1890, Kora Archive inspected the Vega Bridge."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-active-active-pre-predicate",
+    "question": "In what year did Kora Archive inspect the Vega Bridge?",
+    "sentences": [
+      "Kora Archive, in 1890, inspected the Vega Bridge."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-active-active-post-predicate",
+    "question": "In what year did Kora Archive inspect the Vega Bridge?",
+    "sentences": [
+      "Kora Archive inspected in 1890 the Vega Bridge."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-active-active-tail",
+    "question": "In what year did Kora Archive inspect the Vega Bridge?",
+    "sentences": [
+      "Kora Archive inspected the Vega Bridge in 1890."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-active-passive-front",
+    "question": "In what year did Kora Archive inspect the Vega Bridge?",
+    "sentences": [
+      "In 1890, the Vega Bridge was inspected by Kora Archive."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-active-passive-pre-predicate",
+    "question": "In what year did Kora Archive inspect the Vega Bridge?",
+    "sentences": [
+      "the Vega Bridge, in 1890, was inspected by Kora Archive."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-active-passive-post-predicate",
+    "question": "In what year did Kora Archive inspect the Vega Bridge?",
+    "sentences": [
+      "the Vega Bridge was inspected in 1890 by Kora Archive."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-active-passive-tail",
+    "question": "In what year did Kora Archive inspect the Vega Bridge?",
+    "sentences": [
+      "the Vega Bridge was inspected by Kora Archive in 1890."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-passive-active-front",
+    "question": "When was the Vega Bridge inspected by Kora Archive?",
+    "sentences": [
+      "In 1890, Kora Archive inspected the Vega Bridge."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-passive-active-pre-predicate",
+    "question": "When was the Vega Bridge inspected by Kora Archive?",
+    "sentences": [
+      "Kora Archive, in 1890, inspected the Vega Bridge."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-passive-active-post-predicate",
+    "question": "When was the Vega Bridge inspected by Kora Archive?",
+    "sentences": [
+      "Kora Archive inspected in 1890 the Vega Bridge."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-passive-active-tail",
+    "question": "When was the Vega Bridge inspected by Kora Archive?",
+    "sentences": [
+      "Kora Archive inspected the Vega Bridge in 1890."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-passive-passive-front",
+    "question": "When was the Vega Bridge inspected by Kora Archive?",
+    "sentences": [
+      "In 1890, the Vega Bridge was inspected by Kora Archive."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-passive-passive-pre-predicate",
+    "question": "When was the Vega Bridge inspected by Kora Archive?",
+    "sentences": [
+      "the Vega Bridge, in 1890, was inspected by Kora Archive."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-passive-passive-post-predicate",
+    "question": "When was the Vega Bridge inspected by Kora Archive?",
+    "sentences": [
+      "the Vega Bridge was inspected in 1890 by Kora Archive."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "3-passive-passive-tail",
+    "question": "When was the Vega Bridge inspected by Kora Archive?",
+    "sentences": [
+      "the Vega Bridge was inspected by Kora Archive in 1890."
+    ],
+    "accepted": [
+      [
+        "1890",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-0-front",
+    "question": "When was the Rivo Device 0 designed?",
+    "sentences": [
+      "In 1961, the Rivo Device 0 was designed."
+    ],
+    "accepted": [
+      [
+        "1961",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-0-pre-predicate",
+    "question": "When was the Rivo Device 0 designed?",
+    "sentences": [
+      "the Rivo Device 0, in 1961, was designed."
+    ],
+    "accepted": [
+      [
+        "1961",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-0-tail",
+    "question": "When was the Rivo Device 0 designed?",
+    "sentences": [
+      "the Rivo Device 0 was designed in 1961."
+    ],
+    "accepted": [
+      [
+        "1961",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-1-front",
+    "question": "When was the Rivo Device 1 repaired?",
+    "sentences": [
+      "In 1962, the Rivo Device 1 was repaired."
+    ],
+    "accepted": [
+      [
+        "1962",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-1-pre-predicate",
+    "question": "When was the Rivo Device 1 repaired?",
+    "sentences": [
+      "the Rivo Device 1, in 1962, was repaired."
+    ],
+    "accepted": [
+      [
+        "1962",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-1-tail",
+    "question": "When was the Rivo Device 1 repaired?",
+    "sentences": [
+      "the Rivo Device 1 was repaired in 1962."
+    ],
+    "accepted": [
+      [
+        "1962",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-2-front",
+    "question": "When was the Rivo Device 2 launched?",
+    "sentences": [
+      "In 1963, the Rivo Device 2 was launched."
+    ],
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-2-pre-predicate",
+    "question": "When was the Rivo Device 2 launched?",
+    "sentences": [
+      "the Rivo Device 2, in 1963, was launched."
+    ],
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-2-tail",
+    "question": "When was the Rivo Device 2 launched?",
+    "sentences": [
+      "the Rivo Device 2 was launched in 1963."
+    ],
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-3-front",
+    "question": "When was the Rivo Device 3 approved?",
+    "sentences": [
+      "In 1964, the Rivo Device 3 was approved."
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-3-pre-predicate",
+    "question": "When was the Rivo Device 3 approved?",
+    "sentences": [
+      "the Rivo Device 3, in 1964, was approved."
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "patientonly-3-tail",
+    "question": "When was the Rivo Device 3 approved?",
+    "sentences": [
+      "the Rivo Device 3 was approved in 1964."
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "relative-0",
+    "question": "When was the Sora Device 0 designed by Celon Works 0?",
+    "sentences": [
+      "the Sora Device 0 was designed in 1860 by Celon Works 0, who supervised the work."
+    ],
+    "accepted": [
+      [
+        "1860",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "child-0",
+    "question": "When was the Sora Device 0 designed?",
+    "sentences": [
+      "the Sora Device 0, designed in 1860, is a landmark."
+    ],
+    "accepted": [
+      [
+        "1860",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "spatial-0",
+    "question": "When was the Sora Device 0 designed?",
+    "sentences": [
+      "the Sora Device 0 was designed at the workshop in 1860 by Celon Works 0."
+    ],
+    "accepted": [
+      [
+        "1860",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "relative-1",
+    "question": "When was the Sora Device 1 repaired by Celon Works 1?",
+    "sentences": [
+      "the Sora Device 1 was repaired in 1861 by Celon Works 1, who supervised the work."
+    ],
+    "accepted": [
+      [
+        "1861",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "child-1",
+    "question": "When was the Sora Device 1 repaired?",
+    "sentences": [
+      "the Sora Device 1, repaired in 1861, is a landmark."
+    ],
+    "accepted": [
+      [
+        "1861",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "spatial-1",
+    "question": "When was the Sora Device 1 repaired?",
+    "sentences": [
+      "the Sora Device 1 was repaired at the workshop in 1861 by Celon Works 1."
+    ],
+    "accepted": [
+      [
+        "1861",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "relative-2",
+    "question": "When was the Sora Device 2 launched by Celon Works 2?",
+    "sentences": [
+      "the Sora Device 2 was launched in 1862 by Celon Works 2, who supervised the work."
+    ],
+    "accepted": [
+      [
+        "1862",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "child-2",
+    "question": "When was the Sora Device 2 launched?",
+    "sentences": [
+      "the Sora Device 2, launched in 1862, is a landmark."
+    ],
+    "accepted": [
+      [
+        "1862",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "spatial-2",
+    "question": "When was the Sora Device 2 launched?",
+    "sentences": [
+      "the Sora Device 2 was launched at the workshop in 1862 by Celon Works 2."
+    ],
+    "accepted": [
+      [
+        "1862",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "relative-3",
+    "question": "When was the Sora Device 3 approved by Celon Works 3?",
+    "sentences": [
+      "the Sora Device 3 was approved in 1863 by Celon Works 3, who supervised the work."
+    ],
+    "accepted": [
+      [
+        "1863",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "child-3",
+    "question": "When was the Sora Device 3 approved?",
+    "sentences": [
+      "the Sora Device 3, approved in 1863, is a landmark."
+    ],
+    "accepted": [
+      [
+        "1863",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  },
+  {
+    "id": "spatial-3",
+    "question": "When was the Sora Device 3 approved?",
+    "sentences": [
+      "the Sora Device 3 was approved at the workshop in 1863 by Celon Works 3."
+    ],
+    "accepted": [
+      [
+        "1863",
+        0
+      ]
+    ],
+    "title": "controlled-seed",
+    "origin": "controlled"
+  }
+]

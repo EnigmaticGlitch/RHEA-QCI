@@ -1,0 +1,1129 @@
+[
+  {
+    "id": 0,
+    "family": "coord",
+    "baseline_answer": "1994",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "coord-second",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "shared",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "three",
+    "baseline_answer": "2003",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "subject-relative",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "relative-inner",
+    "baseline_answer": "1994",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "contrast",
+    "baseline_answer": "Emil",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "join",
+    "baseline_answer": "Flint City",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "conditional",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "disjunction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "quote",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "quote-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "ambiguous-coordination",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "nested-relative",
+    "baseline_answer": "2003",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "unsupported-branch",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "temporal",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "before",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "passive-shared-hazard",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "modal-scope-hazard",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "date-order-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "nested-quote",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "semicolons",
+    "baseline_answer": "2001",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "contrast-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p01",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "1972",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p02",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "1989",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p03",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "2007",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p04",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "Mercer City",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p05",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "1934",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p06",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p07",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p08",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p09",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p10",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "early nineteenth century",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p11",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "A series of droughts",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p12",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "Two",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p13",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p14",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "several years later",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p15",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "six",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p16",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p17",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p18",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p19",
+    "family": "fresh-authored-prose",
+    "baseline_answer": "1904",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": "p20",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "temporal-causal-absolute-period",
+    "baseline_answer": "the early nineteenth century",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 1,
+    "family": "temporal-causal-period-not-year",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 2,
+    "family": "temporal-causal-period-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 3,
+    "family": "temporal-causal-period-role-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 4,
+    "family": "temporal-causal-nominalization",
+    "baseline_answer": "early nineteenth century",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 5,
+    "family": "temporal-causal-nominalization-ambiguity",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "temporal-causal-relative-surface",
+    "baseline_answer": "three years later",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "temporal-causal-relative-year",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "temporal-causal-relative-cross-sentence",
+    "baseline_answer": "1983",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "temporal-causal-vague-offset",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "temporal-causal-vague-relative",
+    "baseline_answer": "several years later",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "temporal-causal-missing-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "temporal-causal-ambiguous-anchor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 13,
+    "family": "temporal-causal-relative-earlier",
+    "baseline_answer": "1978",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "temporal-causal-relative-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "temporal-causal-relative-confirmation",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "temporal-causal-scope-isolation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "temporal-causal-scope-with-anchor",
+    "baseline_answer": "1983",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "temporal-causal-scope-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 19,
+    "family": "temporal-causal-causal-force",
+    "baseline_answer": "Flooding",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "temporal-causal-causal-actor-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "temporal-causal-causal-object-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "temporal-causal-mere-sequence",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "temporal-causal-causal-because",
+    "baseline_answer": "the bridge collapsed",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 24,
+    "family": "temporal-causal-causal-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "temporal-causal-causal-modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "temporal-causal-causal-conditional",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 27,
+    "family": "temporal-causal-causal-quoted",
+    "baseline_answer": "Flooding",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "temporal-causal-causal-no-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "temporal-causal-causal-multiple",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "temporal-causal-causal-not-transitive",
+    "baseline_answer": "The closure",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 31,
+    "family": "temporal-causal-quantity-occupy",
+    "baseline_answer": "Five",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "temporal-causal-quantity-unit",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 33,
+    "family": "temporal-causal-quantity-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 34,
+    "family": "temporal-causal-quantity-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 35,
+    "family": "temporal-causal-quantity-modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 36,
+    "family": "temporal-causal-anchor-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 37,
+    "family": "temporal-causal-anchor-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 38,
+    "family": "temporal-causal-relative-chain",
+    "baseline_answer": "1985",
+    "baseline_citation": 2,
+    "baseline_correct": true
+  },
+  {
+    "id": 39,
+    "family": "temporal-causal-observation-not-event",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 40,
+    "family": "temporal-causal-relative-directional",
+    "baseline_answer": "several years later",
+    "baseline_citation": 0,
+    "baseline_correct": true
+  },
+  {
+    "id": 41,
+    "family": "temporal-causal-because-modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 42,
+    "family": "temporal-causal-cause-after",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 43,
+    "family": "temporal-causal-cause-negated-clause",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 44,
+    "family": "temporal-causal-one-year",
+    "baseline_answer": "1981",
+    "baseline_citation": 1,
+    "baseline_correct": true
+  },
+  {
+    "id": 45,
+    "family": "temporal-causal-same-sentence-anchor-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 46,
+    "family": "temporal-causal-same-sentence-event-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 47,
+    "family": "temporal-causal-same-sentence-anchor-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 48,
+    "family": "temporal-causal-recorded-not-occurrence",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 0,
+    "family": "identity-alias-actor",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 1,
+    "family": "identity-alias-query",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 2,
+    "family": "identity-alias-patient",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 3,
+    "family": "identity-alias-both",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 4,
+    "family": "identity-alias-chain",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 5,
+    "family": "identity-alias-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 6,
+    "family": "identity-alias-cycle",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 7,
+    "family": "identity-alias-negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 8,
+    "family": "identity-alias-role-swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "identity-alias-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "identity-alias-within-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 11,
+    "family": "identity-alias-negative-declaration",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "identity-pronoun-person",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 13,
+    "family": "identity-pronoun-organization",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 14,
+    "family": "identity-pronoun-ambiguous",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "identity-pronoun-untyped",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "identity-pronoun-cross-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 17,
+    "family": "identity-pronoun-gap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "identity-pronoun-relative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 19,
+    "family": "identity-event-initial",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 20,
+    "family": "identity-event-correction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 21,
+    "family": "identity-event-historical",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 22,
+    "family": "identity-event-chain",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 23,
+    "family": "identity-event-reordered",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 24,
+    "family": "identity-event-fork",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 25,
+    "family": "identity-event-missing",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 26,
+    "family": "identity-event-duplicate",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 27,
+    "family": "identity-event-id-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 28,
+    "family": "identity-event-role-change",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 29,
+    "family": "identity-event-cycle",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 30,
+    "family": "identity-event-scope",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 31,
+    "family": "identity-event-scope-dangling",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 32,
+    "family": "identity-event-unrelated",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 33,
+    "family": "identity-event-alias-correction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 34,
+    "family": "identity-event-asof-invalid",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 35,
+    "family": "identity-event-unmarked-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 36,
+    "family": "identity-event-two-occurrences",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 37,
+    "family": "identity-event-two-occurrences-id",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 38,
+    "family": "identity-dependent-correction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 39,
+    "family": "identity-dependent-historical",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 40,
+    "family": "identity-dependent-fork",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 41,
+    "family": "identity-dependent-contradiction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 42,
+    "family": "identity-unresolved-pronoun-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 43,
+    "family": "identity-distinct-event-overlap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 44,
+    "family": "identity-nested-scope-identity",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 45,
+    "family": "identity-historical-alias",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f01",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f02",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f03",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f04",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f05",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f06",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f07",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f08",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f09",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f10",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f11",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f12",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f13",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f14",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f15",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f16",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f17",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f18",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "f19",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "f20",
+    "family": "identity-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  }
+]

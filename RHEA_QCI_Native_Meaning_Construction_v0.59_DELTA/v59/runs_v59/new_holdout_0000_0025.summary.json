@@ -1,0 +1,39 @@
+{
+  "mode": "new_holdout",
+  "start": 0,
+  "stop": 25,
+  "code_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "adapter_sha256": "6e32174bab8773308ab8eda5981822d8c8b544d354716cafdc6b057900219c96",
+  "v58_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 25,
+  "families": {
+    "constructed-actor-negative-v59": {
+      "total": 11,
+      "before": 11,
+      "after": 11,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 46.55203636363636
+    },
+    "squad-preselected-followup-positive": {
+      "total": 14,
+      "before": 0,
+      "after": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 95.84489285714285
+    }
+  },
+  "before": 11,
+  "after": 11,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "peak_rss_kib": 1069176,
+  "mean_ms": 74.156,
+  "p95_ms": 67.5152
+}

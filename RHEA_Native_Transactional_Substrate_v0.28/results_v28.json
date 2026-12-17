@@ -1,0 +1,289 @@
+{
+  "checks": [
+    {
+      "name": "native state exceeds one native record limit",
+      "passed": true,
+      "detail": 1595417
+    },
+    {
+      "name": "no committed generation before first CAS",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "segmented payload exceeds native one-record size",
+      "passed": true,
+      "detail": {
+        "chunks": 7,
+        "bytes": 1595417
+      }
+    },
+    {
+      "name": "native captured full state exactly round-trips",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "segment substitution rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "segment tamper rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "missing committed segment fails closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wrong key rejects authenticated manifest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stale expected anchor rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "integrity failures leave trusted pointer unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: exact_checkpoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: native_history_restored",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: native_recursive_state_restored",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: qmf_reference",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate process: all_restored_held",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "chunk_0 abrupt termination observed",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "chunk_0 correct atomic anchor selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "chunk_0 complete prior or new native state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "manifest_durable abrupt termination observed",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "manifest_durable correct atomic anchor selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "manifest_durable complete prior or new native state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "before_cas abrupt termination observed",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "before_cas correct atomic anchor selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "before_cas complete prior or new native state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor_temp_synced abrupt termination observed",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "anchor_temp_synced correct atomic anchor selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor_temp_synced complete prior or new native state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor_renamed abrupt termination observed",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "anchor_renamed correct atomic anchor selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor_renamed complete prior or new native state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor_dir_synced abrupt termination observed",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "anchor_dir_synced correct atomic anchor selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor_dir_synced complete prior or new native state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "after_cas abrupt termination observed",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "after_cas correct atomic anchor selection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "after_cas complete prior or new native state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "concurrent writers exactly one CAS winner",
+      "passed": true,
+      "detail": [
+        0,
+        3
+      ]
+    },
+    {
+      "name": "concurrent CAS advances exactly one revision",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "winner checkpoint fully recoverable",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "historical anchor available separately",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "current anchor is not historical anchor",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "anchor rollback limitation reproduced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "orphan cleanup removes abandoned and losing writer objects",
+      "passed": true,
+      "detail": {
+        "retained": 40,
+        "removed": 33
+      }
+    },
+    {
+      "name": "orphan cleanup preserves active and historical states",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broken committed ancestry prevents garbage collection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "failed maintenance deletes nothing",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "authenticated_receipts": 46,
+  "faults": [
+    {
+      "phase": "chunk_0",
+      "committed": false,
+      "revision": 0
+    },
+    {
+      "phase": "manifest_durable",
+      "committed": false,
+      "revision": 0
+    },
+    {
+      "phase": "before_cas",
+      "committed": false,
+      "revision": 0
+    },
+    {
+      "phase": "anchor_temp_synced",
+      "committed": false,
+      "revision": 0
+    },
+    {
+      "phase": "anchor_renamed",
+      "committed": true,
+      "revision": 1
+    },
+    {
+      "phase": "anchor_dir_synced",
+      "committed": true,
+      "revision": 2
+    },
+    {
+      "phase": "after_cas",
+      "committed": true,
+      "revision": 3
+    }
+  ],
+  "initial_payload_bytes": 1595417,
+  "initial_chunks": 7,
+  "native_seconds": 0.1956966090001515,
+  "save_seconds": 0.20868458800032386,
+  "load_seconds": 0.12752317800004676,
+  "files": 41,
+  "final_revision": 4,
+  "notes": "RAM-backed process-termination tests, not power loss or hardware rollback protection"
+}

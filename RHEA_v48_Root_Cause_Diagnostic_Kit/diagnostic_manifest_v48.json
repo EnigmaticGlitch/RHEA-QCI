@@ -1,0 +1,14 @@
+{
+  "diagnose_v48.py": "ec0b84d2cf8bfe58665734da7206286342dd281dc4679f69c2e466c22dc52029",
+  "scope_currency_probe.py": "97b62e644bfc6a6cda541e690f9957a1826f65295d07d4ff8db6876cf244be1c",
+  "summarize_diagnostics.py": "8ff6ef8841b56813a2ab57d87a069c49312e61454a09a97197d087b696eb2c0f",
+  "authenticate_bundle.py": "288e6742ebec7d6f0422da3b1051e82865c1d7b2046896dc2f8e9e380b4e1ff0",
+  "diagnostic_ledger_v48.json": "3b445603bbfdc18433e825bf3d5b5c540cad5e54d746edd5995804422a54b4d6",
+  "diagnostic_receipts_v48.json": "5dadc9a6d80513dd8f6f48fe62007f43ab2faa6074ecade49566f3be9dd87733",
+  "diagnostic_provenance_v48.json": "53836d585f36392276868d556bed4c42f08e4bd436336c27a061e48563602ce1",
+  "scope_currency_probe_v48.json": "75d3a0f8732dadd3ee420d0f03ddff77aaf73b52410f8132bb141021b3720df1",
+  "diagnostic_summary_v48.json": "d2be61aaa97900b1766df63a64e5aaf069a140526847dbb557cf2d2fb5fa7153",
+  "review_notes_v48.json": "76f2928cbdd01712bf16fb38aab7e55c0ba29bc9df267081a75135db6b66b56e",
+  "failure_review_v48.csv": "f0058386a9818de0e67cbc7000944f2abd4942898d164e0fad28bed34c72410d",
+  "RHEA_v48_Root_Cause_Report.md": "6fa92f4bbc090524ea819de8c3d5903bd6b6a86563b137e72ec422f1dd5d8c39"
+}

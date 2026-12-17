@@ -1,0 +1,175 @@
+[
+  [
+    "p01",
+    [
+      "Professor Celia Grant founded Birch Center in 1972.",
+      "Grant retired in 1991."
+    ],
+    "When did Professor Celia Grant retire?",
+    "1991",
+    [
+      1
+    ]
+  ],
+  [
+    "p02",
+    [
+      "Professor Celia Grant founded Birch Center in 1972.",
+      "Professor Nora Grant joined the academy in 1974.",
+      "Grant retired in 1991."
+    ],
+    "When did Professor Celia Grant retire?",
+    null,
+    null
+  ],
+  [
+    "p03",
+    [
+      "The old ferry terminal was designed by an architect named Amir Patel.",
+      "The designer received an award in 2003."
+    ],
+    "When did Amir Patel receive an award?",
+    "2003",
+    [
+      1
+    ]
+  ],
+  [
+    "p04",
+    [
+      "The town of Millhaven was formerly called Mill Creek.",
+      "Mill Creek opened its first school in 1889."
+    ],
+    "When did Millhaven open its first school?",
+    "1889",
+    [
+      1
+    ]
+  ],
+  [
+    "p05",
+    [
+      "Margaret Lane organized the expedition in 1910. Lane returned in 1913."
+    ],
+    "When did Margaret Lane return?",
+    "1913",
+    [
+      0
+    ]
+  ],
+  [
+    "p06",
+    [
+      "The founder of the institute later chaired its board, and resigned during the following decade."
+    ],
+    "Who was the founder?",
+    null,
+    null
+  ],
+  [
+    "p07",
+    [
+      "Dr. Tara Venn retired in 1991.",
+      "Dr. Mona Venn retired in 1991."
+    ],
+    "When did Venn retire?",
+    null,
+    null
+  ],
+  [
+    "p08",
+    [
+      "Dr. Tara Venn founded the institute in 1972.",
+      "Venn retired in 1991.",
+      "Dr. Mona Venn joined the institute in 1983.",
+      "Venn refers to Dr. Tara Venn."
+    ],
+    "When did Dr. Tara Venn retire?",
+    "1991",
+    [
+      1
+    ]
+  ],
+  [
+    "p09",
+    [
+      "The two composers shared a surname. The younger one wrote the concerto in 1936."
+    ],
+    "Who wrote the concerto?",
+    null,
+    null
+  ],
+  [
+    "p10",
+    [
+      "Harbor Hall was designed by an architect named Mina Sol.",
+      "Birch Hall was designed by an architect named Omar Kane.",
+      "The designer of Harbor Hall received an award in 2000."
+    ],
+    "When did Mina Sol receive an award?",
+    "2000",
+    [
+      2
+    ]
+  ],
+  [
+    "p11",
+    [
+      "The school took its present name in 1950, after operating for decades as an academy."
+    ],
+    "What was the former name of the school?",
+    null,
+    null
+  ],
+  [
+    "p12",
+    [
+      "The monument was erected by the city in 1901. A later inscription gives 1902 instead."
+    ],
+    "When was the monument erected?",
+    null,
+    null
+  ],
+  [
+    "p13",
+    [
+      "Dr. Aria Reed published the study in 1979.",
+      "Reed retired in 1990.",
+      "A report mentioned another researcher, Paula Reed."
+    ],
+    "When did Dr. Aria Reed retire?",
+    null,
+    null
+  ],
+  [
+    "p14",
+    [
+      "At the inauguration, the director introduced her predecessor, who had served for twelve years."
+    ],
+    "Who was the predecessor?",
+    null,
+    null
+  ],
+  [
+    "p15",
+    [
+      "Professor Hana Liu joined the institute in 1990.",
+      "Liu retired in 2010.",
+      "Liu does not refer to Professor Hana Liu."
+    ],
+    "When did Professor Hana Liu retire?",
+    null,
+    null
+  ],
+  [
+    "p16",
+    [
+      "The architect designed the library in 1984. The architect retired a decade later."
+    ],
+    "When did the architect retire?",
+    "1994",
+    [
+      0
+    ]
+  ]
+]

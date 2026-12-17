@@ -1,0 +1,1324 @@
+{
+  "stats": {
+    "total": 30,
+    "query_plan": 16,
+    "plain_owned": 28,
+    "explicit_date": 23,
+    "annotated_partition": 0,
+    "isolated_atom": 0,
+    "raw_gold": 0,
+    "admitted_gold": 0,
+    "correct": 0,
+    "global envelope retained": 4,
+    "no query plan": 14,
+    "no dated atomic frame": 7,
+    "no explicit date adjunct": 4,
+    "no plain owned annotated claim": 1
+  },
+  "training_stratum": {
+    "total": 369,
+    "answerable": 244,
+    "query_plan": 230,
+    "partition": 5,
+    "raw_aligned": 2,
+    "gold_aligned": 2
+  },
+  "rows": [
+    {
+      "id": "572685d1f1498d1400e8e2a2",
+      "question": "When did Mark Woods leave ABC?",
+      "accepted": [
+        [
+          "June 30, 1951",
+          6
+        ],
+        [
+          "1951",
+          6
+        ]
+      ],
+      "annotated_sources": [
+        "Woods retained his position as president and CEO of ABC until December 1949, and was subsequently promoted to vice-chairman of the board before leaving ABC altogether on June 30, 1951."
+      ],
+      "stage": "global envelope retained",
+      "plans": 3,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 6,
+          "claim": [
+            0,
+            183
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "before",
+            "until"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5726ed12708984140094d645",
+      "question": "When was the FCC's sixth report and order released?",
+      "accepted": [
+        [
+          "1952",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In 1952, when the release of the FCC's Sixth Report and Order announced the end of its freeze on new station license applications, among the issues the Commission was slated to address was whether to approve the UPT-ABC merger."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "literal clause",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            226
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "when",
+            "whether"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "57274633dd62a815002e9a4f",
+      "question": "What year did the Financial Interest and Syndication rules result in ABC's decision to split ABC Films into two companies?",
+      "accepted": [
+        [
+          "1972",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "In 1972, the new rules resulted in the company's decision to split ABC Films into two separate companies: the existing Worldvision Enterprises, which would produce and distribute programming for U.S. syndication, and ABC Circle Films as a production unit."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 1,
+          "claim": [
+            0,
+            254
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 3
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "572838323acd2414000df737",
+      "question": "When did Doctor Who win an award for Best Drama Series?",
+      "accepted": [
+        [
+          "2006",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "The show has received recognition as one of Britain's finest television programmes, winning the 2006 British Academy Television Award for Best Drama Series and five consecutive (2005\u20132010) awards at the National Television Awards during Russell T Davies' tenure as executive producer."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "conflict or no support",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            283
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": false,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "572746d3dd62a815002e9a67",
+      "question": "When did the ban on cigarette advertising take effect for television networks?",
+      "accepted": [
+        [
+          "January 2, 1971",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In April 1970, Congress passed the Public Health Cigarette Smoking Act which banned cigarette advertising from all television and radio networks, including ABC, when it took effect on January 2, 1971."
+      ],
+      "stage": "global envelope retained",
+      "plans": 6,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            199
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "when"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "56f86680a6d7ea1400e175ce",
+      "question": "When did Luther write the Large Catechism?",
+      "accepted": [
+        [
+          "1529",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "In 1529, he wrote the Large Catechism, a manual for pastors and teachers, as well as a synopsis, the Small Catechism, to be memorised by the people themselves."
+      ],
+      "stage": "no dated atomic frame",
+      "plans": 3,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 1,
+          "claim": [
+            0,
+            158
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5729046aaf94a219006a9f4d",
+      "question": "When was Waruhiu Itote captured?",
+      "accepted": [
+        [
+          "15 January 1954",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "The capture of War\u0169hi\u0169 Itote (aka General China) on 15 January 1954 and the subsequent interrogation led to a better understanding of the Mau Mau command structure."
+      ],
+      "stage": "no dated atomic frame",
+      "plans": 1,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            163
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5726f0865951b619008f82e7",
+      "question": "When did ABC and Disney's television relationship lapse?",
+      "accepted": [
+        [
+          "1961",
+          3
+        ],
+        [
+          "1961",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In 1959, Walt Disney Productions, having improved its financial situation, had purchased ABC's shares in the Disneyland theme park for $7.5 million and initiated discussions to renew ABC's television contract for Walt Disney Presents, which was due to expire in 1961.",
+        "As a result, ABC and Disney's first television collaboration ended in 1961 (the network would resume its relationship with Disney in 1985, when the anthology series returned to the network for a three-season run as the Disney Sunday Movie until it lost the rights to NBC again in 1988; the Disney anthology series would return to ABC in 1996, following the company's purchase of the future Capital Cities/ABC, as The Wonderful World of Disney)."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            266
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        },
+        {
+          "source": 3,
+          "claim": [
+            0,
+            443
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "until",
+            "when"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "56e773fa00c9c71400d7714e",
+      "question": "When was the salary range listed valid for (month and year)?",
+      "accepted": [
+        [
+          "September 2007",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Salaries for Nursery, Primary and Secondary School teachers ranged from \u00a320,133 to \u00a341,004 in September 2007, although some salaries can go much higher depending on experience and extra responsibilities."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            202
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "although"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "56e0b94b7aa994140058e6b8",
+      "question": "In what year did Tesla die?",
+      "accepted": [
+        [
+          "1943",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Nikola Tesla (Serbian Cyrillic: \u041d\u0438\u043a\u043e\u043b\u0430 \u0422\u0435\u0441\u043b\u0430; 10 July 1856 \u2013 7 January 1943) was a Serbian American inventor, electrical engineer, mechanical engineer, physicist, and futurist best known for his contributions to the design of the modern alternating current (AC) electricity supply system."
+      ],
+      "stage": "no explicit date adjunct",
+      "plans": 1,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            287
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 3
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": false,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5727fc7f4b864d1900164160",
+      "question": "When did the BBC rebroadcast the first episode of Doctor Who?",
+      "accepted": [
+        [
+          "30 November 1963",
+          2
+        ]
+      ],
+      "annotated_sources": [
+        "The BBC believed that many viewers had missed this introduction to a new series due to the coverage of the assassination, as well as a series of power blackouts across the country, and they broadcast it again on 30 November 1963, just before episode two."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 2,
+          "claim": [
+            0,
+            253
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "before",
+            "believed"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5726934f5951b619008f771e",
+      "question": "When did the DFDS ferry service to Sweden case operation?",
+      "accepted": [
+        [
+          "end of October 2006",
+          1
+        ],
+        [
+          "the end of October 2006",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "The DFDS ferry service to Gothenburg, Sweden, ceased at the end of October 2006 \u2013 the company cited high fuel prices and new competition from low-cost air services as the cause \u2013 and their service to Bergen and Stavanger, Norway was terminated late 2008."
+      ],
+      "stage": "no explicit date adjunct",
+      "plans": 4,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 1,
+          "claim": [
+            0,
+            253
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 4
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": false,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5725ef6838643c19005acece",
+      "question": "When was the Skylab launched?",
+      "accepted": [
+        [
+          "1973",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "Dubbed Skylab, it was constructed complete on the ground rather than in space, and launched in 1973 using the two lower stages of a Saturn V."
+      ],
+      "stage": "no dated atomic frame",
+      "plans": 1,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 1,
+          "claim": [
+            0,
+            140
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "56e10f14e3433e1400422b5c",
+      "question": "When did Tesla claim to have built the weapon?",
+      "accepted": [
+        [
+          "1937",
+          0
+        ],
+        [
+          "In 1937",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In 1937, at a luncheon in his honor concerning the death ray, Tesla stated, \"But it is not an experiment ..."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": []
+    },
+    {
+      "id": "56f8094aa6d7ea1400e17394",
+      "question": "When were some of Luther's best-known works published?",
+      "accepted": [
+        [
+          "1520",
+          4
+        ],
+        [
+          "To the Christian Nobility of the German Nation, On the Babylonian Captivity of the Church, and On the Freedom of a Christian.",
+          4
+        ]
+      ],
+      "annotated_sources": [
+        "Three of his best-known works were published in 1520: To the Christian Nobility of the German Nation, On the Babylonian Captivity of the Church, and On the Freedom of a Christian."
+      ],
+      "stage": "no dated atomic frame",
+      "plans": 1,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 4,
+          "claim": [
+            0,
+            178
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5725d0e3271a42140099d236",
+      "question": "When did the launches of boilerplate CSMs occur in orbit?",
+      "accepted": [
+        [
+          "1964 and 1965",
+          2
+        ],
+        [
+          "1964",
+          2
+        ]
+      ],
+      "annotated_sources": [
+        "This was followed by five launches of boilerplate CSMs (designated AS-101 through AS-105) into orbit in 1964 and 1965."
+      ],
+      "stage": "no dated atomic frame",
+      "plans": 4,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 2,
+          "claim": [
+            0,
+            117
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "572913626aef051400154a31",
+      "question": "When was a vote help to ratify the change to the constitution?",
+      "accepted": [
+        [
+          "August 2010",
+          1
+        ],
+        [
+          "4 August 2010",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "A referendum to vote on the proposed constitution was held on 4 August 2010, and the new constitution passed by a wide margin."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 1,
+          "claim": [
+            0,
+            125
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "56f84485aef2371900625f71",
+      "question": "When did Luther broaden his attacks to include core Church doctrines?",
+      "accepted": [
+        [
+          "summer of 1521",
+          0
+        ],
+        [
+          "1521",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In the summer of 1521, Luther widened his target from individual pieties like indulgences and pilgrimages to doctrines at the heart of Church practices."
+      ],
+      "stage": "no explicit date adjunct",
+      "plans": 5,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            151
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": false,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "572698d7dd62a815002e8a9b",
+      "question": "In which year were the North and South Courts opened?",
+      "accepted": [
+        [
+          "Secretariat Wing",
+          9
+        ],
+        [
+          "June 1862",
+          7
+        ]
+      ],
+      "annotated_sources": [
+        "The North and South Courts, were then built, both of which opened by June 1862.",
+        "On the very northern edge of the site is situated the Secretariat Wing, also built in 1862 this houses the offices and board room etc. and is not open to the public."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 7,
+          "claim": [
+            0,
+            78
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": false,
+          "isolated_dated_atoms": []
+        },
+        {
+          "source": 9,
+          "claim": [
+            0,
+            164
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 3
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "57309d31396df91900096210",
+      "question": "When did the Methodist Protestant Church split from the Methodist Episcopal Church?",
+      "accepted": [
+        [
+          "1830",
+          1
+        ],
+        [
+          "In 1830",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "In 1830, the Methodist Protestant Church split from the Methodist Episcopal Church over the issue of laity having a voice and vote in the administration of the church, insisting that clergy should not be the only ones to have any determination in how the church was to be operated."
+      ],
+      "stage": "no dated atomic frame",
+      "plans": 6,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 1,
+          "claim": [
+            0,
+            280
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "56f86b44a6d7ea1400e175f6",
+      "question": "When was the Old Testament translation finished?",
+      "accepted": [
+        [
+          "1534",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Luther had published his German translation of the New Testament in 1522, and he and his collaborators completed the translation of the Old Testament in 1534, when the whole Bible was published."
+      ],
+      "stage": "global envelope retained",
+      "plans": 1,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            193
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "when"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "57268d02f1498d1400e8e37c",
+      "question": "In which year did the Royal College of Art gained full independence from the V&A?",
+      "accepted": [
+        [
+          "1949",
+          5
+        ]
+      ],
+      "annotated_sources": [
+        "This led to the transfer to the museum of the School of Design that had been founded in 1837 at Somerset House; after the transfer it was referred to as the Art School or Art Training School, later to become the Royal College of Art which finally achieved full independence in 1949."
+      ],
+      "stage": "global envelope retained",
+      "plans": 5,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 5,
+          "claim": [
+            0,
+            281
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "after"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "572805363acd2414000df26f",
+      "question": "What year was The Invasion originally shown?",
+      "accepted": [
+        [
+          "1968",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "The BBC, in conjunction with animation studio Cosgrove Hall, reconstructed the missing episodes 1 and 4 of The Invasion (1968), using remastered audio tracks and the comprehensive stage notes for the original filming, for the serial's DVD release in November 2006."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 1,
+          "claim": [
+            0,
+            263
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 3
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "56f7cdc2a6d7ea1400e1728e",
+      "question": "When was Martin Luther born?",
+      "accepted": [
+        [
+          "10 November 1483",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Martin Luther was born to Hans Luder (or Ludher, later Luther) and his wife Margarethe (n\u00e9e Lindemann) on 10 November 1483 in Eisleben, Saxony, then part of the Holy Roman Empire."
+      ],
+      "stage": "no dated atomic frame",
+      "plans": 1,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "compositional graph",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            178
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5726a21bf1498d1400e8e57a",
+      "question": "What year was Tem\u00fcjin, who became Genghis Khan, likely born?",
+      "accepted": [
+        [
+          "1162",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Tem\u00fcjin was probably born in 1162 in Del\u00fc\u00fcn Boldog, near Burkhan Khaldun mountain and the Onon and Kherlen rivers in modern-day northern Mongolia, not far from the current capital Ulaanbaatar."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            191
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 3
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "572825714b864d1900164590",
+      "question": "What year did TVOntario start showing Doctor Who episodes?",
+      "accepted": [
+        [
+          "1976",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "TVOntario picked up the show in 1976 beginning with The Three Doctors and aired each series (several years late) through to series 24 in 1991."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            141
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "57270676dd62a815002e97f2",
+      "question": "In which year was the The Forest tapestry created?",
+      "accepted": [
+        [
+          "1887",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "The collection has numerous examples of various types of textiles designed by William Morris, including, embroidery, woven fabrics, tapestries (Including 'The Forest' tapestry of 1887), rugs and carpets, as well as pattern books and paper designs."
+      ],
+      "stage": "no plain owned annotated claim",
+      "plans": 1,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": []
+    },
+    {
+      "id": "5725dc1638643c19005ace02",
+      "question": "When did the very first plugs-out test occur?",
+      "accepted": [
+        [
+          "January 27, 1967",
+          0
+        ],
+        [
+          "1967",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "The plugs-out test began on the morning of January 27, 1967, and immediately was plagued with problems."
+      ],
+      "stage": "no explicit date adjunct",
+      "plans": 4,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "discovery no proof",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 0,
+          "claim": [
+            0,
+            102
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": false,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "5730b776069b5314008322be",
+      "question": "In what year was Irene Elizabeth Stroud convicted in a church trial?",
+      "accepted": [
+        [
+          "2005",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "In 2005, clergy credentials were removed from Irene Elizabeth Stroud after she was convicted in a church trial of violating church law by engaging in a lesbian relationship; this conviction was later upheld by the Judicial Council, the highest court in the denomination."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 1,
+          "claim": [
+            0,
+            269
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "global-envelope-or-bound",
+            "attempts": 0
+          },
+          "global_envelope": true,
+          "envelope_terms": [
+            "after"
+          ],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    },
+    {
+      "id": "57283ce72ca10214002da14f",
+      "question": "In what year was Doctor Who rated the third greatest show of the 2000's?",
+      "accepted": [
+        [
+          "2009",
+          4
+        ]
+      ],
+      "annotated_sources": [
+        "In 2009, Doctor Who was voted the 3rd greatest show of the 2000s by Channel 4, behind Top Gear and The Apprentice."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "annotated_partition_count": 0,
+      "isolated_dated_atoms": 0,
+      "raw_aligned": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "answer_reason": "unsupported grammar",
+      "correct": false,
+      "source_diagnostics": [
+        {
+          "source": 4,
+          "claim": [
+            0,
+            113
+          ],
+          "partition": false,
+          "diagnostic": {
+            "reason": "partition-ambiguous-or-unresolved",
+            "attempts": 2
+          },
+          "global_envelope": false,
+          "envelope_terms": [],
+          "date_adjunct": true,
+          "isolated_dated_atoms": []
+        }
+      ]
+    }
+  ]
+}

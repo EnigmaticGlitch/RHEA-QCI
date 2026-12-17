@@ -1,0 +1,482 @@
+[
+  {
+    "id": "derived-f9f085f4b1829cad61a6",
+    "title": "Packet_switching",
+    "sentences": [
+      "The Very high-speed Backbone Network Service (vBNS) came on line in April 1995 as part of a National Science Foundation (NSF) sponsored project to provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States."
+    ],
+    "question": "What does NSF stand for?",
+    "accepted": [
+      [
+        "National Science Foundation",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-9190f71831a4906ea922",
+    "title": "European_Union_law",
+    "sentences": [
+      "The Social Chapter is a chapter of the 1997 Treaty of Amsterdam covering social policy issues in European Union law."
+    ],
+    "question": "What is The Social Chapter?",
+    "accepted": [
+      [
+        "a chapter of the 1997 Treaty of Amsterdam covering social policy issues in European Union law",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-945f1058064519423979",
+    "title": "European_Union_law",
+    "sentences": [
+      "In 1957 competition rules were included in the Treaty of Rome, also known as the EC Treaty, which established the European Economic Community (EEC)."
+    ],
+    "question": "What does EEC stand for?",
+    "accepted": [
+      [
+        "European Economic Community",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-6e5d271f7a849ce9e849",
+    "title": "Steam_engine",
+    "sentences": [
+      "Typical speeds are 3600 revolutions per minute (RPM) in the USA with 60 Hertz power, 3000 RPM in Europe and other countries with 50 Hertz electric power systems."
+    ],
+    "question": "What does RPM stand for?",
+    "accepted": [
+      [
+        "revolutions per minute",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-7764676d41f96e557ba6",
+    "title": "Southern_California",
+    "sentences": [
+      "Southern California's economy is diverse and one of the largest in the United States."
+    ],
+    "question": "What is the economy of Southern California?",
+    "accepted": [
+      [
+        "diverse and one of the largest in the United States",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-6a3b403ec7e3091699dd",
+    "title": "Packet_switching",
+    "sentences": [
+      "Telenet was the first FCC-licensed public data network in the United States."
+    ],
+    "question": "What was Telenet?",
+    "accepted": [
+      [
+        "the first FCC-licensed public data network in the United States",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-9f21afd8067193c28877",
+    "title": "Sky_(United_Kingdom)",
+    "sentences": [
+      "This extends to the Personal video recorder (PVR) offering (branded Sky+)."
+    ],
+    "question": "What does PVR stand for?",
+    "accepted": [
+      [
+        "Personal video recorder",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-22df3d4b201f411442f9",
+    "title": "Sky_(United_Kingdom)",
+    "sentences": [
+      "In the week before the launch, rumours started to surface that BSkyB was having supply issues with its set top box (STB) from manufacturer Thomson."
+    ],
+    "question": "What does STB stand for?",
+    "accepted": [
+      [
+        "set top box",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-184d467a2ec28e228834",
+    "title": "Jacksonville,_Florida",
+    "sentences": [
+      "Architect Henry John Klutho was a primary figure in the reconstruction of the city."
+    ],
+    "question": "What was Architect Henry John Klutho?",
+    "accepted": [
+      [
+        "a primary figure in the reconstruction of the city",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-8680c14b62c26e4f9e42",
+    "title": "University_of_Chicago",
+    "sentences": [
+      "Since 1963, the Festival of the Arts (FOTA) takes over campus for 7–10 days of exhibitions and interactive artistic endeavors."
+    ],
+    "question": "What does FOTA stand for?",
+    "accepted": [
+      [
+        "Festival of the Arts",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-9f8a42509270ceddda47",
+    "title": "Imperialism",
+    "sentences": [
+      "Bowman was the director of the American Geographical Society in 1914."
+    ],
+    "question": "What was Bowman?",
+    "accepted": [
+      [
+        "the director of the American Geographical Society in 1914",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-1a89db2dbd5220ef4bc8",
+    "title": "University_of_Chicago",
+    "sentences": [
+      "The Maroons compete in the NCAA's Division III as members of the University Athletic Association (UAA)."
+    ],
+    "question": "What does UAA stand for?",
+    "accepted": [
+      [
+        "University Athletic Association",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-426d48c7aaf2cceb256a",
+    "title": "Packet_switching",
+    "sentences": [
+      "National Science Foundation (NSF) that began operation in 1981."
+    ],
+    "question": "What does NSF stand for?",
+    "accepted": [
+      [
+        "National Science Foundation",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-f803d943e14c6b8ecd47",
+    "title": "Imperialism",
+    "sentences": [
+      "Imperialism is a type of advocacy of empire."
+    ],
+    "question": "What is Imperialism?",
+    "accepted": [
+      [
+        "a type of advocacy of empire",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-5c6842fb53344198c818",
+    "title": "Construction",
+    "sentences": [
+      "Dutch architect Janjaap Ruijssenaars's performative architecture 3D-printed building is scheduled to be built in 2014."
+    ],
+    "question": "What is the performative architecture 3D-printed building of Dutch architect Janjaap Ruijssenaars?",
+    "accepted": [
+      [
+        "scheduled to be built in 2014",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-532cc09b18dc373b1641",
+    "title": "Oxygen",
+    "sentences": [
+      "Oxygen is a chemical element with symbol O and atomic number 8."
+    ],
+    "question": "What is Oxygen?",
+    "accepted": [
+      [
+        "a chemical element with symbol O and atomic number 8",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-4e8a79911562fb0ebf96",
+    "title": "Southern_California",
+    "sentences": [
+      "Central business districts (CBD) include Downtown Los Angeles, Downtown San Diego, Downtown San Bernardino, Downtown Bakersfield, South Coast Metro and Downtown Riverside."
+    ],
+    "question": "What does CBD stand for?",
+    "accepted": [
+      [
+        "Central business districts",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-cd290bcf503005cace0c",
+    "title": "University_of_Chicago",
+    "sentences": [
+      "The university's competitive Model United Nations team was the top ranked team in North America in 2013-14 and 2014-2015."
+    ],
+    "question": "What was the competitive Model United Nations team of The university?",
+    "accepted": [
+      [
+        "the top ranked team in North America in 2013-14 and 2014-2015",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-c9bb9bfa54c06d7ae582",
+    "title": "Intergovernmental_Panel_on_Climate_Change",
+    "sentences": [
+      "The IPCC receives funding through the IPCC Trust Fund, established in 1989 by the United Nations Environment Programme (UNEP) and the World Meteorological Organization (WMO), Costs of the Secretary and of housing the secretariat are provided by the WMO, while UNEP meets the cost of the Depute Secretary."
+    ],
+    "question": "What does UNEP stand for?",
+    "accepted": [
+      [
+        "United Nations Environment Programme",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-102102289c5419e56af9",
+    "title": "Intergovernmental_Panel_on_Climate_Change",
+    "sentences": [
+      "The IPCC receives funding through the IPCC Trust Fund, established in 1989 by the United Nations Environment Programme (UNEP) and the World Meteorological Organization (WMO), Costs of the Secretary and of housing the secretariat are provided by the WMO, while UNEP meets the cost of the Depute Secretary."
+    ],
+    "question": "What does WMO stand for?",
+    "accepted": [
+      [
+        "World Meteorological Organization",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-a1cf899bf3c5ccc3f85a",
+    "title": "Packet_switching",
+    "sentences": [
+      "With initial support from the State of Michigan and the National Science Foundation (NSF), the packet-switched network was first demonstrated in December 1971 when an interactive host to host connection was made between the IBM mainframe computer systems at the University of Michigan in Ann Arbor and Wayne State University in Detroit."
+    ],
+    "question": "What does NSF stand for?",
+    "accepted": [
+      [
+        "National Science Foundation",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-746402de8a850cd77bd4",
+    "title": "Packet_switching",
+    "sentences": [
+      "The National Science Foundation Network (NSFNET) was a program of coordinated, evolving projects sponsored by the National Science Foundation (NSF) beginning in 1985 to promote advanced research and education networking in the United States."
+    ],
+    "question": "What does NSF stand for?",
+    "accepted": [
+      [
+        "National Science Foundation",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-47438180a4743130c250",
+    "title": "Intergovernmental_Panel_on_Climate_Change",
+    "sentences": [
+      "It was first established in 1988 by two United Nations organizations, the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP), and later endorsed by the United Nations General Assembly through Resolution 43/53."
+    ],
+    "question": "What does WMO stand for?",
+    "accepted": [
+      [
+        "World Meteorological Organization",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-b5c923710160748d853a",
+    "title": "Intergovernmental_Panel_on_Climate_Change",
+    "sentences": [
+      "It was first established in 1988 by two United Nations organizations, the World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP), and later endorsed by the United Nations General Assembly through Resolution 43/53."
+    ],
+    "question": "What does UNEP stand for?",
+    "accepted": [
+      [
+        "United Nations Environment Programme",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-f8c36b80399dbd53e86c",
+    "title": "European_Union_law",
+    "sentences": [
+      "The European Commission is the main executive body of the European Union."
+    ],
+    "question": "What is The European Commission?",
+    "accepted": [
+      [
+        "the main executive body of the European Union",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-7a0aed6495d1483602ee",
+    "title": "Southern_California",
+    "sentences": [
+      "Southern California is a major economic center for the state of California and the United States."
+    ],
+    "question": "What is Southern California?",
+    "accepted": [
+      [
+        "a major economic center for the state of California and the United States",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-d6fed89db8b334f7b595",
+    "title": "Steam_engine",
+    "sentences": [
+      "Mercury is the working fluid in the mercury vapor turbine."
+    ],
+    "question": "What is Mercury?",
+    "accepted": [
+      [
+        "the working fluid in the mercury vapor turbine",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-21c02c806747b2305ade",
+    "title": "Packet_switching",
+    "sentences": [
+      "However, X.25 and well as Frame Relay have been supplanted by the Internet Protocol (IP) at the network layer, and the Asynchronous Transfer Mode (ATM) and or versions of Multi-Protocol Label Switching (MPLS) at layer two."
+    ],
+    "question": "What does IP stand for?",
+    "accepted": [
+      [
+        "Internet Protocol",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-e2be099be526008633a2",
+    "title": "Packet_switching",
+    "sentences": [
+      "However, X.25 and well as Frame Relay have been supplanted by the Internet Protocol (IP) at the network layer, and the Asynchronous Transfer Mode (ATM) and or versions of Multi-Protocol Label Switching (MPLS) at layer two."
+    ],
+    "question": "What does ATM stand for?",
+    "accepted": [
+      [
+        "Asynchronous Transfer Mode",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-5c38e5f5f89ec0b606ea",
+    "title": "Intergovernmental_Panel_on_Climate_Change",
+    "sentences": [
+      "The IPCC Fourth Assessment Report (AR4) published in 2007 featured a graph showing 12 proxy based temperature reconstructions, including the three highlighted in the 2001 Third Assessment Report (TAR); Mann, Bradley & Hughes 1999 as before, Jones et al."
+    ],
+    "question": "What does TAR stand for?",
+    "accepted": [
+      [
+        "Third Assessment Report",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-1b49bddbf737f90ec799",
+    "title": "Packet_switching",
+    "sentences": [
+      "The User Datagram Protocol (UDP) is an example of a datagram protocol."
+    ],
+    "question": "What does UDP stand for?",
+    "accepted": [
+      [
+        "User Datagram Protocol",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  },
+  {
+    "id": "derived-970e2a8334fa20274362",
+    "title": "Normans",
+    "sentences": [
+      "Normandy was the site of several important developments in the history of classical music in the 11th century."
+    ],
+    "question": "What was Normandy?",
+    "accepted": [
+      [
+        "the site of several important developments in the history of classical music in the 11th century",
+        0
+      ]
+    ],
+    "origin": "natural-structural-derived"
+  }
+]

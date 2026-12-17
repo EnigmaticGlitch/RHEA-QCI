@@ -1,0 +1,1235 @@
+[
+  [
+    "poss-to-of-0",
+    [
+      "Maren Dove's storage capacity was 17 units."
+    ],
+    "What was the storage capacity of Maren Dove?",
+    "17 units",
+    [
+      0
+    ]
+  ],
+  [
+    "poss-wrong-0",
+    [
+      "Maren Dove's storage capacity was 17 units."
+    ],
+    "What was the storage capacity of Ochre City?",
+    null,
+    null
+  ],
+  [
+    "poss-property-0",
+    [
+      "Maren Dove's storage capacity was 17 units."
+    ],
+    "What was the cooling capacity of Maren Dove?",
+    null,
+    null
+  ],
+  [
+    "of-to-poss-0",
+    [
+      "The inventory of Maren Dove was 17 crates."
+    ],
+    "What was Maren Dove's inventory?",
+    "17 crates",
+    [
+      0
+    ]
+  ],
+  [
+    "of-to-poss-wrong-0",
+    [
+      "The inventory of Maren Dove was 17 crates."
+    ],
+    "What was Ochre City's inventory?",
+    null,
+    null
+  ],
+  [
+    "acronym-0",
+    [
+      "Maren Computing Office (MCO) opened a depot."
+    ],
+    "What does MCO stand for?",
+    "Maren Computing Office",
+    [
+      0
+    ]
+  ],
+  [
+    "acronym-wrong-0",
+    [
+      "Maren Computing Office (MCO) opened a depot."
+    ],
+    "What does XYZ stand for?",
+    null,
+    null
+  ],
+  [
+    "title-object-0",
+    [
+      "The engineer Maren Dove repaired Nacre Pavilion."
+    ],
+    "What did Maren Dove repair?",
+    "Nacre Pavilion",
+    [
+      0
+    ]
+  ],
+  [
+    "title-actor-swap-0",
+    [
+      "The engineer Maren Dove repaired Nacre Pavilion."
+    ],
+    "What did Ochre City repair?",
+    null,
+    null
+  ],
+  [
+    "pronoun-time-0",
+    [
+      "Maren Dove was a woman.",
+      "She repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    "1987",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-wrong-0",
+    [
+      "Maren Dove was a woman.",
+      "She repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Ochre City repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "pronoun-no-anchor-0",
+    [
+      "She repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "pronoun-ambiguous-0",
+    [
+      "Maren Dove was a woman and Ochre City was a woman.",
+      "She repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "pronoun-type-0",
+    [
+      "Maren Dove was a man.",
+      "She repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "pronoun-object-0",
+    [
+      "Maren Dove was a woman.",
+      "She repaired Nacre Pavilion."
+    ],
+    "What did Maren Dove repair?",
+    "Nacre Pavilion",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-object-wrong-0",
+    [
+      "Maren Dove was a woman.",
+      "She repaired Nacre Pavilion."
+    ],
+    "What did Ochre City repair?",
+    null,
+    null
+  ],
+  [
+    "when-0",
+    [
+      "The archive issued a record in 1987 when Maren Dove repaired Nacre Pavilion."
+    ],
+    "In which year did Maren Dove repaired Nacre Pavilion?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "when-predicate-0",
+    [
+      "The archive issued a record in 1987 when Maren Dove repaired Nacre Pavilion."
+    ],
+    "In which year did Maren Dove abandon Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "when-modified-0",
+    [
+      "The archive issued a record in 1987 when Maren Dove repaired Nacre Pavilion containing the exhibits."
+    ],
+    "In which year did Maren Dove repaired Nacre Pavilion?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "when-nonfactive-0",
+    [
+      "The archive would issue a record in 1987 if Maren Dove repaired Nacre Pavilion."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "when-modality-0",
+    [
+      "The archive planned a record in 1987 when Maren Dove repaired Nacre Pavilion."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "count-0",
+    [
+      "Maren Dove repaired 17 panels."
+    ],
+    "How many panels did Maren Dove repair?",
+    "17",
+    [
+      0
+    ]
+  ],
+  [
+    "count-category-0",
+    [
+      "Maren Dove repaired 17 panels."
+    ],
+    "How many wires did Maren Dove repair?",
+    null,
+    null
+  ],
+  [
+    "quantified-0",
+    [
+      "17 panels were stored in Nacre Pavilion."
+    ],
+    "How many panels were stored in Nacre Pavilion?",
+    "17",
+    [
+      0
+    ]
+  ],
+  [
+    "quantified-category-0",
+    [
+      "17 panels were stored in Nacre Pavilion."
+    ],
+    "How many wires were stored in Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "voice-agent-0",
+    [
+      "Nacre Pavilion was repaired by Maren Dove."
+    ],
+    "Who repaired Nacre Pavilion?",
+    "Maren Dove",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-swap-0",
+    [
+      "Nacre Pavilion was repaired by Maren Dove."
+    ],
+    "Who repaired Maren Dove?",
+    null,
+    null
+  ],
+  [
+    "voice-patient-0",
+    [
+      "Maren Dove repaired Nacre Pavilion."
+    ],
+    "What was repaired by Maren Dove?",
+    "Nacre Pavilion",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-patient-swap-0",
+    [
+      "Maren Dove repaired Nacre Pavilion."
+    ],
+    "What was repaired by Ochre City?",
+    null,
+    null
+  ],
+  [
+    "pronoun-quote-0",
+    [
+      "Nora said \u201cMaren Dove was a woman.\u201d",
+      "Nora said \u201cShe repaired Nacre Pavilion in 1987.\u201d"
+    ],
+    "According to Nora, In which year did Maren Dove repair Nacre Pavilion?",
+    "1987",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-leak-0",
+    [
+      "Nora said \u201cMaren Dove was a woman.\u201d",
+      "She repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "pronoun-scope-0",
+    [
+      "Maren Dove was a woman.",
+      "Nora said \u201cShe repaired Nacre Pavilion in 1987.\u201d"
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "pronoun-conflict-0",
+    [
+      "Maren Dove was a woman.",
+      "She repaired Nacre Pavilion in 1987.",
+      "She repaired Nacre Pavilion in 1988."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "pronoun-history-0",
+    [
+      "Maren Dove was a woman.",
+      "She repaired Nacre Pavilion in 1987.",
+      "She repaired Nacre Pavilion in 1988."
+    ],
+    "As of sentence 2, In which year did Maren Dove repair Nacre Pavilion?",
+    "1987",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-negation-0",
+    [
+      "Maren Dove was a woman.",
+      "She repaired Nacre Pavilion in 1987.",
+      "She did not repair Nacre Pavilion in 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "pronoun-later-anchor-0",
+    [
+      "Maren Dove was a woman.",
+      "Ochre City was a woman.",
+      "She repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "acronym-conflict-0",
+    [
+      "Maren Computing Office (MCO) opened a depot.",
+      "Mland Cland Oland (MCO) opened a depot."
+    ],
+    "What does MCO stand for?",
+    null,
+    null
+  ],
+  [
+    "acronym-quote-0",
+    [
+      "Nora said \u201cMaren Computing Office (MCO) opened a depot.\u201d"
+    ],
+    "According to Nora, what does MCO stand for?",
+    "Maren Computing Office",
+    [
+      0
+    ]
+  ],
+  [
+    "acronym-leak-0",
+    [
+      "Nora said \u201cMaren Computing Office (MCO) opened a depot.\u201d"
+    ],
+    "What does MCO stand for?",
+    null,
+    null
+  ],
+  [
+    "acronym-history-0",
+    [
+      "Maren Computing Office (MCO) opened a depot.",
+      "Mland Cland Oland (MCO) opened a depot."
+    ],
+    "As of sentence 1, what does MCO stand for?",
+    "Maren Computing Office",
+    [
+      0
+    ]
+  ],
+  [
+    "poss-to-of-1",
+    [
+      "Perrin Ash's storage capacity was 29 units."
+    ],
+    "What was the storage capacity of Perrin Ash?",
+    "29 units",
+    [
+      0
+    ]
+  ],
+  [
+    "poss-wrong-1",
+    [
+      "Perrin Ash's storage capacity was 29 units."
+    ],
+    "What was the storage capacity of Rowan Harbor?",
+    null,
+    null
+  ],
+  [
+    "poss-property-1",
+    [
+      "Perrin Ash's storage capacity was 29 units."
+    ],
+    "What was the cooling capacity of Perrin Ash?",
+    null,
+    null
+  ],
+  [
+    "of-to-poss-1",
+    [
+      "The inventory of Perrin Ash was 29 crates."
+    ],
+    "What was Perrin Ash's inventory?",
+    "29 crates",
+    [
+      0
+    ]
+  ],
+  [
+    "of-to-poss-wrong-1",
+    [
+      "The inventory of Perrin Ash was 29 crates."
+    ],
+    "What was Rowan Harbor's inventory?",
+    null,
+    null
+  ],
+  [
+    "acronym-1",
+    [
+      "Perrin Energy Laboratory (PEL) opened a depot."
+    ],
+    "What does PEL stand for?",
+    "Perrin Energy Laboratory",
+    [
+      0
+    ]
+  ],
+  [
+    "acronym-wrong-1",
+    [
+      "Perrin Energy Laboratory (PEL) opened a depot."
+    ],
+    "What does XYZ stand for?",
+    null,
+    null
+  ],
+  [
+    "title-object-1",
+    [
+      "The engineer Perrin Ash constructed Quartz Gallery."
+    ],
+    "What did Perrin Ash construct?",
+    "Quartz Gallery",
+    [
+      0
+    ]
+  ],
+  [
+    "title-actor-swap-1",
+    [
+      "The engineer Perrin Ash constructed Quartz Gallery."
+    ],
+    "What did Rowan Harbor construct?",
+    null,
+    null
+  ],
+  [
+    "pronoun-time-1",
+    [
+      "Perrin Ash was a man.",
+      "He constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    "1998",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-wrong-1",
+    [
+      "Perrin Ash was a man.",
+      "He constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Rowan Harbor construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "pronoun-no-anchor-1",
+    [
+      "He constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "pronoun-ambiguous-1",
+    [
+      "Perrin Ash was a man and Rowan Harbor was a man.",
+      "He constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "pronoun-type-1",
+    [
+      "Perrin Ash was a woman.",
+      "He constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "pronoun-object-1",
+    [
+      "Perrin Ash was a man.",
+      "He constructed Quartz Gallery."
+    ],
+    "What did Perrin Ash construct?",
+    "Quartz Gallery",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-object-wrong-1",
+    [
+      "Perrin Ash was a man.",
+      "He constructed Quartz Gallery."
+    ],
+    "What did Rowan Harbor construct?",
+    null,
+    null
+  ],
+  [
+    "when-1",
+    [
+      "The archive issued a record in 1998 when Perrin Ash constructed Quartz Gallery."
+    ],
+    "In which year did Perrin Ash constructed Quartz Gallery?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "when-predicate-1",
+    [
+      "The archive issued a record in 1998 when Perrin Ash constructed Quartz Gallery."
+    ],
+    "In which year did Perrin Ash abandon Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "when-modified-1",
+    [
+      "The archive issued a record in 1998 when Perrin Ash constructed Quartz Gallery containing the exhibits."
+    ],
+    "In which year did Perrin Ash constructed Quartz Gallery?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "when-nonfactive-1",
+    [
+      "The archive would issue a record in 1998 if Perrin Ash constructed Quartz Gallery."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "when-modality-1",
+    [
+      "The archive planned a record in 1998 when Perrin Ash constructed Quartz Gallery."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "count-1",
+    [
+      "Perrin Ash constructed 29 panels."
+    ],
+    "How many panels did Perrin Ash construct?",
+    "29",
+    [
+      0
+    ]
+  ],
+  [
+    "count-category-1",
+    [
+      "Perrin Ash constructed 29 panels."
+    ],
+    "How many wires did Perrin Ash construct?",
+    null,
+    null
+  ],
+  [
+    "quantified-1",
+    [
+      "29 panels were stored in Quartz Gallery."
+    ],
+    "How many panels were stored in Quartz Gallery?",
+    "29",
+    [
+      0
+    ]
+  ],
+  [
+    "quantified-category-1",
+    [
+      "29 panels were stored in Quartz Gallery."
+    ],
+    "How many wires were stored in Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "voice-agent-1",
+    [
+      "Quartz Gallery was constructed by Perrin Ash."
+    ],
+    "Who constructed Quartz Gallery?",
+    "Perrin Ash",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-swap-1",
+    [
+      "Quartz Gallery was constructed by Perrin Ash."
+    ],
+    "Who constructed Perrin Ash?",
+    null,
+    null
+  ],
+  [
+    "voice-patient-1",
+    [
+      "Perrin Ash constructed Quartz Gallery."
+    ],
+    "What was constructed by Perrin Ash?",
+    "Quartz Gallery",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-patient-swap-1",
+    [
+      "Perrin Ash constructed Quartz Gallery."
+    ],
+    "What was constructed by Rowan Harbor?",
+    null,
+    null
+  ],
+  [
+    "pronoun-quote-1",
+    [
+      "Nora said \u201cPerrin Ash was a man.\u201d",
+      "Nora said \u201cHe constructed Quartz Gallery in 1998.\u201d"
+    ],
+    "According to Nora, In which year did Perrin Ash construct Quartz Gallery?",
+    "1998",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-leak-1",
+    [
+      "Nora said \u201cPerrin Ash was a man.\u201d",
+      "He constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "pronoun-scope-1",
+    [
+      "Perrin Ash was a man.",
+      "Nora said \u201cHe constructed Quartz Gallery in 1998.\u201d"
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "pronoun-conflict-1",
+    [
+      "Perrin Ash was a man.",
+      "He constructed Quartz Gallery in 1998.",
+      "He constructed Quartz Gallery in 1999."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "pronoun-history-1",
+    [
+      "Perrin Ash was a man.",
+      "He constructed Quartz Gallery in 1998.",
+      "He constructed Quartz Gallery in 1999."
+    ],
+    "As of sentence 2, In which year did Perrin Ash construct Quartz Gallery?",
+    "1998",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-negation-1",
+    [
+      "Perrin Ash was a man.",
+      "He constructed Quartz Gallery in 1998.",
+      "He did not construct Quartz Gallery in 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "pronoun-later-anchor-1",
+    [
+      "Perrin Ash was a man.",
+      "Rowan Harbor was a man.",
+      "He constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "acronym-conflict-1",
+    [
+      "Perrin Energy Laboratory (PEL) opened a depot.",
+      "Pland Eland Lland (PEL) opened a depot."
+    ],
+    "What does PEL stand for?",
+    null,
+    null
+  ],
+  [
+    "acronym-quote-1",
+    [
+      "Nora said \u201cPerrin Energy Laboratory (PEL) opened a depot.\u201d"
+    ],
+    "According to Nora, what does PEL stand for?",
+    "Perrin Energy Laboratory",
+    [
+      0
+    ]
+  ],
+  [
+    "acronym-leak-1",
+    [
+      "Nora said \u201cPerrin Energy Laboratory (PEL) opened a depot.\u201d"
+    ],
+    "What does PEL stand for?",
+    null,
+    null
+  ],
+  [
+    "acronym-history-1",
+    [
+      "Perrin Energy Laboratory (PEL) opened a depot.",
+      "Pland Eland Lland (PEL) opened a depot."
+    ],
+    "As of sentence 1, what does PEL stand for?",
+    "Perrin Energy Laboratory",
+    [
+      0
+    ]
+  ],
+  [
+    "poss-to-of-2",
+    [
+      "Soren Gale's storage capacity was 43 units."
+    ],
+    "What was the storage capacity of Soren Gale?",
+    "43 units",
+    [
+      0
+    ]
+  ],
+  [
+    "poss-wrong-2",
+    [
+      "Soren Gale's storage capacity was 43 units."
+    ],
+    "What was the storage capacity of Umber Village?",
+    null,
+    null
+  ],
+  [
+    "poss-property-2",
+    [
+      "Soren Gale's storage capacity was 43 units."
+    ],
+    "What was the cooling capacity of Soren Gale?",
+    null,
+    null
+  ],
+  [
+    "of-to-poss-2",
+    [
+      "The inventory of Soren Gale was 43 crates."
+    ],
+    "What was Soren Gale's inventory?",
+    "43 crates",
+    [
+      0
+    ]
+  ],
+  [
+    "of-to-poss-wrong-2",
+    [
+      "The inventory of Soren Gale was 43 crates."
+    ],
+    "What was Umber Village's inventory?",
+    null,
+    null
+  ],
+  [
+    "acronym-2",
+    [
+      "Soren Materials Bureau (SMB) opened a depot."
+    ],
+    "What does SMB stand for?",
+    "Soren Materials Bureau",
+    [
+      0
+    ]
+  ],
+  [
+    "acronym-wrong-2",
+    [
+      "Soren Materials Bureau (SMB) opened a depot."
+    ],
+    "What does XYZ stand for?",
+    null,
+    null
+  ],
+  [
+    "title-object-2",
+    [
+      "The engineer Soren Gale renovated Topaz Archive."
+    ],
+    "What did Soren Gale renovate?",
+    "Topaz Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "title-actor-swap-2",
+    [
+      "The engineer Soren Gale renovated Topaz Archive."
+    ],
+    "What did Umber Village renovate?",
+    null,
+    null
+  ],
+  [
+    "pronoun-time-2",
+    [
+      "Soren Gale was a company.",
+      "It renovated Topaz Archive in 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    "2009",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-wrong-2",
+    [
+      "Soren Gale was a company.",
+      "It renovated Topaz Archive in 2009."
+    ],
+    "In which year did Umber Village renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "pronoun-no-anchor-2",
+    [
+      "It renovated Topaz Archive in 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "pronoun-ambiguous-2",
+    [
+      "Soren Gale was a company and Umber Village was a company.",
+      "It renovated Topaz Archive in 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "pronoun-type-2",
+    [
+      "Soren Gale was a man.",
+      "It renovated Topaz Archive in 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "pronoun-object-2",
+    [
+      "Soren Gale was a company.",
+      "It renovated Topaz Archive."
+    ],
+    "What did Soren Gale renovate?",
+    "Topaz Archive",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-object-wrong-2",
+    [
+      "Soren Gale was a company.",
+      "It renovated Topaz Archive."
+    ],
+    "What did Umber Village renovate?",
+    null,
+    null
+  ],
+  [
+    "when-2",
+    [
+      "The archive issued a record in 2009 when Soren Gale renovated Topaz Archive."
+    ],
+    "In which year did Soren Gale renovated Topaz Archive?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "when-predicate-2",
+    [
+      "The archive issued a record in 2009 when Soren Gale renovated Topaz Archive."
+    ],
+    "In which year did Soren Gale abandon Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "when-modified-2",
+    [
+      "The archive issued a record in 2009 when Soren Gale renovated Topaz Archive containing the exhibits."
+    ],
+    "In which year did Soren Gale renovated Topaz Archive?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "when-nonfactive-2",
+    [
+      "The archive would issue a record in 2009 if Soren Gale renovated Topaz Archive."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "when-modality-2",
+    [
+      "The archive planned a record in 2009 when Soren Gale renovated Topaz Archive."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "count-2",
+    [
+      "Soren Gale renovated 43 panels."
+    ],
+    "How many panels did Soren Gale renovate?",
+    "43",
+    [
+      0
+    ]
+  ],
+  [
+    "count-category-2",
+    [
+      "Soren Gale renovated 43 panels."
+    ],
+    "How many wires did Soren Gale renovate?",
+    null,
+    null
+  ],
+  [
+    "quantified-2",
+    [
+      "43 panels were stored in Topaz Archive."
+    ],
+    "How many panels were stored in Topaz Archive?",
+    "43",
+    [
+      0
+    ]
+  ],
+  [
+    "quantified-category-2",
+    [
+      "43 panels were stored in Topaz Archive."
+    ],
+    "How many wires were stored in Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "voice-agent-2",
+    [
+      "Topaz Archive was renovated by Soren Gale."
+    ],
+    "Who renovated Topaz Archive?",
+    "Soren Gale",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-swap-2",
+    [
+      "Topaz Archive was renovated by Soren Gale."
+    ],
+    "Who renovated Soren Gale?",
+    null,
+    null
+  ],
+  [
+    "voice-patient-2",
+    [
+      "Soren Gale renovated Topaz Archive."
+    ],
+    "What was renovated by Soren Gale?",
+    "Topaz Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-patient-swap-2",
+    [
+      "Soren Gale renovated Topaz Archive."
+    ],
+    "What was renovated by Umber Village?",
+    null,
+    null
+  ],
+  [
+    "pronoun-quote-2",
+    [
+      "Nora said \u201cSoren Gale was a company.\u201d",
+      "Nora said \u201cIt renovated Topaz Archive in 2009.\u201d"
+    ],
+    "According to Nora, In which year did Soren Gale renovate Topaz Archive?",
+    "2009",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-leak-2",
+    [
+      "Nora said \u201cSoren Gale was a company.\u201d",
+      "It renovated Topaz Archive in 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "pronoun-scope-2",
+    [
+      "Soren Gale was a company.",
+      "Nora said \u201cIt renovated Topaz Archive in 2009.\u201d"
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "pronoun-conflict-2",
+    [
+      "Soren Gale was a company.",
+      "It renovated Topaz Archive in 2009.",
+      "It renovated Topaz Archive in 2010."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "pronoun-history-2",
+    [
+      "Soren Gale was a company.",
+      "It renovated Topaz Archive in 2009.",
+      "It renovated Topaz Archive in 2010."
+    ],
+    "As of sentence 2, In which year did Soren Gale renovate Topaz Archive?",
+    "2009",
+    [
+      1
+    ]
+  ],
+  [
+    "pronoun-negation-2",
+    [
+      "Soren Gale was a company.",
+      "It renovated Topaz Archive in 2009.",
+      "It did not renovate Topaz Archive in 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "pronoun-later-anchor-2",
+    [
+      "Soren Gale was a company.",
+      "Umber Village was a company.",
+      "It renovated Topaz Archive in 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "acronym-conflict-2",
+    [
+      "Soren Materials Bureau (SMB) opened a depot.",
+      "Sland Mland Bland (SMB) opened a depot."
+    ],
+    "What does SMB stand for?",
+    null,
+    null
+  ],
+  [
+    "acronym-quote-2",
+    [
+      "Nora said \u201cSoren Materials Bureau (SMB) opened a depot.\u201d"
+    ],
+    "According to Nora, what does SMB stand for?",
+    "Soren Materials Bureau",
+    [
+      0
+    ]
+  ],
+  [
+    "acronym-leak-2",
+    [
+      "Nora said \u201cSoren Materials Bureau (SMB) opened a depot.\u201d"
+    ],
+    "What does SMB stand for?",
+    null,
+    null
+  ],
+  [
+    "acronym-history-2",
+    [
+      "Soren Materials Bureau (SMB) opened a depot.",
+      "Sland Mland Bland (SMB) opened a depot."
+    ],
+    "As of sentence 1, what does SMB stand for?",
+    "Soren Materials Bureau",
+    [
+      0
+    ]
+  ]
+]

@@ -1,0 +1,14 @@
+{
+  "exact_source_offsets": true,
+  "honorific_not_split": true,
+  "nested_scope_preserved": true,
+  "scope_leak_rejected": true,
+  "same_source_join_retains_both_spans": true,
+  "cross_source_anchor": true,
+  "revision_chain": true,
+  "revision_fork_revokes": true,
+  "historical_source_prefix": true,
+  "duplicate_repair_no_root_change": true,
+  "ordered_evidence_anchor": true,
+  "ambiguous_event_correction": true
+}

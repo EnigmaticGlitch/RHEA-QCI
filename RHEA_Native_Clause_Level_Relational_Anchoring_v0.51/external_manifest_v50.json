@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v2.0.json",
+  "source_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "license": "SQuAD 2.0, Rajpurkar, Jia, Liang; CC BY-SA 4.0; https://rajpurkar.github.io/SQuAD-explorer/",
+  "selection": "SHA256 v50:id unused excluded-topic pool, V44 excluded training topics; full 17 excluded topics; overlap screen against prior evaluated and training sources; max 60/class and 6/class/topic",
+  "pool_sha256": "f91f0619d490352443f890b8401bb70e03a2db23346b8d85b1d02bd66ca65e78",
+  "cases_sha256": "fb2964a5e5e218958166cdcedbf077e055188bff595d28a70237f96208d7ab73",
+  "answerable": 60,
+  "unanswerable": 60,
+  "topics": 12,
+  "excluded": {
+    "overlap": 2603
+  },
+  "gate": {
+    "candidate_recall_min": 0.8,
+    "correct_cited_min": 6,
+    "unsupported_max": 0,
+    "inherited_losses_max": 0,
+    "control_failures_max": 0
+  },
+  "engine_sha256": "a850c202881fedb98ccdd5e78a0d3148e735af4bd3d72e7291bc6bb7c22e1f59",
+  "seed_sha256": "6f6b633e57bad2547cb9a0482be4b3d0e5d2b978ea994351a1619c87c25255f0",
+  "control_sha256": "0fb2ec2832cd0224fccb0c8cbdf1960e81de95a9c8eef0c6273d697c36605cd4",
+  "rulebook_sha256": "4368b2725f8320f1d12da4c46ec73462187d75cf82d0f4306eaa30d1a3081272"
+}

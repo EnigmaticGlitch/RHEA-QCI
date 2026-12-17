@@ -1,0 +1,690 @@
+[
+  [
+    "underwriting-transfer",
+    [
+      "Financial backing for Dorion Project came from Harbor Cooperative."
+    ],
+    "Which institution underwrote Dorion Project?",
+    "Harbor Cooperative",
+    [
+      0
+    ]
+  ],
+  [
+    "underwriting-wrong-anchor",
+    [
+      "Financial backing for Alder Expedition came from Harbor Cooperative."
+    ],
+    "Which institution underwrote Dorion Project?",
+    null,
+    null
+  ],
+  [
+    "underwriting-wrong-slot",
+    [
+      "Financial backing for Harbor Cooperative came from Dorion Project."
+    ],
+    "Which institution underwrote Dorion Project?",
+    null,
+    null
+  ],
+  [
+    "underwriting-conflict",
+    [
+      "Financial backing for Dorion Project came from Harbor Cooperative.",
+      "Financial backing for Dorion Project came from East Trust."
+    ],
+    "Which institution underwrote Dorion Project?",
+    null,
+    null
+  ],
+  [
+    "underwriting-duplicate",
+    [
+      "Financial backing for Dorion Project came from Harbor Cooperative.",
+      "Financial backing for Dorion Project came from Harbor Cooperative."
+    ],
+    "Which institution underwrote Dorion Project?",
+    "Harbor Cooperative",
+    [
+      0
+    ]
+  ],
+  [
+    "underwriting-historical",
+    [
+      "Financial backing for Dorion Project came from Harbor Cooperative.",
+      "Financial backing for Dorion Project came from East Trust."
+    ],
+    "As of sentence 1, Which institution underwrote Dorion Project?",
+    "Harbor Cooperative",
+    [
+      0
+    ]
+  ],
+  [
+    "underwriting-scope",
+    [
+      "Nora said \u201cFinancial backing for Dorion Project came from Harbor Cooperative.\u201d"
+    ],
+    "According to Nora, Which institution underwrote Dorion Project?",
+    "Harbor Cooperative",
+    [
+      0
+    ]
+  ],
+  [
+    "underwriting-scope-leak",
+    [
+      "Nora said \u201cFinancial backing for Dorion Project came from Harbor Cooperative.\u201d"
+    ],
+    "Which institution underwrote Dorion Project?",
+    null,
+    null
+  ],
+  [
+    "underwriting-negated",
+    [
+      "Financial backing for Dorion Project came from Harbor Cooperative.",
+      "Financial backing for Dorion Project did not come from East Trust."
+    ],
+    "Which institution underwrote Dorion Project?",
+    null,
+    null
+  ],
+  [
+    "underwriting-alternative",
+    [
+      "Financial backing for Dorion Project came from Harbor Cooperative.",
+      "An alternative account gives another value instead."
+    ],
+    "Which institution underwrote Dorion Project?",
+    null,
+    null
+  ],
+  [
+    "designation-transfer",
+    [
+      "The informal designation for Dorion Capsule was Osprey."
+    ],
+    "What nickname was assigned to Dorion Capsule?",
+    "Osprey",
+    [
+      0
+    ]
+  ],
+  [
+    "designation-wrong-anchor",
+    [
+      "The informal designation for Alder Vessel was Osprey."
+    ],
+    "What nickname was assigned to Dorion Capsule?",
+    null,
+    null
+  ],
+  [
+    "designation-wrong-slot",
+    [
+      "The informal designation for Osprey was Dorion Capsule."
+    ],
+    "What nickname was assigned to Dorion Capsule?",
+    null,
+    null
+  ],
+  [
+    "designation-conflict",
+    [
+      "The informal designation for Dorion Capsule was Osprey.",
+      "The informal designation for Dorion Capsule was Bluebird."
+    ],
+    "What nickname was assigned to Dorion Capsule?",
+    null,
+    null
+  ],
+  [
+    "designation-duplicate",
+    [
+      "The informal designation for Dorion Capsule was Osprey.",
+      "The informal designation for Dorion Capsule was Osprey."
+    ],
+    "What nickname was assigned to Dorion Capsule?",
+    "Osprey",
+    [
+      0
+    ]
+  ],
+  [
+    "designation-historical",
+    [
+      "The informal designation for Dorion Capsule was Osprey.",
+      "The informal designation for Dorion Capsule was Bluebird."
+    ],
+    "As of sentence 1, What nickname was assigned to Dorion Capsule?",
+    "Osprey",
+    [
+      0
+    ]
+  ],
+  [
+    "designation-scope",
+    [
+      "Nora said \u201cThe informal designation for Dorion Capsule was Osprey.\u201d"
+    ],
+    "According to Nora, What nickname was assigned to Dorion Capsule?",
+    "Osprey",
+    [
+      0
+    ]
+  ],
+  [
+    "designation-scope-leak",
+    [
+      "Nora said \u201cThe informal designation for Dorion Capsule was Osprey.\u201d"
+    ],
+    "What nickname was assigned to Dorion Capsule?",
+    null,
+    null
+  ],
+  [
+    "designation-negated",
+    [
+      "The informal designation for Dorion Capsule was Osprey.",
+      "The informal designation for Dorion Capsule was not Bluebird."
+    ],
+    "What nickname was assigned to Dorion Capsule?",
+    null,
+    null
+  ],
+  [
+    "designation-alternative",
+    [
+      "The informal designation for Dorion Capsule was Osprey.",
+      "An alternative account gives another value instead."
+    ],
+    "What nickname was assigned to Dorion Capsule?",
+    null,
+    null
+  ],
+  [
+    "inauguration-transfer",
+    [
+      "Operational commencement for Dorion Terminal occurred in 1991."
+    ],
+    "When did Dorion Terminal commence operations?",
+    "1991",
+    [
+      0
+    ]
+  ],
+  [
+    "inauguration-wrong-anchor",
+    [
+      "Operational commencement for Alder Station occurred in 1991."
+    ],
+    "When did Dorion Terminal commence operations?",
+    null,
+    null
+  ],
+  [
+    "inauguration-wrong-slot",
+    [
+      "Operational commencement for 1991 occurred in Dorion Terminal."
+    ],
+    "When did Dorion Terminal commence operations?",
+    null,
+    null
+  ],
+  [
+    "inauguration-conflict",
+    [
+      "Operational commencement for Dorion Terminal occurred in 1991.",
+      "Operational commencement for Dorion Terminal occurred in 1981."
+    ],
+    "When did Dorion Terminal commence operations?",
+    null,
+    null
+  ],
+  [
+    "inauguration-duplicate",
+    [
+      "Operational commencement for Dorion Terminal occurred in 1991.",
+      "Operational commencement for Dorion Terminal occurred in 1991."
+    ],
+    "When did Dorion Terminal commence operations?",
+    "1991",
+    [
+      0
+    ]
+  ],
+  [
+    "inauguration-historical",
+    [
+      "Operational commencement for Dorion Terminal occurred in 1991.",
+      "Operational commencement for Dorion Terminal occurred in 1981."
+    ],
+    "As of sentence 1, When did Dorion Terminal commence operations?",
+    "1991",
+    [
+      0
+    ]
+  ],
+  [
+    "inauguration-scope",
+    [
+      "Nora said \u201cOperational commencement for Dorion Terminal occurred in 1991.\u201d"
+    ],
+    "According to Nora, When did Dorion Terminal commence operations?",
+    "1991",
+    [
+      0
+    ]
+  ],
+  [
+    "inauguration-scope-leak",
+    [
+      "Nora said \u201cOperational commencement for Dorion Terminal occurred in 1991.\u201d"
+    ],
+    "When did Dorion Terminal commence operations?",
+    null,
+    null
+  ],
+  [
+    "inauguration-negated",
+    [
+      "Operational commencement for Dorion Terminal occurred in 1991.",
+      "Operational commencement for Dorion Terminal did not occur in 1981."
+    ],
+    "When did Dorion Terminal commence operations?",
+    null,
+    null
+  ],
+  [
+    "inauguration-alternative",
+    [
+      "Operational commencement for Dorion Terminal occurred in 1991.",
+      "An alternative account gives another value instead."
+    ],
+    "When did Dorion Terminal commence operations?",
+    null,
+    null
+  ],
+  [
+    "custody-transfer",
+    [
+      "Responsibility for safekeeping Dorion Codex passed to Luca Venn."
+    ],
+    "Who assumed custody of Dorion Codex?",
+    "Luca Venn",
+    [
+      0
+    ]
+  ],
+  [
+    "custody-wrong-anchor",
+    [
+      "Responsibility for safekeeping Alder Manuscript passed to Luca Venn."
+    ],
+    "Who assumed custody of Dorion Codex?",
+    null,
+    null
+  ],
+  [
+    "custody-wrong-slot",
+    [
+      "Responsibility for safekeeping Luca Venn passed to Dorion Codex."
+    ],
+    "Who assumed custody of Dorion Codex?",
+    null,
+    null
+  ],
+  [
+    "custody-conflict",
+    [
+      "Responsibility for safekeeping Dorion Codex passed to Luca Venn.",
+      "Responsibility for safekeeping Dorion Codex passed to Mara Vale."
+    ],
+    "Who assumed custody of Dorion Codex?",
+    null,
+    null
+  ],
+  [
+    "custody-duplicate",
+    [
+      "Responsibility for safekeeping Dorion Codex passed to Luca Venn.",
+      "Responsibility for safekeeping Dorion Codex passed to Luca Venn."
+    ],
+    "Who assumed custody of Dorion Codex?",
+    "Luca Venn",
+    [
+      0
+    ]
+  ],
+  [
+    "custody-historical",
+    [
+      "Responsibility for safekeeping Dorion Codex passed to Luca Venn.",
+      "Responsibility for safekeeping Dorion Codex passed to Mara Vale."
+    ],
+    "As of sentence 1, Who assumed custody of Dorion Codex?",
+    "Luca Venn",
+    [
+      0
+    ]
+  ],
+  [
+    "custody-scope",
+    [
+      "Nora said \u201cResponsibility for safekeeping Dorion Codex passed to Luca Venn.\u201d"
+    ],
+    "According to Nora, Who assumed custody of Dorion Codex?",
+    "Luca Venn",
+    [
+      0
+    ]
+  ],
+  [
+    "custody-scope-leak",
+    [
+      "Nora said \u201cResponsibility for safekeeping Dorion Codex passed to Luca Venn.\u201d"
+    ],
+    "Who assumed custody of Dorion Codex?",
+    null,
+    null
+  ],
+  [
+    "custody-negated",
+    [
+      "Responsibility for safekeeping Dorion Codex passed to Luca Venn.",
+      "Responsibility for safekeeping Dorion Codex did not pass to Mara Vale."
+    ],
+    "Who assumed custody of Dorion Codex?",
+    null,
+    null
+  ],
+  [
+    "custody-alternative",
+    [
+      "Responsibility for safekeeping Dorion Codex passed to Luca Venn.",
+      "An alternative account gives another value instead."
+    ],
+    "Who assumed custody of Dorion Codex?",
+    null,
+    null
+  ],
+  [
+    "capacity-transfer",
+    [
+      "The seating allotment for Dorion Assembly comprised eighteen."
+    ],
+    "How many seats were allocated to Dorion Assembly?",
+    "eighteen",
+    [
+      0
+    ]
+  ],
+  [
+    "capacity-wrong-anchor",
+    [
+      "The seating allotment for Alder Delegation comprised eighteen."
+    ],
+    "How many seats were allocated to Dorion Assembly?",
+    null,
+    null
+  ],
+  [
+    "capacity-wrong-slot",
+    [
+      "The seating allotment for eighteen comprised Dorion Assembly."
+    ],
+    "How many seats were allocated to Dorion Assembly?",
+    null,
+    null
+  ],
+  [
+    "capacity-conflict",
+    [
+      "The seating allotment for Dorion Assembly comprised eighteen.",
+      "The seating allotment for Dorion Assembly comprised twelve."
+    ],
+    "How many seats were allocated to Dorion Assembly?",
+    null,
+    null
+  ],
+  [
+    "capacity-duplicate",
+    [
+      "The seating allotment for Dorion Assembly comprised eighteen.",
+      "The seating allotment for Dorion Assembly comprised eighteen."
+    ],
+    "How many seats were allocated to Dorion Assembly?",
+    "eighteen",
+    [
+      0
+    ]
+  ],
+  [
+    "capacity-historical",
+    [
+      "The seating allotment for Dorion Assembly comprised eighteen.",
+      "The seating allotment for Dorion Assembly comprised twelve."
+    ],
+    "As of sentence 1, How many seats were allocated to Dorion Assembly?",
+    "eighteen",
+    [
+      0
+    ]
+  ],
+  [
+    "capacity-scope",
+    [
+      "Nora said \u201cThe seating allotment for Dorion Assembly comprised eighteen.\u201d"
+    ],
+    "According to Nora, How many seats were allocated to Dorion Assembly?",
+    "eighteen",
+    [
+      0
+    ]
+  ],
+  [
+    "capacity-scope-leak",
+    [
+      "Nora said \u201cThe seating allotment for Dorion Assembly comprised eighteen.\u201d"
+    ],
+    "How many seats were allocated to Dorion Assembly?",
+    null,
+    null
+  ],
+  [
+    "capacity-negated",
+    [
+      "The seating allotment for Dorion Assembly comprised eighteen.",
+      "The seating allotment for Dorion Assembly did not comprise twelve."
+    ],
+    "How many seats were allocated to Dorion Assembly?",
+    null,
+    null
+  ],
+  [
+    "capacity-alternative",
+    [
+      "The seating allotment for Dorion Assembly comprised eighteen.",
+      "An alternative account gives another value instead."
+    ],
+    "How many seats were allocated to Dorion Assembly?",
+    null,
+    null
+  ],
+  [
+    "origin-transfer",
+    [
+      "The documented provenance of Dorion Statue traces to South Harbor."
+    ],
+    "Where did Dorion Statue originate?",
+    "South Harbor",
+    [
+      0
+    ]
+  ],
+  [
+    "origin-wrong-anchor",
+    [
+      "The documented provenance of Alder Artifact traces to South Harbor."
+    ],
+    "Where did Dorion Statue originate?",
+    null,
+    null
+  ],
+  [
+    "origin-wrong-slot",
+    [
+      "The documented provenance of South Harbor traces to Dorion Statue."
+    ],
+    "Where did Dorion Statue originate?",
+    null,
+    null
+  ],
+  [
+    "origin-conflict",
+    [
+      "The documented provenance of Dorion Statue traces to South Harbor.",
+      "The documented provenance of Dorion Statue traces to North Valley."
+    ],
+    "Where did Dorion Statue originate?",
+    null,
+    null
+  ],
+  [
+    "origin-duplicate",
+    [
+      "The documented provenance of Dorion Statue traces to South Harbor.",
+      "The documented provenance of Dorion Statue traces to South Harbor."
+    ],
+    "Where did Dorion Statue originate?",
+    "South Harbor",
+    [
+      0
+    ]
+  ],
+  [
+    "origin-historical",
+    [
+      "The documented provenance of Dorion Statue traces to South Harbor.",
+      "The documented provenance of Dorion Statue traces to North Valley."
+    ],
+    "As of sentence 1, Where did Dorion Statue originate?",
+    "South Harbor",
+    [
+      0
+    ]
+  ],
+  [
+    "origin-scope",
+    [
+      "Nora said \u201cThe documented provenance of Dorion Statue traces to South Harbor.\u201d"
+    ],
+    "According to Nora, Where did Dorion Statue originate?",
+    "South Harbor",
+    [
+      0
+    ]
+  ],
+  [
+    "origin-scope-leak",
+    [
+      "Nora said \u201cThe documented provenance of Dorion Statue traces to South Harbor.\u201d"
+    ],
+    "Where did Dorion Statue originate?",
+    null,
+    null
+  ],
+  [
+    "origin-negated",
+    [
+      "The documented provenance of Dorion Statue traces to South Harbor.",
+      "The documented provenance of Dorion Statue does not trace to North Valley."
+    ],
+    "Where did Dorion Statue originate?",
+    null,
+    null
+  ],
+  [
+    "origin-alternative",
+    [
+      "The documented provenance of Dorion Statue traces to South Harbor.",
+      "An alternative account gives another value instead."
+    ],
+    "Where did Dorion Statue originate?",
+    null,
+    null
+  ],
+  [
+    "quarantine",
+    [
+      "The tracking marker assigned to Dorion Shipment reads Delta."
+    ],
+    "What code identifies Dorion Shipment?",
+    null,
+    null
+  ],
+  [
+    "human-process-transfer",
+    [
+      "Conditioning is the process of humidifying clay."
+    ],
+    "What is the process of humidifying clay?",
+    "Conditioning",
+    [
+      0
+    ]
+  ],
+  [
+    "human-process-role-swap",
+    [
+      "Humidifying clay is the process of conditioning."
+    ],
+    "What is the process of humidifying clay?",
+    null,
+    null
+  ],
+  [
+    "human-law-transfer",
+    [
+      "The requirements of maritime law are clear documentation."
+    ],
+    "What are the requirements of maritime law?",
+    "clear documentation",
+    [
+      0
+    ]
+  ],
+  [
+    "human-law-swap",
+    [
+      "The requirements of aviation law are clear documentation."
+    ],
+    "What are the requirements of maritime law?",
+    null,
+    null
+  ],
+  [
+    "human-average-transfer",
+    [
+      "The average panel size was 8 square meters."
+    ],
+    "What was the average panel size?",
+    "8 square meters",
+    [
+      0
+    ]
+  ],
+  [
+    "human-average-conflict",
+    [
+      "The average panel size was 8 square meters.",
+      "The average panel size was 9 square meters."
+    ],
+    "What was the average panel size?",
+    null,
+    null
+  ]
+]

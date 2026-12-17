@@ -1,0 +1,2071 @@
+[
+  {
+    "id": "5a82432131013a001a33536b",
+    "title": "Harvard_University",
+    "question": "In what state is Yale located?",
+    "sentences": [
+      "Older than The Game by 23 years, the Harvard-Yale Regatta was the original source of the athletic rivalry between the two schools.",
+      "It is held annually in June on the Thames River in eastern Connecticut.",
+      "The Harvard crew is typically considered to be one of the top teams in the country in rowing.",
+      "Today, Harvard fields top teams in several other sports, such as the Harvard Crimson men's ice hockey team (with a strong rivalry against Cornell), squash, and even recently won NCAA titles in Men's and Women's Fencing.",
+      "Harvard also won the Intercollegiate Sailing Association National Championships in 2003."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5344b5b96ef001a10ab89",
+    "title": "Computational_complexity_theory",
+    "question": "What is the process that asks a more specific question about all possible algorithms that could not be used to solve the same problem?",
+    "sentences": [
+      "Closely related fields in theoretical computer science are analysis of algorithms and computability theory.",
+      "A key distinction between analysis of algorithms and computational complexity theory is that the former is devoted to analyzing the amount of resources needed by a particular algorithm to solve a problem, whereas the latter asks a more general question about all possible algorithms that could be used to solve the same problem.",
+      "More precisely, it tries to classify problems that can or cannot be solved with appropriately restricted resources.",
+      "In turn, imposing restrictions on the available resources is what distinguishes computational complexity from computability theory: the latter theory asks what kind of problems can, in principle, be solved algorithmically."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a8373a7e60761001a2eb731",
+    "title": "Ctenophora",
+    "question": "What happens to some sheaths on cydippids to change their size?",
+    "sentences": [
+      "Cydippid ctenophores have bodies that are more or less rounded, sometimes nearly spherical and other times more cylindrical or egg-shaped; the common coastal \"sea gooseberry,\" Pleurobrachia, sometimes has an egg-shaped body with the mouth at the narrow end, although some individuals are more uniformly round.",
+      "From opposite sides of the body extends a pair of long, slender tentacles, each housed in a sheath into which it can be withdrawn.",
+      "Some species of cydippids have bodies that are flattened to various extents, so that they are wider in the plane of the tentacles."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a837038e60761001a2eb6f6",
+    "title": "Ctenophora",
+    "question": "What does pumping in regular seawater do to  its bulk?",
+    "sentences": [
+      "It is uncertain how ctenophores control their buoyancy, but experiments have shown that some species rely on osmotic pressure to adapt to water of different densities.",
+      "Their body fluids are normally as concentrated as seawater.",
+      "If they enter less dense brackish water, the ciliary rosettes in the body cavity may pump this into the mesoglea to increase its bulk and decrease its density, to avoid sinking.",
+      "Conversely if they move from brackish to full-strength seawater, the rosettes may pump water out of the mesoglea to reduce its volume and increase its density."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a664314c2b11c001a425ed9",
+    "title": "Civil_disobedience",
+    "question": "What play by Oedipus, demonstrates civil disobedience?",
+    "sentences": [
+      "One of the oldest depictions of civil disobedience is in Sophocles' play Antigone, in which Antigone, one of the daughters of former King of Thebes, Oedipus, defies Creon, the current King of Thebes, who is trying to stop her from giving her brother Polynices a proper burial.",
+      "She gives a stirring speech in which she tells him that she must obey her conscience rather than human law.",
+      "She is not at all afraid of the death he threatens her with (and eventually carries out), but she is afraid of how her conscience will smite her if she does not do this."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad561c85b96ef001a10ad3e",
+    "title": "Computational_complexity_theory",
+    "question": "What expression does not usually contain DTIME(n)?",
+    "sentences": [
+      "For the complexity classes defined in this way, it is desirable to prove that relaxing the requirements on (say) computation time indeed defines a bigger set of problems.",
+      "In particular, although DTIME(n) is contained in DTIME(n2), it would be interesting to know if the inclusion is strict.",
+      "For time and space requirements, the answer to such questions is given by the time and space hierarchy theorems respectively.",
+      "They are called hierarchy theorems because they induce a proper hierarchy on the classes defined by constraining the respective resources.",
+      "Thus there are pairs of complexity classes such that one is properly included in the other.",
+      "Having deduced such proper set inclusions, we can proceed to make quantitative statements about how much more additional time or space is needed in order to increase the number of problems that can be solved."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a668632f038b7001ab0bf45",
+    "title": "Civil_disobedience",
+    "question": "What do anarchists accept about the role of government?",
+    "sentences": [
+      "Some civil disobedients feel it is incumbent upon them to accept punishment because of their belief in the validity of the social contract, which is held to bind all to obey the laws that a government meeting certain standards of legitimacy has established, or else suffer the penalties set out in the law.",
+      "Other civil disobedients who favor the existence of government still don't believe in the legitimacy of their particular government, or don't believe in the legitimacy of a particular law it has enacted.",
+      "And still other civil disobedients, being anarchists, don't believe in the legitimacy of any government, and therefore see no need to accept punishment for a violation of criminal law that does not infringe the rights of others."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a82432131013a001a33536c",
+    "title": "Harvard_University",
+    "question": "What river is located near Cornell University?",
+    "sentences": [
+      "Older than The Game by 23 years, the Harvard-Yale Regatta was the original source of the athletic rivalry between the two schools.",
+      "It is held annually in June on the Thames River in eastern Connecticut.",
+      "The Harvard crew is typically considered to be one of the top teams in the country in rowing.",
+      "Today, Harvard fields top teams in several other sports, such as the Harvard Crimson men's ice hockey team (with a strong rivalry against Cornell), squash, and even recently won NCAA titles in Men's and Women's Fencing.",
+      "Harvard also won the Intercollegiate Sailing Association National Championships in 2003."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a8373a7e60761001a2eb732",
+    "title": "Ctenophora",
+    "question": "Are sheaths wider or narrower in size near the mouth?",
+    "sentences": [
+      "Cydippid ctenophores have bodies that are more or less rounded, sometimes nearly spherical and other times more cylindrical or egg-shaped; the common coastal \"sea gooseberry,\" Pleurobrachia, sometimes has an egg-shaped body with the mouth at the narrow end, although some individuals are more uniformly round.",
+      "From opposite sides of the body extends a pair of long, slender tentacles, each housed in a sheath into which it can be withdrawn.",
+      "Some species of cydippids have bodies that are flattened to various extents, so that they are wider in the plane of the tentacles."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a837038e60761001a2eb6f7",
+    "title": "Ctenophora",
+    "question": "Why do do ciliary rosettes need to decrease density in seawater?",
+    "sentences": [
+      "It is uncertain how ctenophores control their buoyancy, but experiments have shown that some species rely on osmotic pressure to adapt to water of different densities.",
+      "Their body fluids are normally as concentrated as seawater.",
+      "If they enter less dense brackish water, the ciliary rosettes in the body cavity may pump this into the mesoglea to increase its bulk and decrease its density, to avoid sinking.",
+      "Conversely if they move from brackish to full-strength seawater, the rosettes may pump water out of the mesoglea to reduce its volume and increase its density."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad561c85b96ef001a10ad3f",
+    "title": "Computational_complexity_theory",
+    "question": "What does not induce a proper hierarchy on the classes defined by constraining the respective resources?",
+    "sentences": [
+      "For the complexity classes defined in this way, it is desirable to prove that relaxing the requirements on (say) computation time indeed defines a bigger set of problems.",
+      "In particular, although DTIME(n) is contained in DTIME(n2), it would be interesting to know if the inclusion is strict.",
+      "For time and space requirements, the answer to such questions is given by the time and space hierarchy theorems respectively.",
+      "They are called hierarchy theorems because they induce a proper hierarchy on the classes defined by constraining the respective resources.",
+      "Thus there are pairs of complexity classes such that one is properly included in the other.",
+      "Having deduced such proper set inclusions, we can proceed to make quantitative statements about how much more additional time or space is needed in order to increase the number of problems that can be solved."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a8373a7e60761001a2eb733",
+    "title": "Ctenophora",
+    "question": "What is another name for the sheath the mouth can be withdrawn to?",
+    "sentences": [
+      "Cydippid ctenophores have bodies that are more or less rounded, sometimes nearly spherical and other times more cylindrical or egg-shaped; the common coastal \"sea gooseberry,\" Pleurobrachia, sometimes has an egg-shaped body with the mouth at the narrow end, although some individuals are more uniformly round.",
+      "From opposite sides of the body extends a pair of long, slender tentacles, each housed in a sheath into which it can be withdrawn.",
+      "Some species of cydippids have bodies that are flattened to various extents, so that they are wider in the plane of the tentacles."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad2b882d7d075001a42a044",
+    "title": "Rhine",
+    "question": "When did Napoleon die?",
+    "sentences": [
+      "Since the Peace of Westphalia, the Upper Rhine formed a contentious border between France and Germany.",
+      "Establishing \"natural borders\" on the Rhine was a long-term goal of French foreign policy, since the Middle Ages, though the language border was – and is – far more to the west.",
+      "French leaders, such as Louis XIV and Napoleon Bonaparte, tried with varying degrees of success to annex lands west of the Rhine.",
+      "The Confederation of the Rhine was established by Napoleon, as a French client state, in 1806 and lasted until 1814, during which time it served as a significant source of resources and military manpower for the First French Empire.",
+      "In 1840, the Rhine crisis, prompted by French prime minister Adolphe Thiers's desire to reinstate the Rhine as a natural border, led to a diplomatic crisis and a wave of nationalism in Germany."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0278077cf76001a686be6",
+    "title": "Scottish_Parliament",
+    "question": "The down turned boat skylights are located in what lobby?",
+    "sentences": [
+      "Since September 2004, the official home of the Scottish Parliament has been a new Scottish Parliament Building, in the Holyrood area of Edinburgh.",
+      "The Scottish Parliament building was designed by Spanish architect Enric Miralles in partnership with local Edinburgh Architecture firm RMJM which was led by Design Principal Tony Kettle.",
+      "Some of the principal features of the complex include leaf-shaped buildings, a grass-roofed branch merging into adjacent parkland and gabion walls formed from the stones of previous buildings.",
+      "Throughout the building there are many repeated motifs, such as shapes based on Raeburn's Skating Minister.",
+      "Crow-stepped gables and the upturned boat skylights of the Garden Lobby, complete the unique architecture.",
+      "Queen Elizabeth II opened the new building on 9 October 2004."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad29d35d7d075001a429c14",
+    "title": "Rhine",
+    "question": "What does the Atlantic Ocean flow into?",
+    "sentences": [
+      "The last glacial ran from ~74,000 (BP = Before Present), until the end of the Pleistocene (~11,600 BP).",
+      "In northwest Europe, it saw two very cold phases, peaking around 70,000 BP and around 29,000–24,000 BP.",
+      "The last phase slightly predates the global last ice age maximum (Last Glacial Maximum).",
+      "During this time, the lower Rhine flowed roughly west through the Netherlands and extended to the southwest, through the English Channel and finally, to the Atlantic Ocean.",
+      "The English Channel, the Irish Channel and most of the North Sea were dry land, mainly because sea level was approximately 120 m (390 ft) lower than today."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad55ee35b96ef001a10ace5",
+    "title": "Computational_complexity_theory",
+    "question": "What does not frequently produce complexity classes that have concrete bounding of computation time?",
+    "sentences": [
+      "But bounding the computation time above by some concrete function f(n) often yields complexity classes that depend on the chosen machine model.",
+      "For instance, the language {xx | x is any binary string} can be solved in linear time on a multi-tape Turing machine, but necessarily requires quadratic time in the model of single-tape Turing machines.",
+      "If we allow polynomial variations in running time, Cobham-Edmonds thesis states that \"the time complexities in any two reasonable and general models of computation are polynomially related\" (Goldreich 2008, Chapter 1.2).",
+      "This forms the basis for the complexity class P, which is the set of decision problems solvable by a deterministic Turing machine within polynomial time.",
+      "The corresponding set of function problems is FP."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad2b882d7d075001a42a043",
+    "title": "Rhine",
+    "question": "When did the Peace of Westphalia last until?",
+    "sentences": [
+      "Since the Peace of Westphalia, the Upper Rhine formed a contentious border between France and Germany.",
+      "Establishing \"natural borders\" on the Rhine was a long-term goal of French foreign policy, since the Middle Ages, though the language border was – and is – far more to the west.",
+      "French leaders, such as Louis XIV and Napoleon Bonaparte, tried with varying degrees of success to annex lands west of the Rhine.",
+      "The Confederation of the Rhine was established by Napoleon, as a French client state, in 1806 and lasted until 1814, during which time it served as a significant source of resources and military manpower for the First French Empire.",
+      "In 1840, the Rhine crisis, prompted by French prime minister Adolphe Thiers's desire to reinstate the Rhine as a natural border, led to a diplomatic crisis and a wave of nationalism in Germany."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad043a977cf76001a686f39",
+    "title": "Scottish_Parliament",
+    "question": "The first vote of the ballot uses what method to tally the votes?",
+    "sentences": [
+      "The total number of seats in the Parliament are allocated to parties proportionally to the number of votes received in the second vote of the ballot using the d'Hondt method.",
+      "For example, to determine who is awarded the first list seat, the number of list votes cast for each party is divided by one plus the number of seats the party won in the region (at this point just constituency seats).",
+      "The party with the highest quotient is awarded the seat, which is then added to its constituency seats in allocating the second seat.",
+      "This is repeated iteratively until all available list seats are allocated."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a38c911a4b263001a8c191f",
+    "title": "1973_oil_crisis",
+    "question": "What country did Saudi Arabia invade in 1979?",
+    "sentences": [
+      "The USSR's invasion of Afghanistan was only one sign of insecurity in the region, also marked by increased American weapons sales, technology, and outright military presence.",
+      "Saudi Arabia and Iran became increasingly dependent on American security assurances to manage both external and internal threats, including increased military competition between them over increased oil revenues.",
+      "Both states were competing for preeminence in the Persian Gulf and using increased revenues to fund expanded militaries.",
+      "By 1979, Saudi arms purchases from the US exceeded five times Israel's.",
+      "Another motive for the large scale purchase of arms from the US by Saudi Arabia was the failure of the Shah during January 1979 to maintain control of Iran, a non-Arabic but largely Shiite Muslim nation, which fell to a theocratic Islamist government under the Ayatollah Ruhollah Khomeini in the wake of the 1979 Iranian Revolution.",
+      "Saudi Arabia, on the other hand, is an Arab, largely Sunni Muslim nation headed by a near absolutist monarchy.",
+      "In the wake of the Iranian revolution the Saudis were forced to deal with the prospect of internal destabilization via the radicalism of Islamism, a reality which would quickly be revealed in the seizure of the Grand Mosque in Mecca by Wahhabi extremists during November 1979 and a Shiite revolt in the oil rich Al-Hasa region of Saudi Arabia in December of the same year.",
+      "In November 2010, Wikileaks leaked confidential diplomatic cables pertaining to the United States and its allies which revealed that the late Saudi King Abdullah urged the United States to attack Iran in order to destroy its potential nuclear weapons program, describing Iran as \"a snake whose head should be cut off without any procrastination.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad29d35d7d075001a429c15",
+    "title": "Rhine",
+    "question": "What is the sea level of the Irish Channel?",
+    "sentences": [
+      "The last glacial ran from ~74,000 (BP = Before Present), until the end of the Pleistocene (~11,600 BP).",
+      "In northwest Europe, it saw two very cold phases, peaking around 70,000 BP and around 29,000–24,000 BP.",
+      "The last phase slightly predates the global last ice age maximum (Last Glacial Maximum).",
+      "During this time, the lower Rhine flowed roughly west through the Netherlands and extended to the southwest, through the English Channel and finally, to the Atlantic Ocean.",
+      "The English Channel, the Irish Channel and most of the North Sea were dry land, mainly because sea level was approximately 120 m (390 ft) lower than today."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a837038e60761001a2eb6f3",
+    "title": "Ctenophora",
+    "question": "How do mesoglea control how brackish body fluids are?",
+    "sentences": [
+      "It is uncertain how ctenophores control their buoyancy, but experiments have shown that some species rely on osmotic pressure to adapt to water of different densities.",
+      "Their body fluids are normally as concentrated as seawater.",
+      "If they enter less dense brackish water, the ciliary rosettes in the body cavity may pump this into the mesoglea to increase its bulk and decrease its density, to avoid sinking.",
+      "Conversely if they move from brackish to full-strength seawater, the rosettes may pump water out of the mesoglea to reduce its volume and increase its density."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad55ee35b96ef001a10ace4",
+    "title": "Computational_complexity_theory",
+    "question": "What does not often yield complexity classes that depend on the chosen machine model?",
+    "sentences": [
+      "But bounding the computation time above by some concrete function f(n) often yields complexity classes that depend on the chosen machine model.",
+      "For instance, the language {xx | x is any binary string} can be solved in linear time on a multi-tape Turing machine, but necessarily requires quadratic time in the model of single-tape Turing machines.",
+      "If we allow polynomial variations in running time, Cobham-Edmonds thesis states that \"the time complexities in any two reasonable and general models of computation are polynomially related\" (Goldreich 2008, Chapter 1.2).",
+      "This forms the basis for the complexity class P, which is the set of decision problems solvable by a deterministic Turing machine within polynomial time.",
+      "The corresponding set of function problems is FP."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad2b882d7d075001a42a042",
+    "title": "Rhine",
+    "question": "When was the Peace of Westphalia established?",
+    "sentences": [
+      "Since the Peace of Westphalia, the Upper Rhine formed a contentious border between France and Germany.",
+      "Establishing \"natural borders\" on the Rhine was a long-term goal of French foreign policy, since the Middle Ages, though the language border was – and is – far more to the west.",
+      "French leaders, such as Louis XIV and Napoleon Bonaparte, tried with varying degrees of success to annex lands west of the Rhine.",
+      "The Confederation of the Rhine was established by Napoleon, as a French client state, in 1806 and lasted until 1814, during which time it served as a significant source of resources and military manpower for the First French Empire.",
+      "In 1840, the Rhine crisis, prompted by French prime minister Adolphe Thiers's desire to reinstate the Rhine as a natural border, led to a diplomatic crisis and a wave of nationalism in Germany."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad043a977cf76001a686f38",
+    "title": "Scottish_Parliament",
+    "question": "What method is used in tallying votes in the first vote of the ballot?",
+    "sentences": [
+      "The total number of seats in the Parliament are allocated to parties proportionally to the number of votes received in the second vote of the ballot using the d'Hondt method.",
+      "For example, to determine who is awarded the first list seat, the number of list votes cast for each party is divided by one plus the number of seats the party won in the region (at this point just constituency seats).",
+      "The party with the highest quotient is awarded the seat, which is then added to its constituency seats in allocating the second seat.",
+      "This is repeated iteratively until all available list seats are allocated."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad402ae604f3c001a3ffd5e",
+    "title": "Yuan_dynasty",
+    "question": "Where did the Song dynasty continue be peaceful with Kublai?",
+    "sentences": [
+      "Instability troubled the early years of Kublai Khan's reign.",
+      "Ogedei's grandson Kaidu refused to submit to Kublai and threatened the western frontier of Kublai's domain.",
+      "The hostile but weakened Song dynasty remained an obstacle in the south.",
+      "Kublai secured the northeast border in 1259 by installing the hostage prince Wonjong as the ruler of Korea, making it a Mongol tributary state.",
+      "Kublai was also threatened by domestic unrest.",
+      "Li Tan, the son-in-law of a powerful official, instigated a revolt against Mongol rule in 1262.",
+      "After successfully suppressing the revolt, Kublai curbed the influence of the Han Chinese advisers in his court.",
+      "He feared that his dependence on Chinese officials left him vulnerable to future revolts and defections to the Song."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad29d35d7d075001a429c16",
+    "title": "Rhine",
+    "question": "What is the sea level of the English Channel?",
+    "sentences": [
+      "The last glacial ran from ~74,000 (BP = Before Present), until the end of the Pleistocene (~11,600 BP).",
+      "In northwest Europe, it saw two very cold phases, peaking around 70,000 BP and around 29,000–24,000 BP.",
+      "The last phase slightly predates the global last ice age maximum (Last Glacial Maximum).",
+      "During this time, the lower Rhine flowed roughly west through the Netherlands and extended to the southwest, through the English Channel and finally, to the Atlantic Ocean.",
+      "The English Channel, the Irish Channel and most of the North Sea were dry land, mainly because sea level was approximately 120 m (390 ft) lower than today."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6cefd64eec6b001a80a708",
+    "title": "Pharmacy",
+    "question": "What country no longer uses the Bowl of Hygieia as a symbol of pharmacy?",
+    "sentences": [
+      "The two symbols most commonly associated with pharmacy in English-speaking countries are the mortar and pestle and the ℞ (recipere) character, which is often written as \"Rx\" in typed text.",
+      "The show globe was also used until the early 20th century.",
+      "Pharmacy organizations often use other symbols, such as the Bowl of Hygieia which is often used in the Netherlands, conical measures, and caduceuses in their logos.",
+      "Other symbols are common in different countries: the green Greek cross in France, Argentina, the United Kingdom, Belgium, Ireland, Italy, Spain, and India, the increasingly rare Gaper in the Netherlands, and a red stylized letter A in Germany and Austria (from Apotheke, the German word for pharmacy, from the same Greek root as the English word 'apothecary')."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4dd325b96ef001a10a4ab",
+    "title": "Immune_system",
+    "question": "What type of hypersensitivity takes between two and three weeks to develop?",
+    "sentences": [
+      "Hypersensitivity is an immune response that damages the body's own tissues.",
+      "They are divided into four classes (Type I – IV) based on the mechanisms involved and the time course of the hypersensitive reaction.",
+      "Type I hypersensitivity is an immediate or anaphylactic reaction, often associated with allergy.",
+      "Symptoms can range from mild discomfort to death.",
+      "Type I hypersensitivity is mediated by IgE, which triggers degranulation of mast cells and basophils when cross-linked by antigen.",
+      "Type II hypersensitivity occurs when antibodies bind to antigens on the patient's own cells, marking them for destruction.",
+      "This is also called antibody-dependent (or cytotoxic) hypersensitivity, and is mediated by IgG and IgM antibodies.",
+      "Immune complexes (aggregations of antigens, complement proteins, and IgG and IgM antibodies) deposited in various tissues trigger Type III hypersensitivity reactions.",
+      "Type IV hypersensitivity (also known as cell-mediated or delayed type hypersensitivity) usually takes between two and three days to develop.",
+      "Type IV reactions are involved in many autoimmune and infectious diseases, but may also involve contact dermatitis (poison ivy).",
+      "These reactions are mediated by T cells, monocytes, and macrophages."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad55ee35b96ef001a10ace7",
+    "title": "Computational_complexity_theory",
+    "question": "What is not a binary string?",
+    "sentences": [
+      "But bounding the computation time above by some concrete function f(n) often yields complexity classes that depend on the chosen machine model.",
+      "For instance, the language {xx | x is any binary string} can be solved in linear time on a multi-tape Turing machine, but necessarily requires quadratic time in the model of single-tape Turing machines.",
+      "If we allow polynomial variations in running time, Cobham-Edmonds thesis states that \"the time complexities in any two reasonable and general models of computation are polynomially related\" (Goldreich 2008, Chapter 1.2).",
+      "This forms the basis for the complexity class P, which is the set of decision problems solvable by a deterministic Turing machine within polynomial time.",
+      "The corresponding set of function problems is FP."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad043a977cf76001a686f37",
+    "title": "Scottish_Parliament",
+    "question": "What is subtracted to its constituency seats?",
+    "sentences": [
+      "The total number of seats in the Parliament are allocated to parties proportionally to the number of votes received in the second vote of the ballot using the d'Hondt method.",
+      "For example, to determine who is awarded the first list seat, the number of list votes cast for each party is divided by one plus the number of seats the party won in the region (at this point just constituency seats).",
+      "The party with the highest quotient is awarded the seat, which is then added to its constituency seats in allocating the second seat.",
+      "This is repeated iteratively until all available list seats are allocated."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad402ae604f3c001a3ffd5d",
+    "title": "Yuan_dynasty",
+    "question": "Who was Kaidu's uncle?",
+    "sentences": [
+      "Instability troubled the early years of Kublai Khan's reign.",
+      "Ogedei's grandson Kaidu refused to submit to Kublai and threatened the western frontier of Kublai's domain.",
+      "The hostile but weakened Song dynasty remained an obstacle in the south.",
+      "Kublai secured the northeast border in 1259 by installing the hostage prince Wonjong as the ruler of Korea, making it a Mongol tributary state.",
+      "Kublai was also threatened by domestic unrest.",
+      "Li Tan, the son-in-law of a powerful official, instigated a revolt against Mongol rule in 1262.",
+      "After successfully suppressing the revolt, Kublai curbed the influence of the Han Chinese advisers in his court.",
+      "He feared that his dependence on Chinese officials left him vulnerable to future revolts and defections to the Song."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6647d2c2b11c001a425f1f",
+    "title": "Civil_disobedience",
+    "question": "What are you surrounded with if trying to study about violence in society?",
+    "sentences": [
+      "LeGrande writes that \"the formulation of a single all-encompassing definition of the term is extremely difficult, if not impossible.",
+      "In reviewing the voluminous literature on the subject, the student of civil disobedience rapidly finds himself surrounded by a maze of semantical problems and grammatical niceties.",
+      "Like Alice in Wonderland, he often finds that specific terminology has no more (or no less) meaning than the individual orator intends it to have.\" He encourages a distinction between lawful protest demonstration, nonviolent civil disobedience, and violent civil disobedience."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6cefd64eec6b001a80a709",
+    "title": "Pharmacy",
+    "question": "What countries use a blue stylized A to signify pharmacy?",
+    "sentences": [
+      "The two symbols most commonly associated with pharmacy in English-speaking countries are the mortar and pestle and the ℞ (recipere) character, which is often written as \"Rx\" in typed text.",
+      "The show globe was also used until the early 20th century.",
+      "Pharmacy organizations often use other symbols, such as the Bowl of Hygieia which is often used in the Netherlands, conical measures, and caduceuses in their logos.",
+      "Other symbols are common in different countries: the green Greek cross in France, Argentina, the United Kingdom, Belgium, Ireland, Italy, Spain, and India, the increasingly rare Gaper in the Netherlands, and a red stylized letter A in Germany and Austria (from Apotheke, the German word for pharmacy, from the same Greek root as the English word 'apothecary')."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4dd325b96ef001a10a4ac",
+    "title": "Immune_system",
+    "question": "What occurs when antibodies will not bind to the patient's cells?",
+    "sentences": [
+      "Hypersensitivity is an immune response that damages the body's own tissues.",
+      "They are divided into four classes (Type I – IV) based on the mechanisms involved and the time course of the hypersensitive reaction.",
+      "Type I hypersensitivity is an immediate or anaphylactic reaction, often associated with allergy.",
+      "Symptoms can range from mild discomfort to death.",
+      "Type I hypersensitivity is mediated by IgE, which triggers degranulation of mast cells and basophils when cross-linked by antigen.",
+      "Type II hypersensitivity occurs when antibodies bind to antigens on the patient's own cells, marking them for destruction.",
+      "This is also called antibody-dependent (or cytotoxic) hypersensitivity, and is mediated by IgG and IgM antibodies.",
+      "Immune complexes (aggregations of antigens, complement proteins, and IgG and IgM antibodies) deposited in various tissues trigger Type III hypersensitivity reactions.",
+      "Type IV hypersensitivity (also known as cell-mediated or delayed type hypersensitivity) usually takes between two and three days to develop.",
+      "Type IV reactions are involved in many autoimmune and infectious diseases, but may also involve contact dermatitis (poison ivy).",
+      "These reactions are mediated by T cells, monocytes, and macrophages."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad043a977cf76001a686f36",
+    "title": "Scottish_Parliament",
+    "question": "The party with the lowest quotient is awarded what?",
+    "sentences": [
+      "The total number of seats in the Parliament are allocated to parties proportionally to the number of votes received in the second vote of the ballot using the d'Hondt method.",
+      "For example, to determine who is awarded the first list seat, the number of list votes cast for each party is divided by one plus the number of seats the party won in the region (at this point just constituency seats).",
+      "The party with the highest quotient is awarded the seat, which is then added to its constituency seats in allocating the second seat.",
+      "This is repeated iteratively until all available list seats are allocated."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6647d2c2b11c001a425f1d",
+    "title": "Civil_disobedience",
+    "question": "Who wrote that its difficult to formulate a definition of grammatical niceties?",
+    "sentences": [
+      "LeGrande writes that \"the formulation of a single all-encompassing definition of the term is extremely difficult, if not impossible.",
+      "In reviewing the voluminous literature on the subject, the student of civil disobedience rapidly finds himself surrounded by a maze of semantical problems and grammatical niceties.",
+      "Like Alice in Wonderland, he often finds that specific terminology has no more (or no less) meaning than the individual orator intends it to have.\" He encourages a distinction between lawful protest demonstration, nonviolent civil disobedience, and violent civil disobedience."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceb7a4eec6b001a80a6d3",
+    "title": "Pharmacy",
+    "question": "What types of medications do specialty pharmacies never stock?",
+    "sentences": [
+      "Specialty pharmacies supply high cost injectable, oral, infused, or inhaled medications that are used for chronic and complex disease states such as cancer, hepatitis, and rheumatoid arthritis.",
+      "Unlike a traditional community pharmacy where prescriptions for any common medication can be brought in and filled, specialty pharmacies carry novel medications that need to be properly stored, administered, carefully monitored, and clinically managed.",
+      "In addition to supplying these drugs, specialty pharmacies also provide lab monitoring, adherence counseling, and assist patients with cost-containment strategies needed to obtain their expensive specialty drugs.",
+      "It is currently the fastest growing sector of the pharmaceutical industry with 19 of 28 newly FDA approved medications in 2013 being specialty drugs."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4dd325b96ef001a10a4aa",
+    "title": "Immune_system",
+    "question": "What is not a symptom of type I hypersensitivity?",
+    "sentences": [
+      "Hypersensitivity is an immune response that damages the body's own tissues.",
+      "They are divided into four classes (Type I – IV) based on the mechanisms involved and the time course of the hypersensitive reaction.",
+      "Type I hypersensitivity is an immediate or anaphylactic reaction, often associated with allergy.",
+      "Symptoms can range from mild discomfort to death.",
+      "Type I hypersensitivity is mediated by IgE, which triggers degranulation of mast cells and basophils when cross-linked by antigen.",
+      "Type II hypersensitivity occurs when antibodies bind to antigens on the patient's own cells, marking them for destruction.",
+      "This is also called antibody-dependent (or cytotoxic) hypersensitivity, and is mediated by IgG and IgM antibodies.",
+      "Immune complexes (aggregations of antigens, complement proteins, and IgG and IgM antibodies) deposited in various tissues trigger Type III hypersensitivity reactions.",
+      "Type IV hypersensitivity (also known as cell-mediated or delayed type hypersensitivity) usually takes between two and three days to develop.",
+      "Type IV reactions are involved in many autoimmune and infectious diseases, but may also involve contact dermatitis (poison ivy).",
+      "These reactions are mediated by T cells, monocytes, and macrophages."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67dae18476ee001a58a73b",
+    "title": "Private_school",
+    "question": "What kind of curriculum did public schools focus on for white students?",
+    "sentences": [
+      "In many parts of the United States, after the 1954 decision in the landmark court case Brown v.",
+      "Board of Education of Topeka that demanded United States schools desegregate \"with all deliberate speed\", local families organized a wave of private \"Christian academies\".",
+      "In much of the U.S.",
+      "South, many white students migrated to the academies, while public schools became in turn more heavily concentrated with African-American students (see List of private schools in Mississippi).",
+      "The academic content of the academies was usually College Preparatory.",
+      "Since the 1970s, many of these \"segregation academies\" have shut down, although some continue to operate.[citation needed]"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6647d2c2b11c001a425f1e",
+    "title": "Civil_disobedience",
+    "question": "What did LeGrande write about grammatical niceties?",
+    "sentences": [
+      "LeGrande writes that \"the formulation of a single all-encompassing definition of the term is extremely difficult, if not impossible.",
+      "In reviewing the voluminous literature on the subject, the student of civil disobedience rapidly finds himself surrounded by a maze of semantical problems and grammatical niceties.",
+      "Like Alice in Wonderland, he often finds that specific terminology has no more (or no less) meaning than the individual orator intends it to have.\" He encourages a distinction between lawful protest demonstration, nonviolent civil disobedience, and violent civil disobedience."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a665142846392001a1e1abe",
+    "title": "Civil_disobedience",
+    "question": "What was the government the final judge of?",
+    "sentences": [
+      "However, this definition is disputed by Thoreau's political philosophy pitching the conscience vs. the collective.",
+      "The individual is the final judge of right and wrong.",
+      "More than this, since only individuals act, only individuals can act unjustly.",
+      "When the government knocks on the door, it is an individual in the form of a postman or tax collector whose hand hits the wood.",
+      "Before Thoreau’s imprisonment, when a confused taxman had wondered aloud about how to handle his refusal to pay, Thoreau had advised, “Resign.” If a man chose to be an agent of injustice, then Thoreau insisted on confronting him with the fact that he was making a choice.",
+      "But if government is “the voice of the people,” as it is often called, shouldn’t that voice be heeded?",
+      "Thoreau admits that government may express the will of the majority but it may also express nothing more than the will of elite politicians.",
+      "Even a good form of government is “liable to be abused and perverted before the people can act through it.” Moreover, even if a government did express the voice of the people, this fact would not compel the obedience of individuals who disagree with what is being said.",
+      "The majority may be powerful but it is not necessarily right.",
+      "What, then, is the proper relationship between the individual and the government?"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a733604f3c001a3feac9",
+    "title": "French_and_Indian_War",
+    "question": "What aren't the Siouan-speaking tribes?",
+    "sentences": [
+      "Further south the Southeast interior was dominated by Siouan-speaking Catawba, Muskogee-speaking Creek and Choctaw, and the Iroquoian-speaking Cherokee tribes.",
+      "When war broke out, the French used their trading connections to recruit fighters from tribes in western portions of the Great Lakes region (an area not directly subject to the conflict between the French and British), including the Huron, Mississauga, Ojibwa, Winnebago, and Potawatomi.",
+      "The British were supported in the war by the Iroquois Six Nations, and also by the Cherokee – until differences sparked the Anglo-Cherokee War in 1758.",
+      "In 1758 the Pennsylvania government successfully negotiated the Treaty of Easton, in which a number of tribes in the Ohio Country promised neutrality in exchange for land concessions and other considerations.",
+      "Most of the other northern tribes sided with the French, their primary trading partner and supplier of arms.",
+      "The Creek and Cherokee were subject to diplomatic efforts by both the French and British to gain either their support or neutrality in the conflict.",
+      "It was not uncommon for small bands to participate on the \"other side\" of the conflict from formally negotiated agreements, as most tribes were decentralized and bands made their own decisions about warfare."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceb7a4eec6b001a80a6d2",
+    "title": "Pharmacy",
+    "question": "What types of diseases are specialty drugs no longer used against?",
+    "sentences": [
+      "Specialty pharmacies supply high cost injectable, oral, infused, or inhaled medications that are used for chronic and complex disease states such as cancer, hepatitis, and rheumatoid arthritis.",
+      "Unlike a traditional community pharmacy where prescriptions for any common medication can be brought in and filled, specialty pharmacies carry novel medications that need to be properly stored, administered, carefully monitored, and clinically managed.",
+      "In addition to supplying these drugs, specialty pharmacies also provide lab monitoring, adherence counseling, and assist patients with cost-containment strategies needed to obtain their expensive specialty drugs.",
+      "It is currently the fastest growing sector of the pharmaceutical industry with 19 of 28 newly FDA approved medications in 2013 being specialty drugs."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67dae18476ee001a58a73c",
+    "title": "Private_school",
+    "question": "Numbers of what race of students increased in public schools before 1954?",
+    "sentences": [
+      "In many parts of the United States, after the 1954 decision in the landmark court case Brown v.",
+      "Board of Education of Topeka that demanded United States schools desegregate \"with all deliberate speed\", local families organized a wave of private \"Christian academies\".",
+      "In much of the U.S.",
+      "South, many white students migrated to the academies, while public schools became in turn more heavily concentrated with African-American students (see List of private schools in Mississippi).",
+      "The academic content of the academies was usually College Preparatory.",
+      "Since the 1970s, many of these \"segregation academies\" have shut down, although some continue to operate.[citation needed]"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceb7a4eec6b001a80a6d1",
+    "title": "Pharmacy",
+    "question": "How many drugs approved by the FDA in 2011 were specialty drugs?",
+    "sentences": [
+      "Specialty pharmacies supply high cost injectable, oral, infused, or inhaled medications that are used for chronic and complex disease states such as cancer, hepatitis, and rheumatoid arthritis.",
+      "Unlike a traditional community pharmacy where prescriptions for any common medication can be brought in and filled, specialty pharmacies carry novel medications that need to be properly stored, administered, carefully monitored, and clinically managed.",
+      "In addition to supplying these drugs, specialty pharmacies also provide lab monitoring, adherence counseling, and assist patients with cost-containment strategies needed to obtain their expensive specialty drugs.",
+      "It is currently the fastest growing sector of the pharmaceutical industry with 19 of 28 newly FDA approved medications in 2013 being specialty drugs."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceb7a4eec6b001a80a6d0",
+    "title": "Pharmacy",
+    "question": "What is the slowest growing area in the pharmaceutical industry?",
+    "sentences": [
+      "Specialty pharmacies supply high cost injectable, oral, infused, or inhaled medications that are used for chronic and complex disease states such as cancer, hepatitis, and rheumatoid arthritis.",
+      "Unlike a traditional community pharmacy where prescriptions for any common medication can be brought in and filled, specialty pharmacies carry novel medications that need to be properly stored, administered, carefully monitored, and clinically managed.",
+      "In addition to supplying these drugs, specialty pharmacies also provide lab monitoring, adherence counseling, and assist patients with cost-containment strategies needed to obtain their expensive specialty drugs.",
+      "It is currently the fastest growing sector of the pharmaceutical industry with 19 of 28 newly FDA approved medications in 2013 being specialty drugs."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67dae18476ee001a58a73a",
+    "title": "Private_school",
+    "question": "What was organized by local families before the Supreme Court case went to court?",
+    "sentences": [
+      "In many parts of the United States, after the 1954 decision in the landmark court case Brown v.",
+      "Board of Education of Topeka that demanded United States schools desegregate \"with all deliberate speed\", local families organized a wave of private \"Christian academies\".",
+      "In much of the U.S.",
+      "South, many white students migrated to the academies, while public schools became in turn more heavily concentrated with African-American students (see List of private schools in Mississippi).",
+      "The academic content of the academies was usually College Preparatory.",
+      "Since the 1970s, many of these \"segregation academies\" have shut down, although some continue to operate.[citation needed]"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0447f77cf76001a686f53",
+    "title": "Scottish_Parliament",
+    "question": "The SNP gave eight seats to the Liberal who?",
+    "sentences": [
+      "The election produced a majority SNP government, making this the first time in the Scottish Parliament where a party has commanded a parliamentary majority.",
+      "The SNP took 16 seats from Labour, with many of their key figures not returned to parliament, although Labour leader Iain Gray retained East Lothian by 151 votes.",
+      "The SNP took a further eight seats from the Liberal Democrats and one seat from the Conservatives.",
+      "The SNP overall majority meant that there was sufficient support in the Scottish Parliament to hold a referendum on Scottish independence."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b498604f3c001a3fed7b",
+    "title": "French_and_Indian_War",
+    "question": "After Braddock was born, who controlled North American British forces?",
+    "sentences": [
+      "Following the death of Braddock, William Shirley assumed command of British forces in North America.",
+      "At a meeting in Albany in December 1755, he laid out his plans for 1756.",
+      "In addition to renewing the efforts to capture Niagara, Crown Point and Duquesne, he proposed attacks on Fort Frontenac on the north shore of Lake Ontario and an expedition through the wilderness of the Maine district and down the Chaudière River to attack the city of Quebec.",
+      "Bogged down by disagreements and disputes with others, including William Johnson and New York's Governor Sir Charles Hardy, Shirley's plan had little support."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b498604f3c001a3fed7c",
+    "title": "French_and_Indian_War",
+    "question": "After Braddock died, who controlled South American British forces?",
+    "sentences": [
+      "Following the death of Braddock, William Shirley assumed command of British forces in North America.",
+      "At a meeting in Albany in December 1755, he laid out his plans for 1756.",
+      "In addition to renewing the efforts to capture Niagara, Crown Point and Duquesne, he proposed attacks on Fort Frontenac on the north shore of Lake Ontario and an expedition through the wilderness of the Maine district and down the Chaudière River to attack the city of Quebec.",
+      "Bogged down by disagreements and disputes with others, including William Johnson and New York's Governor Sir Charles Hardy, Shirley's plan had little support."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67aa48f038b7001ab0c3fe",
+    "title": "Private_school",
+    "question": "In what century was apartheid abolished?",
+    "sentences": [
+      "Some of the oldest schools in South Africa are private church schools that were established by missionaries in the early nineteenth century.",
+      "The private sector has grown ever since.",
+      "After the abolition of apartheid, the laws governing private education in South Africa changed significantly.",
+      "The South African Schools Act of 1996 recognises two categories of schools: \"public\" (state-controlled) and \"independent\" (which includes traditional private schools and schools which are privately governed[clarification needed].)"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67aa48f038b7001ab0c3ff",
+    "title": "Private_school",
+    "question": "What did missionaries cause to become law in 1996?",
+    "sentences": [
+      "Some of the oldest schools in South Africa are private church schools that were established by missionaries in the early nineteenth century.",
+      "The private sector has grown ever since.",
+      "After the abolition of apartheid, the laws governing private education in South Africa changed significantly.",
+      "The South African Schools Act of 1996 recognises two categories of schools: \"public\" (state-controlled) and \"independent\" (which includes traditional private schools and schools which are privately governed[clarification needed].)"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b498604f3c001a3fed7f",
+    "title": "French_and_Indian_War",
+    "question": "Where wasn't Shirley planning an expedition?",
+    "sentences": [
+      "Following the death of Braddock, William Shirley assumed command of British forces in North America.",
+      "At a meeting in Albany in December 1755, he laid out his plans for 1756.",
+      "In addition to renewing the efforts to capture Niagara, Crown Point and Duquesne, he proposed attacks on Fort Frontenac on the north shore of Lake Ontario and an expedition through the wilderness of the Maine district and down the Chaudière River to attack the city of Quebec.",
+      "Bogged down by disagreements and disputes with others, including William Johnson and New York's Governor Sir Charles Hardy, Shirley's plan had little support."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4cd6e5b96ef001a10a128",
+    "title": "Warsaw",
+    "question": "What list was the Soviet Union's Old Town inscribed onto in 1980?",
+    "sentences": [
+      "After World War II, under a Communist regime set up by the conquering Soviets, the \"Bricks for Warsaw\" campaign was initiated, and large prefabricated housing projects were erected in Warsaw to address the housing shortage, along with other typical buildings of an Eastern Bloc city, such as the Palace of Culture and Science, a gift from the Soviet Union.",
+      "The city resumed its role as the capital of Poland and the country's centre of political and economic life.",
+      "Many of the historic streets, buildings, and churches were restored to their original form.",
+      "In 1980, Warsaw's historic Old Town was inscribed onto UNESCO's World Heritage list."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b498604f3c001a3fed7d",
+    "title": "French_and_Indian_War",
+    "question": "n what meeting did Shirley lay out plans for 1765?",
+    "sentences": [
+      "Following the death of Braddock, William Shirley assumed command of British forces in North America.",
+      "At a meeting in Albany in December 1755, he laid out his plans for 1756.",
+      "In addition to renewing the efforts to capture Niagara, Crown Point and Duquesne, he proposed attacks on Fort Frontenac on the north shore of Lake Ontario and an expedition through the wilderness of the Maine district and down the Chaudière River to attack the city of Quebec.",
+      "Bogged down by disagreements and disputes with others, including William Johnson and New York's Governor Sir Charles Hardy, Shirley's plan had little support."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d0ca5b96ef001a10a19a",
+    "title": "Warsaw",
+    "question": "What did the German citizens understand the subtext of John Paul II's words to be?",
+    "sentences": [
+      "John Paul II's visits to his native country in 1979 and 1983 brought support to the budding solidarity movement and encouraged the growing anti-communist fervor there.",
+      "In 1979, less than a year after becoming pope, John Paul celebrated Mass in Victory Square in Warsaw and ended his sermon with a call to \"renew the face\" of Poland: Let Thy Spirit descend!",
+      "Let Thy Spirit descend and renew the face of the land!",
+      "This land!",
+      "These words were very meaningful for the Polish citizens who understood them as the incentive for the democratic changes."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b498604f3c001a3fed7e",
+    "title": "French_and_Indian_War",
+    "question": "What proposed attacks didn't Shirley plan?",
+    "sentences": [
+      "Following the death of Braddock, William Shirley assumed command of British forces in North America.",
+      "At a meeting in Albany in December 1755, he laid out his plans for 1756.",
+      "In addition to renewing the efforts to capture Niagara, Crown Point and Duquesne, he proposed attacks on Fort Frontenac on the north shore of Lake Ontario and an expedition through the wilderness of the Maine district and down the Chaudière River to attack the city of Quebec.",
+      "Bogged down by disagreements and disputes with others, including William Johnson and New York's Governor Sir Charles Hardy, Shirley's plan had little support."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad402f1604f3c001a3ffd69",
+    "title": "Yuan_dynasty",
+    "question": "What did Kublai's government not balance between?",
+    "sentences": [
+      "Kublai's government after 1262 was a compromise between preserving Mongol interests in China and satisfying the demands of his Chinese subjects.",
+      "He instituted the reforms proposed by his Chinese advisers by centralizing the bureaucracy, expanding the circulation of paper money, and maintaining the traditional monopolies on salt and iron.",
+      "He restored the Imperial Secretariat and left the local administrative structure of past Chinese dynasties unchanged.",
+      "However, Kublai rejected plans to revive the Confucian imperial examinations and divided Yuan society into three, later four, classes with the Han Chinese occupying the lowest rank.",
+      "Kublai's Chinese advisers still wielded significant power in the government, but their official rank was nebulous."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad502385b96ef001a10a958",
+    "title": "Warsaw",
+    "question": "What does the Museum of the Riding Army portray the history of?",
+    "sentences": [
+      "As interesting examples of expositions the most notable are: the world's first Museum of Posters boasting one of the largest collections of art posters in the world, Museum of Hunting and Riding and the Railway Museum.",
+      "From among Warsaw's 60 museums, the most prestigious ones are National Museum with a collection of works whose origin ranges in time from antiquity till the present epoch as well as one of the best collections of paintings in the country including some paintings from Adolf Hitler's private collection, and Museum of the Polish Army whose set portrays the history of arms."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5041c5b96ef001a10a9b0",
+    "title": "Warsaw",
+    "question": "When is the Ujazdow Gallery Weekend held?",
+    "sentences": [
+      "The 17th century Royal Ujazdów Castle currently houses Centre for Contemporary Art, with some permanent and temporary exhibitions, concerts, shows and creative workshops.",
+      "The Centre currently realizes about 500 projects a year.",
+      "Zachęta National Gallery of Art, the oldest exhibition site in Warsaw, with a tradition stretching back to the mid-19th century organises exhibitions of modern art by Polish and international artists and promotes art in many other ways.",
+      "Since 2011 Warsaw Gallery Weekend is held on last weekend of September."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57265526708984140094c2bf",
+    "title": "1973_oil_crisis",
+    "question": "Which country's arms purchase from the US became 5 times more than Israel?",
+    "sentences": [
+      "The USSR's invasion of Afghanistan was only one sign of insecurity in the region, also marked by increased American weapons sales, technology, and outright military presence.",
+      "Saudi Arabia and Iran became increasingly dependent on American security assurances to manage both external and internal threats, including increased military competition between them over increased oil revenues.",
+      "Both states were competing for preeminence in the Persian Gulf and using increased revenues to fund expanded militaries.",
+      "By 1979, Saudi arms purchases from the US exceeded five times Israel's.",
+      "Another motive for the large scale purchase of arms from the US by Saudi Arabia was the failure of the Shah during January 1979 to maintain control of Iran, a non-Arabic but largely Shiite Muslim nation, which fell to a theocratic Islamist government under the Ayatollah Ruhollah Khomeini in the wake of the 1979 Iranian Revolution.",
+      "Saudi Arabia, on the other hand, is an Arab, largely Sunni Muslim nation headed by a near absolutist monarchy.",
+      "In the wake of the Iranian revolution the Saudis were forced to deal with the prospect of internal destabilization via the radicalism of Islamism, a reality which would quickly be revealed in the seizure of the Grand Mosque in Mecca by Wahhabi extremists during November 1979 and a Shiite revolt in the oil rich Al-Hasa region of Saudi Arabia in December of the same year.",
+      "In November 2010, Wikileaks leaked confidential diplomatic cables pertaining to the United States and its allies which revealed that the late Saudi King Abdullah urged the United States to attack Iran in order to destroy its potential nuclear weapons program, describing Iran as \"a snake whose head should be cut off without any procrastination.\""
+    ],
+    "accepted": [
+      [
+        "Saudi Arabia",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5733da01d058e614000b63fb",
+    "title": "French_and_Indian_War",
+    "question": "What tribes supported British?",
+    "sentences": [
+      "Further south the Southeast interior was dominated by Siouan-speaking Catawba, Muskogee-speaking Creek and Choctaw, and the Iroquoian-speaking Cherokee tribes.",
+      "When war broke out, the French used their trading connections to recruit fighters from tribes in western portions of the Great Lakes region (an area not directly subject to the conflict between the French and British), including the Huron, Mississauga, Ojibwa, Winnebago, and Potawatomi.",
+      "The British were supported in the war by the Iroquois Six Nations, and also by the Cherokee – until differences sparked the Anglo-Cherokee War in 1758.",
+      "In 1758 the Pennsylvania government successfully negotiated the Treaty of Easton, in which a number of tribes in the Ohio Country promised neutrality in exchange for land concessions and other considerations.",
+      "Most of the other northern tribes sided with the French, their primary trading partner and supplier of arms.",
+      "The Creek and Cherokee were subject to diplomatic efforts by both the French and British to gain either their support or neutrality in the conflict.",
+      "It was not uncommon for small bands to participate on the \"other side\" of the conflict from formally negotiated agreements, as most tribes were decentralized and bands made their own decisions about warfare."
+    ],
+    "accepted": [
+      [
+        "Iroquois Six Nations, and also by the Cherokee",
+        2
+      ],
+      [
+        "Iroquois",
+        2
+      ],
+      [
+        "the Iroquois Six Nations",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5728151b4b864d1900164428",
+    "title": "Civil_disobedience",
+    "question": "Some theories argue that civil disobedience is justified in regard to?",
+    "sentences": [
+      "Some theories of civil disobedience hold that civil disobedience is only justified against governmental entities.",
+      "Brownlee argues that disobedience in opposition to the decisions of non-governmental agencies such as trade unions, banks, and private universities can be justified if it reflects \"a larger challenge to the legal system that permits those decisions to be taken\".",
+      "The same principle, she argues, applies to breaches of law in protest against international organizations and foreign governments."
+    ],
+    "accepted": [
+      [
+        "governmental entities",
+        0
+      ],
+      [
+        "against governmental entities",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "570d4329fed7b91900d45dd9",
+    "title": "Victoria_(Australia)",
+    "question": "What did the finding of gold in Victoria cause?",
+    "sentences": [
+      "On 1 July 1851, writs were issued for the election of the first Victorian Legislative Council, and the absolute independence of Victoria from New South Wales was established proclaiming a new Colony of Victoria.",
+      "Days later, still in 1851 gold was discovered near Ballarat, and subsequently at Bendigo.",
+      "Later discoveries occurred at many sites across Victoria.",
+      "This triggered one of the largest gold rushes the world has ever seen.",
+      "The colony grew rapidly in both population and economic power.",
+      "In ten years the population of Victoria increased sevenfold from 76,000 to 540,000.",
+      "All sorts of gold records were produced including the \"richest shallow alluvial goldfield in the world\" and the largest gold nugget.",
+      "Victoria produced in the decade 1851–1860 20 million ounces of gold, one third of the world's output[citation needed]."
+    ],
+    "accepted": [
+      [
+        "gold rush",
+        3
+      ],
+      [
+        "gold rushes",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "56e1a38de3433e140042305c",
+    "title": "Computational_complexity_theory",
+    "question": "What is a commonly used measurement used to determine the complexity of a computational problem?",
+    "sentences": [
+      "To measure the difficulty of solving a computational problem, one may wish to see how much time the best algorithm requires to solve the problem.",
+      "However, the running time may, in general, depend on the instance.",
+      "In particular, larger instances will require more time to solve.",
+      "Thus the time required to solve a problem (or the space required, or any measure of complexity) is calculated as a function of the size of the instance.",
+      "This is usually taken to be the size of the input in bits.",
+      "Complexity theory is interested in how algorithms scale with an increase in the input size.",
+      "For instance, in the problem of finding whether a graph is connected, how much more time does it take to solve a problem for a graph with 2n vertices compared to the time taken for a graph with n vertices?"
+    ],
+    "accepted": [
+      [
+        "how much time the best algorithm requires to solve the problem",
+        0
+      ],
+      [
+        "time",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "570d4329fed7b91900d45dd8",
+    "title": "Victoria_(Australia)",
+    "question": "When was gold found near Ballarat?",
+    "sentences": [
+      "On 1 July 1851, writs were issued for the election of the first Victorian Legislative Council, and the absolute independence of Victoria from New South Wales was established proclaiming a new Colony of Victoria.",
+      "Days later, still in 1851 gold was discovered near Ballarat, and subsequently at Bendigo.",
+      "Later discoveries occurred at many sites across Victoria.",
+      "This triggered one of the largest gold rushes the world has ever seen.",
+      "The colony grew rapidly in both population and economic power.",
+      "In ten years the population of Victoria increased sevenfold from 76,000 to 540,000.",
+      "All sorts of gold records were produced including the \"richest shallow alluvial goldfield in the world\" and the largest gold nugget.",
+      "Victoria produced in the decade 1851–1860 20 million ounces of gold, one third of the world's output[citation needed]."
+    ],
+    "accepted": [
+      [
+        "1851",
+        1
+      ],
+      [
+        "in 1851",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57274ca8dd62a815002e9aa8",
+    "title": "Private_school",
+    "question": "In private schools, what language are classes taught in?",
+    "sentences": [
+      "Legally, only non-profit trusts and societies can run schools in India.",
+      "They will have to satisfy a number of infrastructure and human resource related criteria to get Recognition (a form of license) from the government.",
+      "Critics of this system point out that this leads to corruption by school inspectors who check compliance and to fewer schools in a country that has the largest adult illiterate population in the world.",
+      "While official data does not capture the real extent of private schooling in the country, various studies have reported unpopularity of government schools and an increasing number of private schools.",
+      "The Annual Status of Education Report (ASER), which evaluates learning levels in rural India, has been reporting poorer academic achievement in government schools than in private schools.",
+      "A key difference between the government and private schools is that the medium of education in private schools is English while it is the local language in government schools."
+    ],
+    "accepted": [
+      [
+        "English",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "56e1f10ee3433e1400423223",
+    "title": "Computational_complexity_theory",
+    "question": "Though unkown, what are the most commonly ascribed attributes of L in relation to P",
+    "sentences": [
+      "Similarly, it is not known if L (the set of all problems that can be solved in logarithmic space) is strictly contained in P or equal to P.",
+      "Again, there are many complexity classes between the two, such as NL and NC, and it is not known if they are distinct or equal classes."
+    ],
+    "accepted": [
+      [
+        "strictly contained in P or equal to P",
+        0
+      ],
+      [
+        "contained in P or equal to P.",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "56e1f10ee3433e1400423222",
+    "title": "Computational_complexity_theory",
+    "question": "What variable is associated with all problems solved within logarithmic space?",
+    "sentences": [
+      "Similarly, it is not known if L (the set of all problems that can be solved in logarithmic space) is strictly contained in P or equal to P.",
+      "Again, there are many complexity classes between the two, such as NL and NC, and it is not known if they are distinct or equal classes."
+    ],
+    "accepted": [
+      [
+        "L",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572a0b0b6aef0514001551f8",
+    "title": "Immune_system",
+    "question": "What is a chemical secreted by tumors that suppresses the immune response?",
+    "sentences": [
+      "Clearly, some tumors evade the immune system and go on to become cancers.",
+      "Tumor cells often have a reduced number of MHC class I molecules on their surface, thus avoiding detection by killer T cells.",
+      "Some tumor cells also release products that inhibit the immune response; for example by secreting the cytokine TGF-β, which suppresses the activity of macrophages and lymphocytes.",
+      "In addition, immunological tolerance may develop against tumor antigens, so the immune system no longer attacks the tumor cells."
+    ],
+    "accepted": [
+      [
+        "cytokine TGF-β",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "56e1e9dfe3433e1400423200",
+    "title": "Computational_complexity_theory",
+    "question": "Who are commonly associated with the algorithm typically considered the most effective with respect to finite polynomial hierarchy and graph isomorphism?",
+    "sentences": [
+      "The graph isomorphism problem is the computational problem of determining whether two finite graphs are isomorphic.",
+      "An important unsolved problem in complexity theory is whether the graph isomorphism problem is in P, NP-complete, or NP-intermediate.",
+      "The answer is not known, but it is believed that the problem is at least not NP-complete.",
+      "If graph isomorphism is NP-complete, the polynomial time hierarchy collapses to its second level.",
+      "Since it is widely believed that the polynomial hierarchy does not collapse to any finite level, it is believed that graph isomorphism is not NP-complete.",
+      "The best algorithm for this problem, due to Laszlo Babai and Eugene Luks has run time 2O(√(n log(n))) for graphs with n vertices."
+    ],
+    "accepted": [
+      [
+        "Laszlo Babai and Eugene Luks",
+        5
+      ],
+      [
+        "Babai and Eugene Luks",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "570d418dfed7b91900d45dc1",
+    "title": "Victoria_(Australia)",
+    "question": "Who is the current Governor of Victoria?",
+    "sentences": [
+      "Politically, Victoria has 37 seats in the Australian House of Representatives and 12 seats in the Australian Senate.",
+      "At state level, the Parliament of Victoria consists of the Legislative Assembly (the lower house) and the Legislative Council (the upper house).",
+      "Victoria is currently governed by the Labor Party, with Daniel Andrews the current Premier.",
+      "The personal representative of the Queen of Australia in the state is the Governor of Victoria, currently Linda Dessau.",
+      "Local government is concentrated in 79 municipal districts, including 33 cities, although a number of unincorporated areas still exist, which are administered directly by the state."
+    ],
+    "accepted": [
+      [
+        "Linda Dessau",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "56e1f10ee3433e1400423225",
+    "title": "Computational_complexity_theory",
+    "question": "What are two complexity classes between L and P?",
+    "sentences": [
+      "Similarly, it is not known if L (the set of all problems that can be solved in logarithmic space) is strictly contained in P or equal to P.",
+      "Again, there are many complexity classes between the two, such as NL and NC, and it is not known if they are distinct or equal classes."
+    ],
+    "accepted": [
+      [
+        "NL and NC",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572a0b0b6aef0514001551f9",
+    "title": "Immune_system",
+    "question": "Cytokine TBF-B suppresses the activity of what cell types?",
+    "sentences": [
+      "Clearly, some tumors evade the immune system and go on to become cancers.",
+      "Tumor cells often have a reduced number of MHC class I molecules on their surface, thus avoiding detection by killer T cells.",
+      "Some tumor cells also release products that inhibit the immune response; for example by secreting the cytokine TGF-β, which suppresses the activity of macrophages and lymphocytes.",
+      "In addition, immunological tolerance may develop against tumor antigens, so the immune system no longer attacks the tumor cells."
+    ],
+    "accepted": [
+      [
+        "macrophages and lymphocytes",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "570d418dfed7b91900d45dc0",
+    "title": "Victoria_(Australia)",
+    "question": "What is the upper house of the Parliament of Victoria called?",
+    "sentences": [
+      "Politically, Victoria has 37 seats in the Australian House of Representatives and 12 seats in the Australian Senate.",
+      "At state level, the Parliament of Victoria consists of the Legislative Assembly (the lower house) and the Legislative Council (the upper house).",
+      "Victoria is currently governed by the Labor Party, with Daniel Andrews the current Premier.",
+      "The personal representative of the Queen of Australia in the state is the Governor of Victoria, currently Linda Dessau.",
+      "Local government is concentrated in 79 municipal districts, including 33 cities, although a number of unincorporated areas still exist, which are administered directly by the state."
+    ],
+    "accepted": [
+      [
+        "Legislative Council",
+        1
+      ],
+      [
+        "the Legislative Council",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "56e1f10ee3433e1400423224",
+    "title": "Computational_complexity_theory",
+    "question": "What lies between L and P that prevents a definitive determination of the relationship between L and P?",
+    "sentences": [
+      "Similarly, it is not known if L (the set of all problems that can be solved in logarithmic space) is strictly contained in P or equal to P.",
+      "Again, there are many complexity classes between the two, such as NL and NC, and it is not known if they are distinct or equal classes."
+    ],
+    "accepted": [
+      [
+        "complexity classes",
+        1
+      ],
+      [
+        "many complexity classes",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5726f7715951b619008f8390",
+    "title": "Pharmacy",
+    "question": "Where might the doctor's self-interest be at odds with the patient's self-interest?",
+    "sentences": [
+      "The reason for the majority rule is the high risk of a conflict of interest and/or the avoidance of absolute powers.",
+      "Otherwise, the physician has a financial self-interest in \"diagnosing\" as many conditions as possible, and in exaggerating their seriousness, because he or she can then sell more medications to the patient.",
+      "Such self-interest directly conflicts with the patient's interest in obtaining cost-effective medication and avoiding the unnecessary use of medication that may have side-effects.",
+      "This system reflects much similarity to the checks and balances system of the U.S. and many other governments.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "in obtaining cost-effective medication and avoiding the unnecessary use of medication that may have side-effects",
+        2
+      ],
+      [
+        "obtaining cost-effective medication",
+        2
+      ],
+      [
+        "the physician has a financial self-interest in \"diagnosing\" as many conditions as possible",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5726f7715951b619008f8391",
+    "title": "Pharmacy",
+    "question": "How else might a physician take advantage of self-interest?",
+    "sentences": [
+      "The reason for the majority rule is the high risk of a conflict of interest and/or the avoidance of absolute powers.",
+      "Otherwise, the physician has a financial self-interest in \"diagnosing\" as many conditions as possible, and in exaggerating their seriousness, because he or she can then sell more medications to the patient.",
+      "Such self-interest directly conflicts with the patient's interest in obtaining cost-effective medication and avoiding the unnecessary use of medication that may have side-effects.",
+      "This system reflects much similarity to the checks and balances system of the U.S. and many other governments.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "exaggerating their seriousness",
+        1
+      ],
+      [
+        "avoiding the unnecessary use of medication that may have side-effects",
+        2
+      ],
+      [
+        "because he or she can then sell more medications to the patient",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572a0b101d046914007796ed",
+    "title": "Amazon_rainforest",
+    "question": "What might the Amazon forest become if it passes the tipping point and starts to die?",
+    "sentences": [
+      "In 2005, parts of the Amazon basin experienced the worst drought in one hundred years, and there were indications that 2006 could have been a second successive year of drought.",
+      "A July 23, 2006 article in the UK newspaper The Independent reported Woods Hole Research Center results showing that the forest in its present form could survive only three years of drought.",
+      "Scientists at the Brazilian National Institute of Amazonian Research argue in the article that this drought response, coupled with the effects of deforestation on regional climate, are pushing the rainforest towards a \"tipping point\" where it would irreversibly start to die.",
+      "It concludes that the forest is on the brink of being turned into savanna or desert, with catastrophic consequences for the world's climate."
+    ],
+    "accepted": [
+      [
+        "savanna or desert",
+        3
+      ],
+      [
+        "desert",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572841772ca10214002da1a8",
+    "title": "Amazon_rainforest",
+    "question": "What has been analyzed to compare Amazon rainfall in the past and present?",
+    "sentences": [
+      "There is evidence that there have been significant changes in Amazon rainforest vegetation over the last 21,000 years through the Last Glacial Maximum (LGM) and subsequent deglaciation.",
+      "Analyses of sediment deposits from Amazon basin paleolakes and from the Amazon Fan indicate that rainfall in the basin during the LGM was lower than for the present, and this was almost certainly associated with reduced moist tropical vegetation cover in the basin.",
+      "There is debate, however, over how extensive this reduction was.",
+      "Some scientists argue that the rainforest was reduced to small, isolated refugia separated by open forest and grassland; other scientists argue that the rainforest remained largely intact but extended less far to the north, south, and east than is seen today.",
+      "This debate has proved difficult to resolve because the practical limitations of working in the rainforest mean that data sampling is biased away from the center of the Amazon basin, and both explanations are reasonably well supported by the available data."
+    ],
+    "accepted": [
+      [
+        "sediment deposits",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572fbf21a23a5019007fc937",
+    "title": "Scottish_Parliament",
+    "question": "What is the parliamentary mace made of?",
+    "sentences": [
+      "In front of the Presiding Officers' desk is the parliamentary mace, which is made from silver and inlaid with gold panned from Scottish rivers and inscribed with the words: Wisdom, Compassion, Justice and Integrity.",
+      "The words There shall be a Scottish Parliament, which are the first words of the Scotland Act, are inscribed around the head of the mace, which has a formal ceremonial role in the meetings of Parliament, reinforcing the authority of the Parliament in its ability to make laws.",
+      "Presented to the Scottish Parliament by the Queen upon its official opening in July 1999, the mace is displayed in a glass case suspended from the lid.",
+      "At the beginning of each sitting in the chamber, the lid of the case is rotated so that the mace is above the glass, to symbolise that a full meeting of the Parliament is taking place."
+    ],
+    "accepted": [
+      [
+        "silver",
+        0
+      ],
+      [
+        "silver and inlaid with gold",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5727d1c93acd2414000ded3f",
+    "title": "Harvard_University",
+    "question": "What is the applicant admission rate for class of 2019?",
+    "sentences": [
+      "Undergraduate admission to Harvard is characterized by the Carnegie Foundation as \"more selective, lower transfer-in\".",
+      "Harvard College accepted 5.3% of applicants for the class of 2019, a record low and the second lowest acceptance rate among all national universities.",
+      "Harvard College ended its early admissions program in 2007 as the program was believed to disadvantage low-income and under-represented minority applicants applying to selective universities, yet for the class of 2016 an Early Action program was reintroduced."
+    ],
+    "accepted": [
+      [
+        "accepted 5.3% of applicants",
+        1
+      ],
+      [
+        "5.3%",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5733d2dbd058e614000b6339",
+    "title": "French_and_Indian_War",
+    "question": "What territory was ceded to Britain?",
+    "sentences": [
+      "The outcome was one of the most significant developments in a century of Anglo-French conflict.",
+      "France ceded its territory east of the Mississippi to Great Britain.",
+      "It ceded French Louisiana west of the Mississippi River (including New Orleans) to its ally Spain, in compensation for Spain's loss to Britain of Florida (Spain had ceded this to Britain in exchange for the return of Havana, Cuba).",
+      "France's colonial presence north of the Caribbean was reduced to the islands of Saint Pierre and Miquelon, confirming Britain's position as the dominant colonial power in eastern North America."
+    ],
+    "accepted": [
+      [
+        "territory east of the Mississippi to Great Britain",
+        1
+      ],
+      [
+        "France",
+        1
+      ],
+      [
+        "territory east of the Mississippi",
+        1
+      ],
+      [
+        "east of the Mississippi",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572a0b101d046914007796eb",
+    "title": "Amazon_rainforest",
+    "question": "What organization argued that drought, among other effects, could cause the Amazon forest to reach a \"tipping point?\"",
+    "sentences": [
+      "In 2005, parts of the Amazon basin experienced the worst drought in one hundred years, and there were indications that 2006 could have been a second successive year of drought.",
+      "A July 23, 2006 article in the UK newspaper The Independent reported Woods Hole Research Center results showing that the forest in its present form could survive only three years of drought.",
+      "Scientists at the Brazilian National Institute of Amazonian Research argue in the article that this drought response, coupled with the effects of deforestation on regional climate, are pushing the rainforest towards a \"tipping point\" where it would irreversibly start to die.",
+      "It concludes that the forest is on the brink of being turned into savanna or desert, with catastrophic consequences for the world's climate."
+    ],
+    "accepted": [
+      [
+        "Brazilian National Institute of Amazonian Research",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5726e179dd62a815002e93ae",
+    "title": "Pharmacy",
+    "question": "Where do pharmacists acquire more preparation following pharmacy school?",
+    "sentences": [
+      "Because of the complexity of medications including specific indications, effectiveness of treatment regimens, safety of medications (i.e., drug interactions) and patient compliance issues (in the hospital and at home) many pharmacists practicing in hospitals gain more education and training after pharmacy school through a pharmacy practice residency and sometimes followed by another residency in a specific area.",
+      "Those pharmacists are often referred to as clinical pharmacists and they often specialize in various disciplines of pharmacy.",
+      "For example, there are pharmacists who specialize in hematology/oncology, HIV/AIDS, infectious disease, critical care, emergency medicine, toxicology, nuclear pharmacy, pain management, psychiatry, anti-coagulation clinics, herbal medicine, neurology/epilepsy management, pediatrics, neonatal pharmacists and more."
+    ],
+    "accepted": [
+      [
+        "a pharmacy practice residency",
+        0
+      ],
+      [
+        "pharmacy practice residency",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572ff4ca04bcaa1900d76f26",
+    "title": "Rhine",
+    "question": "What does the Rhine merge with outside of Germany?",
+    "sentences": [
+      "From here, the situation becomes more complicated, as the Dutch name Rijn no longer coincides with the main flow of water.",
+      "Two thirds of the water flow volume of the Rhine flows farther west, through the Waal and then, via the Merwede and Nieuwe Merwede (De Biesbosch), merging with the Meuse, through the Hollands Diep and Haringvliet estuaries, into the North Sea.",
+      "The Beneden Merwede branches off, near Hardinxveld-Giessendam and continues as the Noord, to join the Lek, near the village of Kinderdijk, to form the Nieuwe Maas; then flows past Rotterdam and continues via Het Scheur and the Nieuwe Waterweg, to the North Sea.",
+      "The Oude Maas branches off, near Dordrecht, farther down rejoining the Nieuwe Maas to form Het Scheur."
+    ],
+    "accepted": [
+      [
+        "Meuse",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5725c63438643c19005acca2",
+    "title": "Amazon_rainforest",
+    "question": "Which basin does the dust falls over into?",
+    "sentences": [
+      "NASA's CALIPSO satellite has measured the amount of dust transported by wind from the Sahara to the Amazon: an average 182 million tons of dust are windblown out of the Sahara each year, at 15 degrees west longitude, across 1,600 miles (2,600 km) over the Atlantic Ocean (some dust falls into the Atlantic), then at 35 degrees West longitude at the eastern coast of South America, 27.7 million tons (15%) of dust fall over the Amazon basin, 132 million tons of dust remain in the air, 43 million tons of dust are windblown and falls on the Caribbean Sea, past 75 degrees west longitude."
+    ],
+    "accepted": [
+      [
+        "Amazon basin",
+        0
+      ],
+      [
+        "Amazon",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572a0b101d046914007796ec",
+    "title": "Amazon_rainforest",
+    "question": "Along with drought, what is one other factor that is pushing the Amazon rainforest towards a tipping point?",
+    "sentences": [
+      "In 2005, parts of the Amazon basin experienced the worst drought in one hundred years, and there were indications that 2006 could have been a second successive year of drought.",
+      "A July 23, 2006 article in the UK newspaper The Independent reported Woods Hole Research Center results showing that the forest in its present form could survive only three years of drought.",
+      "Scientists at the Brazilian National Institute of Amazonian Research argue in the article that this drought response, coupled with the effects of deforestation on regional climate, are pushing the rainforest towards a \"tipping point\" where it would irreversibly start to die.",
+      "It concludes that the forest is on the brink of being turned into savanna or desert, with catastrophic consequences for the world's climate."
+    ],
+    "accepted": [
+      [
+        "deforestation",
+        2
+      ],
+      [
+        "deforestation on regional climate",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5726e179dd62a815002e93af",
+    "title": "Pharmacy",
+    "question": "What do clinical pharmacists specialize in?",
+    "sentences": [
+      "Because of the complexity of medications including specific indications, effectiveness of treatment regimens, safety of medications (i.e., drug interactions) and patient compliance issues (in the hospital and at home) many pharmacists practicing in hospitals gain more education and training after pharmacy school through a pharmacy practice residency and sometimes followed by another residency in a specific area.",
+      "Those pharmacists are often referred to as clinical pharmacists and they often specialize in various disciplines of pharmacy.",
+      "For example, there are pharmacists who specialize in hematology/oncology, HIV/AIDS, infectious disease, critical care, emergency medicine, toxicology, nuclear pharmacy, pain management, psychiatry, anti-coagulation clinics, herbal medicine, neurology/epilepsy management, pediatrics, neonatal pharmacists and more."
+    ],
+    "accepted": [
+      [
+        "various disciplines of pharmacy",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5725c63438643c19005acca3",
+    "title": "Amazon_rainforest",
+    "question": "How many tons of dust remains in the air?",
+    "sentences": [
+      "NASA's CALIPSO satellite has measured the amount of dust transported by wind from the Sahara to the Amazon: an average 182 million tons of dust are windblown out of the Sahara each year, at 15 degrees west longitude, across 1,600 miles (2,600 km) over the Atlantic Ocean (some dust falls into the Atlantic), then at 35 degrees West longitude at the eastern coast of South America, 27.7 million tons (15%) of dust fall over the Amazon basin, 132 million tons of dust remain in the air, 43 million tons of dust are windblown and falls on the Caribbean Sea, past 75 degrees west longitude."
+    ],
+    "accepted": [
+      [
+        "132 million tons",
+        0
+      ],
+      [
+        "132 million",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57338007d058e614000b5bdb",
+    "title": "Warsaw",
+    "question": "What was Warsaw's population in 1901?",
+    "sentences": [
+      "Throughout its existence, Warsaw has been a multi-cultural city.",
+      "According to the 1901 census, out of 711,988 inhabitants 56.2% were Catholics, 35.7% Jews, 5% Greek orthodox Christians and 2.8% Protestants.",
+      "Eight years later, in 1909, there were 281,754 Jews (36.9%), 18,189 Protestants (2.4%) and 2,818 Mariavites (0.4%).",
+      "This led to construction of hundreds of places of religious worship in all parts of the town.",
+      "Most of them were destroyed in the aftermath of the Warsaw Uprising of 1944.",
+      "After the war, the new communist authorities of Poland discouraged church construction and only a small number were rebuilt."
+    ],
+    "accepted": [
+      [
+        "711,988",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572fd73e947a6a140053cd35",
+    "title": "Scottish_Parliament",
+    "question": "What do the leaders of the opposition parties and other MSPs question the First Minister about?",
+    "sentences": [
+      "Several procedures enable the Scottish Parliament to scrutinise the Government.",
+      "The First Minister or members of the cabinet can deliver statements to Parliament upon which MSPs are invited to question.",
+      "For example, at the beginning of each parliamentary year, the First Minister delivers a statement to the chamber setting out the Government's legislative programme for the forthcoming year.",
+      "After the statement has been delivered, the leaders of the opposition parties and other MSPs question the First Minister on issues related to the substance of the statement."
+    ],
+    "accepted": [
+      [
+        "issues related to the substance of the statement",
+        3
+      ],
+      [
+        "issues",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "57338007d058e614000b5bdc",
+    "title": "Warsaw",
+    "question": "Of Warsaw's inhabitants in 1901, what percentage was Catholic?",
+    "sentences": [
+      "Throughout its existence, Warsaw has been a multi-cultural city.",
+      "According to the 1901 census, out of 711,988 inhabitants 56.2% were Catholics, 35.7% Jews, 5% Greek orthodox Christians and 2.8% Protestants.",
+      "Eight years later, in 1909, there were 281,754 Jews (36.9%), 18,189 Protestants (2.4%) and 2,818 Mariavites (0.4%).",
+      "This led to construction of hundreds of places of religious worship in all parts of the town.",
+      "Most of them were destroyed in the aftermath of the Warsaw Uprising of 1944.",
+      "After the war, the new communist authorities of Poland discouraged church construction and only a small number were rebuilt."
+    ],
+    "accepted": [
+      [
+        "56.2%",
+        1
+      ],
+      [
+        "35.7",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "573007fab2c2fd140056876d",
+    "title": "Rhine",
+    "question": "When did the Rhine stop being the Roman boundary?",
+    "sentences": [
+      "From the death of Augustus in AD 14 until after AD 70, Rome accepted as her Germanic frontier the water-boundary of the Rhine and upper Danube.",
+      "Beyond these rivers she held only the fertile plain of Frankfurt, opposite the Roman border fortress of Moguntiacum (Mainz), the southernmost slopes of the Black Forest and a few scattered bridge-heads.",
+      "The northern section of this frontier, where the Rhine is deep and broad, remained the Roman boundary until the empire fell.",
+      "The southern part was different.",
+      "The upper Rhine and upper Danube are easily crossed.",
+      "The frontier which they form is inconveniently long, enclosing an acute-angled wedge of foreign territory between the modern Baden and Württemberg.",
+      "The Germanic populations of these lands seem in Roman times to have been scanty, and Roman subjects from the modern Alsace-Lorraine had drifted across the river eastwards."
+    ],
+    "accepted": [
+      [
+        "the empire fell",
+        2
+      ],
+      [
+        "until the empire fell",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572fd73e947a6a140053cd34",
+    "title": "Scottish_Parliament",
+    "question": "What does the First Minister deliver at the beginning of each parliamentary year?",
+    "sentences": [
+      "Several procedures enable the Scottish Parliament to scrutinise the Government.",
+      "The First Minister or members of the cabinet can deliver statements to Parliament upon which MSPs are invited to question.",
+      "For example, at the beginning of each parliamentary year, the First Minister delivers a statement to the chamber setting out the Government's legislative programme for the forthcoming year.",
+      "After the statement has been delivered, the leaders of the opposition parties and other MSPs question the First Minister on issues related to the substance of the statement."
+    ],
+    "accepted": [
+      [
+        "legislative programme for the forthcoming year",
+        2
+      ],
+      [
+        "a statement",
+        2
+      ],
+      [
+        "a statement to the chamber setting out the Government's legislative programme for the forthcoming year",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5726d9935951b619008f7fef",
+    "title": "Pharmacy",
+    "question": "What type of treatment are pharmacists important for?",
+    "sentences": [
+      "Pharmacists are healthcare professionals with specialised education and training who perform various roles to ensure optimal health outcomes for their patients through the quality use of medicines.",
+      "Pharmacists may also be small-business proprietors, owning the pharmacy in which they practice.",
+      "Since pharmacists know about the mode of action of a particular drug, and its metabolism and physiological effects on the human body in great detail, they play an important role in optimisation of a drug treatment for an individual."
+    ],
+    "accepted": [
+      [
+        "optimisation of a drug treatment for an individual",
+        2
+      ],
+      [
+        "optimisation of a drug treatment",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57274d1cdd62a815002e9ab0",
+    "title": "Private_school",
+    "question": "What is the typical annual cost for an Irish private school?",
+    "sentences": [
+      "In Ireland, private schools (Irish: scoil phríobháideach) are unusual because a certain number of teacher's salaries are paid by the State.",
+      "If the school wishes to employ extra teachers they are paid for with school fees, which tend to be relatively low in Ireland compared to the rest of the world.",
+      "There is, however, a limited element of state assessment of private schools, because of the requirement that the state ensure that children receive a certain minimum education; Irish private schools must still work towards the Junior Certificate and the Leaving Certificate, for example.",
+      "Many private schools in Ireland also double as boarding schools.",
+      "The average fee is around €5,000 annually for most schools, but some of these schools also provide boarding and the fees may then rise up to €25,000 per year.",
+      "The fee-paying schools are usually run by a religious order, i.e., the Society of Jesus or Congregation of Christian Brothers, etc."
+    ],
+    "accepted": [
+      [
+        "€5,000",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "573007fab2c2fd140056876e",
+    "title": "Rhine",
+    "question": "Where are the upper Rhine and upper Danube crossed?",
+    "sentences": [
+      "From the death of Augustus in AD 14 until after AD 70, Rome accepted as her Germanic frontier the water-boundary of the Rhine and upper Danube.",
+      "Beyond these rivers she held only the fertile plain of Frankfurt, opposite the Roman border fortress of Moguntiacum (Mainz), the southernmost slopes of the Black Forest and a few scattered bridge-heads.",
+      "The northern section of this frontier, where the Rhine is deep and broad, remained the Roman boundary until the empire fell.",
+      "The southern part was different.",
+      "The upper Rhine and upper Danube are easily crossed.",
+      "The frontier which they form is inconveniently long, enclosing an acute-angled wedge of foreign territory between the modern Baden and Württemberg.",
+      "The Germanic populations of these lands seem in Roman times to have been scanty, and Roman subjects from the modern Alsace-Lorraine had drifted across the river eastwards."
+    ],
+    "accepted": [
+      [
+        "southern",
+        3
+      ],
+      [
+        "between the modern Baden and Württemberg",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "572fd73e947a6a140053cd33",
+    "title": "Scottish_Parliament",
+    "question": "Who can question statements the First Minister or members of the cabinet make?",
+    "sentences": [
+      "Several procedures enable the Scottish Parliament to scrutinise the Government.",
+      "The First Minister or members of the cabinet can deliver statements to Parliament upon which MSPs are invited to question.",
+      "For example, at the beginning of each parliamentary year, the First Minister delivers a statement to the chamber setting out the Government's legislative programme for the forthcoming year.",
+      "After the statement has been delivered, the leaders of the opposition parties and other MSPs question the First Minister on issues related to the substance of the statement."
+    ],
+    "accepted": [
+      [
+        "MSPs",
+        1
+      ],
+      [
+        "leaders of the opposition parties and other MSPs",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5728dafe3acd2414000e005e",
+    "title": "Civil_disobedience",
+    "question": "Who is to blame for acting unjustly?",
+    "sentences": [
+      "However, this definition is disputed by Thoreau's political philosophy pitching the conscience vs. the collective.",
+      "The individual is the final judge of right and wrong.",
+      "More than this, since only individuals act, only individuals can act unjustly.",
+      "When the government knocks on the door, it is an individual in the form of a postman or tax collector whose hand hits the wood.",
+      "Before Thoreau’s imprisonment, when a confused taxman had wondered aloud about how to handle his refusal to pay, Thoreau had advised, “Resign.” If a man chose to be an agent of injustice, then Thoreau insisted on confronting him with the fact that he was making a choice.",
+      "But if government is “the voice of the people,” as it is often called, shouldn’t that voice be heeded?",
+      "Thoreau admits that government may express the will of the majority but it may also express nothing more than the will of elite politicians.",
+      "Even a good form of government is “liable to be abused and perverted before the people can act through it.” Moreover, even if a government did express the voice of the people, this fact would not compel the obedience of individuals who disagree with what is being said.",
+      "The majority may be powerful but it is not necessarily right.",
+      "What, then, is the proper relationship between the individual and the government?"
+    ],
+    "accepted": [
+      [
+        "individuals",
+        2
+      ],
+      [
+        "individuals",
+        7
+      ],
+      [
+        "an individual",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "570d4329fed7b91900d45dd7",
+    "title": "Victoria_(Australia)",
+    "question": "On what date was Victoria declared independent from New South Wales?",
+    "sentences": [
+      "On 1 July 1851, writs were issued for the election of the first Victorian Legislative Council, and the absolute independence of Victoria from New South Wales was established proclaiming a new Colony of Victoria.",
+      "Days later, still in 1851 gold was discovered near Ballarat, and subsequently at Bendigo.",
+      "Later discoveries occurred at many sites across Victoria.",
+      "This triggered one of the largest gold rushes the world has ever seen.",
+      "The colony grew rapidly in both population and economic power.",
+      "In ten years the population of Victoria increased sevenfold from 76,000 to 540,000.",
+      "All sorts of gold records were produced including the \"richest shallow alluvial goldfield in the world\" and the largest gold nugget.",
+      "Victoria produced in the decade 1851–1860 20 million ounces of gold, one third of the world's output[citation needed]."
+    ],
+    "accepted": [
+      [
+        "1 July 1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57274d1cdd62a815002e9ab1",
+    "title": "Private_school",
+    "question": "Along with the Congregation of Christian Brothers, what is a notable religious group that runs fee-paying schools in Ireland?",
+    "sentences": [
+      "In Ireland, private schools (Irish: scoil phríobháideach) are unusual because a certain number of teacher's salaries are paid by the State.",
+      "If the school wishes to employ extra teachers they are paid for with school fees, which tend to be relatively low in Ireland compared to the rest of the world.",
+      "There is, however, a limited element of state assessment of private schools, because of the requirement that the state ensure that children receive a certain minimum education; Irish private schools must still work towards the Junior Certificate and the Leaving Certificate, for example.",
+      "Many private schools in Ireland also double as boarding schools.",
+      "The average fee is around €5,000 annually for most schools, but some of these schools also provide boarding and the fees may then rise up to €25,000 per year.",
+      "The fee-paying schools are usually run by a religious order, i.e., the Society of Jesus or Congregation of Christian Brothers, etc."
+    ],
+    "accepted": [
+      [
+        "Society of Jesus",
+        5
+      ],
+      [
+        "the Society of Jesus",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "573007fab2c2fd140056876f",
+    "title": "Rhine",
+    "question": "Which direction did Romans use to drift through the Rhine?",
+    "sentences": [
+      "From the death of Augustus in AD 14 until after AD 70, Rome accepted as her Germanic frontier the water-boundary of the Rhine and upper Danube.",
+      "Beyond these rivers she held only the fertile plain of Frankfurt, opposite the Roman border fortress of Moguntiacum (Mainz), the southernmost slopes of the Black Forest and a few scattered bridge-heads.",
+      "The northern section of this frontier, where the Rhine is deep and broad, remained the Roman boundary until the empire fell.",
+      "The southern part was different.",
+      "The upper Rhine and upper Danube are easily crossed.",
+      "The frontier which they form is inconveniently long, enclosing an acute-angled wedge of foreign territory between the modern Baden and Württemberg.",
+      "The Germanic populations of these lands seem in Roman times to have been scanty, and Roman subjects from the modern Alsace-Lorraine had drifted across the river eastwards."
+    ],
+    "accepted": [
+      [
+        "eastwards",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "572fd73e947a6a140053cd32",
+    "title": "Scottish_Parliament",
+    "question": "What enables the Scottish Parliament to scrutinize the government?",
+    "sentences": [
+      "Several procedures enable the Scottish Parliament to scrutinise the Government.",
+      "The First Minister or members of the cabinet can deliver statements to Parliament upon which MSPs are invited to question.",
+      "For example, at the beginning of each parliamentary year, the First Minister delivers a statement to the chamber setting out the Government's legislative programme for the forthcoming year.",
+      "After the statement has been delivered, the leaders of the opposition parties and other MSPs question the First Minister on issues related to the substance of the statement."
+    ],
+    "accepted": [
+      [
+        "Several procedures",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5726d9935951b619008f7fed",
+    "title": "Pharmacy",
+    "question": "What type of professionals are pharmacists?",
+    "sentences": [
+      "Pharmacists are healthcare professionals with specialised education and training who perform various roles to ensure optimal health outcomes for their patients through the quality use of medicines.",
+      "Pharmacists may also be small-business proprietors, owning the pharmacy in which they practice.",
+      "Since pharmacists know about the mode of action of a particular drug, and its metabolism and physiological effects on the human body in great detail, they play an important role in optimisation of a drug treatment for an individual."
+    ],
+    "accepted": [
+      [
+        "healthcare professionals",
+        0
+      ],
+      [
+        "healthcare",
+        0
+      ],
+      [
+        "healthcare professionals with specialised education",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5728dafe3acd2414000e005d",
+    "title": "Civil_disobedience",
+    "question": "Who is the final judge of right and wrong?",
+    "sentences": [
+      "However, this definition is disputed by Thoreau's political philosophy pitching the conscience vs. the collective.",
+      "The individual is the final judge of right and wrong.",
+      "More than this, since only individuals act, only individuals can act unjustly.",
+      "When the government knocks on the door, it is an individual in the form of a postman or tax collector whose hand hits the wood.",
+      "Before Thoreau’s imprisonment, when a confused taxman had wondered aloud about how to handle his refusal to pay, Thoreau had advised, “Resign.” If a man chose to be an agent of injustice, then Thoreau insisted on confronting him with the fact that he was making a choice.",
+      "But if government is “the voice of the people,” as it is often called, shouldn’t that voice be heeded?",
+      "Thoreau admits that government may express the will of the majority but it may also express nothing more than the will of elite politicians.",
+      "Even a good form of government is “liable to be abused and perverted before the people can act through it.” Moreover, even if a government did express the voice of the people, this fact would not compel the obedience of individuals who disagree with what is being said.",
+      "The majority may be powerful but it is not necessarily right.",
+      "What, then, is the proper relationship between the individual and the government?"
+    ],
+    "accepted": [
+      [
+        "The individual",
+        1
+      ],
+      [
+        "individuals",
+        7
+      ],
+      [
+        "individual",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57274d1cdd62a815002e9ab2",
+    "title": "Private_school",
+    "question": "What might the fees to attend an Irish boarding school rise to?",
+    "sentences": [
+      "In Ireland, private schools (Irish: scoil phríobháideach) are unusual because a certain number of teacher's salaries are paid by the State.",
+      "If the school wishes to employ extra teachers they are paid for with school fees, which tend to be relatively low in Ireland compared to the rest of the world.",
+      "There is, however, a limited element of state assessment of private schools, because of the requirement that the state ensure that children receive a certain minimum education; Irish private schools must still work towards the Junior Certificate and the Leaving Certificate, for example.",
+      "Many private schools in Ireland also double as boarding schools.",
+      "The average fee is around €5,000 annually for most schools, but some of these schools also provide boarding and the fees may then rise up to €25,000 per year.",
+      "The fee-paying schools are usually run by a religious order, i.e., the Society of Jesus or Congregation of Christian Brothers, etc."
+    ],
+    "accepted": [
+      [
+        "€25,000 per year",
+        4
+      ],
+      [
+        "€25,000",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "572885c44b864d1900164a78",
+    "title": "Yuan_dynasty",
+    "question": "What region of China is Hebei part of?",
+    "sentences": [
+      "The Central Region, consisting of present-day Hebei, Shandong, Shanxi, the south-eastern part of present-day Inner Mongolia and the Henan areas to the north of the Yellow River, was considered the most important region of the dynasty and directly governed by the Central Secretariat (or Zhongshu Sheng) at Khanbaliq (modern Beijing); similarly, another top-level administrative department called the Bureau of Buddhist and Tibetan Affairs (or Xuanzheng Yuan) held administrative rule over the whole of modern-day Tibet and a part of Sichuan, Qinghai and Kashmir."
+    ],
+    "accepted": [
+      [
+        "The Central Region",
+        0
+      ],
+      [
+        "Central Region",
+        0
+      ],
+      [
+        "Central",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57268c01dd62a815002e8916",
+    "title": "Ctenophora",
+    "question": "How does cooling of the local environment affect the mnemiopsis?",
+    "sentences": [
+      "On the other hand, in the late 1980s the Western Atlantic ctenophore Mnemiopsis leidyi was accidentally introduced into the Black Sea and Sea of Azov via the ballast tanks of ships, and has been blamed for causing sharp drops in fish catches by eating both fish larvae and small crustaceans that would otherwise feed the adult fish.",
+      "Mnemiopsis is well equipped to invade new territories (although this was not predicted until after it so successfully colonized the Black Sea), as it can breed very rapidly and tolerate a wide range of water temperatures and salinities.",
+      "The impact was increased by chronic overfishing, and by eutrophication that gave the entire ecosystem a short-term boost, causing the Mnemiopsis population to increase even faster than normal – and above all by the absence of efficient predators on these introduced ctenophores.",
+      "Mnemiopsis populations in those areas were eventually brought under control by the accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata, and by a cooling of the local climate from 1991 to 1993, which significantly slowed the animal's metabolism.",
+      "However the abundance of plankton in the area seems unlikely to be restored to pre-Mnemiopsis levels."
+    ],
+    "accepted": [
+      [
+        "significantly slowed the animal's metabolism",
+        3
+      ],
+      [
+        "slowed the animal's metabolism",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572885c44b864d1900164a79",
+    "title": "Yuan_dynasty",
+    "question": "Who governed the Central Region in the Yuan?",
+    "sentences": [
+      "The Central Region, consisting of present-day Hebei, Shandong, Shanxi, the south-eastern part of present-day Inner Mongolia and the Henan areas to the north of the Yellow River, was considered the most important region of the dynasty and directly governed by the Central Secretariat (or Zhongshu Sheng) at Khanbaliq (modern Beijing); similarly, another top-level administrative department called the Bureau of Buddhist and Tibetan Affairs (or Xuanzheng Yuan) held administrative rule over the whole of modern-day Tibet and a part of Sichuan, Qinghai and Kashmir."
+    ],
+    "accepted": [
+      [
+        "the Central Secretariat",
+        0
+      ],
+      [
+        "Central Secretariat",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5728dafe3acd2414000e005f",
+    "title": "Civil_disobedience",
+    "question": "Who was famous for disobedience against a tax collector?",
+    "sentences": [
+      "However, this definition is disputed by Thoreau's political philosophy pitching the conscience vs. the collective.",
+      "The individual is the final judge of right and wrong.",
+      "More than this, since only individuals act, only individuals can act unjustly.",
+      "When the government knocks on the door, it is an individual in the form of a postman or tax collector whose hand hits the wood.",
+      "Before Thoreau’s imprisonment, when a confused taxman had wondered aloud about how to handle his refusal to pay, Thoreau had advised, “Resign.” If a man chose to be an agent of injustice, then Thoreau insisted on confronting him with the fact that he was making a choice.",
+      "But if government is “the voice of the people,” as it is often called, shouldn’t that voice be heeded?",
+      "Thoreau admits that government may express the will of the majority but it may also express nothing more than the will of elite politicians.",
+      "Even a good form of government is “liable to be abused and perverted before the people can act through it.” Moreover, even if a government did express the voice of the people, this fact would not compel the obedience of individuals who disagree with what is being said.",
+      "The majority may be powerful but it is not necessarily right.",
+      "What, then, is the proper relationship between the individual and the government?"
+    ],
+    "accepted": [
+      [
+        "Thoreau",
+        4
+      ],
+      [
+        "Thoreau",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5733db8dd058e614000b642a",
+    "title": "French_and_Indian_War",
+    "question": "How did Celeron handle business on trip?",
+    "sentences": [
+      "Céloron's expedition force consisted of about 200 Troupes de la marine and 30 Indians.",
+      "The expedition covered about 3,000 miles (4,800 km) between June and November 1749.",
+      "It went up the St.",
+      "Lawrence, continued along the northern shore of Lake Ontario, crossed the portage at Niagara, and followed the southern shore of Lake Erie.",
+      "At the Chautauqua Portage (near present-day Barcelona, New York), the expedition moved inland to the Allegheny River, which it followed to the site of present-day Pittsburgh.",
+      "There Céloron buried lead plates engraved with the French claim to the Ohio Country.",
+      "Whenever he encountered British merchants or fur-traders, Céloron informed them of the French claims on the territory and told them to leave."
+    ],
+    "accepted": [
+      [
+        "British merchants or fur-traders, Céloron informed them of the French claims on the territory and told them to leave.",
+        6
+      ],
+      [
+        "told them to leave",
+        6
+      ],
+      [
+        "Whenever he encountered British merchants or fur-traders, Céloron informed them of the French claims on the territory and told them to leave.",
+        6
+      ],
+      [
+        "buried lead plates",
+        5
+      ],
+      [
+        "Whenever he encountered British merchants or fur-traders, Céloron informed them of the French claims on the territory and told them to leave",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "572648e8dd62a815002e8077",
+    "title": "Ctenophora",
+    "question": "What are cilia used for?",
+    "sentences": [
+      "Ranging from about 1 millimeter (0.039 in) to 1.5 meters (4.9 ft) in size, ctenophores are the largest non-colonial animals that use cilia (\"hairs\") as their main method of locomotion.",
+      "Most species have eight strips, called comb rows, that run the length of their bodies and bear comb-like bands of cilia, called \"ctenes,\" stacked along the comb rows so that when the cilia beat, those of each comb touch the comb below.",
+      "The name \"ctenophora\" means \"comb-bearing\", from the Greek κτείς (stem-form κτεν-) meaning \"comb\" and the Greek suffix -φορος meaning \"carrying\"."
+    ],
+    "accepted": [
+      [
+        "method of locomotion",
+        0
+      ],
+      [
+        "their main method of locomotion",
+        0
+      ],
+      [
+        "locomotion",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572648e8dd62a815002e8076",
+    "title": "Ctenophora",
+    "question": "What are the hairs on ctenophores called?",
+    "sentences": [
+      "Ranging from about 1 millimeter (0.039 in) to 1.5 meters (4.9 ft) in size, ctenophores are the largest non-colonial animals that use cilia (\"hairs\") as their main method of locomotion.",
+      "Most species have eight strips, called comb rows, that run the length of their bodies and bear comb-like bands of cilia, called \"ctenes,\" stacked along the comb rows so that when the cilia beat, those of each comb touch the comb below.",
+      "The name \"ctenophora\" means \"comb-bearing\", from the Greek κτείς (stem-form κτεν-) meaning \"comb\" and the Greek suffix -φορος meaning \"carrying\"."
+    ],
+    "accepted": [
+      [
+        "cilia",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "573007fab2c2fd140056876b",
+    "title": "Rhine",
+    "question": "When did Augustus die?",
+    "sentences": [
+      "From the death of Augustus in AD 14 until after AD 70, Rome accepted as her Germanic frontier the water-boundary of the Rhine and upper Danube.",
+      "Beyond these rivers she held only the fertile plain of Frankfurt, opposite the Roman border fortress of Moguntiacum (Mainz), the southernmost slopes of the Black Forest and a few scattered bridge-heads.",
+      "The northern section of this frontier, where the Rhine is deep and broad, remained the Roman boundary until the empire fell.",
+      "The southern part was different.",
+      "The upper Rhine and upper Danube are easily crossed.",
+      "The frontier which they form is inconveniently long, enclosing an acute-angled wedge of foreign territory between the modern Baden and Württemberg.",
+      "The Germanic populations of these lands seem in Roman times to have been scanty, and Roman subjects from the modern Alsace-Lorraine had drifted across the river eastwards."
+    ],
+    "accepted": [
+      [
+        "AD 14",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57340a094776f4190066177f",
+    "title": "French_and_Indian_War",
+    "question": "Where did British resettle many Acadians?",
+    "sentences": [
+      "Britain gained control of French Canada and Acadia, colonies containing approximately 80,000 primarily French-speaking Roman Catholic residents.",
+      "The deportation of Acadians beginning in 1755 resulted in land made available to migrants from Europe and the colonies further south.",
+      "The British resettled many Acadians throughout its North American provinces, but many went to France, and some went to New Orleans, which they had expected to remain French.",
+      "Some were sent to colonize places as diverse as French Guiana and the Falkland Islands; these latter efforts were unsuccessful.",
+      "Others migrated to places like Saint-Domingue, and fled to New Orleans after the Haitian Revolution.",
+      "The Louisiana population contributed to the founding of the modern Cajun population.",
+      "(The French word \"Acadien\" evolved to \"Cadien\", then to \"Cajun\".)"
+    ],
+    "accepted": [
+      [
+        "throughout its North American provinces",
+        2
+      ],
+      [
+        "North American provinces",
+        2
+      ],
+      [
+        "its North American provinces",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572ff7ab04bcaa1900d76f52",
+    "title": "Rhine",
+    "question": "How many main flows are branched off from the Nederrijn?",
+    "sentences": [
+      "The shape of the Rhine delta is determined by two bifurcations: first, at Millingen aan de Rijn, the Rhine splits into Waal and Pannerdens Kanaal, which changes its name to Nederrijn at Angeren, and second near Arnhem, the IJssel branches off from the Nederrijn.",
+      "This creates three main flows, two of which change names rather often.",
+      "The largest and southern main branch begins as Waal and continues as Boven Merwede (\"Upper Merwede\"), Beneden Merwede (\"Lower Merwede\"), Noord River (\"North River\"), Nieuwe Maas (\"New Meuse\"), Het Scheur (\"the Rip\") and Nieuwe Waterweg (\"New Waterway\").",
+      "The middle flow begins as Nederrijn, then changes into Lek, then joins the Noord, thereby forming Nieuwe Maas.",
+      "The northern flow keeps the name IJssel until it flows into Lake IJsselmeer.",
+      "Three more flows carry significant amounts of water: the Nieuwe Merwede (\"New Merwede\"), which branches off from the southern branch where it changes from Boven to Beneden Merwede; the Oude Maas (\"Old Meuse\"), which branches off from the southern branch where it changes from Beneden Merwede into Noord, and Dordtse Kil, which branches off from Oude Maas."
+    ],
+    "accepted": [
+      [
+        "three",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57268c01dd62a815002e8913",
+    "title": "Ctenophora",
+    "question": "How was the ctenophore mnemiopsis leidyi introduced into The Black Sea and the Sea of Azov?",
+    "sentences": [
+      "On the other hand, in the late 1980s the Western Atlantic ctenophore Mnemiopsis leidyi was accidentally introduced into the Black Sea and Sea of Azov via the ballast tanks of ships, and has been blamed for causing sharp drops in fish catches by eating both fish larvae and small crustaceans that would otherwise feed the adult fish.",
+      "Mnemiopsis is well equipped to invade new territories (although this was not predicted until after it so successfully colonized the Black Sea), as it can breed very rapidly and tolerate a wide range of water temperatures and salinities.",
+      "The impact was increased by chronic overfishing, and by eutrophication that gave the entire ecosystem a short-term boost, causing the Mnemiopsis population to increase even faster than normal – and above all by the absence of efficient predators on these introduced ctenophores.",
+      "Mnemiopsis populations in those areas were eventually brought under control by the accidental introduction of the Mnemiopsis-eating North American ctenophore Beroe ovata, and by a cooling of the local climate from 1991 to 1993, which significantly slowed the animal's metabolism.",
+      "However the abundance of plankton in the area seems unlikely to be restored to pre-Mnemiopsis levels."
+    ],
+    "accepted": [
+      [
+        "via the ballast tanks of ships",
+        0
+      ],
+      [
+        "the ballast tanks of ships",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57339eb9d058e614000b5ef9",
+    "title": "Warsaw",
+    "question": "What does the National Museum boast having from Adolf Hitler's private collection?",
+    "sentences": [
+      "As interesting examples of expositions the most notable are: the world's first Museum of Posters boasting one of the largest collections of art posters in the world, Museum of Hunting and Riding and the Railway Museum.",
+      "From among Warsaw's 60 museums, the most prestigious ones are National Museum with a collection of works whose origin ranges in time from antiquity till the present epoch as well as one of the best collections of paintings in the country including some paintings from Adolf Hitler's private collection, and Museum of the Polish Army whose set portrays the history of arms."
+    ],
+    "accepted": [
+      [
+        "some paintings",
+        1
+      ],
+      [
+        "paintings",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57340a094776f4190066177e",
+    "title": "French_and_Indian_War",
+    "question": "When was the deportation of Acadians?",
+    "sentences": [
+      "Britain gained control of French Canada and Acadia, colonies containing approximately 80,000 primarily French-speaking Roman Catholic residents.",
+      "The deportation of Acadians beginning in 1755 resulted in land made available to migrants from Europe and the colonies further south.",
+      "The British resettled many Acadians throughout its North American provinces, but many went to France, and some went to New Orleans, which they had expected to remain French.",
+      "Some were sent to colonize places as diverse as French Guiana and the Falkland Islands; these latter efforts were unsuccessful.",
+      "Others migrated to places like Saint-Domingue, and fled to New Orleans after the Haitian Revolution.",
+      "The Louisiana population contributed to the founding of the modern Cajun population.",
+      "(The French word \"Acadien\" evolved to \"Cadien\", then to \"Cajun\".)"
+    ],
+    "accepted": [
+      [
+        "1755",
+        1
+      ]
+    ]
+  }
+]

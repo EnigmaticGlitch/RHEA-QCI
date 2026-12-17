@@ -1,0 +1,561 @@
+{
+  "mode": "regression",
+  "start": 0,
+  "stop": 1000,
+  "code_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "adapter_sha256": "6e32174bab8773308ab8eda5981822d8c8b544d354716cafdc6b057900219c96",
+  "v58_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 1000,
+  "families": {
+    "composition-ambiguous-pronoun": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.7274
+    },
+    "composition-appositive": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.86125
+    },
+    "composition-bounded-pronoun": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9817
+    },
+    "composition-complementary": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.89035
+    },
+    "composition-first-event": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.904925
+    },
+    "composition-first-not-asserted": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.6849125
+    },
+    "composition-fronted-date": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9768625
+    },
+    "composition-join": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1278875
+    },
+    "composition-join-contradiction": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9825125
+    },
+    "composition-join-missing": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.238575
+    },
+    "composition-join-wrong-actor": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.939125
+    },
+    "composition-modality": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.112275
+    },
+    "composition-negative": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3413875
+    },
+    "composition-nested-scope": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.516712500000001
+    },
+    "composition-nonunique-year": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.0947875
+    },
+    "composition-object": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4931375
+    },
+    "composition-paraphrase": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.987925
+    },
+    "composition-passive": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9242
+    },
+    "composition-passive-agentless": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5233
+    },
+    "composition-passive-date-agent-list": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.048375
+    },
+    "composition-passive-no-invented-agent": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.9512875
+    },
+    "composition-quantity": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5911
+    },
+    "composition-quantity-conflict": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.5239125
+    },
+    "composition-quantity-relative": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1105875
+    },
+    "composition-quantity-wrong-unit": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.424825
+    },
+    "composition-relative": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.884025
+    },
+    "composition-role-swap": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.3392875
+    },
+    "composition-scope-leak": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.045425
+    },
+    "counterfactual": {
+      "total": 12,
+      "before": 12,
+      "after": 12,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 29.513858333333335
+    },
+    "narrative": {
+      "total": 12,
+      "before": 12,
+      "after": 12,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.84575
+    },
+    "nested-edge": {
+      "total": 20,
+      "before": 20,
+      "after": 20,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.67864
+    },
+    "opec": {
+      "total": 2,
+      "before": 2,
+      "after": 2,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.96805
+    },
+    "prose": {
+      "total": 147,
+      "before": 74,
+      "after": 74,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.755684353741497
+    },
+    "raw-prompt": {
+      "total": 7,
+      "before": 7,
+      "after": 7,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.568128571428572
+    },
+    "record-article order reversed": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.13706875
+    },
+    "record-chain": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.03601875
+    },
+    "record-correction": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6696
+    },
+    "record-corroboration": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1699
+    },
+    "record-cross-entity reference": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.05988125
+    },
+    "record-dangling correction": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1665875
+    },
+    "record-different entity": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9935125
+    },
+    "record-different field": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.87886875
+    },
+    "record-duplicate id conflict": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.28274375
+    },
+    "record-duplicate retransmit": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.983175
+    },
+    "record-explicit reconciliation": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9978875
+    },
+    "record-fork": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0225625
+    },
+    "record-future only": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.75541875
+    },
+    "record-independent disagreement": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7399000000000004
+    },
+    "record-independent new observation after withdrawal": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.3696
+    },
+    "record-initial": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.945225
+    },
+    "record-long distractor gap": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.6646125
+    },
+    "record-one source withdrawn": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.490725
+    },
+    "record-only tentative": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.64961875
+    },
+    "record-prior snapshot": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.91453125
+    },
+    "record-same time incompatible": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1479
+    },
+    "record-shuffled delivery": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5633125
+    },
+    "record-tentative reversal": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.031225
+    },
+    "record-withdrawal": {
+      "total": 16,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.26373125
+    },
+    "role-swap-active": {
+      "total": 96,
+      "before": 96,
+      "after": 96,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.149267708333333
+    },
+    "role-swap-passive": {
+      "total": 96,
+      "before": 96,
+      "after": 96,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.992282291666667
+    }
+  },
+  "before": 927,
+  "after": 927,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "peak_rss_kib": 1097620,
+  "mean_ms": 10.1432,
+  "p95_ms": 24.7523
+}

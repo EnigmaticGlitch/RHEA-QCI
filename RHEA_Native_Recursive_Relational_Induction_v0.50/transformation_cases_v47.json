@@ -1,0 +1,486 @@
+[
+  [
+    "voice-0-0",
+    [
+      "Birch Archive was purchased by Arden in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-0-1",
+    [
+      "Birch Archive was purchased by Arden in 1998."
+    ],
+    "Who bought Birch Archive?",
+    "Arden",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-0-2",
+    [
+      "Birch Archive was purchased by Arden in 1998."
+    ],
+    "What did Arden purchase?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-0-3",
+    [
+      "Birch Archive was purchased by Arden in 1998."
+    ],
+    "When was Birch Archive purchased by Arden?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-0-4",
+    [
+      "Birch Archive was purchased by Arden in 1998."
+    ],
+    "When did Birch Archive buy Arden?",
+    null,
+    null
+  ],
+  [
+    "voice-1-0",
+    [
+      "Arden bought Birch Archive in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-1-1",
+    [
+      "Arden bought Birch Archive in 1998."
+    ],
+    "Who bought Birch Archive?",
+    "Arden",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-1-2",
+    [
+      "Arden bought Birch Archive in 1998."
+    ],
+    "What did Arden purchase?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-1-3",
+    [
+      "Arden bought Birch Archive in 1998."
+    ],
+    "When was Birch Archive purchased by Arden?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-1-4",
+    [
+      "Arden bought Birch Archive in 1998."
+    ],
+    "When did Birch Archive buy Arden?",
+    null,
+    null
+  ],
+  [
+    "voice-2-0",
+    [
+      "The purchase of Birch Archive by Arden occurred in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-2-1",
+    [
+      "The purchase of Birch Archive by Arden occurred in 1998."
+    ],
+    "Who bought Birch Archive?",
+    "Arden",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-2-2",
+    [
+      "The purchase of Birch Archive by Arden occurred in 1998."
+    ],
+    "What did Arden purchase?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-2-3",
+    [
+      "The purchase of Birch Archive by Arden occurred in 1998."
+    ],
+    "When was Birch Archive purchased by Arden?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-2-4",
+    [
+      "The purchase of Birch Archive by Arden occurred in 1998."
+    ],
+    "When did Birch Archive buy Arden?",
+    null,
+    null
+  ],
+  [
+    "voice-3-0",
+    [
+      "Arden purchased Birch Archive in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-3-1",
+    [
+      "Arden purchased Birch Archive in 1998."
+    ],
+    "Who bought Birch Archive?",
+    "Arden",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-3-2",
+    [
+      "Arden purchased Birch Archive in 1998."
+    ],
+    "What did Arden purchase?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-3-3",
+    [
+      "Arden purchased Birch Archive in 1998."
+    ],
+    "When was Birch Archive purchased by Arden?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "voice-3-4",
+    [
+      "Arden purchased Birch Archive in 1998."
+    ],
+    "When did Birch Archive buy Arden?",
+    null,
+    null
+  ],
+  [
+    "duplicate",
+    [
+      "Birch Archive was purchased by Arden in 1998.",
+      "Arden bought Birch Archive in 1998.",
+      "The purchase of Birch Archive by Arden occurred in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "late",
+    [
+      "Birch Archive was purchased by Arden in 1998.",
+      "Arden bought Birch Archive in 2001."
+    ],
+    "When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "past",
+    [
+      "Birch Archive was purchased by Arden in 1998.",
+      "Arden bought Birch Archive in 2001."
+    ],
+    "As of sentence 1, When did Arden buy Birch Archive?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "denial",
+    [
+      "The purchase of Birch Archive by Arden occurred in 1998.",
+      "Arden did not buy Birch Archive in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "correction",
+    [
+      "Birch Archive was purchased by Arden in 1998.",
+      "Correction: the purchase was in 2001."
+    ],
+    "When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "competing",
+    [
+      "The purchase of Birch Archive by Arden occurred in 1998.",
+      "Birch Archive was purchased by Laurel in 1998."
+    ],
+    "Who bought Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "nested",
+    [
+      "Iris said \u201cNora said \u2018The purchase of Birch Archive by Arden occurred in 1998.\u2019\u201d"
+    ],
+    "According to Iris, according to Nora, When did Arden buy Birch Archive?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "leak",
+    [
+      "Iris said \u201cNora said \u2018The purchase of Birch Archive by Arden occurred in 1998.\u2019\u201d"
+    ],
+    "When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "wrong-scope",
+    [
+      "Iris said \u201cNora said \u2018The purchase of Birch Archive by Arden occurred in 1998.\u2019\u201d"
+    ],
+    "According to Nora, When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "scope-conflict",
+    [
+      "Iris said \u201cNora said \u2018The purchase of Birch Archive by Arden occurred in 1998.\u2019\u201d",
+      "Birch Archive was purchased by Arden in 2001."
+    ],
+    "When did Arden buy Birch Archive?",
+    "2001",
+    [
+      1
+    ]
+  ],
+  [
+    "modal-0",
+    [
+      "Arden planned to buy Birch Archive in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "modal-1",
+    [
+      "Arden may have purchased Birch Archive in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "modal-2",
+    [
+      "Arden did not buy Birch Archive in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "modal-3",
+    [
+      "Arden considered buying Birch Archive in 1998."
+    ],
+    "When did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "cause",
+    [
+      "Arden bought Birch Archive in 1998."
+    ],
+    "Why did Arden buy Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "merger",
+    [
+      "The merger of Arden and Willow occurred in 1999."
+    ],
+    "When did Arden merge with Willow?",
+    "1999",
+    [
+      0
+    ]
+  ],
+  [
+    "verb",
+    [
+      "Arden merged with Willow in 1999."
+    ],
+    "When did the merger of Arden and Willow occur?",
+    "1999",
+    [
+      0
+    ]
+  ],
+  [
+    "operations",
+    [
+      "Laurel commenced operations in 2010."
+    ],
+    "When did Laurel begin operating?",
+    "2010",
+    [
+      0
+    ]
+  ],
+  [
+    "reverse",
+    [
+      "Laurel began operating in 2010."
+    ],
+    "When did Laurel commence operations?",
+    "2010",
+    [
+      0
+    ]
+  ],
+  [
+    "surgery",
+    [
+      "Laurel commenced surgery in 2010."
+    ],
+    "When did Laurel begin operating?",
+    null,
+    null
+  ],
+  [
+    "rate",
+    [
+      "The estimated mortality rate in Dover was 12%."
+    ],
+    "What was the estimated death rate in Dover?",
+    "12%",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity",
+    [
+      "The estimated mortality rate in Dover was 12 deaths."
+    ],
+    "What was the estimated death rate in Dover?",
+    null,
+    null
+  ],
+  [
+    "certainty",
+    [
+      "The mortality rate in Dover was 12%."
+    ],
+    "What was the estimated death rate in Dover?",
+    null,
+    null
+  ],
+  [
+    "dispute",
+    [
+      "The estimated mortality rate in Dover was 12%.",
+      "The estimated mortality rate in Dover was 13%."
+    ],
+    "What was the estimated death rate in Dover?",
+    null,
+    null
+  ],
+  [
+    "authority",
+    [
+      "The territorial authority of Arden did not extend to Dover."
+    ],
+    "Which territory was outside Arden's jurisdiction?",
+    "Dover",
+    [
+      0
+    ]
+  ],
+  [
+    "power",
+    [
+      "The purchasing authority of Arden did not extend to Dover."
+    ],
+    "Which territory was outside Arden's jurisdiction?",
+    null,
+    null
+  ],
+  [
+    "positive",
+    [
+      "The territorial authority of Arden extended to Dover."
+    ],
+    "Which territory was outside Arden's jurisdiction?",
+    null,
+    null
+  ]
+]

@@ -1,0 +1,5052 @@
+{
+  "mode": "regression",
+  "start": 1000,
+  "stop": 2200,
+  "code_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "adapter_sha256": "6e32174bab8773308ab8eda5981822d8c8b544d354716cafdc6b057900219c96",
+  "v58_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 1200,
+  "families": {
+    "abstraction-abbreviation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5962
+    },
+    "abstraction-abbreviation-other-relation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1221
+    },
+    "abstraction-abbreviation-wrong": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4368
+    },
+    "abstraction-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8908
+    },
+    "abstraction-attribute": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8976
+    },
+    "abstraction-attribute-possessive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5784
+    },
+    "abstraction-attribute-swapped": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.2141
+    },
+    "abstraction-definition": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9039
+    },
+    "abstraction-definition-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.7579
+    },
+    "abstraction-definition-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.3436
+    },
+    "abstraction-definition-other-role": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1588
+    },
+    "abstraction-fronted-adjunct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9626
+    },
+    "abstraction-inverse": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1482
+    },
+    "abstraction-inverse-wrong-role": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.6398
+    },
+    "abstraction-nested-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.8185
+    },
+    "abstraction-nested-cross-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.452
+    },
+    "abstraction-nested-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3182
+    },
+    "abstraction-nested-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.6752
+    },
+    "abstraction-nested-missing-terminal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6341
+    },
+    "abstraction-nested-negated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9289
+    },
+    "abstraction-nested-property": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.9775
+    },
+    "abstraction-nested-wrong-root": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2629
+    },
+    "abstraction-opaque-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2934
+    },
+    "abstraction-relational-prefix": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.9778
+    },
+    "abstraction-role-title": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.4338
+    },
+    "abstraction-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8104
+    },
+    "abstraction-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.2023
+    },
+    "abstraction-time-adjunct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.7375
+    },
+    "abstraction-time-role-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.994
+    },
+    "abstraction-typed-inverse-mismatch": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.3213
+    },
+    "compiler-agent": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.3165
+    },
+    "compiler-agent-swapped": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7469
+    },
+    "compiler-attribute": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6674
+    },
+    "compiler-count-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.1141
+    },
+    "compiler-count-correction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.2452
+    },
+    "compiler-count-denial": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5865
+    },
+    "compiler-count-denial-late": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.3119
+    },
+    "compiler-count-front": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8635
+    },
+    "compiler-count-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.9534
+    },
+    "compiler-count-modality": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0146
+    },
+    "compiler-count-nested": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5147
+    },
+    "compiler-count-no-proof": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1743
+    },
+    "compiler-count-other-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3322
+    },
+    "compiler-count-past": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.0784
+    },
+    "compiler-count-projection": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.7446
+    },
+    "compiler-count-repeat": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.0322
+    },
+    "compiler-count-swapped": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.403
+    },
+    "compiler-count-unit": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9628
+    },
+    "compiler-count-with-condition": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.819
+    },
+    "compiler-date": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.3417
+    },
+    "compiler-date-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.732
+    },
+    "compiler-date-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.7876
+    },
+    "compiler-definition": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.949
+    },
+    "compiler-historical-measure": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.417
+    },
+    "compiler-historical-shift": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.0696
+    },
+    "compiler-label": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.5842
+    },
+    "compiler-label-presupp": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.3891
+    },
+    "compiler-label-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.1753
+    },
+    "compiler-object": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0688
+    },
+    "compiler-object-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.3234
+    },
+    "compiler-oblique": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.338
+    },
+    "compiler-type-contrast": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.8748
+    },
+    "compiler-type-modifier": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0592
+    },
+    "decomposition-ambiguous-coordination": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.0871
+    },
+    "decomposition-before": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.2694
+    },
+    "decomposition-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6219
+    },
+    "decomposition-contrast": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7732
+    },
+    "decomposition-contrast-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2845
+    },
+    "decomposition-coord": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.3058
+    },
+    "decomposition-coord-second": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1586
+    },
+    "decomposition-date-order-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6416
+    },
+    "decomposition-disjunction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.1708
+    },
+    "decomposition-join": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1864
+    },
+    "decomposition-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8578
+    },
+    "decomposition-modal-scope-hazard": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.2171
+    },
+    "decomposition-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8671
+    },
+    "decomposition-nested-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.939
+    },
+    "decomposition-nested-relative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2754
+    },
+    "decomposition-passive-shared-hazard": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.8328
+    },
+    "decomposition-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1573
+    },
+    "decomposition-quote-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1911
+    },
+    "decomposition-relative-inner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6097
+    },
+    "decomposition-semicolons": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7181
+    },
+    "decomposition-shared": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9032
+    },
+    "decomposition-subject-relative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9295
+    },
+    "decomposition-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 23.2352
+    },
+    "decomposition-temporal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4964
+    },
+    "decomposition-three": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1488
+    },
+    "decomposition-unsupported-branch": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.777
+    },
+    "dependency-base-not-containment": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.9741
+    },
+    "dependency-inverse-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1599
+    },
+    "dependency-location-branch": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2703
+    },
+    "dependency-location-chain": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5474
+    },
+    "dependency-location-city": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3001
+    },
+    "dependency-location-cross-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1212
+    },
+    "dependency-location-cycle": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.0704
+    },
+    "dependency-location-descriptive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0754
+    },
+    "dependency-location-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0048
+    },
+    "dependency-location-history": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9871
+    },
+    "dependency-location-inline": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2227
+    },
+    "dependency-location-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5211
+    },
+    "dependency-location-missing-type": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.9307
+    },
+    "dependency-location-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.0821
+    },
+    "dependency-location-negated-type": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1312
+    },
+    "dependency-location-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1522
+    },
+    "dependency-location-place-role": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.8931
+    },
+    "dependency-location-reverse": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5457
+    },
+    "dependency-location-reverse-untyped": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1191
+    },
+    "dependency-location-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9795
+    },
+    "dependency-location-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.0581
+    },
+    "dependency-location-type-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1804
+    },
+    "dependency-location-within": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.076
+    },
+    "dependency-long-chain": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.572
+    },
+    "dependency-member-ambiguity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8857
+    },
+    "dependency-member-direct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.6895
+    },
+    "dependency-member-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9111
+    },
+    "dependency-member-no-transitivity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8274
+    },
+    "dependency-membership-not-location": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1146
+    },
+    "dependency-nonspatial-intermediate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1963
+    },
+    "dependency-same-record": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.7875
+    },
+    "dependency-selector-ambiguity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.7792
+    },
+    "dependency-selector-chain": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.79
+    },
+    "dependency-selector-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.6443
+    },
+    "dependency-selector-unknown-type": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.7201
+    },
+    "dependency-selector-wrong-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2662
+    },
+    "dependency-type-late": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2479
+    },
+    "discovery-adjacent-no-inference": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8246
+    },
+    "discovery-agentless-no-agent": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.3916
+    },
+    "discovery-agentless-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6021
+    },
+    "discovery-alternative-account": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.3928
+    },
+    "discovery-appositive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1837
+    },
+    "discovery-appositive-role": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5225
+    },
+    "discovery-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.6727
+    },
+    "discovery-conflicting-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2365
+    },
+    "discovery-conflicting-year": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.944
+    },
+    "discovery-date-interval": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.3007
+    },
+    "discovery-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2087
+    },
+    "discovery-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2715
+    },
+    "discovery-label": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5939
+    },
+    "discovery-label-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.9567
+    },
+    "discovery-label-wrong": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.8835
+    },
+    "discovery-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.0929
+    },
+    "discovery-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5105
+    },
+    "discovery-novel-active": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1616
+    },
+    "discovery-novel-object": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5938
+    },
+    "discovery-novel-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.8362
+    },
+    "discovery-novel-time": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7235
+    },
+    "discovery-opaque-role": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.2642
+    },
+    "discovery-passive-agent": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2662
+    },
+    "discovery-passive-role-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.5439
+    },
+    "discovery-passive-time": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9289
+    },
+    "discovery-passive-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3287
+    },
+    "discovery-preposition": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8756
+    },
+    "discovery-preposition-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.7311
+    },
+    "discovery-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1437
+    },
+    "discovery-quote-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.8434
+    },
+    "discovery-scope-contradiction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7028
+    },
+    "discovery-unknown-predicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2796
+    },
+    "discovery-year-unique": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1135
+    },
+    "evidence-approx": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.5805
+    },
+    "evidence-attributed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.672
+    },
+    "evidence-attributed-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.3027
+    },
+    "evidence-bare-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8292
+    },
+    "evidence-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1619
+    },
+    "evidence-denial": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1998
+    },
+    "evidence-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.0978
+    },
+    "evidence-euro": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.0712
+    },
+    "evidence-fork": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8422
+    },
+    "evidence-label": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.0638
+    },
+    "evidence-label-attributed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5839
+    },
+    "evidence-label-claim": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.3137
+    },
+    "evidence-label-designation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.6294
+    },
+    "evidence-label-instruction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5348
+    },
+    "evidence-label-single": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.4706
+    },
+    "evidence-label-straight": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6768
+    },
+    "evidence-late-opaque": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.8501
+    },
+    "evidence-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.717
+    },
+    "evidence-money": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.9553
+    },
+    "evidence-negated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.315
+    },
+    "evidence-nested": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.3122
+    },
+    "evidence-nested-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0927
+    },
+    "evidence-opaque-inline": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.1585
+    },
+    "evidence-other-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.7453
+    },
+    "evidence-past": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.2924
+    },
+    "evidence-possessive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.4124
+    },
+    "evidence-pound": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.9091
+    },
+    "evidence-range": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.5847
+    },
+    "evidence-split": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.0644
+    },
+    "evidence-split-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9943
+    },
+    "evidence-split-reverse": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9015
+    },
+    "evidence-split-speaker": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1835
+    },
+    "evidence-tense": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.9956
+    },
+    "evidence-wrong-entity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9999
+    },
+    "evidence-wrong-relation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2703
+    },
+    "evidence-wrong-speaker": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.4294
+    },
+    "evidence-yen": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.5221
+    },
+    "external-frozen-prose": {
+      "total": 12,
+      "before": 5,
+      "after": 5,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.247941666666666
+    },
+    "external-new-frozen-prose": {
+      "total": 23,
+      "before": 19,
+      "after": 19,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.039830434782608
+    },
+    "external-v43-frozen-prose": {
+      "total": 120,
+      "before": 60,
+      "after": 60,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.198631666666667
+    },
+    "external-v44-frozen-prose": {
+      "total": 120,
+      "before": 63,
+      "after": 63,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.099934166666667
+    },
+    "fresh-authored-prose": {
+      "total": 20,
+      "before": 20,
+      "after": 20,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.65243
+    },
+    "hypothesis-ambiguous-then-resolved": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8273
+    },
+    "hypothesis-authored-prose": {
+      "total": 16,
+      "before": 15,
+      "after": 15,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.79425
+    },
+    "hypothesis-conflicting-year": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5855
+    },
+    "hypothesis-denial-differentiation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7982
+    },
+    "hypothesis-designer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7924
+    },
+    "hypothesis-designer-collision": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.345
+    },
+    "hypothesis-designer-direct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4019
+    },
+    "hypothesis-designer-direct-collision": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.4945
+    },
+    "hypothesis-designer-qualified": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7854
+    },
+    "hypothesis-designer-wrong": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.5123
+    },
+    "hypothesis-duplicate-evidence": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7163
+    },
+    "hypothesis-explicit-name-not-short": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3388
+    },
+    "hypothesis-explicit-resolution": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6432
+    },
+    "hypothesis-explicit-surname-distinct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.663
+    },
+    "hypothesis-historical-alias": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4985
+    },
+    "hypothesis-historical-alias-collision": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.6959
+    },
+    "hypothesis-historical-alias-no-date": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.093
+    },
+    "hypothesis-historical-before-collision": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.456
+    },
+    "hypothesis-later-collision": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7151
+    },
+    "hypothesis-modal-reference": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.1251
+    },
+    "hypothesis-negated-reference": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8967
+    },
+    "hypothesis-negated-year": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9612
+    },
+    "hypothesis-no-answer-selection": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.3507
+    },
+    "hypothesis-opaque-modal-blocker": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.4726
+    },
+    "hypothesis-opaque-name-blocker": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.6295
+    },
+    "hypothesis-resolution-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1479
+    },
+    "hypothesis-resolution-not-other": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.8705
+    },
+    "hypothesis-same-date-ambiguity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.0402
+    },
+    "hypothesis-same-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9755
+    },
+    "hypothesis-same-value-not-identity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3718
+    },
+    "hypothesis-scope-resolution-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.5694
+    },
+    "hypothesis-span-boundary": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.082
+    },
+    "hypothesis-surname": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.62
+    },
+    "hypothesis-surname-collision": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.6197
+    },
+    "hypothesis-surname-query": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1522
+    },
+    "hypothesis-surname-role-blocker": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.4587
+    },
+    "hypothesis-wrong-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.5502
+    },
+    "identity-alias-actor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.1339
+    },
+    "identity-alias-both": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8108
+    },
+    "identity-alias-chain": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.53
+    },
+    "identity-alias-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.3579
+    },
+    "identity-alias-cycle": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.3539
+    },
+    "identity-alias-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.3331
+    },
+    "identity-alias-negative-declaration": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.8745
+    },
+    "identity-alias-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6431
+    },
+    "identity-alias-query": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6569
+    },
+    "identity-alias-role-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.4265
+    },
+    "identity-alias-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.1657
+    },
+    "identity-alias-within-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9956
+    },
+    "identity-authored-prose": {
+      "total": 20,
+      "before": 19,
+      "after": 19,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.066705
+    },
+    "identity-dependent-contradiction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7241
+    },
+    "identity-dependent-correction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.3549
+    },
+    "identity-dependent-fork": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8773
+    },
+    "identity-dependent-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6436
+    },
+    "identity-distinct-event-overlap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6558
+    },
+    "identity-event-alias-correction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.3731
+    },
+    "identity-event-asof-invalid": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.9786
+    },
+    "identity-event-chain": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5734
+    },
+    "identity-event-correction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2097
+    },
+    "identity-event-cycle": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2684
+    },
+    "identity-event-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3013
+    },
+    "identity-event-fork": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5876
+    },
+    "identity-event-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5166
+    },
+    "identity-event-id-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0911
+    },
+    "identity-event-initial": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.468
+    },
+    "identity-event-missing": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2037
+    },
+    "identity-event-reordered": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.08
+    },
+    "identity-event-role-change": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3268
+    },
+    "identity-event-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0218
+    },
+    "identity-event-scope-dangling": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2201
+    },
+    "identity-event-two-occurrences": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4339
+    },
+    "identity-event-two-occurrences-id": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3588
+    },
+    "identity-event-unmarked-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3704
+    },
+    "identity-event-unrelated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9246
+    },
+    "identity-historical-alias": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.2954
+    },
+    "identity-nested-scope-identity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0125
+    },
+    "identity-pronoun-ambiguous": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 24.3259
+    },
+    "identity-pronoun-cross-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6685
+    },
+    "identity-pronoun-gap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.5237
+    },
+    "identity-pronoun-organization": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6653
+    },
+    "identity-pronoun-person": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9088
+    },
+    "identity-pronoun-relative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0527
+    },
+    "identity-pronoun-untyped": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.6731
+    },
+    "identity-unresolved-pronoun-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7381
+    },
+    "induction-capacity-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.153
+    },
+    "induction-capacity-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6829
+    },
+    "induction-capacity-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5985
+    },
+    "induction-capacity-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.7184
+    },
+    "induction-capacity-negated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5281
+    },
+    "induction-capacity-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4804
+    },
+    "induction-capacity-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8153
+    },
+    "induction-capacity-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9717
+    },
+    "induction-capacity-wrong-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.5789
+    },
+    "induction-capacity-wrong-slot": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.0211
+    },
+    "induction-custody-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.7105
+    },
+    "induction-custody-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6478
+    },
+    "induction-custody-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3019
+    },
+    "induction-custody-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.8987
+    },
+    "induction-custody-negated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9818
+    },
+    "induction-custody-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1264
+    },
+    "induction-custody-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.2318
+    },
+    "induction-custody-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.7738
+    },
+    "induction-custody-wrong-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.7422
+    },
+    "induction-custody-wrong-slot": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1311
+    },
+    "induction-designation-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7551
+    },
+    "induction-designation-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6178
+    },
+    "induction-designation-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.137
+    },
+    "induction-designation-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2904
+    },
+    "induction-designation-negated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5404
+    },
+    "induction-designation-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9723
+    },
+    "induction-designation-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.9833
+    },
+    "induction-designation-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4245
+    },
+    "induction-designation-wrong-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.2923
+    },
+    "induction-designation-wrong-slot": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8211
+    },
+    "induction-human-average-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.396
+    },
+    "induction-human-average-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3994
+    },
+    "induction-human-law-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.8171
+    },
+    "induction-human-law-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9194
+    },
+    "induction-human-process-role-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7924
+    },
+    "induction-human-process-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.1546
+    },
+    "induction-inauguration-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.4268
+    },
+    "induction-inauguration-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.7186
+    },
+    "induction-inauguration-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.7386
+    },
+    "induction-inauguration-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.7683
+    },
+    "induction-inauguration-negated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5531
+    },
+    "induction-inauguration-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.511
+    },
+    "induction-inauguration-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6679
+    },
+    "induction-inauguration-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.1256
+    },
+    "induction-inauguration-wrong-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.2477
+    },
+    "induction-inauguration-wrong-slot": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0381
+    },
+    "induction-origin-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.0847
+    },
+    "induction-origin-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.6412
+    },
+    "induction-origin-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.3552
+    },
+    "induction-origin-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.9409
+    },
+    "induction-origin-negated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.0968
+    },
+    "induction-origin-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.6632
+    },
+    "induction-origin-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.9804
+    },
+    "induction-origin-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.0407
+    },
+    "induction-origin-wrong-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.3669
+    },
+    "induction-origin-wrong-slot": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2612
+    },
+    "induction-quarantine": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.056
+    },
+    "induction-underwriting-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6699
+    },
+    "induction-underwriting-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6316
+    },
+    "induction-underwriting-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6518
+    },
+    "induction-underwriting-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.9261
+    },
+    "induction-underwriting-negated": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7184
+    },
+    "induction-underwriting-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1995
+    },
+    "induction-underwriting-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.7177
+    },
+    "induction-underwriting-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1077
+    },
+    "induction-underwriting-wrong-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8183
+    },
+    "induction-underwriting-wrong-slot": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.6135
+    },
+    "investigation-agent-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4205
+    },
+    "investigation-agent-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3678
+    },
+    "investigation-agent-direct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5304
+    },
+    "investigation-agent-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.4647
+    },
+    "investigation-agent-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.0058
+    },
+    "investigation-agent-quoted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2309
+    },
+    "investigation-cause-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.374
+    },
+    "investigation-cause-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2626
+    },
+    "investigation-cause-direct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.783
+    },
+    "investigation-cause-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4708
+    },
+    "investigation-cause-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.7505
+    },
+    "investigation-cause-quoted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8
+    },
+    "investigation-chain": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5115
+    },
+    "investigation-count-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.6401
+    },
+    "investigation-count-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.7886
+    },
+    "investigation-count-direct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3096
+    },
+    "investigation-count-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1202
+    },
+    "investigation-count-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.6405
+    },
+    "investigation-count-quoted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9232
+    },
+    "investigation-cross": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.3633
+    },
+    "investigation-event-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7788
+    },
+    "investigation-event-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.3855
+    },
+    "investigation-event-direct": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1842
+    },
+    "investigation-event-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.874
+    },
+    "investigation-event-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.5687
+    },
+    "investigation-event-quoted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7582
+    },
+    "investigation-fork": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5097
+    },
+    "investigation-late": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.4404
+    },
+    "investigation-missing": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.008
+    },
+    "investigation-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2529
+    },
+    "investigation-nested": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1451
+    },
+    "investigation-past": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9957
+    },
+    "investigation-role": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.7014
+    },
+    "investigation-type": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.5003
+    },
+    "polyphasic-causal-gap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.334
+    },
+    "polyphasic-causal-wrong-event": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.2295
+    },
+    "polyphasic-copula-complement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2703
+    },
+    "polyphasic-copula-nonarticle": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.274
+    },
+    "polyphasic-copula-wrong-subject": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5588
+    },
+    "polyphasic-duplicate-context-hypothesis": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.2971
+    },
+    "polyphasic-frequency-qualifier": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.0464
+    },
+    "polyphasic-irrelevant-number": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.5941
+    },
+    "polyphasic-object-gap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.7381
+    },
+    "polyphasic-object-gap-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.394
+    },
+    "polyphasic-object-gap-constraint": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1558
+    },
+    "polyphasic-object-gap-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.1502
+    },
+    "polyphasic-object-gap-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.5718
+    },
+    "polyphasic-object-gap-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0195
+    },
+    "polyphasic-object-gap-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.7156
+    },
+    "polyphasic-object-gap-role-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5882
+    },
+    "polyphasic-object-gap-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.4311
+    },
+    "polyphasic-object-gap-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2258
+    },
+    "polyphasic-quantity-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7561
+    },
+    "polyphasic-quantity-gap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6711
+    },
+    "polyphasic-quantity-subject": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.23
+    },
+    "polyphasic-quantity-unit-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.1811
+    },
+    "polyphasic-subject-what": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2573
+    },
+    "polyphasic-subject-what-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.5731
+    },
+    "polyphasic-typed-subject": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2778
+    },
+    "polyphasic-typed-subject-mismatch": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8549
+    },
+    "polyphasic-unresolved-alternative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.1873
+    },
+    "polyphasic-year-interval": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.9938
+    },
+    "prose": {
+      "total": 303,
+      "before": 155,
+      "after": 156,
+      "gained": 1,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.016106270627063
+    },
+    "segmentation-authored-prose": {
+      "total": 16,
+      "before": 14,
+      "after": 14,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.44574375
+    },
+    "segmentation-compound-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.0047
+    },
+    "segmentation-compound-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.9527
+    },
+    "segmentation-correction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8292
+    },
+    "segmentation-correction-asof-same-record": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0021
+    },
+    "segmentation-correction-chain": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.1422
+    },
+    "segmentation-correction-competing-actors": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.8363
+    },
+    "segmentation-correction-cross-record": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6223
+    },
+    "segmentation-correction-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.0157
+    },
+    "segmentation-correction-fork": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.0298
+    },
+    "segmentation-correction-history": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8878
+    },
+    "segmentation-correction-missing": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.3927
+    },
+    "segmentation-correction-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5266
+    },
+    "segmentation-correction-passive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.1501
+    },
+    "segmentation-correction-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.785
+    },
+    "segmentation-correction-unmarked-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.4399
+    },
+    "segmentation-correction-unqualified": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.0588
+    },
+    "segmentation-correction-wrong-entity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7929
+    },
+    "segmentation-cross-record-provenance": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.4191
+    },
+    "segmentation-decade": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2105
+    },
+    "segmentation-decade-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5381
+    },
+    "segmentation-decade-anchor-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1773
+    },
+    "segmentation-decade-anchor-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5638
+    },
+    "segmentation-decade-cross-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.5297
+    },
+    "segmentation-decade-outcome-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3867
+    },
+    "segmentation-history": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.6301
+    },
+    "segmentation-honorific": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5099
+    },
+    "segmentation-honorific-collision": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.6451
+    },
+    "segmentation-initial": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.1607
+    },
+    "segmentation-multi-source": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.25
+    },
+    "segmentation-nested-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.4696
+    },
+    "segmentation-ordered-ambiguous": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.9712
+    },
+    "segmentation-ordered-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6441
+    },
+    "segmentation-ordered-former": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.231
+    },
+    "segmentation-ordered-latter": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8577
+    },
+    "segmentation-ordered-missing": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.0453
+    },
+    "segmentation-ordered-provenance": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9646
+    },
+    "segmentation-ordered-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7861
+    },
+    "segmentation-predecessor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1574
+    },
+    "segmentation-predecessor-ambiguity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1285
+    },
+    "segmentation-predecessor-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3555
+    },
+    "segmentation-predecessor-not-current": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.1971
+    },
+    "segmentation-same-record-join": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6553
+    },
+    "segmentation-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.4348
+    },
+    "segmentation-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.4743
+    },
+    "segmentation-second-sentence": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.1499
+    },
+    "segmentation-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.6264
+    },
+    "segmentation-unresolved-description": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1036
+    },
+    "temporal-causal-absolute-period": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.4752
+    },
+    "temporal-causal-ambiguous-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.2888
+    },
+    "temporal-causal-anchor-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.1215
+    },
+    "temporal-causal-anchor-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.411
+    },
+    "temporal-causal-because-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.1161
+    },
+    "temporal-causal-causal-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.892
+    },
+    "temporal-causal-causal-because": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8055
+    },
+    "temporal-causal-causal-conditional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.9055
+    },
+    "temporal-causal-causal-force": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.579
+    },
+    "temporal-causal-causal-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.4996
+    },
+    "temporal-causal-causal-multiple": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2096
+    },
+    "temporal-causal-causal-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.3572
+    },
+    "temporal-causal-causal-no-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.6204
+    },
+    "temporal-causal-causal-not-transitive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0232
+    },
+    "temporal-causal-causal-object-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.6333
+    },
+    "temporal-causal-causal-quoted": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1106
+    },
+    "temporal-causal-cause-after": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.2066
+    },
+    "temporal-causal-cause-negated-clause": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.9748
+    },
+    "temporal-causal-mere-sequence": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8781
+    },
+    "temporal-causal-missing-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9706
+    },
+    "temporal-causal-nominalization": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.6963
+    },
+    "temporal-causal-nominalization-ambiguity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.0981
+    },
+    "temporal-causal-observation-not-event": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.3076
+    },
+    "temporal-causal-one-year": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.526
+    },
+    "temporal-causal-period-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0584
+    },
+    "temporal-causal-period-not-year": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.7743
+    },
+    "temporal-causal-period-role-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 25.2906
+    },
+    "temporal-causal-quantity-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.3401
+    },
+    "temporal-causal-quantity-modal": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2429
+    },
+    "temporal-causal-quantity-occupy": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.528
+    },
+    "temporal-causal-quantity-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.8898
+    },
+    "temporal-causal-quantity-unit": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.5445
+    },
+    "temporal-causal-recorded-not-occurrence": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8753
+    },
+    "temporal-causal-relative-chain": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.7531
+    },
+    "temporal-causal-relative-confirmation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5298
+    },
+    "temporal-causal-relative-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.5747
+    },
+    "temporal-causal-relative-cross-sentence": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6063
+    },
+    "temporal-causal-relative-directional": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5751
+    },
+    "temporal-causal-relative-earlier": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4456
+    },
+    "temporal-causal-relative-surface": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.7479
+    },
+    "temporal-causal-relative-year": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3373
+    },
+    "temporal-causal-same-sentence-anchor-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.7935
+    },
+    "temporal-causal-same-sentence-anchor-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.0973
+    },
+    "temporal-causal-same-sentence-event-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.0217
+    },
+    "temporal-causal-scope-isolation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.8177
+    },
+    "temporal-causal-scope-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.7154
+    },
+    "temporal-causal-scope-with-anchor": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9514
+    },
+    "temporal-causal-vague-offset": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.4443
+    },
+    "temporal-causal-vague-relative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7328
+    },
+    "transform-authority": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1683
+    },
+    "transform-cause": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5032
+    },
+    "transform-certainty": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.913
+    },
+    "transform-competing": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7235
+    },
+    "transform-correction": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2654
+    },
+    "transform-denial": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0292
+    },
+    "transform-dispute": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2165
+    },
+    "transform-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4112
+    },
+    "transform-late": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3803
+    },
+    "transform-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.4375
+    },
+    "transform-merger": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9649
+    },
+    "transform-modal-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5959
+    },
+    "transform-modal-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0301
+    },
+    "transform-modal-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.3774
+    },
+    "transform-modal-3": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.2047
+    },
+    "transform-nested": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2307
+    },
+    "transform-operations": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0991
+    },
+    "transform-past": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3319
+    },
+    "transform-positive": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.9555
+    },
+    "transform-power": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.1562
+    },
+    "transform-quantity": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9959
+    },
+    "transform-rate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4991
+    },
+    "transform-reverse": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1286
+    },
+    "transform-scope-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.6746
+    },
+    "transform-surgery": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.1577
+    },
+    "transform-verb": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5527
+    },
+    "transform-voice-0-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.3244
+    },
+    "transform-voice-0-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0584
+    },
+    "transform-voice-0-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.7787
+    },
+    "transform-voice-0-3": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4249
+    },
+    "transform-voice-0-4": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.6857
+    },
+    "transform-voice-1-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.931
+    },
+    "transform-voice-1-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2582
+    },
+    "transform-voice-1-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.131
+    },
+    "transform-voice-1-3": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8723
+    },
+    "transform-voice-1-4": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.1565
+    },
+    "transform-voice-2-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3552
+    },
+    "transform-voice-2-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7449
+    },
+    "transform-voice-2-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4522
+    },
+    "transform-voice-2-3": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6258
+    },
+    "transform-voice-2-4": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.029
+    },
+    "transform-voice-3-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0097
+    },
+    "transform-voice-3-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.6866
+    },
+    "transform-voice-3-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8635
+    },
+    "transform-voice-3-3": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4128
+    },
+    "transform-voice-3-4": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5346
+    },
+    "transform-wrong-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.4218
+    }
+  },
+  "before": 920,
+  "after": 921,
+  "gained": 1,
+  "lost": 0,
+  "changed": 1,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "peak_rss_kib": 1098292,
+  "mean_ms": 12.3396,
+  "p95_ms": 35.7352
+}

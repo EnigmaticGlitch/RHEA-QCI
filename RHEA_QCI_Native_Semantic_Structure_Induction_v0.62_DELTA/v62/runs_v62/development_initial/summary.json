@@ -1,0 +1,88 @@
+{
+  "mode": "development",
+  "run": "development_initial",
+  "range": [
+    0,
+    216
+  ],
+  "records": 216,
+  "positives": 54,
+  "negatives": 162,
+  "methods": {
+    "parent": {
+      "correct": 210,
+      "positive_correct": 48,
+      "unsupported": 0,
+      "wrong_positive": 3,
+      "emitted": 51,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": []
+    },
+    "exact": {
+      "correct": 210,
+      "positive_correct": 48,
+      "unsupported": 0,
+      "wrong_positive": 3,
+      "emitted": 51,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": []
+    },
+    "untyped": {
+      "correct": 201,
+      "positive_correct": 51,
+      "unsupported": 12,
+      "wrong_positive": 3,
+      "emitted": 66,
+      "new_correct": 3,
+      "lost_correct": 12,
+      "newly_wrong": [
+        2,
+        14,
+        26,
+        38,
+        50,
+        62,
+        74,
+        86,
+        98,
+        110,
+        122,
+        134
+      ]
+    },
+    "typed": {
+      "correct": 213,
+      "positive_correct": 51,
+      "unsupported": 0,
+      "wrong_positive": 3,
+      "emitted": 54,
+      "new_correct": 3,
+      "lost_correct": 0,
+      "newly_wrong": []
+    },
+    "partial": {
+      "correct": 213,
+      "positive_correct": 51,
+      "unsupported": 0,
+      "wrong_positive": 3,
+      "emitted": 54,
+      "new_correct": 3,
+      "lost_correct": 0,
+      "newly_wrong": []
+    }
+  },
+  "code_sha256": {
+    "typed_structure_v62.py": "9e70d6f1b542ec1381e20488b520771a1bc95259293f9f2b32e0a34f7c9918ab",
+    "probe_v62.py": "c4364711c345ddec83349712cf1d1162f24711089a2cd4a91df6e763dbda7c20",
+    "evaluate_v62.py": "6516256790b21bee67172204a31834be39ef5167bc72dc935d75d6f6ad07dd30"
+  },
+  "model_id": "215274477e996df910f24143abce4f9755708185319e986f6d77fb760e99eccf",
+  "median_ms": 22.3701465,
+  "mean_ms": 34.97126277314815,
+  "p95_ms": 88.838517,
+  "parent_mean_ms": 32.98679338425926,
+  "extra_mean_ms": 1.984469388888889,
+  "peak_rss_kib": 836568
+}

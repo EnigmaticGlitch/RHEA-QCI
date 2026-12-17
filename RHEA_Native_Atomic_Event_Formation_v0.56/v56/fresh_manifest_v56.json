@@ -1,0 +1,12 @@
+{
+  "source": "SQuAD1.1/2.0 official development pools embedded in v55; CC BY-SA 4.0",
+  "selection": "SHA256 v56:id order; temporal WH, at least one year, positive annotation contains year; max 5/title/group; no model output; exact normalized content, containment, shared 5-word shingles and near-duplicate ratio 0.92 screened against earlier cases and training; one case per passage; no conjunction requirement",
+  "answerable": 40,
+  "unanswerable": 0,
+  "cases_sha256": "6def4dc87e50dbf3059029cd10275351014510247bc7884403b9bd1a68faccfe",
+  "topics": 13,
+  "pool_sizes": [
+    928,
+    11873
+  ]
+}

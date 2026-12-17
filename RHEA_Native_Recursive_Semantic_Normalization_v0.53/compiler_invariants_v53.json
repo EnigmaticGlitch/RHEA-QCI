@@ -1,0 +1,13 @@
+{
+  "controls": true,
+  "inherited_correct_retained": true,
+  "inherited_unsupported": true,
+  "exact": true,
+  "reversible": true,
+  "tamper": true,
+  "revocation": true,
+  "duplicate": true,
+  "nested": true,
+  "historical": true,
+  "no_errors": true
+}

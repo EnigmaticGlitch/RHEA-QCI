@@ -1,0 +1,2173 @@
+[
+  {
+    "id": "56beb0f43aeaaa14008c921c",
+    "title": "Super_Bowl_50",
+    "question": "When were the finalists announced?",
+    "sentences": [
+      "The league announced on October 16, 2012, that the two finalists were Sun Life Stadium and Levi's Stadium.",
+      "The South Florida/Miami area has previously hosted the event 10 times (tied for most with New Orleans), with the most recent one being Super Bowl XLIV in 2010.",
+      "The San Francisco Bay Area last hosted in 1985 (Super Bowl XIX), held at Stanford Stadium in Stanford, California, won by the home team 49ers.",
+      "The Miami bid depended on whether the stadium underwent renovations.",
+      "However, on May 3, 2013, the Florida legislature refused to approve the funding plan to pay for the renovations, dealing a significant blow to Miami's chances."
+    ],
+    "accepted": [
+      [
+        "October 16, 2012",
+        0
+      ],
+      [
+        "October 16, 2012,",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57273799f1498d1400e8f4c0",
+    "title": "American_Broadcasting_Company",
+    "question": "Who was the Bauhaus typeface originally designed by in the 1920s?",
+    "sentences": [
+      "In 1962, graphic designer Paul Rand redesigned the ABC logo into its best-known (and current) form, with the lowercase letters \"abc\" enclosed in a single black circle.",
+      "The new logo debuted on-air for ABC's promos at the start of the 1963–64 season.",
+      "The letters are strongly reminiscent of the Bauhaus typeface designed by Herbert Bayer in the 1920s, but also share similarities with several other fonts, such as ITC Avant Garde and Horatio, and most closely resembling Chalet.",
+      "The logo's simplicity made it easier to redesign and duplicate, which conferred a benefit for ABC (mostly before the advent of computer graphics)."
+    ],
+    "accepted": [
+      [
+        "Herbert Bayer",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5725ceb989a1e219009abf0e",
+    "title": "Apollo_program",
+    "question": "For about how long would the extended LM allow a surface stay on the moon?",
+    "sentences": [
+      "The Lunar Module (LM) was designed to descend from lunar orbit to land two astronauts on the Moon and take them back to orbit to rendezvous with the Command Module.",
+      "Not designed to fly through the Earth's atmosphere or return to Earth, its fuselage was designed totally without aerodynamic considerations, and was of an extremely lightweight construction.",
+      "It consisted of separate descent and ascent stages, each with its own engine.",
+      "The descent stage contained storage for the descent propellant, surface stay consumables, and surface exploration equipment.",
+      "The ascent stage contained the crew cabin, ascent propellant, and a reaction control system.",
+      "The initial LM model weighed approximately 33,300 pounds (15,100 kg), and allowed surface stays up to around 34 hours.",
+      "An Extended Lunar Module weighed over 36,200 pounds (16,400 kg), and allowed surface stays of over 3 days."
+    ],
+    "accepted": [
+      [
+        "3 days",
+        6
+      ],
+      [
+        "3 days.",
+        6
+      ],
+      [
+        "over 3 days",
+        6
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57268692dd62a815002e8829",
+    "title": "Newcastle_upon_Tyne",
+    "question": "What year saw the merger of two museums in Newcastle?",
+    "sentences": [
+      "There are several museums and galleries in Newcastle, including the Centre for Life with its Science Village; the Discovery Museum a museum highlighting life on Tyneside, including Tyneside's shipbuilding heritage, and inventions which changed the world; the Great North Museum; in 2009 the Newcastle on Tyne Museum of Antiquities merged with the Great North Museum (Hancock Museum); Seven Stories a museum dedicated to children's books, the Side Gallery historical and contemporary photography from around the world and Northern England and the Newburn Hall Motor Museum."
+    ],
+    "accepted": [
+      [
+        "2009",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f8c5909b226e1400dd0f80",
+    "title": "Martin_Luther",
+    "question": "From whence did Luther want to expel the Jews?",
+    "sentences": [
+      "His last sermon was delivered at Eisleben, his place of birth, on 15 February 1546, three days before his death.",
+      "It was \"entirely devoted to the obdurate Jews, whom it was a matter of great urgency to expel from all German territory,\" according to Léon Poliakov.",
+      "James Mackinnon writes that it concluded with a \"fiery summons to drive the Jews bag and baggage from their midst, unless they desisted from their calumny and their usury and became Christians.\" Luther said, \"we want to practice Christian love toward them and pray that they convert,\" but also that they are \"our public enemies ... and if they could kill us all, they would gladly do so.",
+      "And so often they do.\""
+    ],
+    "accepted": [
+      [
+        "all German territory",
+        1
+      ],
+      [
+        "1546",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f8c8469e9bad19000a04c6",
+    "title": "Martin_Luther",
+    "question": "When were the negotiations finished in Mansfeld?",
+    "sentences": [
+      "The negotiations were successfully concluded on 17 February 1546.",
+      "After 8 a.m., he experienced chest pains.",
+      "When he went to his bed, he prayed, \"Into your hand I commit my spirit; you have redeemed me, O Lord, faithful God\" (Ps.",
+      "31:5), the common prayer of the dying.",
+      "At 1 a.m. he awoke with more chest pain and was warmed with hot towels.",
+      "He thanked God for revealing his Son to him in whom he had believed.",
+      "His companions, Justus Jonas and Michael Coelius, shouted loudly, \"Reverend father, are you ready to die trusting in your Lord Jesus Christ and to confess the doctrine which you have taught in his name?\" A distinct \"Yes\" was Luther's reply."
+    ],
+    "accepted": [
+      [
+        "17 February 1546",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bf41013aeaaa14008c959d",
+    "title": "Super_Bowl_50",
+    "question": "How old was Newton during Super Bowl 50?",
+    "sentences": [
+      "This was the first Super Bowl to feature a quarterback on both teams who was the #1 pick in their draft classes.",
+      "Manning was the #1 selection of the 1998 NFL draft, while Newton was picked first in 2011.",
+      "The matchup also pits the top two picks of the 2011 draft against each other: Newton for Carolina and Von Miller for Denver.",
+      "Manning and Newton also set the record for the largest age difference between opposing Super Bowl quarterbacks at 13 years and 48 days (Manning was 39, Newton was 26)."
+    ],
+    "accepted": [
+      [
+        "26",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572958cc6aef051400154d2a",
+    "title": "Chloroplast",
+    "question": "What chloroplast lineage is Cyanophora in?",
+    "sentences": [
+      "The alga Cyanophora, a glaucophyte, is thought to be one of the first organisms to contain a chloroplast.",
+      "The glaucophyte chloroplast group is the smallest of the three primary chloroplast lineages, being found in only 13 species, and is thought to be the one that branched off the earliest.",
+      "Glaucophytes have chloroplasts that retain a peptidoglycan wall between their double membranes, like their cyanobacterial parent.",
+      "For this reason, glaucophyte chloroplasts are also known as muroplasts.",
+      "Glaucophyte chloroplasts also contain concentric unstacked thylakoids, which surround a carboxysome - an icosahedral structure that glaucophyte chloroplasts and cyanobacteria keep their carbon fixation enzyme rubisco in.",
+      "The starch that they synthesize collects outside the chloroplast.",
+      "Like cyanobacteria, glaucophyte chloroplast thylakoids are studded with light collecting structures called phycobilisomes.",
+      "For these reasons, glaucophyte chloroplasts are considered a primitive intermediate between cyanobacteria and the more evolved chloroplasts in red algae and plants."
+    ],
+    "accepted": [
+      [
+        "glaucophyte",
+        0
+      ],
+      [
+        "glaucophyte chloroplast group",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bf5b933aeaaa14008c95ef",
+    "title": "Super_Bowl_50",
+    "question": "What will the number \"50\" be plated with? ",
+    "sentences": [
+      "In addition to the Vince Lombardi Trophy that all Super Bowl champions receive, the winner of Super Bowl 50 will also receive a large, 18-karat gold-plated \"50\".",
+      "Each digit will weigh 33 lb (15 kg) for a total of 66 lb (30 kg).",
+      "Like the Lombardi Trophy, the \"50\" will be designed by Tiffany & Co."
+    ],
+    "accepted": [
+      [
+        "18-karat gold-plated",
+        0
+      ],
+      [
+        "18-karat gold",
+        0
+      ],
+      [
+        "gold",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572826762ca10214002d9f2e",
+    "title": "Doctor_Who",
+    "question": "For which show did Billie Piper tape an introduction?",
+    "sentences": [
+      "For the Canadian broadcast, Christopher Eccleston recorded special video introductions for each episode (including a trivia question as part of a viewer contest) and excerpts from the Doctor Who Confidential documentary were played over the closing credits; for the broadcast of \"The Christmas Invasion\" on 26 December 2005, Billie Piper recorded a special video introduction.",
+      "CBC began airing series two on 9 October 2006 at 20:00 E/P (20:30 in Newfoundland and Labrador), shortly after that day's CFL double header on Thanksgiving in most of the country.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "The Christmas Invasion",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5725ec7538643c19005ace8f",
+    "title": "Apollo_program",
+    "question": "How much was NASA's procured spending on the Apollo project estimated to be at in 2005 after inflation?",
+    "sentences": [
+      "In 2009, NASA held a symposium on project costs which presented an estimate of the Apollo program costs in 2005 dollars as roughly $170 billion.",
+      "This included all research and development costs; the procurement of 15 Saturn V rockets, 16 Command/Service Modules, 12 Lunar Modules, plus program support and management costs; construction expenses for facilities and their upgrading, and costs for flight operations.",
+      "This was based on a Congressional Budget Office report, A Budgetary Analysis of NASA's New Vision for Space, September 2004.",
+      "The Space Review estimated in 2010 the cost of Apollo from 1959 to 1973 as $20.4 billion, or $109 billion in 2010 dollars."
+    ],
+    "accepted": [
+      [
+        "$170 billion",
+        0
+      ],
+      [
+        "170 billion",
+        0
+      ],
+      [
+        "roughly $170 billion.",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bf36b93aeaaa14008c9562",
+    "title": "Super_Bowl_50",
+    "question": "What was the final score of the game between the Broncos and Steelers?",
+    "sentences": [
+      "The Broncos defeated the Pittsburgh Steelers in the divisional round, 23–16, by scoring 11 points in the final three minutes of the game.",
+      "They then beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20–18, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock.",
+      "Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games."
+    ],
+    "accepted": [
+      [
+        "23–16",
+        0
+      ],
+      [
+        ", 23–16,",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726e4eedd62a815002e9438",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "When did the V&A acquired the Costiff collection?",
+    "sentences": [
+      "In 2002, the Museum acquired the Costiff collection of 178 Vivienne Westwood costumes.",
+      "Other famous designers with work in the collection include Coco Chanel, Hubert de Givenchy, Christian Dior, Cristóbal Balenciaga, Yves Saint Laurent, Guy Laroche, Irene Galitzine, Mila Schön, Valentino Garavani, Norman Norell, Norman Hartnell, Zandra Rhodes, Hardy Amies, Mary Quant, Christian Lacroix, Jean Muir and Pierre Cardin.",
+      "The museum continues to acquire examples of modern fashion to add to the collection."
+    ],
+    "accepted": [
+      [
+        "2002",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bf1ae93aeaaa14008c951c",
+    "title": "Super_Bowl_50",
+    "question": "What was the average cost for a TV ad lasting 30 seconds during Super Bowl 50?",
+    "sentences": [
+      "CBS broadcast Super Bowl 50 in the U.S., and charged an average of $5 million for a 30-second commercial during the game.",
+      "The Super Bowl 50 halftime show was headlined by the British rock group Coldplay with special guest performers Beyoncé and Bruno Mars, who headlined the Super Bowl XLVII and Super Bowl XLVIII halftime shows, respectively.",
+      "It was the third-most watched U.S. broadcast ever."
+    ],
+    "accepted": [
+      [
+        "$5 million",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f8541da6d7ea1400e1757a",
+    "title": "Martin_Luther",
+    "question": "When was the wedding banquet celebrated?",
+    "sentences": [
+      "On 13 June 1525, the couple was engaged with Johannes Bugenhagen, Justus Jonas, Johannes Apel, Philipp Melanchthon and Lucas Cranach the Elder and his wife as witnesses.",
+      "On the evening of the same day, the couple was married by Bugenhagen.",
+      "The ceremonial walk to the church and the wedding banquet were left out, and were made up two weeks later on 27 June."
+    ],
+    "accepted": [
+      [
+        "27 June",
+        2
+      ],
+      [
+        "two weeks later",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e0ccaa7aa994140058e71a",
+    "title": "Nikola_Tesla",
+    "question": "What did Tesla do in Maribor for work?",
+    "sentences": [
+      "In December 1878, Tesla left Graz and severed all relations with his family to hide the fact that he dropped out of school.",
+      "His friends thought that he had drowned in the Mur River.",
+      "Tesla went to Maribor (now in Slovenia), where he worked as a draftsman for 60 florins a month.",
+      "He spent his spare time playing cards with local men on the streets.",
+      "In March 1879, Milutin Tesla went to Maribor to beg his son to return home, but Nikola refused.",
+      "Nikola suffered a nervous breakdown at around the same time."
+    ],
+    "accepted": [
+      [
+        "draftsman",
+        2
+      ],
+      [
+        "he worked as a draftsman",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f855caaef2371900625ff3",
+    "title": "Martin_Luther",
+    "question": "What was Luther's marriage seen as by others?",
+    "sentences": [
+      "Some priests and former religious had already married, including Andreas Karlstadt and Justus Jonas, but Luther's wedding set the seal of approval on clerical marriage.",
+      "He had long condemned vows of celibacy on Biblical grounds, but his decision to marry surprised many, not least Melanchthon, who called it reckless.",
+      "Luther had written to George Spalatin on 30 November 1524, \"I shall never take a wife, as I feel at present.",
+      "Not that I am insensible to my flesh or sex (for I am neither wood nor stone); but my mind is averse to wedlock because I daily expect the death of a heretic.\" Before marrying, Luther had been living on the plainest food, and, as he admitted himself, his mildewed bed was not properly made for months at a time."
+    ],
+    "accepted": [
+      [
+        "seal of approval",
+        0
+      ],
+      [
+        "seal of approval on clerical marriage",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5730d473b7151e1900c0155d",
+    "title": "United_Methodist_Church",
+    "question": "Who may assign Elders?",
+    "sentences": [
+      "Elders are called by God, affirmed by the church, and ordained by a bishop to a ministry of Word, Sacrament, Order and Service within the church.",
+      "They may be appointed to the local church, or to other valid extension ministries of the church.",
+      "Elders are given the authority to preach the Word of God, administer the sacraments of the church, to provide care and counseling, and to order the life of the church for ministry and mission.",
+      "Elders may also be assigned as District Superintendents, and they are eligible for election to the episcopacy.",
+      "Elders serve a term of 2–3 years as provisional Elders prior to their ordination."
+    ],
+    "accepted": [
+      [
+        "District Superintendents",
+        3
+      ],
+      [
+        "ordained by a bishop",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5727580bf1498d1400e8f69c",
+    "title": "Genghis_Khan",
+    "question": "What does zhèng mean?",
+    "sentences": [
+      "One theory suggests the name stems from a palatalised version of the Mongolian and Turkic word tenggis, meaning \"ocean\", \"oceanic\" or \"wide-spreading\".",
+      "(Lake Baikal and ocean were called tenggis by the Mongols.",
+      "However, it seems that if they had meant to call Genghis tenggis they could have said, and written, \"Tenggis Khan\", which they did not.) Zhèng (Chinese: 正) meaning \"right\", \"just\", or \"true\", would have received the Mongolian adjectival modifier -s, creating \"Jenggis\", which in medieval romanization would be written \"Genghis\".",
+      "It is likely that the 13th century Mongolian pronunciation would have closely matched \"Chinggis\"."
+    ],
+    "accepted": [
+      [
+        "\"right\", \"just\", or \"true\"",
+        2
+      ],
+      [
+        "right",
+        2
+      ],
+      [
+        "right\", \"just\", or \"true\",",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f8046faef2371900625d74",
+    "title": "Martin_Luther",
+    "question": "Where were Tetzel's teachings in line with Church dogma?",
+    "sentences": [
+      "However, this oft-quoted saying of Tetzel was by no means representative of contemporary Catholic teaching on indulgences, but rather a reflection of his capacity to exaggerate.",
+      "Yet if Tetzel overstated the matter in regard to indulgences for the dead, his teaching on indulgences for the living was in line with Catholic dogma of the time."
+    ],
+    "accepted": [
+      [
+        "indulgences for the living",
+        1
+      ],
+      [
+        "on indulgences for the living",
+        1
+      ],
+      [
+        "in line",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726cfa3708984140094d20c",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "Approximately how many images were digitized during the first year of the digitization project?",
+    "sentences": [
+      "The Victoria and Albert Museum’s Word and Image Department was under the same pressure being felt in archives around the world, to digitize their collection.",
+      "A large scale digitization project began in 2007 in that department.",
+      "That project was entitled the Factory Project to reference Andy Warhol and to create a factory to completely digitize the collection.",
+      "The first step of the Factory Project was to take photographs utilizing digital cameras.",
+      "The Word and Image Department had a collection of old photos but they were in black and white and in variant conditions, so new photos were shot.",
+      "Those new photographs will be accessible to researchers to the Victoria and Albert Museum web-site.",
+      "15,000 images were taken during the first year of the Factory Project, including drawings, watercolors, computer-generated art, photographs, posters, and woodcuts.",
+      "The second step of the Factory Project is to catalog everything.",
+      "The third step of the Factory Project is to audit the collection.",
+      "All of those items which were photographed and cataloged, must be audited to make sure everything listed as being in the collection was physically found during the creation of the Factory Project.",
+      "The fourth goal of the Factory Project is conservation, which means performing some basic preventable procedures to those items in the department.",
+      "There is a \"Search the Collections\" feature on the Victoria and Albert web-site.",
+      "The main impetus behind the large-scale digitization project called the Factory Project was to list more items in the collections in those computer databases."
+    ],
+    "accepted": [
+      [
+        "15,000",
+        6
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bf3a223aeaaa14008c9579",
+    "title": "Super_Bowl_50",
+    "question": "What game did Thomas Davis say he would play in, despite breaking a bone earlier on?",
+    "sentences": [
+      "Carolina suffered a major setback when Thomas Davis, an 11-year veteran who had already overcome three ACL tears in his career, went down with a broken arm in the NFC Championship Game.",
+      "Despite this, he insisted he would still find a way to play in the Super Bowl.",
+      "His prediction turned out to be accurate."
+    ],
+    "accepted": [
+      [
+        "Super Bowl",
+        1
+      ],
+      [
+        "the Super Bowl",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56dfa3c338dc421700152158",
+    "title": "Nikola_Tesla",
+    "question": "Did Tesla graduate from the university?",
+    "sentences": [
+      "In 1875, Tesla enrolled at Austrian Polytechnic in Graz, Austria, on a Military Frontier scholarship.",
+      "During his first year, Tesla never missed a lecture, earned the highest grades possible, passed nine exams (nearly twice as many required), started a Serbian culture club, and even received a letter of commendation from the dean of the technical faculty to his father, which stated, \"Your son is a star of first rank.\" Tesla claimed that he worked from 3 a.m. to 11 p.m., no Sundays or holidays excepted.",
+      "He was \"mortified when [his] father made light of [those] hard won honors.\" After his father's death in 1879, Tesla found a package of letters from his professors to his father, warning that unless he were removed from the school, Tesla would be killed through overwork.",
+      "During his second year, Tesla came into conflict with Professor Poeschl over the Gramme dynamo, when Tesla suggested that commutators weren't necessary.",
+      "At the end of his second year, Tesla lost his scholarship and became addicted to gambling.",
+      "During his third year, Tesla gambled away his allowance and his tuition money, later gambling back his initial losses and returning the balance to his family.",
+      "Tesla said that he \"conquered [his] passion then and there,\" but later he was known to play billiards in the US.",
+      "When exam time came, Tesla was unprepared and asked for an extension to study, but was denied.",
+      "He never graduated from the university and did not receive grades for the last semester."
+    ],
+    "accepted": [
+      [
+        "no",
+        1
+      ],
+      [
+        "not",
+        8
+      ],
+      [
+        "He never graduated",
+        8
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f7c8aba6d7ea1400e1727a",
+    "title": "Martin_Luther",
+    "question": "Since he didn't believe that salvation was acquired through good deeds, how was it achieved?",
+    "sentences": [
+      "Luther taught that salvation and subsequently eternal life is not earned by good deeds but is received only as a free gift of God's grace through faith in Jesus Christ as redeemer from sin.",
+      "His theology challenged the authority and office of the Pope by teaching that the Bible is the only source of divinely revealed knowledge from God and opposed sacerdotalism by considering all baptized Christians to be a holy priesthood.",
+      "Those who identify with these, and all of Luther's wider teachings, are called Lutherans even though Luther insisted on Christian or Evangelical as the only acceptable names for individuals who professed Christ."
+    ],
+    "accepted": [
+      [
+        "gift of God's grace",
+        0
+      ],
+      [
+        "free gift",
+        0
+      ],
+      [
+        "through faith",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572756715951b619008f8879",
+    "title": "Genghis_Khan",
+    "question": "From where was the Muslim historical figure Attar, whose murder by the Mongols was long remembered?",
+    "sentences": [
+      "Although the famous Mughal emperors were proud descendants of Genghis Khan and particularly Timur, they clearly distanced themselves from the Mongol atrocities committed against the Khwarizim Shahs, Turks, Persians, the citizens of Baghdad and Damascus, Nishapur, Bukhara and historical figures such as Attar of Nishapur and many other notable Muslims.",
+      "However, Mughal Emperors directly patronized the legacies of Genghis Khan and Timur; together their names were synonymous with the names of other distinguished personalities particularly among the Muslim populations of South Asia."
+    ],
+    "accepted": [
+      [
+        "Nishapur",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56df9ee138dc421700152108",
+    "title": "Nikola_Tesla",
+    "question": "In what year did Nikola Tesla emigrate to the United States?",
+    "sentences": [
+      "Tesla gained experience in telephony and electrical engineering before emigrating to the United States in 1884 to work for Thomas Edison in New York City.",
+      "He soon struck out on his own with financial backers, setting up laboratories and companies to develop a range of electrical devices.",
+      "His patented AC induction motor and transformer were licensed by George Westinghouse, who also hired Tesla for a short time as a consultant.",
+      "His work in the formative years of electric power development was involved in a corporate alternating current/direct current \"War of Currents\" as well as various patent battles."
+    ],
+    "accepted": [
+      [
+        "1884",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57280f0d3acd2414000df35d",
+    "title": "Doctor_Who",
+    "question": "In what year did Doctor Who state that he was the last Time Lord?",
+    "sentences": [
+      "The programme's first serial, An Unearthly Child, shows that the Doctor has a granddaughter, Susan Foreman.",
+      "In the 1967 serial, Tomb of the Cybermen, when Victoria Waterfield doubts the Doctor can remember his family because of, \"being so ancient\", the Doctor says that he can when he really wants to—\"The rest of the time they sleep in my mind\".",
+      "The 2005 series reveals that the Ninth Doctor thought he was the last surviving Time Lord, and that his home planet had been destroyed; in \"The Empty Child\" (2005), Dr.",
+      "Constantine states that, \"Before the war even began, I was a father and a grandfather.",
+      "Now I am neither.\" The Doctor remarks in response, \"Yeah, I know the feeling.\" In \"Smith and Jones\" (2007), when asked if he had a brother, he replied, \"No, not any more.\" In both \"Fear Her\" (2006) and \"The Doctor's Daughter\" (2008), he states that he had, in the past, been a father."
+    ],
+    "accepted": [
+      [
+        "2005",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5729789b6aef051400154f70",
+    "title": "Chloroplast",
+    "question": "What is different about Cyanidioschyzon merolæ?",
+    "sentences": [
+      "Next, the two plastid-dividing rings, or PD rings form.",
+      "The inner plastid-dividing ring is located in the inner side of the chloroplast's inner membrane, and is formed first.",
+      "The outer plastid-dividing ring is found wrapped around the outer chloroplast membrane.",
+      "It consists of filaments about 5 nanometers across, arranged in rows 6.4 nanometers apart, and shrinks to squeeze the chloroplast.",
+      "This is when chloroplast constriction begins.",
+      "In a few species like Cyanidioschyzon merolæ, chloroplasts have a third plastid-dividing ring located in the chloroplast's intermembrane space."
+    ],
+    "accepted": [
+      [
+        "chloroplasts have a third plastid-dividing ring",
+        5
+      ],
+      [
+        "chloroplasts have a third plastid-dividing ring located in the chloroplast's intermembrane space",
+        5
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57295b5b1d04691400779315",
+    "title": "Chloroplast",
+    "question": "What do red algal chloroplasts have that green chloroplasts don't?",
+    "sentences": [
+      "The chloroplastidan chloroplasts, or green chloroplasts, are another large, highly diverse primary chloroplast lineage.",
+      "Their host organisms are commonly known as the green algae and land plants.",
+      "They differ from glaucophyte and red algal chloroplasts in that they have lost their phycobilisomes, and contain chlorophyll b instead.",
+      "Most green chloroplasts are (obviously) green, though some aren't, like some forms of Hæmatococcus pluvialis, due to accessory pigments that override the chlorophylls' green colors.",
+      "Chloroplastidan chloroplasts have lost the peptidoglycan wall between their double membrane, and have replaced it with an intermembrane space.",
+      "Some plants seem to have kept the genes for the synthesis of the peptidoglycan layer, though they've been repurposed for use in chloroplast division instead."
+    ],
+    "accepted": [
+      [
+        "phycobilisomes",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572803493acd2414000df22a",
+    "title": "Doctor_Who",
+    "question": "How many of the episodes produced in the first six seasons are not in BBC's archives?",
+    "sentences": [
+      "Between about 1964 and 1973, large amounts of older material stored in the BBC's various video tape and film libraries were either destroyed,[note 3] wiped, or suffered from poor storage which led to severe deterioration from broadcast quality.",
+      "This included many old episodes of Doctor Who, mostly stories featuring the first two Doctors: William Hartnell and Patrick Troughton.",
+      "In all, 97 of 253 episodes produced during the first six years of the programme are not held in the BBC's archives (most notably seasons 3, 4, & 5, from which 79 episodes are missing).",
+      "In 1972, almost all episodes then made were known to exist at the BBC, while by 1978 the practice of wiping tapes and destroying \"spare\" film copies had been brought to a stop."
+    ],
+    "accepted": [
+      [
+        "97",
+        2
+      ],
+      [
+        "79",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5730cb8df6cb411900e244c5",
+    "title": "United_Methodist_Church",
+    "question": "What is an annual meeting of all the officers of the church and any interested members?",
+    "sentences": [
+      "The Book of Discipline is the guidebook for local churches and pastors and describes in considerable detail the organizational structure of local United Methodist churches.",
+      "All UM churches must have a board of trustees with at least three members and no more than nine members and it is recommended that no gender should hold more than a 2/3 majority.",
+      "All churches must also have a nominations committee, a finance committee and a church council or administrative council.",
+      "Other committees are suggested but not required such as a missions committee, or evangelism or worship committee.",
+      "Term limits are set for some committees but not for all.",
+      "The church conference is an annual meeting of all the officers of the church and any interested members.",
+      "This committee has the exclusive power to set pastors' salaries (compensation packages for tax purposes) and to elect officers to the committees."
+    ],
+    "accepted": [
+      [
+        "church conference",
+        5
+      ],
+      [
+        "The church conference",
+        5
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726ec6ff1498d1400e8eff4",
+    "title": "American_Broadcasting_Company",
+    "question": "When was the agreement to acquire ABC approved by UPT's board?",
+    "sentences": [
+      "Leonard Goldenson, the president of UPT (which sought to diversify itself at the time), approached Noble in 1951 on a proposal for UPT to purchase ABC.",
+      "Noble received other offers, including one from CBS founder William S.",
+      "Paley; however, a merger with CBS would have forced that network to sell its New York City and Los Angeles stations at the very least.",
+      "Goldenson and Noble reached a tentative agreement in the late spring of 1951 in which UPT would acquire ABC and turn it into a subsidiary of the company that would retain autonomy in its management.",
+      "On June 6, 1951, the tentative agreement was approved by UPT's board of directors.",
+      "However, the transaction had to be approved by the FCC because of the presence of television networks and the recent separation between Paramount and UPT.",
+      "Insofar as Paramount Pictures was already a shareholder in the DuMont Television Network, the FCC conducted a series of hearings to ensure whether Paramount was truly separated from United Paramount Theatres, and whether it was violating antitrust laws."
+    ],
+    "accepted": [
+      [
+        "June 6, 1951",
+        4
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e759bb00c9c71400d77002",
+    "title": "Teacher",
+    "question": "Where can you find more information on a country's practices?",
+    "sentences": [
+      "Official corporal punishment, often by caning, remains commonplace in schools in some Asian, African and Caribbean countries.",
+      "For details of individual countries see School corporal punishment."
+    ],
+    "accepted": [
+      [
+        "see School corporal punishment.",
+        1
+      ],
+      [
+        "School corporal punishment",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572924b53f37b31900478067",
+    "title": "Kenya",
+    "question": "Who treats the majority of the population medically?",
+    "sentences": [
+      "Nurses treat 80% of the population who visit dispensaries, health centres and private clinics in rural and under-served urban areas.",
+      "Complicated cases are referred to clinical officers, medical officers and medical practitioners.",
+      "According to the Kenya National Bureau of Statistics, in 2011 there were 65,000 qualified nurses registered in the country; 8,600 clinical officers and 7,000 doctors for the population of 43 million people (These figures from official registers include those who have died or left the profession hence the actual number of these workers may be lower)."
+    ],
+    "accepted": [
+      [
+        "Nurses",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572963876aef051400154dd4",
+    "title": "Chloroplast",
+    "question": "What is Plasmodium?",
+    "sentences": [
+      "Apicomplexans are another group of chromalveolates.",
+      "Like the helicosproidia, they're parasitic, and have a nonphotosynthetic chloroplast.",
+      "They were once thought to be related to the helicosproidia, but it is now known that the helicosproida are green algae rather than chromalveolates.",
+      "The apicomplexans include Plasmodium, the malaria parasite.",
+      "Many apicomplexans keep a vestigial red algal derived chloroplast called an apicoplast, which they inherited from their ancestors.",
+      "Other apicomplexans like Cryptosporidium have lost the chloroplast completely.",
+      "Apicomplexans store their energy in amylopectin starch granules that are located in their cytoplasm, even though they are nonphotosynthetic."
+    ],
+    "accepted": [
+      [
+        "the malaria parasite",
+        3
+      ],
+      [
+        "apicomplexans",
+        3
+      ],
+      [
+        "malaria parasite",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57283dbeff5b5019007d9fc7",
+    "title": "Doctor_Who",
+    "question": "How many awards has Doctor Who been nominated for, over the years?",
+    "sentences": [
+      "It has won the Short Form of the Hugo Award for Best Dramatic Presentation, the oldest science fiction/fantasy award for films and series, six times (every year since 2006, except for 2009, 2013 and 2014).",
+      "The winning episodes were \"The Empty Child\"/\"The Doctor Dances\" (2006), \"The Girl in the Fireplace\" (2007), \"Blink\" (2008), \"The Waters of Mars\" (2010), \"The Pandorica Opens\"/\"The Big Bang\" (2011), and \"The Doctor's Wife\" (2012).",
+      "Doctor Who star Matt Smith won Best Actor in the 2012 National Television awards alongside Karen Gillan who won Best Actress.",
+      "Doctor Who has been nominated for over 200 awards and has won over a hundred of them."
+    ],
+    "accepted": [
+      [
+        "over 200",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5727590df1498d1400e8f6ba",
+    "title": "American_Broadcasting_Company",
+    "question": "2011-12 saw ABC drop to 4th in ratings among what important demographic?",
+    "sentences": [
+      "On April 14, 2011, ABC canceled the long-running soap operas All My Children and One Life to Live after 41 and 43 years on the air, respectively (following backlash from fans, ABC sold the rights to both shows to Prospect Park, which eventually revived the soaps on Hulu for one additional season in 2013 and with both companies suing one another for allegations of interference with the process of reviving the shows, failure to pay licensing fees and issues over ABC's use of certain characters from One Live to Live on General Hospital during the transition).",
+      "The talk/lifestyle show that replaced One Life to Live, The Revolution, failed to generate satisfactory ratings and was in turn canceled after only seven months.",
+      "The 2011–12 season saw ABC drop to fourth place in the 18–49 demographic despite renewing a handful of new shows (including freshmen dramas Scandal, Revenge and Once Upon a Time) for second seasons."
+    ],
+    "accepted": [
+      [
+        "18–49 demographic",
+        2
+      ],
+      [
+        "18–49",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e0dbb57aa994140058e779",
+    "title": "Nikola_Tesla",
+    "question": "Who edited Electrical World magazine?",
+    "sentences": [
+      "In 1888, the editor of Electrical World magazine, Thomas Commerford Martin (a friend and publicist), arranged for Tesla to demonstrate his alternating current system, including his induction motor, at the American Institute of Electrical Engineers (now IEEE).",
+      "Engineers working for the Westinghouse Electric & Manufacturing Company reported to George Westinghouse that Tesla had a viable AC motor and related power system — something for which Westinghouse had been trying to secure patents.",
+      "Westinghouse looked into getting a patent on a similar commutator-less, rotating magnetic field-based induction motor presented in a paper in March 1888 by the Italian physicist Galileo Ferraris, but decided Tesla's patent would probably control the market."
+    ],
+    "accepted": [
+      [
+        "Thomas Commerford Martin",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5725e36f89a1e219009ac03a",
+    "title": "Apollo_program",
+    "question": "What did the astronauts on the moon send back to Earth live via signals?",
+    "sentences": [
+      "The G mission was achieved on Apollo 11 in July 1969 by an all-Gemini veteran crew consisting of Neil Armstrong, Michael Collins and Buzz Aldrin.",
+      "Armstrong and Aldrin performed the first landing at the Sea of Tranquility at 20:17:40 UTC on July 20, 1969.",
+      "They spent a total of 21 hours, 36 minutes on the surface, and spent 2 hours, 31 minutes outside the spacecraft, walking on the surface, taking photographs, collecting material samples, and deploying automated scientific instruments, while continuously sending black-and-white television back to Earth.",
+      "The astronauts returned safely on July 24."
+    ],
+    "accepted": [
+      [
+        "black-and-white television",
+        2
+      ],
+      [
+        "automated scientific instruments",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726e9c65951b619008f8247",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "Approximately how many items comprise the jewelry collection of the V&A?",
+    "sentences": [
+      "The jewellery collection, containing over 6000 items is one of the finest and most comprehensive collections of jewellery in the world and includes works dating from Ancient Egypt to the present day, as well as jewellery designs on paper.",
+      "The museum owns pieces by renowned jewelers Cartier, Jean Schlumberger, Peter Carl Fabergé, Hemmerle and Lalique.",
+      "Other items in the collection include diamond dress ornaments made for Catherine the Great, bracelet clasps once belonging to Marie Antoinette, and the Beauharnais emerald necklace presented by Napoleon to his adopted daughter Hortense de Beauharnais in 1806.",
+      "The museum also collects international modern jewellery by designers such as Gijs Bakker, Onno Boekhoudt, Peter Chang, Gerda Flockinger, Lucy Sarneel, Dorothea Prühl and Wendy Ramshaw, and African and Asian traditional jewellery.",
+      "Major bequests include Reverend Chauncy Hare Townshend's collection of 154 gems bequeathed in 1869, Lady Cory's 1951 gift of major diamond jewellery from the 18th and 19th centuries, and jewellery scholar Dame Joan Evans' 1977 gift of more than 800 jewels dating from the Middle Ages to the early 19th century.",
+      "A new jewellery gallery, funded by William and Judith Bollinger, opened on 24 May 2008."
+    ],
+    "accepted": [
+      [
+        "over 6000",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572961f61d04691400779359",
+    "title": "Chloroplast",
+    "question": "What kind of membrane do primary chloroplasts have?",
+    "sentences": [
+      "While primary chloroplasts have a double membrane from their cyanobacterial ancestor, secondary chloroplasts have additional membranes outside of the original two, as a result of the secondary endosymbiotic event, when a nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it—much like the cyanobacterium at the beginning of this story.",
+      "The engulfed alga was broken down, leaving only its chloroplast, and sometimes its cell membrane and nucleus, forming a chloroplast with three or four membranes—the two cyanobacterial membranes, sometimes the eaten alga's cell membrane, and the phagosomal vacuole from the host's cell membrane."
+    ],
+    "accepted": [
+      [
+        "double",
+        0
+      ],
+      [
+        "double membrane",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57273dbbf1498d1400e8f50a",
+    "title": "American_Broadcasting_Company",
+    "question": "What was Goldenson's 1991 book about ABC titled?",
+    "sentences": [
+      "It was not until the 1965–66 season that color became the dominant format for the three broadcast television networks.",
+      "ABC, meanwhile, remained in third place and still needed money to grow itself into a major competitor.",
+      "However, ABC's issues with its transition to color became secondary compared to the network's financial problems; in 1964, the network found itself, as Goldenson later wrote in the 1991 book \"Beating the Odds: The Untold Story Behind the Rise of ABC\", \"in the middle of a war [where] the battlefield was Wall Street\".",
+      "Many companies sought to take over ABC, including Norton Simon, General Electric, International Telephone and Telegraph and Litton Industries."
+    ],
+    "accepted": [
+      [
+        "Beating the Odds: The Untold Story Behind the Rise of ABC",
+        2
+      ],
+      [
+        "\"Beating the Odds: The Untold Story Behind the Rise of ABC\"",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e749dd00c9c71400d76f52",
+    "title": "Teacher",
+    "question": "If someone is being taught at their place of residence, what is it called?",
+    "sentences": [
+      "In some countries, formal education can take place through home schooling.",
+      "Informal learning may be assisted by a teacher occupying a transient or ongoing role, such as a family member, or by anyone with knowledge or skills in the wider community setting."
+    ],
+    "accepted": [
+      [
+        "home schooling",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57296d8d1d04691400779420",
+    "title": "Chloroplast",
+    "question": "What chloroplast structure is similar to the inner mitochondria membrane?",
+    "sentences": [
+      "The chloroplast double membrane is also often compared to the mitochondrial double membrane.",
+      "This is not a valid comparison—the inner mitochondria membrane is used to run proton pumps and carry out oxidative phosphorylation across to generate ATP energy.",
+      "The only chloroplast structure that can considered analogous to it is the internal thylakoid system.",
+      "Even so, in terms of \"in-out\", the direction of chloroplast H+ ion flow is in the opposite direction compared to oxidative phosphorylation in mitochondria.",
+      "In addition, in terms of function, the inner chloroplast membrane, which regulates metabolite passage and synthesizes some materials, has no counterpart in the mitochondrion."
+    ],
+    "accepted": [
+      [
+        "the internal thylakoid system",
+        2
+      ],
+      [
+        "internal thylakoid system",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5725eb8a38643c19005ace7f",
+    "title": "Apollo_program",
+    "question": "As the moon has no atmosphere, what is prevalant in many moon rock samples brought back from Apollo missions?",
+    "sentences": [
+      "Almost all the rocks show evidence of impact process effects.",
+      "Many samples appear to be pitted with micrometeoroid impact craters, which is never seen on Earth rocks, due to the thick atmosphere.",
+      "Many show signs of being subjected to high pressure shock waves that are generated during impact events.",
+      "Some of the returned samples are of impact melt (materials melted near an impact crater.) All samples returned from the Moon are highly brecciated as a result of being subjected to multiple impact events."
+    ],
+    "accepted": [
+      [
+        "micrometeoroid impact craters",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e11996e3433e1400422be1",
+    "title": "Nikola_Tesla",
+    "question": " Where were missing patents later found?",
+    "sentences": [
+      "Tesla obtained around 300 patents worldwide for his inventions.",
+      "Some of Tesla's patents are not accounted for, and various sources have discovered some that have lain hidden in patent archives.",
+      "There are a minimum of 278 patents issued to Tesla in 26 countries that have been accounted for.",
+      "Many of Tesla's patents were in the United States, Britain, and Canada, but many other patents were approved in countries around the globe.:62 Many inventions developed by Tesla were not put into patent protection."
+    ],
+    "accepted": [
+      [
+        "patent archives",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56dfa0d84a1a83140091ebb8",
+    "title": "Nikola_Tesla",
+    "question": "What was named \"The Tesla\" in his honor?",
+    "sentences": [
+      "Tesla was renowned for his achievements and showmanship, eventually earning him a reputation in popular culture as an archetypal \"mad scientist\".",
+      "His patents earned him a considerable amount of money, much of which was used to finance his own projects with varying degrees of success.:121,154 He lived most of his life in a series of New York hotels, through his retirement.",
+      "Tesla died on 7 January 1943.",
+      "His work fell into relative obscurity after his death, but in 1960 the General Conference on Weights and Measures named the SI unit of magnetic flux density the tesla in his honor.",
+      "There has been a resurgence in popular interest in Tesla since the 1990s."
+    ],
+    "accepted": [
+      [
+        "SI unit of magnetic flux density",
+        3
+      ],
+      [
+        "the SI unit of magnetic flux density",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57280cac2ca10214002d9ca9",
+    "title": "Doctor_Who",
+    "question": "What special audio recording was released for the 40th anniversary?",
+    "sentences": [
+      "Additionally, multiple Doctors have returned in new adventures together in audio dramas based on the series.",
+      "Peter Davison, Colin Baker and Sylvester McCoy appeared together in the 1999 audio adventure The Sirens of Time.",
+      "To celebrate the 40th anniversary in 2003, an audio drama titled Zagreus featuring Paul McGann, Colin Baker, Sylvester McCoy and Peter Davison was released with additional archive recordings of Jon Pertwee.",
+      "Again in 2003, Colin Baker and Sylvester McCoy appeared together in the audio adventure Project: Lazarus.",
+      "In 2010, Peter Davison, Colin Baker, Sylvester McCoy and Paul McGann came together again to star in the audio drama The Four Doctors."
+    ],
+    "accepted": [
+      [
+        "Zagreus",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57277cf6dd62a815002e9e79",
+    "title": "American_Broadcasting_Company",
+    "question": "Blue ribbons in the logo were used to represent which division of ABC?",
+    "sentences": [
+      "On June 16, 2007, ABC began to phase in a new imaging campaign for the upcoming 2007–08 season, \"Start Here\".",
+      "Also developed by Troika, the on-air design was intended to emphasize the availability of ABC content across multiple platforms (in particular, using a system of icons representing different devices, such as television, computers and mobile devices), and \"simplify and bring a lot more consistency and continuity to the visual representation of ABC\".",
+      "The ABC logo was also significantly redesigned as part of the transition, with a glossy \"ball\" effect that was specifically designed for HD.",
+      "On-air, the logo was accompanied by animated water and ribbon effects.",
+      "Red ribbons were used to represent the entertainment division, while blue ribbons were used for ABC News."
+    ],
+    "accepted": [
+      [
+        "ABC News",
+        4
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5727f678ff5b5019007d995a",
+    "title": "Doctor_Who",
+    "question": "In what country was the Doctor Who film not successful enough to spawn a series?",
+    "sentences": [
+      "While in-house production had ceased, the BBC hoped to find an independent production company to relaunch the show.",
+      "Philip Segal, a British expatriate who worked for Columbia Pictures' television arm in the United States, had approached the BBC about such a venture as early as July 1989, while the 26th series was still in production.",
+      "Segal's negotiations eventually led to a Doctor Who television film, broadcast on the Fox Network in 1996 as a co-production between Fox, Universal Pictures, the BBC and BBC Worldwide.",
+      "Although the film was successful in the UK (with 9.1 million viewers), it was less so in the United States and did not lead to a series."
+    ],
+    "accepted": [
+      [
+        "the United States",
+        3
+      ],
+      [
+        "United States",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57292449af94a219006aa0e0",
+    "title": "Kenya",
+    "question": "How much of the population is Hindu?",
+    "sentences": [
+      "Sizeable minorities of other faiths do exist (Muslim 11.2%, indigenous beliefs 1.7%), and nonreligious 2.4%.",
+      "Sixty percent of the Muslim population lives in Kenya's Coastal Region, comprising 50% of the total population there.",
+      "Roughly 4% of Muslims are Ahmadiyya, 8% Shia and another 8% are non-denominational Muslims, while 73% are Sunni.",
+      "Western areas of the Coast Region are mostly Christian.",
+      "The upper part of Kenya's Eastern Region is home to 10% of the country's Muslims, where they constitute the majority religious group.",
+      "In addition, there is a large Hindu population in Kenya (around 300,000), who have played a key role in the local economy; they are mostly of Indian origin."
+    ],
+    "accepted": [
+      [
+        "around 300,000",
+        5
+      ],
+      [
+        "300,000",
+        5
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5725cc2038643c19005acd1c",
+    "title": "Apollo_program",
+    "question": "What type of antenna was used for communication on the lunar flights?",
+    "sentences": [
+      "A cylindrical Service Module (SM) supported the Command Module, with a service propulsion engine and an RCS with propellants, and a fuel cell power generation system with liquid hydrogen and liquid oxygen reactants.",
+      "A high-gain S-band antenna was used for long-distance communications on the lunar flights.",
+      "On the extended lunar missions, an orbital scientific instrument package was carried.",
+      "The Service Module was discarded just before re-entry.",
+      "The module was 24.6 feet (7.5 m) long and 12.83 feet (3.91 m) in diameter.",
+      "The initial lunar flight version weighed approximately 51,300 pounds (23,300 kg) fully fueled, while a later version designed to carry a lunar orbit scientific instrument package weighed just over 54,000 pounds (24,000 kg)."
+    ],
+    "accepted": [
+      [
+        "high-gain S-band antenna",
+        1
+      ],
+      [
+        "high-gain S-band",
+        1
+      ],
+      [
+        "S-band",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5725cda338643c19005acd40",
+    "title": "Apollo_program",
+    "question": "How much thrust was estimated for the translunar flight?",
+    "sentences": [
+      "North American Aviation won the contract to build the CSM, and also the second stage of the Saturn V launch vehicle for NASA.",
+      "Because the CSM design was started early before the selection of lunar orbit rendezvous, the service propulsion engine was sized to lift the CSM off of the Moon, and thus was oversized to about twice the thrust required for translunar flight.",
+      "Also, there was no provision for docking with the Lunar Module.",
+      "A 1964 program definition study concluded that the initial design should be continued as Block I which would be used for early testing, while Block II, the actual lunar spacecraft, would incorporate the docking equipment and take advantage of the lessons learned in Block I development."
+    ],
+    "accepted": [
+      [
+        "twice the thrust",
+        1
+      ],
+      [
+        "twice the thrust required",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572666d9dd62a815002e83b8",
+    "title": "Newcastle_upon_Tyne",
+    "question": "How many times did Newcastle fight off the Scots during the 14th century?",
+    "sentences": [
+      "Throughout the Middle Ages, Newcastle was England's northern fortress.",
+      "Incorporated first by Henry II, the city had a new charter granted by Elizabeth in 1589.",
+      "A 25-foot (7.6 m) high stone wall was built around the town in the 13th century, to defend it from invaders during the Border war against Scotland.",
+      "The Scots king William the Lion was imprisoned in Newcastle in 1174, and Edward I brought the Stone of Scone and William Wallace south through the town.",
+      "Newcastle was successfully defended against the Scots three times during the 14th century, and was created a county corporate with its own sheriff by Henry IV in 1400."
+    ],
+    "accepted": [
+      [
+        "three times",
+        4
+      ],
+      [
+        "three",
+        4
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572926653f37b3190047807c",
+    "title": "Kenya",
+    "question": "When was free primary school introduced?",
+    "sentences": [
+      "The current 8–4–4 system was launched in January 1985.",
+      "It put more emphasis on vocational subjects on the assumption that the new structure would enable school drop-outs at all levels either to be self-employed or to secure employment in the informal sector.",
+      "In January 2003, the Government of Kenya announced the introduction of free primary education.",
+      "As a result, primary school enrolment increased by about 70%.",
+      "Secondary and tertiary education enrolment has not increased proportionally because payment is still required for attendance.",
+      "In 2007 the government issued a statement declaring that from 2008, secondary education would be heavily subsidiszed, with the government footing all tuition fees."
+    ],
+    "accepted": [
+      [
+        "January 2003",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726b1d95951b619008f7ad0",
+    "title": "Genghis_Khan",
+    "question": "What form of death did Jamukha hope Temüjin would allow him? ",
+    "sentences": [
+      "According to the Secret History, Temüjin again offered his friendship to Jamukha, asking him to return to his side.",
+      "Temüjin had killed the men who betrayed Jamukha, stating that he did not want disloyal men in his army.",
+      "Jamukha refused the offer of friendship and reunion, saying that there can only be one sun in the sky, and he asked for a noble death.",
+      "The custom is to die without spilling blood, which is granted by breaking the back.",
+      "Jamukha requested this form of death, despite the fact that in the past Jamukha had been known to have boiled his opponents' generals alive."
+    ],
+    "accepted": [
+      [
+        "breaking the back",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726afeb708984140094cdda",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "A subway tunnel from the museum leads to which tube station?",
+    "sentences": [
+      "A few galleries were redesigned in the 1990s including the Indian, Japanese, Chinese, iron work, the main glass galleries and the main silverware gallery which was further enhanced in 2002 when some of the Victorian decoration was recreated.",
+      "This included two of the ten columns having their ceramic decoration replaced and the elaborate painted designs restored on the ceiling.",
+      "As part of the 2006 renovation the mosaic floors in the sculpture gallery were restored—most of the Victorian floors were covered in linoleum after the Second World War.",
+      "After the success of the British Galleries, opened in 2001, it was decided to embark on a major redesign of all the galleries in the museum; this is known as \"FuturePlan\", and was created in consultation with the exhibition designers and masterplanners Metaphor.",
+      "The plan is expected to take about ten years and was started in 2002.",
+      "To date several galleries have been redesigned, notably, in 2002: the main Silver Gallery, Contemporary; in 2003: Photography, the main entrance, The Painting Galleries; in 2004: the tunnel to the subway leading to South Kensington tube station, New signage throughout the museum, architecture, V&A and RIBA reading rooms and stores, metalware, Members' Room, contemporary glass, the Gilbert Bayes sculpture gallery; in 2005: portrait miniatures, prints and drawings, displays in Room 117, the garden, sacred silver and stained glass; in 2006: Central Hall Shop, Islamic Middle East, the new café, sculpture galleries.",
+      "Several designers and architects have been involved in this work.",
+      "Eva Jiřičná designed the enhancements to the main entrance and rotunda, the new shop, the tunnel and the sculpture galleries.",
+      "Gareth Hoskins was responsible for contemporary and architecture, Softroom, Islamic Middle East and the Members' Room, McInnes Usher McKnight Architects (MUMA) were responsible for the new Cafe and designed the new Medieval and Renaissance galleries which opened in 2009."
+    ],
+    "accepted": [
+      [
+        "South Kensington",
+        5
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572906e23f37b31900477f90",
+    "title": "Kenya",
+    "question": "When did Kenya become an independent country?",
+    "sentences": [
+      "The first direct elections for native Kenyans to the Legislative Council took place in 1957.",
+      "Despite British hopes of handing power to \"moderate\" local rivals, it was the Kenya African National Union (KANU) of Jomo Kenyatta that formed a government.",
+      "The Colony of Kenya and the Protectorate of Kenya each came to an end on 12 December 1963 with independence being conferred on all of Kenya.",
+      "The United Kingdom ceded sovereignty over the Colony of Kenya and, under an agreement dated 8 October 1963, the Sultan of Zanzibar agreed that simultaneous with independence for the Colony of Kenya, the Sultan would cease to have sovereignty over the Protectorate of Kenya so that all of Kenya would be one sovereign, independent state.",
+      "In this way, Kenya became an independent country under the Kenya Independence Act 1963 of the United Kingdom.",
+      "Exactly 12 months later on 12 December 1964, Kenya became a republic under the name \"Republic of Kenya\"."
+    ],
+    "accepted": [
+      [
+        "1963",
+        4
+      ],
+      [
+        "Kenya Independence Act",
+        4
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e748a200c9c71400d76f3a",
+    "title": "Teacher",
+    "question": "What type of teaching would help the most with everyday life?",
+    "sentences": [
+      "A teacher's role may vary among cultures.",
+      "Teachers may provide instruction in literacy and numeracy, craftsmanship or vocational training, the arts, religion, civics, community roles, or life skills."
+    ],
+    "accepted": [
+      [
+        "life skills",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572735a15951b619008f86bf",
+    "title": "American_Broadcasting_Company",
+    "question": "Who designed ABC's 1998 new graphic design?",
+    "sentences": [
+      "In 1998, the network began using a minimalist graphical identity, designed by Pittard Sullivan, featuring a small black-and-white \"ABC Circle\" logo on a yellow background (promotions during this time also featured a sequence of still photos of the stars of its programs during the timeslot card as well as the schedule sequence that began each night's prime time lineup).",
+      "A new four-note theme tune was introduced alongside the package, based around the network's \"We Love TV\" image campaign introduced that year, creating an audio signature on par with the NBC chimes, CBS' various three-note soundmarks (including the current version used since 2000) and the Fox Fanfare.",
+      "The four-note signature has been updated with every television season thereafter (though variants of it used since the 1998–99 season remain in use during the production company vanity cards shown following the closing credits of most programs).",
+      "In the fall of 2015, ABC is stopped with its 1998–2002 four-note jingles for promotions and production company vanity cards following the closing credits of most of its programs over seventeen years, now it have a different and adventure-type music (with the drums of the network's four-note signature in the ending).",
+      "The old four-note theme tune is still used by ABC on Demand to the beginning of the ABC show."
+    ],
+    "accepted": [
+      [
+        "Pittard Sullivan",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "mismatch-56beb0f43aeaaa14008c921c",
+    "title": "Teacher",
+    "question": "When were the finalists announced?",
+    "sentences": [
+      "A teacher's role may vary among cultures.",
+      "Teachers may provide instruction in literacy and numeracy, craftsmanship or vocational training, the arts, religion, civics, community roles, or life skills."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56beb0f43aeaaa14008c921c",
+    "context_source": "56e748a200c9c71400d76f3a"
+  },
+  {
+    "id": "mismatch-57273799f1498d1400e8f4c0",
+    "title": "Doctor_Who",
+    "question": "Who was the Bauhaus typeface originally designed by in the 1920s?",
+    "sentences": [
+      "Additionally, multiple Doctors have returned in new adventures together in audio dramas based on the series.",
+      "Peter Davison, Colin Baker and Sylvester McCoy appeared together in the 1999 audio adventure The Sirens of Time.",
+      "To celebrate the 40th anniversary in 2003, an audio drama titled Zagreus featuring Paul McGann, Colin Baker, Sylvester McCoy and Peter Davison was released with additional archive recordings of Jon Pertwee.",
+      "Again in 2003, Colin Baker and Sylvester McCoy appeared together in the audio adventure Project: Lazarus.",
+      "In 2010, Peter Davison, Colin Baker, Sylvester McCoy and Paul McGann came together again to star in the audio drama The Four Doctors."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57273799f1498d1400e8f4c0",
+    "context_source": "57280cac2ca10214002d9ca9"
+  },
+  {
+    "id": "mismatch-5725ceb989a1e219009abf0e",
+    "title": "Kenya",
+    "question": "For about how long would the extended LM allow a surface stay on the moon?",
+    "sentences": [
+      "Nurses treat 80% of the population who visit dispensaries, health centres and private clinics in rural and under-served urban areas.",
+      "Complicated cases are referred to clinical officers, medical officers and medical practitioners.",
+      "According to the Kenya National Bureau of Statistics, in 2011 there were 65,000 qualified nurses registered in the country; 8,600 clinical officers and 7,000 doctors for the population of 43 million people (These figures from official registers include those who have died or left the profession hence the actual number of these workers may be lower)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5725ceb989a1e219009abf0e",
+    "context_source": "572924b53f37b31900478067"
+  },
+  {
+    "id": "mismatch-57268692dd62a815002e8829",
+    "title": "Martin_Luther",
+    "question": "What year saw the merger of two museums in Newcastle?",
+    "sentences": [
+      "Some priests and former religious had already married, including Andreas Karlstadt and Justus Jonas, but Luther's wedding set the seal of approval on clerical marriage.",
+      "He had long condemned vows of celibacy on Biblical grounds, but his decision to marry surprised many, not least Melanchthon, who called it reckless.",
+      "Luther had written to George Spalatin on 30 November 1524, \"I shall never take a wife, as I feel at present.",
+      "Not that I am insensible to my flesh or sex (for I am neither wood nor stone); but my mind is averse to wedlock because I daily expect the death of a heretic.\" Before marrying, Luther had been living on the plainest food, and, as he admitted himself, his mildewed bed was not properly made for months at a time."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57268692dd62a815002e8829",
+    "context_source": "56f855caaef2371900625ff3"
+  },
+  {
+    "id": "mismatch-56f8c5909b226e1400dd0f80",
+    "title": "Nikola_Tesla",
+    "question": "From whence did Luther want to expel the Jews?",
+    "sentences": [
+      "In 1888, the editor of Electrical World magazine, Thomas Commerford Martin (a friend and publicist), arranged for Tesla to demonstrate his alternating current system, including his induction motor, at the American Institute of Electrical Engineers (now IEEE).",
+      "Engineers working for the Westinghouse Electric & Manufacturing Company reported to George Westinghouse that Tesla had a viable AC motor and related power system — something for which Westinghouse had been trying to secure patents.",
+      "Westinghouse looked into getting a patent on a similar commutator-less, rotating magnetic field-based induction motor presented in a paper in March 1888 by the Italian physicist Galileo Ferraris, but decided Tesla's patent would probably control the market."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f8c5909b226e1400dd0f80",
+    "context_source": "56e0dbb57aa994140058e779"
+  },
+  {
+    "id": "mismatch-56f8c8469e9bad19000a04c6",
+    "title": "Nikola_Tesla",
+    "question": "When were the negotiations finished in Mansfeld?",
+    "sentences": [
+      "In 1888, the editor of Electrical World magazine, Thomas Commerford Martin (a friend and publicist), arranged for Tesla to demonstrate his alternating current system, including his induction motor, at the American Institute of Electrical Engineers (now IEEE).",
+      "Engineers working for the Westinghouse Electric & Manufacturing Company reported to George Westinghouse that Tesla had a viable AC motor and related power system — something for which Westinghouse had been trying to secure patents.",
+      "Westinghouse looked into getting a patent on a similar commutator-less, rotating magnetic field-based induction motor presented in a paper in March 1888 by the Italian physicist Galileo Ferraris, but decided Tesla's patent would probably control the market."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f8c8469e9bad19000a04c6",
+    "context_source": "56e0dbb57aa994140058e779"
+  },
+  {
+    "id": "mismatch-56bf41013aeaaa14008c959d",
+    "title": "American_Broadcasting_Company",
+    "question": "How old was Newton during Super Bowl 50?",
+    "sentences": [
+      "On April 14, 2011, ABC canceled the long-running soap operas All My Children and One Life to Live after 41 and 43 years on the air, respectively (following backlash from fans, ABC sold the rights to both shows to Prospect Park, which eventually revived the soaps on Hulu for one additional season in 2013 and with both companies suing one another for allegations of interference with the process of reviving the shows, failure to pay licensing fees and issues over ABC's use of certain characters from One Live to Live on General Hospital during the transition).",
+      "The talk/lifestyle show that replaced One Life to Live, The Revolution, failed to generate satisfactory ratings and was in turn canceled after only seven months.",
+      "The 2011–12 season saw ABC drop to fourth place in the 18–49 demographic despite renewing a handful of new shows (including freshmen dramas Scandal, Revenge and Once Upon a Time) for second seasons."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bf41013aeaaa14008c959d",
+    "context_source": "5727590df1498d1400e8f6ba"
+  },
+  {
+    "id": "mismatch-572958cc6aef051400154d2a",
+    "title": "Apollo_program",
+    "question": "What chloroplast lineage is Cyanophora in?",
+    "sentences": [
+      "A cylindrical Service Module (SM) supported the Command Module, with a service propulsion engine and an RCS with propellants, and a fuel cell power generation system with liquid hydrogen and liquid oxygen reactants.",
+      "A high-gain S-band antenna was used for long-distance communications on the lunar flights.",
+      "On the extended lunar missions, an orbital scientific instrument package was carried.",
+      "The Service Module was discarded just before re-entry.",
+      "The module was 24.6 feet (7.5 m) long and 12.83 feet (3.91 m) in diameter.",
+      "The initial lunar flight version weighed approximately 51,300 pounds (23,300 kg) fully fueled, while a later version designed to carry a lunar orbit scientific instrument package weighed just over 54,000 pounds (24,000 kg)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572958cc6aef051400154d2a",
+    "context_source": "5725cc2038643c19005acd1c"
+  },
+  {
+    "id": "mismatch-56bf5b933aeaaa14008c95ef",
+    "title": "United_Methodist_Church",
+    "question": "What will the number \"50\" be plated with? ",
+    "sentences": [
+      "Elders are called by God, affirmed by the church, and ordained by a bishop to a ministry of Word, Sacrament, Order and Service within the church.",
+      "They may be appointed to the local church, or to other valid extension ministries of the church.",
+      "Elders are given the authority to preach the Word of God, administer the sacraments of the church, to provide care and counseling, and to order the life of the church for ministry and mission.",
+      "Elders may also be assigned as District Superintendents, and they are eligible for election to the episcopacy.",
+      "Elders serve a term of 2–3 years as provisional Elders prior to their ordination."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bf5b933aeaaa14008c95ef",
+    "context_source": "5730d473b7151e1900c0155d"
+  },
+  {
+    "id": "mismatch-572826762ca10214002d9f2e",
+    "title": "American_Broadcasting_Company",
+    "question": "For which show did Billie Piper tape an introduction?",
+    "sentences": [
+      "In 1998, the network began using a minimalist graphical identity, designed by Pittard Sullivan, featuring a small black-and-white \"ABC Circle\" logo on a yellow background (promotions during this time also featured a sequence of still photos of the stars of its programs during the timeslot card as well as the schedule sequence that began each night's prime time lineup).",
+      "A new four-note theme tune was introduced alongside the package, based around the network's \"We Love TV\" image campaign introduced that year, creating an audio signature on par with the NBC chimes, CBS' various three-note soundmarks (including the current version used since 2000) and the Fox Fanfare.",
+      "The four-note signature has been updated with every television season thereafter (though variants of it used since the 1998–99 season remain in use during the production company vanity cards shown following the closing credits of most programs).",
+      "In the fall of 2015, ABC is stopped with its 1998–2002 four-note jingles for promotions and production company vanity cards following the closing credits of most of its programs over seventeen years, now it have a different and adventure-type music (with the drums of the network's four-note signature in the ending).",
+      "The old four-note theme tune is still used by ABC on Demand to the beginning of the ABC show."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572826762ca10214002d9f2e",
+    "context_source": "572735a15951b619008f86bf"
+  },
+  {
+    "id": "mismatch-5725ec7538643c19005ace8f",
+    "title": "Martin_Luther",
+    "question": "How much was NASA's procured spending on the Apollo project estimated to be at in 2005 after inflation?",
+    "sentences": [
+      "Some priests and former religious had already married, including Andreas Karlstadt and Justus Jonas, but Luther's wedding set the seal of approval on clerical marriage.",
+      "He had long condemned vows of celibacy on Biblical grounds, but his decision to marry surprised many, not least Melanchthon, who called it reckless.",
+      "Luther had written to George Spalatin on 30 November 1524, \"I shall never take a wife, as I feel at present.",
+      "Not that I am insensible to my flesh or sex (for I am neither wood nor stone); but my mind is averse to wedlock because I daily expect the death of a heretic.\" Before marrying, Luther had been living on the plainest food, and, as he admitted himself, his mildewed bed was not properly made for months at a time."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5725ec7538643c19005ace8f",
+    "context_source": "56f855caaef2371900625ff3"
+  },
+  {
+    "id": "mismatch-56bf36b93aeaaa14008c9562",
+    "title": "Doctor_Who",
+    "question": "What was the final score of the game between the Broncos and Steelers?",
+    "sentences": [
+      "The programme's first serial, An Unearthly Child, shows that the Doctor has a granddaughter, Susan Foreman.",
+      "In the 1967 serial, Tomb of the Cybermen, when Victoria Waterfield doubts the Doctor can remember his family because of, \"being so ancient\", the Doctor says that he can when he really wants to—\"The rest of the time they sleep in my mind\".",
+      "The 2005 series reveals that the Ninth Doctor thought he was the last surviving Time Lord, and that his home planet had been destroyed; in \"The Empty Child\" (2005), Dr.",
+      "Constantine states that, \"Before the war even began, I was a father and a grandfather.",
+      "Now I am neither.\" The Doctor remarks in response, \"Yeah, I know the feeling.\" In \"Smith and Jones\" (2007), when asked if he had a brother, he replied, \"No, not any more.\" In both \"Fear Her\" (2006) and \"The Doctor's Daughter\" (2008), he states that he had, in the past, been a father."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bf36b93aeaaa14008c9562",
+    "context_source": "57280f0d3acd2414000df35d"
+  },
+  {
+    "id": "mismatch-5726e4eedd62a815002e9438",
+    "title": "Genghis_Khan",
+    "question": "When did the V&A acquired the Costiff collection?",
+    "sentences": [
+      "According to the Secret History, Temüjin again offered his friendship to Jamukha, asking him to return to his side.",
+      "Temüjin had killed the men who betrayed Jamukha, stating that he did not want disloyal men in his army.",
+      "Jamukha refused the offer of friendship and reunion, saying that there can only be one sun in the sky, and he asked for a noble death.",
+      "The custom is to die without spilling blood, which is granted by breaking the back.",
+      "Jamukha requested this form of death, despite the fact that in the past Jamukha had been known to have boiled his opponents' generals alive."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726e4eedd62a815002e9438",
+    "context_source": "5726b1d95951b619008f7ad0"
+  },
+  {
+    "id": "mismatch-56bf1ae93aeaaa14008c951c",
+    "title": "Nikola_Tesla",
+    "question": "What was the average cost for a TV ad lasting 30 seconds during Super Bowl 50?",
+    "sentences": [
+      "Tesla gained experience in telephony and electrical engineering before emigrating to the United States in 1884 to work for Thomas Edison in New York City.",
+      "He soon struck out on his own with financial backers, setting up laboratories and companies to develop a range of electrical devices.",
+      "His patented AC induction motor and transformer were licensed by George Westinghouse, who also hired Tesla for a short time as a consultant.",
+      "His work in the formative years of electric power development was involved in a corporate alternating current/direct current \"War of Currents\" as well as various patent battles."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bf1ae93aeaaa14008c951c",
+    "context_source": "56df9ee138dc421700152108"
+  },
+  {
+    "id": "mismatch-56f8541da6d7ea1400e1757a",
+    "title": "Teacher",
+    "question": "When was the wedding banquet celebrated?",
+    "sentences": [
+      "Official corporal punishment, often by caning, remains commonplace in schools in some Asian, African and Caribbean countries.",
+      "For details of individual countries see School corporal punishment."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f8541da6d7ea1400e1757a",
+    "context_source": "56e759bb00c9c71400d77002"
+  },
+  {
+    "id": "mismatch-56e0ccaa7aa994140058e71a",
+    "title": "American_Broadcasting_Company",
+    "question": "What did Tesla do in Maribor for work?",
+    "sentences": [
+      "In 1998, the network began using a minimalist graphical identity, designed by Pittard Sullivan, featuring a small black-and-white \"ABC Circle\" logo on a yellow background (promotions during this time also featured a sequence of still photos of the stars of its programs during the timeslot card as well as the schedule sequence that began each night's prime time lineup).",
+      "A new four-note theme tune was introduced alongside the package, based around the network's \"We Love TV\" image campaign introduced that year, creating an audio signature on par with the NBC chimes, CBS' various three-note soundmarks (including the current version used since 2000) and the Fox Fanfare.",
+      "The four-note signature has been updated with every television season thereafter (though variants of it used since the 1998–99 season remain in use during the production company vanity cards shown following the closing credits of most programs).",
+      "In the fall of 2015, ABC is stopped with its 1998–2002 four-note jingles for promotions and production company vanity cards following the closing credits of most of its programs over seventeen years, now it have a different and adventure-type music (with the drums of the network's four-note signature in the ending).",
+      "The old four-note theme tune is still used by ABC on Demand to the beginning of the ABC show."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e0ccaa7aa994140058e71a",
+    "context_source": "572735a15951b619008f86bf"
+  },
+  {
+    "id": "mismatch-56f855caaef2371900625ff3",
+    "title": "Apollo_program",
+    "question": "What was Luther's marriage seen as by others?",
+    "sentences": [
+      "Almost all the rocks show evidence of impact process effects.",
+      "Many samples appear to be pitted with micrometeoroid impact craters, which is never seen on Earth rocks, due to the thick atmosphere.",
+      "Many show signs of being subjected to high pressure shock waves that are generated during impact events.",
+      "Some of the returned samples are of impact melt (materials melted near an impact crater.) All samples returned from the Moon are highly brecciated as a result of being subjected to multiple impact events."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f855caaef2371900625ff3",
+    "context_source": "5725eb8a38643c19005ace7f"
+  },
+  {
+    "id": "mismatch-5730d473b7151e1900c0155d",
+    "title": "Kenya",
+    "question": "Who may assign Elders?",
+    "sentences": [
+      "Sizeable minorities of other faiths do exist (Muslim 11.2%, indigenous beliefs 1.7%), and nonreligious 2.4%.",
+      "Sixty percent of the Muslim population lives in Kenya's Coastal Region, comprising 50% of the total population there.",
+      "Roughly 4% of Muslims are Ahmadiyya, 8% Shia and another 8% are non-denominational Muslims, while 73% are Sunni.",
+      "Western areas of the Coast Region are mostly Christian.",
+      "The upper part of Kenya's Eastern Region is home to 10% of the country's Muslims, where they constitute the majority religious group.",
+      "In addition, there is a large Hindu population in Kenya (around 300,000), who have played a key role in the local economy; they are mostly of Indian origin."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5730d473b7151e1900c0155d",
+    "context_source": "57292449af94a219006aa0e0"
+  },
+  {
+    "id": "mismatch-5727580bf1498d1400e8f69c",
+    "title": "Doctor_Who",
+    "question": "What does zhèng mean?",
+    "sentences": [
+      "For the Canadian broadcast, Christopher Eccleston recorded special video introductions for each episode (including a trivia question as part of a viewer contest) and excerpts from the Doctor Who Confidential documentary were played over the closing credits; for the broadcast of \"The Christmas Invasion\" on 26 December 2005, Billie Piper recorded a special video introduction.",
+      "CBC began airing series two on 9 October 2006 at 20:00 E/P (20:30 in Newfoundland and Labrador), shortly after that day's CFL double header on Thanksgiving in most of the country.[citation needed]"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5727580bf1498d1400e8f69c",
+    "context_source": "572826762ca10214002d9f2e"
+  },
+  {
+    "id": "mismatch-56f8046faef2371900625d74",
+    "title": "Nikola_Tesla",
+    "question": "Where were Tetzel's teachings in line with Church dogma?",
+    "sentences": [
+      "Tesla obtained around 300 patents worldwide for his inventions.",
+      "Some of Tesla's patents are not accounted for, and various sources have discovered some that have lain hidden in patent archives.",
+      "There are a minimum of 278 patents issued to Tesla in 26 countries that have been accounted for.",
+      "Many of Tesla's patents were in the United States, Britain, and Canada, but many other patents were approved in countries around the globe.:62 Many inventions developed by Tesla were not put into patent protection."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f8046faef2371900625d74",
+    "context_source": "56e11996e3433e1400422be1"
+  },
+  {
+    "id": "mismatch-5726cfa3708984140094d20c",
+    "title": "Doctor_Who",
+    "question": "Approximately how many images were digitized during the first year of the digitization project?",
+    "sentences": [
+      "For the Canadian broadcast, Christopher Eccleston recorded special video introductions for each episode (including a trivia question as part of a viewer contest) and excerpts from the Doctor Who Confidential documentary were played over the closing credits; for the broadcast of \"The Christmas Invasion\" on 26 December 2005, Billie Piper recorded a special video introduction.",
+      "CBC began airing series two on 9 October 2006 at 20:00 E/P (20:30 in Newfoundland and Labrador), shortly after that day's CFL double header on Thanksgiving in most of the country.[citation needed]"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726cfa3708984140094d20c",
+    "context_source": "572826762ca10214002d9f2e"
+  },
+  {
+    "id": "mismatch-56bf3a223aeaaa14008c9579",
+    "title": "Kenya",
+    "question": "What game did Thomas Davis say he would play in, despite breaking a bone earlier on?",
+    "sentences": [
+      "The current 8–4–4 system was launched in January 1985.",
+      "It put more emphasis on vocational subjects on the assumption that the new structure would enable school drop-outs at all levels either to be self-employed or to secure employment in the informal sector.",
+      "In January 2003, the Government of Kenya announced the introduction of free primary education.",
+      "As a result, primary school enrolment increased by about 70%.",
+      "Secondary and tertiary education enrolment has not increased proportionally because payment is still required for attendance.",
+      "In 2007 the government issued a statement declaring that from 2008, secondary education would be heavily subsidiszed, with the government footing all tuition fees."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bf3a223aeaaa14008c9579",
+    "context_source": "572926653f37b3190047807c"
+  },
+  {
+    "id": "mismatch-56dfa3c338dc421700152158",
+    "title": "Apollo_program",
+    "question": "Did Tesla graduate from the university?",
+    "sentences": [
+      "A cylindrical Service Module (SM) supported the Command Module, with a service propulsion engine and an RCS with propellants, and a fuel cell power generation system with liquid hydrogen and liquid oxygen reactants.",
+      "A high-gain S-band antenna was used for long-distance communications on the lunar flights.",
+      "On the extended lunar missions, an orbital scientific instrument package was carried.",
+      "The Service Module was discarded just before re-entry.",
+      "The module was 24.6 feet (7.5 m) long and 12.83 feet (3.91 m) in diameter.",
+      "The initial lunar flight version weighed approximately 51,300 pounds (23,300 kg) fully fueled, while a later version designed to carry a lunar orbit scientific instrument package weighed just over 54,000 pounds (24,000 kg)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56dfa3c338dc421700152158",
+    "context_source": "5725cc2038643c19005acd1c"
+  },
+  {
+    "id": "mismatch-56f7c8aba6d7ea1400e1727a",
+    "title": "Doctor_Who",
+    "question": "Since he didn't believe that salvation was acquired through good deeds, how was it achieved?",
+    "sentences": [
+      "It has won the Short Form of the Hugo Award for Best Dramatic Presentation, the oldest science fiction/fantasy award for films and series, six times (every year since 2006, except for 2009, 2013 and 2014).",
+      "The winning episodes were \"The Empty Child\"/\"The Doctor Dances\" (2006), \"The Girl in the Fireplace\" (2007), \"Blink\" (2008), \"The Waters of Mars\" (2010), \"The Pandorica Opens\"/\"The Big Bang\" (2011), and \"The Doctor's Wife\" (2012).",
+      "Doctor Who star Matt Smith won Best Actor in the 2012 National Television awards alongside Karen Gillan who won Best Actress.",
+      "Doctor Who has been nominated for over 200 awards and has won over a hundred of them."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f7c8aba6d7ea1400e1727a",
+    "context_source": "57283dbeff5b5019007d9fc7"
+  },
+  {
+    "id": "mismatch-572756715951b619008f8879",
+    "title": "Newcastle_upon_Tyne",
+    "question": "From where was the Muslim historical figure Attar, whose murder by the Mongols was long remembered?",
+    "sentences": [
+      "Throughout the Middle Ages, Newcastle was England's northern fortress.",
+      "Incorporated first by Henry II, the city had a new charter granted by Elizabeth in 1589.",
+      "A 25-foot (7.6 m) high stone wall was built around the town in the 13th century, to defend it from invaders during the Border war against Scotland.",
+      "The Scots king William the Lion was imprisoned in Newcastle in 1174, and Edward I brought the Stone of Scone and William Wallace south through the town.",
+      "Newcastle was successfully defended against the Scots three times during the 14th century, and was created a county corporate with its own sheriff by Henry IV in 1400."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572756715951b619008f8879",
+    "context_source": "572666d9dd62a815002e83b8"
+  },
+  {
+    "id": "mismatch-56df9ee138dc421700152108",
+    "title": "Genghis_Khan",
+    "question": "In what year did Nikola Tesla emigrate to the United States?",
+    "sentences": [
+      "Although the famous Mughal emperors were proud descendants of Genghis Khan and particularly Timur, they clearly distanced themselves from the Mongol atrocities committed against the Khwarizim Shahs, Turks, Persians, the citizens of Baghdad and Damascus, Nishapur, Bukhara and historical figures such as Attar of Nishapur and many other notable Muslims.",
+      "However, Mughal Emperors directly patronized the legacies of Genghis Khan and Timur; together their names were synonymous with the names of other distinguished personalities particularly among the Muslim populations of South Asia."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56df9ee138dc421700152108",
+    "context_source": "572756715951b619008f8879"
+  },
+  {
+    "id": "mismatch-57280f0d3acd2414000df35d",
+    "title": "Apollo_program",
+    "question": "In what year did Doctor Who state that he was the last Time Lord?",
+    "sentences": [
+      "A cylindrical Service Module (SM) supported the Command Module, with a service propulsion engine and an RCS with propellants, and a fuel cell power generation system with liquid hydrogen and liquid oxygen reactants.",
+      "A high-gain S-band antenna was used for long-distance communications on the lunar flights.",
+      "On the extended lunar missions, an orbital scientific instrument package was carried.",
+      "The Service Module was discarded just before re-entry.",
+      "The module was 24.6 feet (7.5 m) long and 12.83 feet (3.91 m) in diameter.",
+      "The initial lunar flight version weighed approximately 51,300 pounds (23,300 kg) fully fueled, while a later version designed to carry a lunar orbit scientific instrument package weighed just over 54,000 pounds (24,000 kg)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57280f0d3acd2414000df35d",
+    "context_source": "5725cc2038643c19005acd1c"
+  },
+  {
+    "id": "mismatch-5729789b6aef051400154f70",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "What is different about Cyanidioschyzon merolæ?",
+    "sentences": [
+      "In 2002, the Museum acquired the Costiff collection of 178 Vivienne Westwood costumes.",
+      "Other famous designers with work in the collection include Coco Chanel, Hubert de Givenchy, Christian Dior, Cristóbal Balenciaga, Yves Saint Laurent, Guy Laroche, Irene Galitzine, Mila Schön, Valentino Garavani, Norman Norell, Norman Hartnell, Zandra Rhodes, Hardy Amies, Mary Quant, Christian Lacroix, Jean Muir and Pierre Cardin.",
+      "The museum continues to acquire examples of modern fashion to add to the collection."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5729789b6aef051400154f70",
+    "context_source": "5726e4eedd62a815002e9438"
+  },
+  {
+    "id": "mismatch-57295b5b1d04691400779315",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "What do red algal chloroplasts have that green chloroplasts don't?",
+    "sentences": [
+      "The jewellery collection, containing over 6000 items is one of the finest and most comprehensive collections of jewellery in the world and includes works dating from Ancient Egypt to the present day, as well as jewellery designs on paper.",
+      "The museum owns pieces by renowned jewelers Cartier, Jean Schlumberger, Peter Carl Fabergé, Hemmerle and Lalique.",
+      "Other items in the collection include diamond dress ornaments made for Catherine the Great, bracelet clasps once belonging to Marie Antoinette, and the Beauharnais emerald necklace presented by Napoleon to his adopted daughter Hortense de Beauharnais in 1806.",
+      "The museum also collects international modern jewellery by designers such as Gijs Bakker, Onno Boekhoudt, Peter Chang, Gerda Flockinger, Lucy Sarneel, Dorothea Prühl and Wendy Ramshaw, and African and Asian traditional jewellery.",
+      "Major bequests include Reverend Chauncy Hare Townshend's collection of 154 gems bequeathed in 1869, Lady Cory's 1951 gift of major diamond jewellery from the 18th and 19th centuries, and jewellery scholar Dame Joan Evans' 1977 gift of more than 800 jewels dating from the Middle Ages to the early 19th century.",
+      "A new jewellery gallery, funded by William and Judith Bollinger, opened on 24 May 2008."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57295b5b1d04691400779315",
+    "context_source": "5726e9c65951b619008f8247"
+  },
+  {
+    "id": "mismatch-572803493acd2414000df22a",
+    "title": "Martin_Luther",
+    "question": "How many of the episodes produced in the first six seasons are not in BBC's archives?",
+    "sentences": [
+      "Luther taught that salvation and subsequently eternal life is not earned by good deeds but is received only as a free gift of God's grace through faith in Jesus Christ as redeemer from sin.",
+      "His theology challenged the authority and office of the Pope by teaching that the Bible is the only source of divinely revealed knowledge from God and opposed sacerdotalism by considering all baptized Christians to be a holy priesthood.",
+      "Those who identify with these, and all of Luther's wider teachings, are called Lutherans even though Luther insisted on Christian or Evangelical as the only acceptable names for individuals who professed Christ."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572803493acd2414000df22a",
+    "context_source": "56f7c8aba6d7ea1400e1727a"
+  },
+  {
+    "id": "mismatch-5730cb8df6cb411900e244c5",
+    "title": "Doctor_Who",
+    "question": "What is an annual meeting of all the officers of the church and any interested members?",
+    "sentences": [
+      "Between about 1964 and 1973, large amounts of older material stored in the BBC's various video tape and film libraries were either destroyed,[note 3] wiped, or suffered from poor storage which led to severe deterioration from broadcast quality.",
+      "This included many old episodes of Doctor Who, mostly stories featuring the first two Doctors: William Hartnell and Patrick Troughton.",
+      "In all, 97 of 253 episodes produced during the first six years of the programme are not held in the BBC's archives (most notably seasons 3, 4, & 5, from which 79 episodes are missing).",
+      "In 1972, almost all episodes then made were known to exist at the BBC, while by 1978 the practice of wiping tapes and destroying \"spare\" film copies had been brought to a stop."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5730cb8df6cb411900e244c5",
+    "context_source": "572803493acd2414000df22a"
+  },
+  {
+    "id": "mismatch-5726ec6ff1498d1400e8eff4",
+    "title": "Super_Bowl_50",
+    "question": "When was the agreement to acquire ABC approved by UPT's board?",
+    "sentences": [
+      "CBS broadcast Super Bowl 50 in the U.S., and charged an average of $5 million for a 30-second commercial during the game.",
+      "The Super Bowl 50 halftime show was headlined by the British rock group Coldplay with special guest performers Beyoncé and Bruno Mars, who headlined the Super Bowl XLVII and Super Bowl XLVIII halftime shows, respectively.",
+      "It was the third-most watched U.S. broadcast ever."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726ec6ff1498d1400e8eff4",
+    "context_source": "56bf1ae93aeaaa14008c951c"
+  },
+  {
+    "id": "mismatch-56e759bb00c9c71400d77002",
+    "title": "Chloroplast",
+    "question": "Where can you find more information on a country's practices?",
+    "sentences": [
+      "Next, the two plastid-dividing rings, or PD rings form.",
+      "The inner plastid-dividing ring is located in the inner side of the chloroplast's inner membrane, and is formed first.",
+      "The outer plastid-dividing ring is found wrapped around the outer chloroplast membrane.",
+      "It consists of filaments about 5 nanometers across, arranged in rows 6.4 nanometers apart, and shrinks to squeeze the chloroplast.",
+      "This is when chloroplast constriction begins.",
+      "In a few species like Cyanidioschyzon merolæ, chloroplasts have a third plastid-dividing ring located in the chloroplast's intermembrane space."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e759bb00c9c71400d77002",
+    "context_source": "5729789b6aef051400154f70"
+  },
+  {
+    "id": "mismatch-572924b53f37b31900478067",
+    "title": "Teacher",
+    "question": "Who treats the majority of the population medically?",
+    "sentences": [
+      "Official corporal punishment, often by caning, remains commonplace in schools in some Asian, African and Caribbean countries.",
+      "For details of individual countries see School corporal punishment."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572924b53f37b31900478067",
+    "context_source": "56e759bb00c9c71400d77002"
+  },
+  {
+    "id": "mismatch-57283dbeff5b5019007d9fc7",
+    "title": "Super_Bowl_50",
+    "question": "How many awards has Doctor Who been nominated for, over the years?",
+    "sentences": [
+      "The league announced on October 16, 2012, that the two finalists were Sun Life Stadium and Levi's Stadium.",
+      "The South Florida/Miami area has previously hosted the event 10 times (tied for most with New Orleans), with the most recent one being Super Bowl XLIV in 2010.",
+      "The San Francisco Bay Area last hosted in 1985 (Super Bowl XIX), held at Stanford Stadium in Stanford, California, won by the home team 49ers.",
+      "The Miami bid depended on whether the stadium underwent renovations.",
+      "However, on May 3, 2013, the Florida legislature refused to approve the funding plan to pay for the renovations, dealing a significant blow to Miami's chances."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57283dbeff5b5019007d9fc7",
+    "context_source": "56beb0f43aeaaa14008c921c"
+  },
+  {
+    "id": "mismatch-5727590df1498d1400e8f6ba",
+    "title": "Martin_Luther",
+    "question": "2011-12 saw ABC drop to 4th in ratings among what important demographic?",
+    "sentences": [
+      "The negotiations were successfully concluded on 17 February 1546.",
+      "After 8 a.m., he experienced chest pains.",
+      "When he went to his bed, he prayed, \"Into your hand I commit my spirit; you have redeemed me, O Lord, faithful God\" (Ps.",
+      "31:5), the common prayer of the dying.",
+      "At 1 a.m. he awoke with more chest pain and was warmed with hot towels.",
+      "He thanked God for revealing his Son to him in whom he had believed.",
+      "His companions, Justus Jonas and Michael Coelius, shouted loudly, \"Reverend father, are you ready to die trusting in your Lord Jesus Christ and to confess the doctrine which you have taught in his name?\" A distinct \"Yes\" was Luther's reply."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5727590df1498d1400e8f6ba",
+    "context_source": "56f8c8469e9bad19000a04c6"
+  },
+  {
+    "id": "mismatch-56e0dbb57aa994140058e779",
+    "title": "Newcastle_upon_Tyne",
+    "question": "Who edited Electrical World magazine?",
+    "sentences": [
+      "Throughout the Middle Ages, Newcastle was England's northern fortress.",
+      "Incorporated first by Henry II, the city had a new charter granted by Elizabeth in 1589.",
+      "A 25-foot (7.6 m) high stone wall was built around the town in the 13th century, to defend it from invaders during the Border war against Scotland.",
+      "The Scots king William the Lion was imprisoned in Newcastle in 1174, and Edward I brought the Stone of Scone and William Wallace south through the town.",
+      "Newcastle was successfully defended against the Scots three times during the 14th century, and was created a county corporate with its own sheriff by Henry IV in 1400."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e0dbb57aa994140058e779",
+    "context_source": "572666d9dd62a815002e83b8"
+  },
+  {
+    "id": "mismatch-5725e36f89a1e219009ac03a",
+    "title": "Nikola_Tesla",
+    "question": "What did the astronauts on the moon send back to Earth live via signals?",
+    "sentences": [
+      "Tesla obtained around 300 patents worldwide for his inventions.",
+      "Some of Tesla's patents are not accounted for, and various sources have discovered some that have lain hidden in patent archives.",
+      "There are a minimum of 278 patents issued to Tesla in 26 countries that have been accounted for.",
+      "Many of Tesla's patents were in the United States, Britain, and Canada, but many other patents were approved in countries around the globe.:62 Many inventions developed by Tesla were not put into patent protection."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5725e36f89a1e219009ac03a",
+    "context_source": "56e11996e3433e1400422be1"
+  },
+  {
+    "id": "mismatch-5726e9c65951b619008f8247",
+    "title": "Martin_Luther",
+    "question": "Approximately how many items comprise the jewelry collection of the V&A?",
+    "sentences": [
+      "However, this oft-quoted saying of Tetzel was by no means representative of contemporary Catholic teaching on indulgences, but rather a reflection of his capacity to exaggerate.",
+      "Yet if Tetzel overstated the matter in regard to indulgences for the dead, his teaching on indulgences for the living was in line with Catholic dogma of the time."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726e9c65951b619008f8247",
+    "context_source": "56f8046faef2371900625d74"
+  },
+  {
+    "id": "mismatch-572961f61d04691400779359",
+    "title": "Kenya",
+    "question": "What kind of membrane do primary chloroplasts have?",
+    "sentences": [
+      "Nurses treat 80% of the population who visit dispensaries, health centres and private clinics in rural and under-served urban areas.",
+      "Complicated cases are referred to clinical officers, medical officers and medical practitioners.",
+      "According to the Kenya National Bureau of Statistics, in 2011 there were 65,000 qualified nurses registered in the country; 8,600 clinical officers and 7,000 doctors for the population of 43 million people (These figures from official registers include those who have died or left the profession hence the actual number of these workers may be lower)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572961f61d04691400779359",
+    "context_source": "572924b53f37b31900478067"
+  },
+  {
+    "id": "mismatch-57273dbbf1498d1400e8f50a",
+    "title": "Apollo_program",
+    "question": "What was Goldenson's 1991 book about ABC titled?",
+    "sentences": [
+      "A cylindrical Service Module (SM) supported the Command Module, with a service propulsion engine and an RCS with propellants, and a fuel cell power generation system with liquid hydrogen and liquid oxygen reactants.",
+      "A high-gain S-band antenna was used for long-distance communications on the lunar flights.",
+      "On the extended lunar missions, an orbital scientific instrument package was carried.",
+      "The Service Module was discarded just before re-entry.",
+      "The module was 24.6 feet (7.5 m) long and 12.83 feet (3.91 m) in diameter.",
+      "The initial lunar flight version weighed approximately 51,300 pounds (23,300 kg) fully fueled, while a later version designed to carry a lunar orbit scientific instrument package weighed just over 54,000 pounds (24,000 kg)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57273dbbf1498d1400e8f50a",
+    "context_source": "5725cc2038643c19005acd1c"
+  },
+  {
+    "id": "mismatch-56e749dd00c9c71400d76f52",
+    "title": "American_Broadcasting_Company",
+    "question": "If someone is being taught at their place of residence, what is it called?",
+    "sentences": [
+      "In 1998, the network began using a minimalist graphical identity, designed by Pittard Sullivan, featuring a small black-and-white \"ABC Circle\" logo on a yellow background (promotions during this time also featured a sequence of still photos of the stars of its programs during the timeslot card as well as the schedule sequence that began each night's prime time lineup).",
+      "A new four-note theme tune was introduced alongside the package, based around the network's \"We Love TV\" image campaign introduced that year, creating an audio signature on par with the NBC chimes, CBS' various three-note soundmarks (including the current version used since 2000) and the Fox Fanfare.",
+      "The four-note signature has been updated with every television season thereafter (though variants of it used since the 1998–99 season remain in use during the production company vanity cards shown following the closing credits of most programs).",
+      "In the fall of 2015, ABC is stopped with its 1998–2002 four-note jingles for promotions and production company vanity cards following the closing credits of most of its programs over seventeen years, now it have a different and adventure-type music (with the drums of the network's four-note signature in the ending).",
+      "The old four-note theme tune is still used by ABC on Demand to the beginning of the ABC show."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e749dd00c9c71400d76f52",
+    "context_source": "572735a15951b619008f86bf"
+  },
+  {
+    "id": "mismatch-57296d8d1d04691400779420",
+    "title": "American_Broadcasting_Company",
+    "question": "What chloroplast structure is similar to the inner mitochondria membrane?",
+    "sentences": [
+      "It was not until the 1965–66 season that color became the dominant format for the three broadcast television networks.",
+      "ABC, meanwhile, remained in third place and still needed money to grow itself into a major competitor.",
+      "However, ABC's issues with its transition to color became secondary compared to the network's financial problems; in 1964, the network found itself, as Goldenson later wrote in the 1991 book \"Beating the Odds: The Untold Story Behind the Rise of ABC\", \"in the middle of a war [where] the battlefield was Wall Street\".",
+      "Many companies sought to take over ABC, including Norton Simon, General Electric, International Telephone and Telegraph and Litton Industries."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57296d8d1d04691400779420",
+    "context_source": "57273dbbf1498d1400e8f50a"
+  },
+  {
+    "id": "mismatch-5725eb8a38643c19005ace7f",
+    "title": "Super_Bowl_50",
+    "question": "As the moon has no atmosphere, what is prevalant in many moon rock samples brought back from Apollo missions?",
+    "sentences": [
+      "In addition to the Vince Lombardi Trophy that all Super Bowl champions receive, the winner of Super Bowl 50 will also receive a large, 18-karat gold-plated \"50\".",
+      "Each digit will weigh 33 lb (15 kg) for a total of 66 lb (30 kg).",
+      "Like the Lombardi Trophy, the \"50\" will be designed by Tiffany & Co."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5725eb8a38643c19005ace7f",
+    "context_source": "56bf5b933aeaaa14008c95ef"
+  },
+  {
+    "id": "mismatch-56e11996e3433e1400422be1",
+    "title": "American_Broadcasting_Company",
+    "question": " Where were missing patents later found?",
+    "sentences": [
+      "In 1962, graphic designer Paul Rand redesigned the ABC logo into its best-known (and current) form, with the lowercase letters \"abc\" enclosed in a single black circle.",
+      "The new logo debuted on-air for ABC's promos at the start of the 1963–64 season.",
+      "The letters are strongly reminiscent of the Bauhaus typeface designed by Herbert Bayer in the 1920s, but also share similarities with several other fonts, such as ITC Avant Garde and Horatio, and most closely resembling Chalet.",
+      "The logo's simplicity made it easier to redesign and duplicate, which conferred a benefit for ABC (mostly before the advent of computer graphics)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e11996e3433e1400422be1",
+    "context_source": "57273799f1498d1400e8f4c0"
+  },
+  {
+    "id": "mismatch-56dfa0d84a1a83140091ebb8",
+    "title": "Teacher",
+    "question": "What was named \"The Tesla\" in his honor?",
+    "sentences": [
+      "Official corporal punishment, often by caning, remains commonplace in schools in some Asian, African and Caribbean countries.",
+      "For details of individual countries see School corporal punishment."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56dfa0d84a1a83140091ebb8",
+    "context_source": "56e759bb00c9c71400d77002"
+  },
+  {
+    "id": "mismatch-57280cac2ca10214002d9ca9",
+    "title": "American_Broadcasting_Company",
+    "question": "What special audio recording was released for the 40th anniversary?",
+    "sentences": [
+      "In 1998, the network began using a minimalist graphical identity, designed by Pittard Sullivan, featuring a small black-and-white \"ABC Circle\" logo on a yellow background (promotions during this time also featured a sequence of still photos of the stars of its programs during the timeslot card as well as the schedule sequence that began each night's prime time lineup).",
+      "A new four-note theme tune was introduced alongside the package, based around the network's \"We Love TV\" image campaign introduced that year, creating an audio signature on par with the NBC chimes, CBS' various three-note soundmarks (including the current version used since 2000) and the Fox Fanfare.",
+      "The four-note signature has been updated with every television season thereafter (though variants of it used since the 1998–99 season remain in use during the production company vanity cards shown following the closing credits of most programs).",
+      "In the fall of 2015, ABC is stopped with its 1998–2002 four-note jingles for promotions and production company vanity cards following the closing credits of most of its programs over seventeen years, now it have a different and adventure-type music (with the drums of the network's four-note signature in the ending).",
+      "The old four-note theme tune is still used by ABC on Demand to the beginning of the ABC show."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57280cac2ca10214002d9ca9",
+    "context_source": "572735a15951b619008f86bf"
+  },
+  {
+    "id": "mismatch-57277cf6dd62a815002e9e79",
+    "title": "Doctor_Who",
+    "question": "Blue ribbons in the logo were used to represent which division of ABC?",
+    "sentences": [
+      "For the Canadian broadcast, Christopher Eccleston recorded special video introductions for each episode (including a trivia question as part of a viewer contest) and excerpts from the Doctor Who Confidential documentary were played over the closing credits; for the broadcast of \"The Christmas Invasion\" on 26 December 2005, Billie Piper recorded a special video introduction.",
+      "CBC began airing series two on 9 October 2006 at 20:00 E/P (20:30 in Newfoundland and Labrador), shortly after that day's CFL double header on Thanksgiving in most of the country.[citation needed]"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57277cf6dd62a815002e9e79",
+    "context_source": "572826762ca10214002d9f2e"
+  },
+  {
+    "id": "mismatch-5727f678ff5b5019007d995a",
+    "title": "American_Broadcasting_Company",
+    "question": "In what country was the Doctor Who film not successful enough to spawn a series?",
+    "sentences": [
+      "On April 14, 2011, ABC canceled the long-running soap operas All My Children and One Life to Live after 41 and 43 years on the air, respectively (following backlash from fans, ABC sold the rights to both shows to Prospect Park, which eventually revived the soaps on Hulu for one additional season in 2013 and with both companies suing one another for allegations of interference with the process of reviving the shows, failure to pay licensing fees and issues over ABC's use of certain characters from One Live to Live on General Hospital during the transition).",
+      "The talk/lifestyle show that replaced One Life to Live, The Revolution, failed to generate satisfactory ratings and was in turn canceled after only seven months.",
+      "The 2011–12 season saw ABC drop to fourth place in the 18–49 demographic despite renewing a handful of new shows (including freshmen dramas Scandal, Revenge and Once Upon a Time) for second seasons."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5727f678ff5b5019007d995a",
+    "context_source": "5727590df1498d1400e8f6ba"
+  },
+  {
+    "id": "mismatch-57292449af94a219006aa0e0",
+    "title": "Genghis_Khan",
+    "question": "How much of the population is Hindu?",
+    "sentences": [
+      "One theory suggests the name stems from a palatalised version of the Mongolian and Turkic word tenggis, meaning \"ocean\", \"oceanic\" or \"wide-spreading\".",
+      "(Lake Baikal and ocean were called tenggis by the Mongols.",
+      "However, it seems that if they had meant to call Genghis tenggis they could have said, and written, \"Tenggis Khan\", which they did not.) Zhèng (Chinese: 正) meaning \"right\", \"just\", or \"true\", would have received the Mongolian adjectival modifier -s, creating \"Jenggis\", which in medieval romanization would be written \"Genghis\".",
+      "It is likely that the 13th century Mongolian pronunciation would have closely matched \"Chinggis\"."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57292449af94a219006aa0e0",
+    "context_source": "5727580bf1498d1400e8f69c"
+  },
+  {
+    "id": "mismatch-5725cc2038643c19005acd1c",
+    "title": "Martin_Luther",
+    "question": "What type of antenna was used for communication on the lunar flights?",
+    "sentences": [
+      "Some priests and former religious had already married, including Andreas Karlstadt and Justus Jonas, but Luther's wedding set the seal of approval on clerical marriage.",
+      "He had long condemned vows of celibacy on Biblical grounds, but his decision to marry surprised many, not least Melanchthon, who called it reckless.",
+      "Luther had written to George Spalatin on 30 November 1524, \"I shall never take a wife, as I feel at present.",
+      "Not that I am insensible to my flesh or sex (for I am neither wood nor stone); but my mind is averse to wedlock because I daily expect the death of a heretic.\" Before marrying, Luther had been living on the plainest food, and, as he admitted himself, his mildewed bed was not properly made for months at a time."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5725cc2038643c19005acd1c",
+    "context_source": "56f855caaef2371900625ff3"
+  },
+  {
+    "id": "mismatch-5725cda338643c19005acd40",
+    "title": "Super_Bowl_50",
+    "question": "How much thrust was estimated for the translunar flight?",
+    "sentences": [
+      "Carolina suffered a major setback when Thomas Davis, an 11-year veteran who had already overcome three ACL tears in his career, went down with a broken arm in the NFC Championship Game.",
+      "Despite this, he insisted he would still find a way to play in the Super Bowl.",
+      "His prediction turned out to be accurate."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5725cda338643c19005acd40",
+    "context_source": "56bf3a223aeaaa14008c9579"
+  },
+  {
+    "id": "mismatch-572666d9dd62a815002e83b8",
+    "title": "Kenya",
+    "question": "How many times did Newcastle fight off the Scots during the 14th century?",
+    "sentences": [
+      "The first direct elections for native Kenyans to the Legislative Council took place in 1957.",
+      "Despite British hopes of handing power to \"moderate\" local rivals, it was the Kenya African National Union (KANU) of Jomo Kenyatta that formed a government.",
+      "The Colony of Kenya and the Protectorate of Kenya each came to an end on 12 December 1963 with independence being conferred on all of Kenya.",
+      "The United Kingdom ceded sovereignty over the Colony of Kenya and, under an agreement dated 8 October 1963, the Sultan of Zanzibar agreed that simultaneous with independence for the Colony of Kenya, the Sultan would cease to have sovereignty over the Protectorate of Kenya so that all of Kenya would be one sovereign, independent state.",
+      "In this way, Kenya became an independent country under the Kenya Independence Act 1963 of the United Kingdom.",
+      "Exactly 12 months later on 12 December 1964, Kenya became a republic under the name \"Republic of Kenya\"."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572666d9dd62a815002e83b8",
+    "context_source": "572906e23f37b31900477f90"
+  },
+  {
+    "id": "mismatch-572926653f37b3190047807c",
+    "title": "Martin_Luther",
+    "question": "When was free primary school introduced?",
+    "sentences": [
+      "Luther taught that salvation and subsequently eternal life is not earned by good deeds but is received only as a free gift of God's grace through faith in Jesus Christ as redeemer from sin.",
+      "His theology challenged the authority and office of the Pope by teaching that the Bible is the only source of divinely revealed knowledge from God and opposed sacerdotalism by considering all baptized Christians to be a holy priesthood.",
+      "Those who identify with these, and all of Luther's wider teachings, are called Lutherans even though Luther insisted on Christian or Evangelical as the only acceptable names for individuals who professed Christ."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572926653f37b3190047807c",
+    "context_source": "56f7c8aba6d7ea1400e1727a"
+  },
+  {
+    "id": "mismatch-5726b1d95951b619008f7ad0",
+    "title": "American_Broadcasting_Company",
+    "question": "What form of death did Jamukha hope Temüjin would allow him? ",
+    "sentences": [
+      "On April 14, 2011, ABC canceled the long-running soap operas All My Children and One Life to Live after 41 and 43 years on the air, respectively (following backlash from fans, ABC sold the rights to both shows to Prospect Park, which eventually revived the soaps on Hulu for one additional season in 2013 and with both companies suing one another for allegations of interference with the process of reviving the shows, failure to pay licensing fees and issues over ABC's use of certain characters from One Live to Live on General Hospital during the transition).",
+      "The talk/lifestyle show that replaced One Life to Live, The Revolution, failed to generate satisfactory ratings and was in turn canceled after only seven months.",
+      "The 2011–12 season saw ABC drop to fourth place in the 18–49 demographic despite renewing a handful of new shows (including freshmen dramas Scandal, Revenge and Once Upon a Time) for second seasons."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726b1d95951b619008f7ad0",
+    "context_source": "5727590df1498d1400e8f6ba"
+  },
+  {
+    "id": "mismatch-5726afeb708984140094cdda",
+    "title": "Kenya",
+    "question": "A subway tunnel from the museum leads to which tube station?",
+    "sentences": [
+      "Sizeable minorities of other faiths do exist (Muslim 11.2%, indigenous beliefs 1.7%), and nonreligious 2.4%.",
+      "Sixty percent of the Muslim population lives in Kenya's Coastal Region, comprising 50% of the total population there.",
+      "Roughly 4% of Muslims are Ahmadiyya, 8% Shia and another 8% are non-denominational Muslims, while 73% are Sunni.",
+      "Western areas of the Coast Region are mostly Christian.",
+      "The upper part of Kenya's Eastern Region is home to 10% of the country's Muslims, where they constitute the majority religious group.",
+      "In addition, there is a large Hindu population in Kenya (around 300,000), who have played a key role in the local economy; they are mostly of Indian origin."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726afeb708984140094cdda",
+    "context_source": "57292449af94a219006aa0e0"
+  },
+  {
+    "id": "mismatch-572906e23f37b31900477f90",
+    "title": "American_Broadcasting_Company",
+    "question": "When did Kenya become an independent country?",
+    "sentences": [
+      "In 1998, the network began using a minimalist graphical identity, designed by Pittard Sullivan, featuring a small black-and-white \"ABC Circle\" logo on a yellow background (promotions during this time also featured a sequence of still photos of the stars of its programs during the timeslot card as well as the schedule sequence that began each night's prime time lineup).",
+      "A new four-note theme tune was introduced alongside the package, based around the network's \"We Love TV\" image campaign introduced that year, creating an audio signature on par with the NBC chimes, CBS' various three-note soundmarks (including the current version used since 2000) and the Fox Fanfare.",
+      "The four-note signature has been updated with every television season thereafter (though variants of it used since the 1998–99 season remain in use during the production company vanity cards shown following the closing credits of most programs).",
+      "In the fall of 2015, ABC is stopped with its 1998–2002 four-note jingles for promotions and production company vanity cards following the closing credits of most of its programs over seventeen years, now it have a different and adventure-type music (with the drums of the network's four-note signature in the ending).",
+      "The old four-note theme tune is still used by ABC on Demand to the beginning of the ABC show."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572906e23f37b31900477f90",
+    "context_source": "572735a15951b619008f86bf"
+  },
+  {
+    "id": "mismatch-56e748a200c9c71400d76f3a",
+    "title": "Super_Bowl_50",
+    "question": "What type of teaching would help the most with everyday life?",
+    "sentences": [
+      "The Broncos defeated the Pittsburgh Steelers in the divisional round, 23–16, by scoring 11 points in the final three minutes of the game.",
+      "They then beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20–18, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock.",
+      "Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e748a200c9c71400d76f3a",
+    "context_source": "56bf36b93aeaaa14008c9562"
+  },
+  {
+    "id": "mismatch-572735a15951b619008f86bf",
+    "title": "Teacher",
+    "question": "Who designed ABC's 1998 new graphic design?",
+    "sentences": [
+      "In some countries, formal education can take place through home schooling.",
+      "Informal learning may be assisted by a teacher occupying a transient or ongoing role, such as a family member, or by anyone with knowledge or skills in the wider community setting."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572735a15951b619008f86bf",
+    "context_source": "56e749dd00c9c71400d76f52"
+  }
+]

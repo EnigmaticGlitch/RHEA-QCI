@@ -1,0 +1,77 @@
+{
+  "uniform8": {
+    "correct": 51,
+    "gains": 0,
+    "losses": 0,
+    "delta": 0,
+    "interval": [
+      0,
+      0
+    ],
+    "mean_nll": 1.0788764674022484,
+    "packed_bytes": 4398100.3125,
+    "median_pack_ms": 52.148410500194586,
+    "median_read_ms": 132.61980100014625,
+    "peak_rss_kib": 1084396
+  },
+  "radial8": {
+    "correct": 51,
+    "gains": 0,
+    "losses": 0,
+    "delta": 0,
+    "interval": [
+      0,
+      0
+    ],
+    "mean_nll": 1.0787895473185927,
+    "packed_bytes": 4398100.3125,
+    "median_pack_ms": 87.46562550004455,
+    "median_read_ms": 138.98560150005324,
+    "peak_rss_kib": 1084320
+  },
+  "least_squares8": {
+    "correct": 51,
+    "gains": 0,
+    "losses": 0,
+    "delta": 0,
+    "interval": [
+      0,
+      0
+    ],
+    "mean_nll": 1.078844587240989,
+    "packed_bytes": 4398100.3125,
+    "median_pack_ms": 84.86402099993029,
+    "median_read_ms": 137.07711949996337,
+    "peak_rss_kib": 1084284
+  },
+  "full": {
+    "correct": 55,
+    "gains": 4,
+    "losses": 0,
+    "delta": 0.041666666666666664,
+    "interval": [
+      0.010416666666666666,
+      0.08333333333333333
+    ],
+    "mean_nll": 1.0419385825516656,
+    "packed_bytes": 17359200,
+    "median_pack_ms": 2.182437500096057,
+    "median_read_ms": 130.78658750009708,
+    "peak_rss_kib": 1084232
+  },
+  "regulated8": {
+    "correct": 51,
+    "gains": 0,
+    "losses": 0,
+    "delta": 0,
+    "interval": [
+      0,
+      0
+    ],
+    "mean_nll": 1.0788410689565353,
+    "packed_bytes": 4398100.3125,
+    "median_pack_ms": 131.67760549981722,
+    "median_read_ms": 140.80040299995744,
+    "peak_rss_kib": 1084232
+  }
+}

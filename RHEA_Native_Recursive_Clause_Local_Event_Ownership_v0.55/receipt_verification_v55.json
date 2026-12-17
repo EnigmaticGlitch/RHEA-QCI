@@ -1,0 +1,6 @@
+{
+  "receipts_replayed": 4236,
+  "candidate_receipts_replayed": 1163,
+  "authenticated_model": true,
+  "tamper_and_wrong_context_rejected": 2
+}

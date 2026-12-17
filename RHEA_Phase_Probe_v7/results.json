@@ -1,0 +1,328 @@
+{
+  "backend": "NumPy CPU (AVX2 available)",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "fixed_cap64": {
+    "rejected_rank": 128,
+    "svds_attempted": 28,
+    "seconds": 0.01594026699990536
+  },
+  "fixed_cap128": {
+    "max_bond": 128,
+    "svds_attempted": 28,
+    "seconds": 0.005126821999965614
+  },
+  "rearranged": [
+    {
+      "max_bond": 2,
+      "peak_tensor_entries": 56,
+      "svds_attempted": 14,
+      "svd_input_elements": 56,
+      "virtual_swaps": 21,
+      "singleton_moves": 0,
+      "positions_crossed": 0,
+      "tensor_routing_swaps": 0,
+      "logical_events": 50,
+      "amplitude_error": 1.319485001705613e-15,
+      "seconds": 0.0006239450001430669
+    },
+    {
+      "max_bond": 2,
+      "peak_tensor_entries": 256,
+      "svds_attempted": 64,
+      "svd_input_elements": 256,
+      "virtual_swaps": 496,
+      "singleton_moves": 0,
+      "positions_crossed": 0,
+      "tensor_routing_swaps": 0,
+      "logical_events": 625,
+      "amplitude_error": 6.494804694057165e-15,
+      "seconds": 0.00266284799999994
+    },
+    {
+      "max_bond": 2,
+      "peak_tensor_entries": 1024,
+      "svds_attempted": 256,
+      "svd_input_elements": 1024,
+      "virtual_swaps": 8128,
+      "singleton_moves": 0,
+      "positions_crossed": 0,
+      "tensor_routing_swaps": 0,
+      "logical_events": 8641,
+      "amplitude_error": 2.6205555735112544e-14,
+      "seconds": 0.017993059999980687
+    }
+  ],
+  "direct": [
+    {
+      "max_bond": 2,
+      "peak_tensor_entries": 56,
+      "svds_attempted": 14,
+      "svd_input_elements": 56,
+      "virtual_swaps": 0,
+      "singleton_moves": 6,
+      "positions_crossed": 21,
+      "tensor_routing_swaps": 0,
+      "logical_events": 29,
+      "amplitude_error": 1.319485001705613e-15,
+      "seconds": 0.0004879929999788146
+    },
+    {
+      "max_bond": 2,
+      "peak_tensor_entries": 256,
+      "svds_attempted": 64,
+      "svd_input_elements": 256,
+      "virtual_swaps": 0,
+      "singleton_moves": 31,
+      "positions_crossed": 496,
+      "tensor_routing_swaps": 0,
+      "logical_events": 129,
+      "amplitude_error": 6.494804694057165e-15,
+      "seconds": 0.0020279670000036276
+    },
+    {
+      "max_bond": 2,
+      "peak_tensor_entries": 1024,
+      "svds_attempted": 256,
+      "svd_input_elements": 1024,
+      "virtual_swaps": 0,
+      "singleton_moves": 127,
+      "positions_crossed": 8128,
+      "tensor_routing_swaps": 0,
+      "logical_events": 513,
+      "amplitude_error": 2.6205555735112544e-14,
+      "seconds": 0.007640799999990122
+    }
+  ],
+  "dense": {
+    "checkpoints": 576,
+    "max_error": 9.160391240386617e-16,
+    "routing_swaps": 97
+  },
+  "graph": {
+    "edges": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        13
+      ]
+    ],
+    "cut_rank_histogram": {
+      "6": 1926,
+      "5": 308,
+      "4": 10,
+      "7": 1188
+    },
+    "minimum_balanced_bond": 16,
+    "fixed_cut_svd_rank": 64,
+    "optimal_final_bond": 16,
+    "witness_order": [
+      13,
+      9,
+      6,
+      4,
+      3,
+      2,
+      7,
+      12,
+      10,
+      11,
+      8,
+      5,
+      1,
+      0
+    ],
+    "witness_dense_ranks": [
+      2,
+      4,
+      8,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      8,
+      4,
+      2
+    ],
+    "rejected_at_cap": 8,
+    "rejected_rank": 12,
+    "high_cap": {
+      "max_bond": 128,
+      "peak_tensor_entries": 43688,
+      "svds_attempted": 194,
+      "svd_input_elements": 258836,
+      "virtual_swaps": 0,
+      "singleton_moves": 2,
+      "positions_crossed": 6,
+      "tensor_routing_swaps": 152,
+      "logical_events": 140
+    },
+    "all_amplitudes_error": 2.8709673527416157e-16
+  }
+}

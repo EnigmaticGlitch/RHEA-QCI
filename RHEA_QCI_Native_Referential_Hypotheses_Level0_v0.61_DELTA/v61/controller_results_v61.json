@@ -1,0 +1,175 @@
+{
+  "scenarios": [
+    {
+      "scenario": "answer",
+      "record": {
+        "turn": 0,
+        "action": "ANSWER",
+        "answer": "1946",
+        "citation": 1,
+        "authority": true,
+        "hypothesis_count": 1,
+        "ambiguity_count": 0,
+        "entropy": 0.69314718,
+        "entropy_baseline": null,
+        "entropy_delta": null,
+        "anomalous": false,
+        "reason": "native-pmr-root-matched",
+        "source_sha256": [
+          "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+          "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+        ],
+        "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+        "previous_digest": null,
+        "digest": "0d72a68e1fb7690d19eee60f4e3658d952a6121b2387222c8e5c1a3e3909fc50"
+      },
+      "engine_answer": "1946"
+    },
+    {
+      "scenario": "correction",
+      "record": {
+        "turn": 1,
+        "action": "REVOKE",
+        "answer": null,
+        "citation": null,
+        "authority": false,
+        "hypothesis_count": 0,
+        "ambiguity_count": 0,
+        "entropy": 0.0,
+        "entropy_baseline": 0.69314718,
+        "entropy_delta": -0.69314718,
+        "anomalous": false,
+        "reason": "previous-output-authority-withdrawn-or-conflicted",
+        "source_sha256": [
+          "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+          "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e",
+          "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+        ],
+        "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+        "previous_digest": "0d72a68e1fb7690d19eee60f4e3658d952a6121b2387222c8e5c1a3e3909fc50",
+        "digest": "f9180b2741f20fc184c18caa7336151d773025ab978f0e96ec4fbcf0d8255645"
+      },
+      "engine_answer": null
+    },
+    {
+      "scenario": "revoked-replay",
+      "record": {
+        "turn": 2,
+        "action": "REVOKE",
+        "answer": null,
+        "citation": null,
+        "authority": false,
+        "hypothesis_count": 1,
+        "ambiguity_count": 0,
+        "entropy": 0.69314718,
+        "entropy_baseline": 0.34657359,
+        "entropy_delta": 0.34657359,
+        "anomalous": false,
+        "reason": "revoked-proof-replay",
+        "source_sha256": [
+          "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+          "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+        ],
+        "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+        "previous_digest": "f9180b2741f20fc184c18caa7336151d773025ab978f0e96ec4fbcf0d8255645",
+        "digest": "3c15deeb09485e3a61195275812b10a80e99d8221f18e87ee955c9010076ec30"
+      },
+      "engine_answer": "1946"
+    },
+    {
+      "scenario": "ambiguous",
+      "record": {
+        "turn": 3,
+        "action": "REQUEST_DISAMBIGUATION",
+        "answer": null,
+        "citation": null,
+        "authority": false,
+        "hypothesis_count": 0,
+        "ambiguity_count": 1,
+        "entropy": 1.09861229,
+        "entropy_baseline": 0.69314718,
+        "entropy_delta": 0.40546511,
+        "anomalous": false,
+        "reason": "AMBIGUOUS_REFERENTS",
+        "source_sha256": [
+          "5bd3c705a705af8eb70cd2b5172f993732e538ce797c45a1ce6b438d93700089",
+          "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+        ],
+        "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+        "previous_digest": "3c15deeb09485e3a61195275812b10a80e99d8221f18e87ee955c9010076ec30",
+        "digest": "d9f1278730abb9c68fc0cb406c61316dca1f76db2a99681a0aae5c32f7416d7d"
+      },
+      "engine_answer": null
+    },
+    {
+      "scenario": "needs-evidence",
+      "record": {
+        "turn": 4,
+        "action": "REQUEST_EVIDENCE",
+        "answer": null,
+        "citation": null,
+        "authority": false,
+        "hypothesis_count": 0,
+        "ambiguity_count": 0,
+        "entropy": 0.0,
+        "entropy_baseline": 0.69314718,
+        "entropy_delta": -0.69314718,
+        "anomalous": false,
+        "reason": "NO_REPRESENTATION",
+        "source_sha256": [
+          "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+          "a1a16105ffa5dd1ba5d82a346fa5d3cbc15dc3908d1ce45a9f4ea0abdce4f731"
+        ],
+        "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+        "previous_digest": "d9f1278730abb9c68fc0cb406c61316dca1f76db2a99681a0aae5c32f7416d7d",
+        "digest": "45a40e492d6dc71fa9b51714d6402cd86866cf94cb0d168fa20027f5d5663882"
+      },
+      "engine_answer": null
+    }
+  ],
+  "entropy_checks": {
+    "downward": {
+      "turn": 4,
+      "action": "REQUEST_DISAMBIGUATION",
+      "answer": null,
+      "citation": null,
+      "authority": false,
+      "hypothesis_count": 0,
+      "ambiguity_count": 1,
+      "entropy": 0.0,
+      "entropy_baseline": 1.60943791,
+      "entropy_delta": -1.60943791,
+      "anomalous": true,
+      "reason": "AMBIGUOUS_REFERENTS",
+      "source_sha256": [
+        "9abb89b50190a19e32cf008a01b0533d4d63cbc5bf217f1e97ea0565344044b2"
+      ],
+      "question_sha256": "757f8953a72d1ce560f93aed855d539abd1c3abcb5654496c7dbf80a9031d1db",
+      "previous_digest": "e1e6e472ffae567758b513f1b4fa0ab48b351aa2316c3243d973596229c13c30",
+      "digest": "300a792b002480dd59b626a3c8729fa85e9496f5f668526fc499a9ff5125d720"
+    },
+    "upward": {
+      "turn": 17,
+      "action": "REQUEST_DISAMBIGUATION",
+      "answer": null,
+      "citation": null,
+      "authority": false,
+      "hypothesis_count": 0,
+      "ambiguity_count": 1,
+      "entropy": 1.60943791,
+      "entropy_baseline": 0.0,
+      "entropy_delta": 1.60943791,
+      "anomalous": true,
+      "reason": "AMBIGUOUS_REFERENTS",
+      "source_sha256": [
+        "3a601de14324e4004689d2c843c6a4620eac2fafadb1d001a4154d40e6ec6bb4"
+      ],
+      "question_sha256": "4161c6d898335b8a4b5c42d618d843bb40c8dc3d13a83ddcf86f498a35959604",
+      "previous_digest": "a0577116c1bafcaf6e1ed82aa0a09103d417ec08296c0bb840fd561de835a54b",
+      "digest": "bfdb7ac0c957f6027eae158ebc8f58c55eedacbf23d7a176df7c7587c410d849"
+    }
+  },
+  "journal_verified": true,
+  "tampered_journal_rejected": true,
+  "auth_rejection_checks": 3
+}

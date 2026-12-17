@@ -1,0 +1,13 @@
+{
+  "controls": true,
+  "proofs": true,
+  "restore": true,
+  "tamper_predicate": true,
+  "tamper_owner": true,
+  "role_swaps": true,
+  "owner": true,
+  "contradiction": true,
+  "historical": true,
+  "diversity": true,
+  "budget": true
+}

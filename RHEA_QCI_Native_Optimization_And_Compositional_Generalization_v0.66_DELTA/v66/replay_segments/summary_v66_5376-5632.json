@@ -1,0 +1,59 @@
+{
+  "version": "0.66-experimental",
+  "code_sha256": {
+    "probe_v66.py": "acb022c38e82c7ce719cd01a859ae0904c8bb2dd894fc606226bd6bb0c7338eb",
+    "compositional_induction_v66.py": "739a102594de3a8e51362680b6e9f2425849ec8dabdf1ae85840ad474b870945",
+    "code_optimization_v66.py": "d4f9e94d5cf5d01db4ef7e618416c5c2f6f6a3e3c3b9f1be267487269f3cccef"
+  },
+  "offset": 5376,
+  "records": 256,
+  "model_id": "4426f500c0db2f223d8ae12d0b72a6e3a11d513af101f2bef5c2239da3b077fe",
+  "parent_reference": "v0.64.1 archived native output, inherited replay previously verified at v0.65.1",
+  "changed_outputs": 0,
+  "lost_correct": 0,
+  "new_wrong_emissions": 0,
+  "gained_correct": 0,
+  "correct": 242,
+  "archived_correct": 242,
+  "by_set": {
+    "v63_controls": 64,
+    "v63_stress": 26,
+    "v63_fresh": 32,
+    "controls": 87,
+    "stress": 39,
+    "fresh": 8
+  },
+  "mean_ms": 25.195,
+  "median_ms": 19.8921,
+  "peak_rss_kib": 1073792,
+  "elapsed_s": 7.683,
+  "cache": {
+    "bind_fast_rejections": 4163,
+    "bind_delegated": 33097,
+    "typed_structure_v62._slot_valid": {
+      "hits": 0,
+      "misses": 0,
+      "maxsize": 4096,
+      "currsize": 0
+    },
+    "native_meaning_graph_v58.normal": {
+      "hits": 0,
+      "misses": 0,
+      "maxsize": 4096,
+      "currsize": 0
+    },
+    "native_meaning_graph_v58.morphset": {
+      "hits": 0,
+      "misses": 0,
+      "maxsize": 2048,
+      "currsize": 0
+    },
+    "native_meaning_graph_v58.nominal": {
+      "hits": 0,
+      "misses": 0,
+      "maxsize": 2048,
+      "currsize": 0
+    }
+  },
+  "interpretation": "Frozen inherited reproducibility, not new independent semantic data"
+}

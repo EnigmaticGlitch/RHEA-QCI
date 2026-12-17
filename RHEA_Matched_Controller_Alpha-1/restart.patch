@@ -1,0 +1,44 @@
+--- ../native44/rhea_ucm/language/rhea_interpreter.py	2026-12-05 09:49:04.925246846 -0500
++++ rhea_ucm/language/rhea_interpreter.py	2026-12-05 09:57:44.944100113 -0500
+@@ -153,12 +153,13 @@
+         self.history_file = history_file or os.path.join(self.log_dir, HISTORY_FILENAME)
+         self.experimental_mode = bool(experimental_mode)
+ 
++        self._saved_operator_state = {}
+         self.state = self._load_state()
+         self.parser = RUMParser()
+         self.grammar = Grammar(
+             GrammarState(
+-                last_psi=self.state.Ψ,
+-                last_delta=self.state.Δ,
++                last_psi=self._saved_operator_state.get("last_psi", self.state.Ψ),
++                last_delta=self._saved_operator_state.get("last_delta", self.state.Δ),
+             ),
+             experimental_mode=self.experimental_mode,
+         )
+@@ -175,7 +176,10 @@
+             if os.path.exists(self.state_file):
+                 with open(self.state_file, "r", encoding="utf-8") as f:
+                     raw = json.load(f)
+-                return InterpreterState(**raw)
++                saved = raw.pop("_grammar_state", {})
++                state = InterpreterState(**raw)
++                self._saved_operator_state = {key: float(saved[key]) for key in ("last_psi", "last_delta") if key in saved}
++                return state
+ 
+         except Exception as e:
+             print(f"[RHEA] State load failed, initializing fresh state. Reason: {e}")
+@@ -189,7 +193,12 @@
+                 os.makedirs(parent, exist_ok=True)
+ 
+             with open(self.state_file, "w", encoding="utf-8") as f:
+-                json.dump(asdict(self.state), f, indent=2, ensure_ascii=False)
++                payload = asdict(self.state)
++                payload["_grammar_state"] = {
++                    "last_psi": self.grammar.state.last_psi,
++                    "last_delta": self.grammar.state.last_delta,
++                }
++                json.dump(payload, f, indent=2, ensure_ascii=False)
+ 
+         except Exception as e:
+             print(f"[RHEA] Failed to save state: {e}")

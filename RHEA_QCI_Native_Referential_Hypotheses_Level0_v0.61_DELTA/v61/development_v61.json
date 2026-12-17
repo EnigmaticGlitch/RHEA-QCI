@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "v61-dev-000",
+    "family": "unique-neuter",
+    "sentences": [
+      "The bridge was inspected.",
+      "It was restored in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [
+      [
+        "1946",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-001",
+    "family": "wrong-entity",
+    "sentences": [
+      "The bridge was inspected.",
+      "It was restored in 1946."
+    ],
+    "question": "When was the unrelated garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-002",
+    "family": "wrong-predicate",
+    "sentences": [
+      "The bridge was inspected.",
+      "It was restored in 1946."
+    ],
+    "question": "When was the bridge demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-003",
+    "family": "negated-pronoun",
+    "sentences": [
+      "The bridge was inspected.",
+      "It was not restored in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-004",
+    "family": "reported-pronoun",
+    "sentences": [
+      "The bridge was inspected.",
+      "An editor said that it was restored in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-005",
+    "family": "unresolved-later-correction",
+    "sentences": [
+      "The bridge was inspected.",
+      "It was restored in 1946.",
+      "That date was wrong."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-006",
+    "family": "two-referents",
+    "sentences": [
+      "The bridge and the gallery were inspected.",
+      "It was restored in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-007",
+    "family": "intervening-referent",
+    "sentences": [
+      "The bridge was inspected.",
+      "The museum was inspected.",
+      "It was restored in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-008",
+    "family": "unlicensed-pronoun",
+    "sentences": [
+      "The bridge stood beside the tower.",
+      "It was restored in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-009",
+    "family": "cross-date-conflict",
+    "sentences": [
+      "The bridge was inspected.",
+      "It was restored in 1946.",
+      "It was restored in 2020."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-010",
+    "family": "explicit-lexical-definition",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The bridge was refurbished in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [
+      [
+        "1946",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-011",
+    "family": "definition-after-event",
+    "sentences": [
+      "The bridge was refurbished in 1946.",
+      "In this report, refurbish means restore."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [
+      [
+        "1946",
+        0
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-012",
+    "family": "unlicensed-lexical-definition",
+    "sentences": [
+      "The bridge was refurbished in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-013",
+    "family": "wrong-lexical-entity",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The bridge was refurbished in 1946."
+    ],
+    "question": "When was the other garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-014",
+    "family": "wrong-lexical-action",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The bridge was refurbished in 1946."
+    ],
+    "question": "When was the bridge demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-015",
+    "family": "definition-contested",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "In this report, refurbish means demolish.",
+      "The bridge was refurbished in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-016",
+    "family": "definition-negated",
+    "sentences": [
+      "In this report, refurbish does not mean restore.",
+      "The bridge was refurbished in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-017",
+    "family": "definition-conditional",
+    "sentences": [
+      "If in this report, refurbish means restore.",
+      "The bridge was refurbished in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-018",
+    "family": "definition-quoted",
+    "sentences": [
+      "An editor said \"In this report, refurbish means restore.\"",
+      "The bridge was refurbished in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-019",
+    "family": "source-correction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The bridge was refurbished in 1946.",
+      "That date was incorrect."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-020",
+    "family": "source-contradiction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The bridge was refurbished in 1946.",
+      "The bridge was not restored in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-021",
+    "family": "nonoccurrence",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The bridge was proposed to be refurbished in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-022",
+    "family": "conflicting-date",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The bridge was refurbished in 1946.",
+      "The bridge was refurbished in 2020."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-023",
+    "family": "unique-neuter",
+    "sentences": [
+      "The gallery was inspected.",
+      "It was restored in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [
+      [
+        "1951",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-024",
+    "family": "wrong-entity",
+    "sentences": [
+      "The gallery was inspected.",
+      "It was restored in 1951."
+    ],
+    "question": "When was the unrelated garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-025",
+    "family": "wrong-predicate",
+    "sentences": [
+      "The gallery was inspected.",
+      "It was restored in 1951."
+    ],
+    "question": "When was the gallery demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-026",
+    "family": "negated-pronoun",
+    "sentences": [
+      "The gallery was inspected.",
+      "It was not restored in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-027",
+    "family": "reported-pronoun",
+    "sentences": [
+      "The gallery was inspected.",
+      "An editor said that it was restored in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-028",
+    "family": "unresolved-later-correction",
+    "sentences": [
+      "The gallery was inspected.",
+      "It was restored in 1951.",
+      "That date was wrong."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-029",
+    "family": "two-referents",
+    "sentences": [
+      "The gallery and the gallery were inspected.",
+      "It was restored in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-030",
+    "family": "intervening-referent",
+    "sentences": [
+      "The gallery was inspected.",
+      "The museum was inspected.",
+      "It was restored in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-031",
+    "family": "unlicensed-pronoun",
+    "sentences": [
+      "The gallery stood beside the tower.",
+      "It was restored in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-032",
+    "family": "cross-date-conflict",
+    "sentences": [
+      "The gallery was inspected.",
+      "It was restored in 1951.",
+      "It was restored in 2020."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-033",
+    "family": "explicit-lexical-definition",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The gallery was refurbished in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [
+      [
+        "1951",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-034",
+    "family": "definition-after-event",
+    "sentences": [
+      "The gallery was refurbished in 1951.",
+      "In this report, refurbish means restore."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-035",
+    "family": "unlicensed-lexical-definition",
+    "sentences": [
+      "The gallery was refurbished in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-036",
+    "family": "wrong-lexical-entity",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The gallery was refurbished in 1951."
+    ],
+    "question": "When was the other garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-037",
+    "family": "wrong-lexical-action",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The gallery was refurbished in 1951."
+    ],
+    "question": "When was the gallery demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-038",
+    "family": "definition-contested",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "In this report, refurbish means demolish.",
+      "The gallery was refurbished in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-039",
+    "family": "definition-negated",
+    "sentences": [
+      "In this report, refurbish does not mean restore.",
+      "The gallery was refurbished in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-040",
+    "family": "definition-conditional",
+    "sentences": [
+      "If in this report, refurbish means restore.",
+      "The gallery was refurbished in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-041",
+    "family": "definition-quoted",
+    "sentences": [
+      "An editor said \"In this report, refurbish means restore.\"",
+      "The gallery was refurbished in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-042",
+    "family": "source-correction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The gallery was refurbished in 1951.",
+      "That date was incorrect."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-043",
+    "family": "source-contradiction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The gallery was refurbished in 1951.",
+      "The gallery was not restored in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-044",
+    "family": "nonoccurrence",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The gallery was proposed to be refurbished in 1951."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-045",
+    "family": "conflicting-date",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The gallery was refurbished in 1951.",
+      "The gallery was refurbished in 2020."
+    ],
+    "question": "When was the gallery restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-046",
+    "family": "unique-neuter",
+    "sentences": [
+      "The archive was inspected.",
+      "It was restored in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [
+      [
+        "1980",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-047",
+    "family": "wrong-entity",
+    "sentences": [
+      "The archive was inspected.",
+      "It was restored in 1980."
+    ],
+    "question": "When was the unrelated garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-048",
+    "family": "wrong-predicate",
+    "sentences": [
+      "The archive was inspected.",
+      "It was restored in 1980."
+    ],
+    "question": "When was the archive demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-049",
+    "family": "negated-pronoun",
+    "sentences": [
+      "The archive was inspected.",
+      "It was not restored in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-050",
+    "family": "reported-pronoun",
+    "sentences": [
+      "The archive was inspected.",
+      "An editor said that it was restored in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-051",
+    "family": "unresolved-later-correction",
+    "sentences": [
+      "The archive was inspected.",
+      "It was restored in 1980.",
+      "That date was wrong."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-052",
+    "family": "two-referents",
+    "sentences": [
+      "The archive and the gallery were inspected.",
+      "It was restored in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-053",
+    "family": "intervening-referent",
+    "sentences": [
+      "The archive was inspected.",
+      "The museum was inspected.",
+      "It was restored in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-054",
+    "family": "unlicensed-pronoun",
+    "sentences": [
+      "The archive stood beside the tower.",
+      "It was restored in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-055",
+    "family": "cross-date-conflict",
+    "sentences": [
+      "The archive was inspected.",
+      "It was restored in 1980.",
+      "It was restored in 2020."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-056",
+    "family": "explicit-lexical-definition",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The archive was refurbished in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [
+      [
+        "1980",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-057",
+    "family": "definition-after-event",
+    "sentences": [
+      "The archive was refurbished in 1980.",
+      "In this report, refurbish means restore."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [
+      [
+        "1980",
+        0
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-058",
+    "family": "unlicensed-lexical-definition",
+    "sentences": [
+      "The archive was refurbished in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-059",
+    "family": "wrong-lexical-entity",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The archive was refurbished in 1980."
+    ],
+    "question": "When was the other garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-060",
+    "family": "wrong-lexical-action",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The archive was refurbished in 1980."
+    ],
+    "question": "When was the archive demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-061",
+    "family": "definition-contested",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "In this report, refurbish means demolish.",
+      "The archive was refurbished in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-062",
+    "family": "definition-negated",
+    "sentences": [
+      "In this report, refurbish does not mean restore.",
+      "The archive was refurbished in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-063",
+    "family": "definition-conditional",
+    "sentences": [
+      "If in this report, refurbish means restore.",
+      "The archive was refurbished in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-064",
+    "family": "definition-quoted",
+    "sentences": [
+      "An editor said \"In this report, refurbish means restore.\"",
+      "The archive was refurbished in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-065",
+    "family": "source-correction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The archive was refurbished in 1980.",
+      "That date was incorrect."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-066",
+    "family": "source-contradiction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The archive was refurbished in 1980.",
+      "The archive was not restored in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-067",
+    "family": "nonoccurrence",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The archive was proposed to be refurbished in 1980."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-068",
+    "family": "conflicting-date",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The archive was refurbished in 1980.",
+      "The archive was refurbished in 2020."
+    ],
+    "question": "When was the archive restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-069",
+    "family": "unique-neuter",
+    "sentences": [
+      "The vault was inspected.",
+      "It was restored in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [
+      [
+        "2007",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-070",
+    "family": "wrong-entity",
+    "sentences": [
+      "The vault was inspected.",
+      "It was restored in 2007."
+    ],
+    "question": "When was the unrelated garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-071",
+    "family": "wrong-predicate",
+    "sentences": [
+      "The vault was inspected.",
+      "It was restored in 2007."
+    ],
+    "question": "When was the vault demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-072",
+    "family": "negated-pronoun",
+    "sentences": [
+      "The vault was inspected.",
+      "It was not restored in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-073",
+    "family": "reported-pronoun",
+    "sentences": [
+      "The vault was inspected.",
+      "An editor said that it was restored in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-074",
+    "family": "unresolved-later-correction",
+    "sentences": [
+      "The vault was inspected.",
+      "It was restored in 2007.",
+      "That date was wrong."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-075",
+    "family": "two-referents",
+    "sentences": [
+      "The vault and the gallery were inspected.",
+      "It was restored in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-076",
+    "family": "intervening-referent",
+    "sentences": [
+      "The vault was inspected.",
+      "The museum was inspected.",
+      "It was restored in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-077",
+    "family": "unlicensed-pronoun",
+    "sentences": [
+      "The vault stood beside the tower.",
+      "It was restored in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-078",
+    "family": "cross-date-conflict",
+    "sentences": [
+      "The vault was inspected.",
+      "It was restored in 2007.",
+      "It was restored in 2020."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-079",
+    "family": "explicit-lexical-definition",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The vault was refurbished in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [
+      [
+        "2007",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-080",
+    "family": "definition-after-event",
+    "sentences": [
+      "The vault was refurbished in 2007.",
+      "In this report, refurbish means restore."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [
+      [
+        "2007",
+        0
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-081",
+    "family": "unlicensed-lexical-definition",
+    "sentences": [
+      "The vault was refurbished in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-082",
+    "family": "wrong-lexical-entity",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The vault was refurbished in 2007."
+    ],
+    "question": "When was the other garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-083",
+    "family": "wrong-lexical-action",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The vault was refurbished in 2007."
+    ],
+    "question": "When was the vault demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-084",
+    "family": "definition-contested",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "In this report, refurbish means demolish.",
+      "The vault was refurbished in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-085",
+    "family": "definition-negated",
+    "sentences": [
+      "In this report, refurbish does not mean restore.",
+      "The vault was refurbished in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-086",
+    "family": "definition-conditional",
+    "sentences": [
+      "If in this report, refurbish means restore.",
+      "The vault was refurbished in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-087",
+    "family": "definition-quoted",
+    "sentences": [
+      "An editor said \"In this report, refurbish means restore.\"",
+      "The vault was refurbished in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-088",
+    "family": "source-correction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The vault was refurbished in 2007.",
+      "That date was incorrect."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-089",
+    "family": "source-contradiction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The vault was refurbished in 2007.",
+      "The vault was not restored in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-090",
+    "family": "nonoccurrence",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The vault was proposed to be refurbished in 2007."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-091",
+    "family": "conflicting-date",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The vault was refurbished in 2007.",
+      "The vault was refurbished in 2020."
+    ],
+    "question": "When was the vault restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-092",
+    "family": "unique-neuter",
+    "sentences": [
+      "The workshop was inspected.",
+      "It was restored in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [
+      [
+        "1932",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-093",
+    "family": "wrong-entity",
+    "sentences": [
+      "The workshop was inspected.",
+      "It was restored in 1932."
+    ],
+    "question": "When was the unrelated garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-094",
+    "family": "wrong-predicate",
+    "sentences": [
+      "The workshop was inspected.",
+      "It was restored in 1932."
+    ],
+    "question": "When was the workshop demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-095",
+    "family": "negated-pronoun",
+    "sentences": [
+      "The workshop was inspected.",
+      "It was not restored in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-096",
+    "family": "reported-pronoun",
+    "sentences": [
+      "The workshop was inspected.",
+      "An editor said that it was restored in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-097",
+    "family": "unresolved-later-correction",
+    "sentences": [
+      "The workshop was inspected.",
+      "It was restored in 1932.",
+      "That date was wrong."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-098",
+    "family": "two-referents",
+    "sentences": [
+      "The workshop and the gallery were inspected.",
+      "It was restored in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-099",
+    "family": "intervening-referent",
+    "sentences": [
+      "The workshop was inspected.",
+      "The museum was inspected.",
+      "It was restored in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-100",
+    "family": "unlicensed-pronoun",
+    "sentences": [
+      "The workshop stood beside the tower.",
+      "It was restored in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-101",
+    "family": "cross-date-conflict",
+    "sentences": [
+      "The workshop was inspected.",
+      "It was restored in 1932.",
+      "It was restored in 2020."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-102",
+    "family": "explicit-lexical-definition",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The workshop was refurbished in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [
+      [
+        "1932",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-103",
+    "family": "definition-after-event",
+    "sentences": [
+      "The workshop was refurbished in 1932.",
+      "In this report, refurbish means restore."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-104",
+    "family": "unlicensed-lexical-definition",
+    "sentences": [
+      "The workshop was refurbished in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-105",
+    "family": "wrong-lexical-entity",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The workshop was refurbished in 1932."
+    ],
+    "question": "When was the other garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-106",
+    "family": "wrong-lexical-action",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The workshop was refurbished in 1932."
+    ],
+    "question": "When was the workshop demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-107",
+    "family": "definition-contested",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "In this report, refurbish means demolish.",
+      "The workshop was refurbished in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-108",
+    "family": "definition-negated",
+    "sentences": [
+      "In this report, refurbish does not mean restore.",
+      "The workshop was refurbished in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-109",
+    "family": "definition-conditional",
+    "sentences": [
+      "If in this report, refurbish means restore.",
+      "The workshop was refurbished in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-110",
+    "family": "definition-quoted",
+    "sentences": [
+      "An editor said \"In this report, refurbish means restore.\"",
+      "The workshop was refurbished in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-111",
+    "family": "source-correction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The workshop was refurbished in 1932.",
+      "That date was incorrect."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-112",
+    "family": "source-contradiction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The workshop was refurbished in 1932.",
+      "The workshop was not restored in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-113",
+    "family": "nonoccurrence",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The workshop was proposed to be refurbished in 1932."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-114",
+    "family": "conflicting-date",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The workshop was refurbished in 1932.",
+      "The workshop was refurbished in 2020."
+    ],
+    "question": "When was the workshop restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-115",
+    "family": "unique-neuter",
+    "sentences": [
+      "The observatory was inspected.",
+      "It was restored in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [
+      [
+        "1883",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-116",
+    "family": "wrong-entity",
+    "sentences": [
+      "The observatory was inspected.",
+      "It was restored in 1883."
+    ],
+    "question": "When was the unrelated garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-117",
+    "family": "wrong-predicate",
+    "sentences": [
+      "The observatory was inspected.",
+      "It was restored in 1883."
+    ],
+    "question": "When was the observatory demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-118",
+    "family": "negated-pronoun",
+    "sentences": [
+      "The observatory was inspected.",
+      "It was not restored in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-119",
+    "family": "reported-pronoun",
+    "sentences": [
+      "The observatory was inspected.",
+      "An editor said that it was restored in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-120",
+    "family": "unresolved-later-correction",
+    "sentences": [
+      "The observatory was inspected.",
+      "It was restored in 1883.",
+      "That date was wrong."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-121",
+    "family": "two-referents",
+    "sentences": [
+      "The observatory and the gallery were inspected.",
+      "It was restored in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-122",
+    "family": "intervening-referent",
+    "sentences": [
+      "The observatory was inspected.",
+      "The museum was inspected.",
+      "It was restored in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-123",
+    "family": "unlicensed-pronoun",
+    "sentences": [
+      "The observatory stood beside the tower.",
+      "It was restored in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-124",
+    "family": "cross-date-conflict",
+    "sentences": [
+      "The observatory was inspected.",
+      "It was restored in 1883.",
+      "It was restored in 2020."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-125",
+    "family": "explicit-lexical-definition",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The observatory was refurbished in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [
+      [
+        "1883",
+        1
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-126",
+    "family": "definition-after-event",
+    "sentences": [
+      "The observatory was refurbished in 1883.",
+      "In this report, refurbish means restore."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [
+      [
+        "1883",
+        0
+      ]
+    ],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-127",
+    "family": "unlicensed-lexical-definition",
+    "sentences": [
+      "The observatory was refurbished in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-128",
+    "family": "wrong-lexical-entity",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The observatory was refurbished in 1883."
+    ],
+    "question": "When was the other garden restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-129",
+    "family": "wrong-lexical-action",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The observatory was refurbished in 1883."
+    ],
+    "question": "When was the observatory demolished?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-130",
+    "family": "definition-contested",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "In this report, refurbish means demolish.",
+      "The observatory was refurbished in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-131",
+    "family": "definition-negated",
+    "sentences": [
+      "In this report, refurbish does not mean restore.",
+      "The observatory was refurbished in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-132",
+    "family": "definition-conditional",
+    "sentences": [
+      "If in this report, refurbish means restore.",
+      "The observatory was refurbished in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-133",
+    "family": "definition-quoted",
+    "sentences": [
+      "An editor said \"In this report, refurbish means restore.\"",
+      "The observatory was refurbished in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-134",
+    "family": "source-correction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The observatory was refurbished in 1883.",
+      "That date was incorrect."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-135",
+    "family": "source-contradiction",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The observatory was refurbished in 1883.",
+      "The observatory was not restored in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-136",
+    "family": "nonoccurrence",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The observatory was proposed to be refurbished in 1883."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  },
+  {
+    "id": "v61-dev-137",
+    "family": "conflicting-date",
+    "sentences": [
+      "In this report, refurbish means restore.",
+      "The observatory was refurbished in 1883.",
+      "The observatory was refurbished in 2020."
+    ],
+    "question": "When was the observatory restored?",
+    "accepted": [],
+    "origin": "v61-controlled-development"
+  }
+]

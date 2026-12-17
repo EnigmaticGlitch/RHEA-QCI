@@ -1,0 +1,39 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v1.1.json",
+  "source_blob_sha": "e9a3f913ad1468ebe105b891334ca7b0bc0e2510",
+  "secondary_source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v2.0.json",
+  "secondary_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "license": "SQuAD data CC BY-SA 4.0; https://rajpurkar.github.io/SQuAD-explorer/",
+  "selection": "FNV1a v51-v1:id 2000 candidates from dev1.1, SHA256 v54:id order, one distinct new passage per positive, max six per topic, overlap against all previous training/evaluation, deterministic cross-topic negative matching; all previous v43\u2013v53 passages excluded; temporal-wh stratum fixed prospectively; target up to 40 positives",
+  "pool_sha256": "9f28c37e5b10b1c38f7063918cc5a69a33ee18885da1ec369bb2e17a36a1ac1e",
+  "cases_sha256": "8f12c7e08d1ac7249a8238a9667760f01e6af6843f9fb919e50cfe53aa9c0a18",
+  "human_answerable": 23,
+  "constructed_negative": 23,
+  "remainder_answerable": 0,
+  "remainder_negative": 0,
+  "answerable": 23,
+  "unanswerable": 23,
+  "topics": 11,
+  "excluded": {
+    "overlap_or_same_passage": 148
+  },
+  "gate": {
+    "candidate_recall_min": 0.8,
+    "correct_cited_min": 3,
+    "fresh_net_improvement_min": 1,
+    "unsupported_max": 0,
+    "inherited_losses_max": 0,
+    "control_failures_max": 0
+  },
+  "rulebook_sha256": "52750c68566bfc73f14cd8525ecf838088ad67c3725777bf76e7ee6b5795294a",
+  "engine_sha256": "7127bc886b6729da65c17c37424c763f7304f3306ee3dde5db4ca118836afb26",
+  "control_sha256": "8fcc3ea91fc37ec24dc38b7333413a24be0b9745233a645a0a3372fdb152ebe7",
+  "seed_sha256": "ee3d3c5b6eab786905e2922fcf838b3818164ded942e58015d4286b1a2bb05ee",
+  "audit_sha256": "fcde84cc0d4163b9a8cbb510c88ed9fe8e2371d9ce7c93fbfa7096f7cefa9ad2",
+  "training_sha256": "c83af85084311c0c07d41110b7a2ebfd44404913e199b087e91fd43c9be7c1b0",
+  "pre_holdout_changes": [
+    "Source-role graph with explicit finite event and date attachment, source constructed before query matching.",
+    "Added bounded supplementary relative/matrix child and spatial qualifier; separate keys.",
+    "Development revealed two inherited spatial/actor span errors on temporal questions; same-source typed date projection restricted to exact admitted passive witness."
+  ]
+}

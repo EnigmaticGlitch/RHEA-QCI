@@ -1,0 +1,14 @@
+# RHEA version-matched controller and Alpha gate regressions
+Run python regression.py using standard CPython with assertions enabled. Synthetic inputs only. No external service dependencies. Runs the scalar controller first, followed by three Alpha gate domains through direct functions, the matched glyph method and the new text interface.
+
+## Source provenance
+Controller: rhea_interpreter.py, grammar.py and rum_grammar.py from the same originating thread (5b61f922-df94-832e-b0a1-9192889e9b21), all modified 2026-04-10 at 00:36 UTC. Their headers and package imports agree. Source IDs in that order: libfile_aaaf2c0395288191970e500ef564adf1, libfile_a4c0b1b6d6a08191b71af97563639cd7, libfile_fe46c12c148c8191b2ef6bff77cae4c6. Same-origin snapshot; no numbered release manifest binding these files to all 44 Book 2 equations. The collision applies to the scalar Delta projection under identical initial conditions. The full state's history includes the command. This test does not identify a separate CMOS hardware gate truth table.
+
+Alpha: March 2026 Comparative Verification v1.1 corrected (libfile_dc3dfb7bf9208191a897e24f392e508a), sections 5.1 and 5.2, including its own RUMInterpreter. Functions and class excerpt in reversible_v11.py. This release already fixes the v1.0 inverse. Alpha here denotes the bijective gate per the author's classification. The exhaustive tests concern the finite tuple map. Entropy/trust diagnostics and history are outside the reversible tuple.
+
+## Changes and findings
+The controller's saved state omitted grammar.last_delta and grammar.last_psi. Resealing resets the public delta but the live operator retains its previous delta. Before the patch, after Delta(1,0), the next Delta(0.2,0) returned 1.2 live and 0.2 after restart. Trust was 0.57 live and 0.72 after restart. New checkpoints retain both operator caches; older checkpoints load via their original public-state fallback, which cannot reconstruct information already lost. No change to forward delta semantics.
+
+The published Alpha test procedure uses glyph_lambda directly. alpha_language.py supplies the documented colon-delimited text entry point, selecting true/false as the spelling for the inverse flag. It rejects invalid modes, directions and coordinates before mutation. The regression runner requires exact direct/interpreted output parity, inverse recovery, complete state coverage and final monitor values. Monitoring follows section 5.2: L1 displacement, accumulating entropy, constant trust. Section 2.2 also mentions L2 and trust modulation but gives no trust update magnitude or direction. These are different specifications.
+
+Test evidence is in execution.txt. Run hashes identify source snapshots and delivered modifications. No repository deployment or complete 44-equation scheduler run was performed.

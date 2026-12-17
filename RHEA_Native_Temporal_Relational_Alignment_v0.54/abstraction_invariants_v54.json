@@ -1,0 +1,11 @@
+{
+  "all_controlled": true,
+  "recursive_dependency_chain": true,
+  "exact_original_offsets": true,
+  "late_conflict_revocation": true,
+  "duplicate_root_stability": true,
+  "historical_horizon": true,
+  "no_cross_scope": true,
+  "typed_question_guard": true,
+  "role_prefix_guard": true
+}

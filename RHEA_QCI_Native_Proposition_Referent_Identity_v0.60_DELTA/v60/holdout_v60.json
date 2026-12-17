@@ -1,0 +1,544 @@
+{
+  "source": "archived SQuAD human-authored QA / source excerpts; controls mechanically altered",
+  "method": "SHA256 seeded prior to v60 model execution; source/context overlap filtered",
+  "eligible": 57,
+  "positives": 25,
+  "negatives": 12,
+  "cases": [
+    {
+      "id": "57339555d058e614000b5df3",
+      "title": "Warsaw",
+      "sentences": [
+        "The University of Warsaw was established in 1816, when the partitions of Poland separated Warsaw from the oldest and most influential Polish academic center, in Kraków. Warsaw University of Technology is the second academic school of technology in the country, and one of the largest in East-Central Europe, employing 2,000 professors. Other institutions for higher education include the Medical University of Warsaw, the largest medical school in Poland and one of the most prestigious, the National Defence University, highest military academic institution in Poland, the Fryderyk Chopin University of Music the oldest and largest music school in Poland, and one of the largest in Europe, the Warsaw School of Economics, the oldest and most renowned economic university in the country, and the Warsaw University of Life Sciences the largest agricultural university founded in 1818."
+      ],
+      "question": "What year was the University of Warsaw established?",
+      "accepted": [
+        [
+          "1816",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56e0bab7231d4119001ac35c",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "Tesla went on to pursue his ideas of wireless lighting and electricity distribution in his high-voltage, high-frequency power experiments in New York and Colorado Springs, and made early (1893) pronouncements on the possibility of wireless communication with his devices. He tried to put these ideas to practical use in an ill-fated attempt at intercontinental wireless transmission, his unfinished Wardenclyffe Tower project. In his lab he also conducted a range of experiments with mechanical oscillators/generators, electrical discharge tubes, and early X-ray imaging. He also built a wireless controlled boat, one of the first ever exhibited."
+      ],
+      "question": "When did he first mention wireless communication?",
+      "accepted": [
+        [
+          "1893",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "572926653f37b3190047807c",
+      "title": "Kenya",
+      "sentences": [
+        "The current 8–4–4 system was launched in January 1985. It put more emphasis on vocational subjects on the assumption that the new structure would enable school drop-outs at all levels either to be self-employed or to secure employment in the informal sector. In January 2003, the Government of Kenya announced the introduction of free primary education. As a result, primary school enrolment increased by about 70%. Secondary and tertiary education enrolment has not increased proportionally because payment is still required for attendance. In 2007 the government issued a statement declaring that from 2008, secondary education would be heavily subsidiszed, with the government footing all tuition fees."
+      ],
+      "question": "When was free primary school introduced?",
+      "accepted": [
+        [
+          "January 2003",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "5726559edd62a815002e81cb",
+      "title": "Black_Death",
+      "sentences": [
+        "In England, in the absence of census figures, historians propose a range of preincident population figures from as high as 7 million to as low as 4 million in 1300, and a postincident population figure as low as 2 million. By the end of 1350, the Black Death subsided, but it never really died out in England. Over the next few hundred years, further outbreaks occurred in 1361–62, 1369, 1379–83, 1389–93, and throughout the first half of the 15th century. An outbreak in 1471 took as much as 10–15% of the population, while the death rate of the plague of 1479–80 could have been as high as 20%. The most general outbreaks in Tudor and Stuart England seem to have begun in 1498, 1535, 1543, 1563, 1589, 1603, 1625, and 1636, and ended with the Great Plague of London in 1665."
+      ],
+      "question": "When was the great plague of London?",
+      "accepted": [
+        [
+          "1665",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "57332c1e4776f4190066073a",
+      "title": "Warsaw",
+      "sentences": [
+        "After the German Invasion of Poland on 1 September 1939 began the Second World War, Warsaw was defended till September 27. Central Poland, including Warsaw, came under the rule of the General Government, a German Nazi colonial administration. All higher education institutions were immediately closed and Warsaw's entire Jewish population – several hundred thousand, some 30% of the city – herded into the Warsaw Ghetto. The city would become the centre of urban resistance to Nazi rule in occupied Europe. When the order came to annihilate the ghetto as part of Hitler's \"Final Solution\" on 19 April 1943, Jewish fighters launched the Warsaw Ghetto Uprising. Despite being heavily outgunned and outnumbered, the Ghetto held out for almost a month. When the fighting ended, almost all survivors were massacred, with only a few managing to escape or hide."
+      ],
+      "question": "When did Germany invade Poland and in doing so start World War II?",
+      "accepted": [
+        [
+          "1 September 1939",
+          0
+        ],
+        [
+          "September 1939",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "572754b5dd62a815002e9b44",
+      "title": "American_Broadcasting_Company",
+      "sentences": [
+        "The ABC logo has evolved many times since the network's creation in 1943. The network's first logo, introduced in 1946, consisted of a television screen containing the letters \"T\" and \"V\", with a vertical ABC microphone in the center, referencing the network's roots in radio. When the ABC-UPT merger was finalized in 1953, the network introduced a new logo based on the seal of the Federal Communications Commission, with the letters \"ABC\" enclosed in a circular shield surmounted by the bald eagle. In 1957, just before the television network began its first color broadcasts, the ABC logo consisted of a tiny lowercase \"abc\" in the center of a large lowercase letter a, a design known as the \"ABC Circle A\"."
+      ],
+      "question": "When was ABC's first logo introduced?",
+      "accepted": [
+        [
+          "1943",
+          0
+        ],
+        [
+          "1946",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56e10043e3433e1400422a88",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "During his time at his lab, Tesla observed unusual signals from his receiver which he concluded may be communications from another planet. He mentioned them in a letter to reporter Julian Hawthorne at the Philadelphia North American on 8 December 1899 and in a December 1900 letter about possible discoveries in the new century to the Red Cross Society where he referred to messages \"from another world\" that read \"1... 2... 3...\". Reporters treated it as a sensational story and jumped to the conclusion Tesla was hearing signals from Mars. He expanded on the signals he heard in a 9 February 1901 Collier's Weekly article \"Talking With Planets\" where he said it had not been immediately apparent to him that he was hearing \"intelligently controlled signals\" and that the signals could come from Mars, Venus, or other planets. It has been hypothesized that he may have intercepted Marconi's European experiments in July 1899—Marconi may have transmitted the letter S (dot/dot/dot) in a naval demonstration, the same three impulses that Tesla hinted at hearing in Colorado—or signals from another experimenter in wireless transmission."
+      ],
+      "question": "When did Marconi transmit similar signals to those Tesla received?",
+      "accepted": [
+        [
+          "July 1899",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "572836732ca10214002da0dc",
+      "title": "Doctor_Who",
+      "sentences": [
+        "Doctor Who books have been published from the mid-sixties through to the present day. From 1965 to 1991 the books published were primarily novelised adaptations of broadcast episodes; beginning in 1991 an extensive line of original fiction was launched, the Virgin New Adventures and Virgin Missing Adventures. Since the relaunch of the programme in 2005, a new range of novels have been published by BBC Books. Numerous non-fiction books about the series, including guidebooks and critical studies, have also been published, and a dedicated Doctor Who Magazine with newsstand circulation has been published regularly since 1979. This is published by Panini, as is the Doctor Who Adventures magazine for younger fans."
+      ],
+      "question": "In what year did original fiction featuring Doctor Who appear?",
+      "accepted": [
+        [
+          "1991",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56e10d2dcd28a01900c674db",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "In 1935, in an annual birthday celebration interview, Tesla announced a method of transmitting mechanical energy with minimal loss over any terrestrial distance, a related new means of communication, and a method of accurately determining the location of underground mineral deposits."
+      ],
+      "question": "When did Tesla make these claims?",
+      "accepted": [
+        [
+          "1935",
+          0
+        ],
+        [
+          "In 1935",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56beafca3aeaaa14008c9208",
+      "title": "Super_Bowl_50",
+      "sentences": [
+        "In early 2012, NFL Commissioner Roger Goodell stated that the league planned to make the 50th Super Bowl \"spectacular\" and that it would be \"an important game for us as a league\"."
+      ],
+      "question": "When did he make the quoted remarks about Super Bowl 50?",
+      "accepted": [
+        [
+          "2012",
+          0
+        ],
+        [
+          "In early 2012",
+          0
+        ],
+        [
+          "early 2012",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "5733266d4776f41900660713",
+      "title": "Warsaw",
+      "sentences": [
+        "In 1529, Warsaw for the first time became the seat of the General Sejm, permanent from 1569. In 1573 the city gave its name to the Warsaw Confederation, formally establishing religious freedom in the Polish–Lithuanian Commonwealth. Due to its central location between the Commonwealth's capitals of Kraków and Vilnius, Warsaw became the capital of the Commonwealth and the Crown of the Kingdom of Poland when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596. In the following years the town expanded towards the suburbs. Several private independent districts were established, the property of aristocrats and the gentry, which were ruled by their own laws. Three times between 1655–1658 the city was under siege and three times it was taken and pillaged by the Swedish, Brandenburgian and Transylvanian forces."
+      ],
+      "question": "When did the General Sejm make Warsaw it's permanent seat?",
+      "accepted": [
+        [
+          "1569",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56f8c7029e9bad19000a04a3",
+      "title": "Martin_Luther",
+      "sentences": [
+        "Luther's final journey, to Mansfeld, was taken because of his concern for his siblings' families continuing in their father Hans Luther's copper mining trade. Their livelihood was threatened by Count Albrecht of Mansfeld bringing the industry under his own control. The controversy that ensued involved all four Mansfeld counts: Albrecht, Philip, John George, and Gerhard. Luther journeyed to Mansfeld twice in late 1545 to participate in the negotiations for a settlement, and a third visit was needed in early 1546 for their completion."
+      ],
+      "question": "When was a third visit to Mnafeld scheduled? ",
+      "accepted": [
+        [
+          "1546",
+          0
+        ],
+        [
+          "early 1546",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "57280f0d3acd2414000df35d",
+      "title": "Doctor_Who",
+      "sentences": [
+        "The programme's first serial, An Unearthly Child, shows that the Doctor has a granddaughter, Susan Foreman. In the 1967 serial, Tomb of the Cybermen, when Victoria Waterfield doubts the Doctor can remember his family because of, \"being so ancient\", the Doctor says that he can when he really wants to—\"The rest of the time they sleep in my mind\". The 2005 series reveals that the Ninth Doctor thought he was the last surviving Time Lord, and that his home planet had been destroyed; in \"The Empty Child\" (2005), Dr. Constantine states that, \"Before the war even began, I was a father and a grandfather. Now I am neither.\" The Doctor remarks in response, \"Yeah, I know the feeling.\" In \"Smith and Jones\" (2007), when asked if he had a brother, he replied, \"No, not any more.\" In both \"Fear Her\" (2006) and \"The Doctor's Daughter\" (2008), he states that he had, in the past, been a father."
+      ],
+      "question": "In what year did Doctor Who state that he was the last Time Lord?",
+      "accepted": [
+        [
+          "2005",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56f851b1a6d7ea1400e1755f",
+      "title": "Martin_Luther",
+      "sentences": [
+        "Without Luther's backing for the uprising, many rebels laid down their weapons; others felt betrayed. Their defeat by the Swabian League at the Battle of Frankenhausen on 15 May 1525, followed by Müntzer's execution, brought the revolutionary stage of the Reformation to a close. Thereafter, radicalism found a refuge in the anabaptist movement and other religious movements, while Luther's Reformation flourished under the wing of the secular powers."
+      ],
+      "question": "When was the Battle of Frankenhausen?",
+      "accepted": [
+        [
+          "15 May 1525",
+          0
+        ],
+        [
+          "1525",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "5725c948ec44d21400f3d57a",
+      "title": "Apollo_program",
+      "sentences": [
+        "The LOR method had the advantage of allowing the lander spacecraft to be used as a \"lifeboat\" in the event of a failure of the command ship. Some documents prove this theory was discussed before and after the method was chosen. A 1964 MSC study concluded, \"The LM [as lifeboat] ... was finally dropped, because no single reasonable CSM failure could be identified that would prohibit use of the SPS.\" Ironically, just such a failure happened on Apollo 13 when an oxygen tank explosion left the command ship without electrical power. The Lunar Module provided propulsion, electrical power and life support to get the crew home safely."
+      ],
+      "question": "In what year was the Lunar Module (LM) dropped because it wasn't seen as useful?",
+      "accepted": [
+        [
+          "1964",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56f827caa6d7ea1400e1743a",
+      "title": "Martin_Luther",
+      "sentences": [
+        "Over the next five days, private conferences were held to determine Luther's fate. The Emperor presented the final draft of the Edict of Worms on 25 May 1521, declaring Luther an outlaw, banning his literature, and requiring his arrest: \"We want him to be apprehended and punished as a notorious heretic.\" It also made it a crime for anyone in Germany to give Luther food or shelter. It permitted anyone to kill Luther without legal consequence."
+      ],
+      "question": "When was the Edict of Worms presented?",
+      "accepted": [
+        [
+          "25 May 1521",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56beb90c3aeaaa14008c92c8",
+      "title": "Super_Bowl_50",
+      "sentences": [
+        "This was the first Super Bowl to feature a quarterback on both teams who was the #1 pick in their draft classes. Manning was the #1 selection of the 1998 NFL draft, while Newton was picked first in 2011. The matchup also pits the top two picks of the 2011 draft against each other: Newton for Carolina and Von Miller for Denver. Manning and Newton also set the record for the largest age difference between opposing Super Bowl quarterbacks at 13 years and 48 days (Manning was 39, Newton was 26)."
+      ],
+      "question": "When was Newton the first selection in the NFL Draft?",
+      "accepted": [
+        [
+          "2011",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "57267f695951b619008f74c0",
+      "title": "Newcastle_upon_Tyne",
+      "sentences": [
+        "The city has a proud history of theatre. Stephen Kemble of the famous Kemble family successfully managed the original Theatre Royal, Newcastle for fifteen years (1791–1806). He brought members of his famous acting family such as Sarah Siddons and John Kemble out of London to Newcastle. Stephen Kemble guided the theatre through many celebrated seasons. The original Theatre Royal in Newcastle was opened on 21 January 1788 and was located on Mosley Street. It was demolished to make way for Grey Street, where its replacement was built."
+      ],
+      "question": "When did the theater in Newcastle originally open?",
+      "accepted": [
+        [
+          "1788",
+          0
+        ],
+        [
+          "21 January 1788",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "572906e23f37b31900477f90",
+      "title": "Kenya",
+      "sentences": [
+        "The first direct elections for native Kenyans to the Legislative Council took place in 1957. Despite British hopes of handing power to \"moderate\" local rivals, it was the Kenya African National Union (KANU) of Jomo Kenyatta that formed a government. The Colony of Kenya and the Protectorate of Kenya each came to an end on 12 December 1963 with independence being conferred on all of Kenya. The United Kingdom ceded sovereignty over the Colony of Kenya and, under an agreement dated 8 October 1963, the Sultan of Zanzibar agreed that simultaneous with independence for the Colony of Kenya, the Sultan would cease to have sovereignty over the Protectorate of Kenya so that all of Kenya would be one sovereign, independent state. In this way, Kenya became an independent country under the Kenya Independence Act 1963 of the United Kingdom. Exactly 12 months later on 12 December 1964, Kenya became a republic under the name \"Republic of Kenya\"."
+      ],
+      "question": "When did Kenya become an independent country?",
+      "accepted": [
+        [
+          "1963",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "572681ab708984140094c85f",
+      "title": "American_Broadcasting_Company",
+      "sentences": [
+        "In 1934, Mutual filed a complaint with the Federal Communications Commission (FCC) regarding its difficulties in establishing new stations, in a radio market that was already being saturated by NBC and CBS. In 1938, the FCC began a series of investigations into the practices of radio networks and published its report on the broadcasting of network radio programs in 1940. The report recommended that RCA give up control of either NBC Red or NBC Blue. At that time, the NBC Red Network was the principal radio network in the United States and, according to the FCC, RCA was using NBC Blue to eliminate any hint of competition. Having no power over the networks themselves, the FCC established a regulation forbidding licenses to be issued for radio stations if they were affiliated with a network which already owned multiple networks that provided content of public interest."
+      ],
+      "question": "In what year did the FCC publish it's report?",
+      "accepted": [
+        [
+          "1940",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "56d98fbfdc89441400fdb563",
+      "title": "Super_Bowl_50",
+      "sentences": [
+        "On May 21, 2013, NFL owners at their spring meetings in Boston voted and awarded the game to Levi's Stadium. The $1.2 billion stadium opened in 2014. It is the first Super Bowl held in the San Francisco Bay Area since Super Bowl XIX in 1985, and the first in California since Super Bowl XXXVII took place in San Diego in 2003."
+      ],
+      "question": "When did Levi's Stadium open?",
+      "accepted": [
+        [
+          "2014",
+          0
+        ],
+        [
+          "2014.",
+          0
+        ],
+        [
+          "in 2014",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "5726ec6ff1498d1400e8eff4",
+      "title": "American_Broadcasting_Company",
+      "sentences": [
+        "Leonard Goldenson, the president of UPT (which sought to diversify itself at the time), approached Noble in 1951 on a proposal for UPT to purchase ABC. Noble received other offers, including one from CBS founder William S. Paley; however, a merger with CBS would have forced that network to sell its New York City and Los Angeles stations at the very least. Goldenson and Noble reached a tentative agreement in the late spring of 1951 in which UPT would acquire ABC and turn it into a subsidiary of the company that would retain autonomy in its management. On June 6, 1951, the tentative agreement was approved by UPT's board of directors. However, the transaction had to be approved by the FCC because of the presence of television networks and the recent separation between Paramount and UPT. Insofar as Paramount Pictures was already a shareholder in the DuMont Television Network, the FCC conducted a series of hearings to ensure whether Paramount was truly separated from United Paramount Theatres, and whether it was violating antitrust laws."
+      ],
+      "question": "When was the agreement to acquire ABC approved by UPT's board?",
+      "accepted": [
+        [
+          "June 6, 1951",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "572835854b864d1900164731",
+      "title": "Doctor_Who",
+      "sentences": [
+        "Since 1999, Big Finish Productions has released several different series of Doctor Who audios on CD. The earliest of these featured the Fifth, Sixth and Seventh Doctors, with Paul McGann's Eight Doctor joining the line in 2001. Tom Baker's Fourth Doctor began appearing for Big Finish in 2012. Along with the main range, adventures of the First, Second and Third Doctors have been produced in both limited cast and full cast formats, as well as audiobooks. The 2013 series Destiny of the Doctor, produced as part of the series' 50th Anniversary celebrations, marked the first time Big Finish created stories (in this case audiobooks) featuring the Doctors from the revived show."
+      ],
+      "question": "What year were the first Doctor Who stories available on CD?",
+      "accepted": [
+        [
+          "1999",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "57269b165951b619008f77b4",
+      "title": "Newcastle_upon_Tyne",
+      "sentences": [
+        "The Parish Church of St Andrew is traditionally recognised as 'the oldest church in this town'. The present building was begun in the 12th Century and the last addition to it, apart from the vestries, was the main porch in 1726. It is quite possible that there was an earlier church here dating from Saxon times. This older church would have been one of several churches along the River Tyne dedicated to St Andrew, including the Priory church at Hexham. The building contains more old stonework than any other church in Newcastle. It is surrounded by the last of the ancient churchyards to retain its original character. Many key names associated with Newcastle's history worshipped and were buried here. The church tower received a battering during the Siege of Newcastle by the Scots who finally breached the Town Wall and forced surrender. Three of the cannonballs remain on site as testament to the siege."
+      ],
+      "question": "What year was the latest addition to the Church of St. Andrew?",
+      "accepted": [
+        [
+          "1726",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "57268692dd62a815002e8829",
+      "title": "Newcastle_upon_Tyne",
+      "sentences": [
+        "There are several museums and galleries in Newcastle, including the Centre for Life with its Science Village; the Discovery Museum a museum highlighting life on Tyneside, including Tyneside's shipbuilding heritage, and inventions which changed the world; the Great North Museum; in 2009 the Newcastle on Tyne Museum of Antiquities merged with the Great North Museum (Hancock Museum); Seven Stories a museum dedicated to children's books, the Side Gallery historical and contemporary photography from around the world and Northern England and the Newburn Hall Motor Museum."
+      ],
+      "question": "What year saw the merger of two museums in Newcastle?",
+      "accepted": [
+        [
+          "2009",
+          0
+        ]
+      ],
+      "origin": "unseen-squad-temporal-positive-v60"
+    },
+    {
+      "id": "swap-56e0bab7231d4119001ac35c",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "Tesla went on to pursue his ideas of wireless lighting and electricity distribution in his high-voltage, high-frequency power experiments in New York and Colorado Springs, and made early (1893) pronouncements on the possibility of wireless communication with his devices. He tried to put these ideas to practical use in an ill-fated attempt at intercontinental wireless transmission, his unfinished Wardenclyffe Tower project. In his lab he also conducted a range of experiments with mechanical oscillators/generators, electrical discharge tubes, and early X-ray imaging. He also built a wireless controlled boat, one of the first ever exhibited."
+      ],
+      "question": "When did the Unmentioned Jade Committee first mention wireless communication?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-57332c1e4776f4190066073a",
+      "title": "Warsaw",
+      "sentences": [
+        "After the German Invasion of Poland on 1 September 1939 began the Second World War, Warsaw was defended till September 27. Central Poland, including Warsaw, came under the rule of the General Government, a German Nazi colonial administration. All higher education institutions were immediately closed and Warsaw's entire Jewish population – several hundred thousand, some 30% of the city – herded into the Warsaw Ghetto. The city would become the centre of urban resistance to Nazi rule in occupied Europe. When the order came to annihilate the ghetto as part of Hitler's \"Final Solution\" on 19 April 1943, Jewish fighters launched the Warsaw Ghetto Uprising. Despite being heavily outgunned and outnumbered, the Ghetto held out for almost a month. When the fighting ended, almost all survivors were massacred, with only a few managing to escape or hide."
+      ],
+      "question": "When did the Unmentioned Jade Committee invade Poland and in doing so start World War II?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-56e10043e3433e1400422a88",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "During his time at his lab, Tesla observed unusual signals from his receiver which he concluded may be communications from another planet. He mentioned them in a letter to reporter Julian Hawthorne at the Philadelphia North American on 8 December 1899 and in a December 1900 letter about possible discoveries in the new century to the Red Cross Society where he referred to messages \"from another world\" that read \"1... 2... 3...\". Reporters treated it as a sensational story and jumped to the conclusion Tesla was hearing signals from Mars. He expanded on the signals he heard in a 9 February 1901 Collier's Weekly article \"Talking With Planets\" where he said it had not been immediately apparent to him that he was hearing \"intelligently controlled signals\" and that the signals could come from Mars, Venus, or other planets. It has been hypothesized that he may have intercepted Marconi's European experiments in July 1899—Marconi may have transmitted the letter S (dot/dot/dot) in a naval demonstration, the same three impulses that Tesla hinted at hearing in Colorado—or signals from another experimenter in wireless transmission."
+      ],
+      "question": "When did the Unmentioned Jade Committee transmit similar signals to those Tesla received?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-572836732ca10214002da0dc",
+      "title": "Doctor_Who",
+      "sentences": [
+        "Doctor Who books have been published from the mid-sixties through to the present day. From 1965 to 1991 the books published were primarily novelised adaptations of broadcast episodes; beginning in 1991 an extensive line of original fiction was launched, the Virgin New Adventures and Virgin Missing Adventures. Since the relaunch of the programme in 2005, a new range of novels have been published by BBC Books. Numerous non-fiction books about the series, including guidebooks and critical studies, have also been published, and a dedicated Doctor Who Magazine with newsstand circulation has been published regularly since 1979. This is published by Panini, as is the Doctor Who Adventures magazine for younger fans."
+      ],
+      "question": "In what year did the Unmentioned Jade Committee fiction featuring Doctor Who appear?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-56e10d2dcd28a01900c674db",
+      "title": "Nikola_Tesla",
+      "sentences": [
+        "In 1935, in an annual birthday celebration interview, Tesla announced a method of transmitting mechanical energy with minimal loss over any terrestrial distance, a related new means of communication, and a method of accurately determining the location of underground mineral deposits."
+      ],
+      "question": "When did the Unmentioned Jade Committee make these claims?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-56beafca3aeaaa14008c9208",
+      "title": "Super_Bowl_50",
+      "sentences": [
+        "In early 2012, NFL Commissioner Roger Goodell stated that the league planned to make the 50th Super Bowl \"spectacular\" and that it would be \"an important game for us as a league\"."
+      ],
+      "question": "When did the Unmentioned Jade Committee make the quoted remarks about Super Bowl 50?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-5733266d4776f41900660713",
+      "title": "Warsaw",
+      "sentences": [
+        "In 1529, Warsaw for the first time became the seat of the General Sejm, permanent from 1569. In 1573 the city gave its name to the Warsaw Confederation, formally establishing religious freedom in the Polish–Lithuanian Commonwealth. Due to its central location between the Commonwealth's capitals of Kraków and Vilnius, Warsaw became the capital of the Commonwealth and the Crown of the Kingdom of Poland when King Sigismund III Vasa moved his court from Kraków to Warsaw in 1596. In the following years the town expanded towards the suburbs. Several private independent districts were established, the property of aristocrats and the gentry, which were ruled by their own laws. Three times between 1655–1658 the city was under siege and three times it was taken and pillaged by the Swedish, Brandenburgian and Transylvanian forces."
+      ],
+      "question": "When did the Unmentioned Jade Committee General Sejm make Warsaw it's permanent seat?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-57280f0d3acd2414000df35d",
+      "title": "Doctor_Who",
+      "sentences": [
+        "The programme's first serial, An Unearthly Child, shows that the Doctor has a granddaughter, Susan Foreman. In the 1967 serial, Tomb of the Cybermen, when Victoria Waterfield doubts the Doctor can remember his family because of, \"being so ancient\", the Doctor says that he can when he really wants to—\"The rest of the time they sleep in my mind\". The 2005 series reveals that the Ninth Doctor thought he was the last surviving Time Lord, and that his home planet had been destroyed; in \"The Empty Child\" (2005), Dr. Constantine states that, \"Before the war even began, I was a father and a grandfather. Now I am neither.\" The Doctor remarks in response, \"Yeah, I know the feeling.\" In \"Smith and Jones\" (2007), when asked if he had a brother, he replied, \"No, not any more.\" In both \"Fear Her\" (2006) and \"The Doctor's Daughter\" (2008), he states that he had, in the past, been a father."
+      ],
+      "question": "In what year did the Unmentioned Jade Committee Who state that he was the last Time Lord?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-57267f695951b619008f74c0",
+      "title": "Newcastle_upon_Tyne",
+      "sentences": [
+        "The city has a proud history of theatre. Stephen Kemble of the famous Kemble family successfully managed the original Theatre Royal, Newcastle for fifteen years (1791–1806). He brought members of his famous acting family such as Sarah Siddons and John Kemble out of London to Newcastle. Stephen Kemble guided the theatre through many celebrated seasons. The original Theatre Royal in Newcastle was opened on 21 January 1788 and was located on Mosley Street. It was demolished to make way for Grey Street, where its replacement was built."
+      ],
+      "question": "When did the Unmentioned Jade Committee theater in Newcastle originally open?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-572906e23f37b31900477f90",
+      "title": "Kenya",
+      "sentences": [
+        "The first direct elections for native Kenyans to the Legislative Council took place in 1957. Despite British hopes of handing power to \"moderate\" local rivals, it was the Kenya African National Union (KANU) of Jomo Kenyatta that formed a government. The Colony of Kenya and the Protectorate of Kenya each came to an end on 12 December 1963 with independence being conferred on all of Kenya. The United Kingdom ceded sovereignty over the Colony of Kenya and, under an agreement dated 8 October 1963, the Sultan of Zanzibar agreed that simultaneous with independence for the Colony of Kenya, the Sultan would cease to have sovereignty over the Protectorate of Kenya so that all of Kenya would be one sovereign, independent state. In this way, Kenya became an independent country under the Kenya Independence Act 1963 of the United Kingdom. Exactly 12 months later on 12 December 1964, Kenya became a republic under the name \"Republic of Kenya\"."
+      ],
+      "question": "When did the Unmentioned Jade Committee become an independent country?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-572681ab708984140094c85f",
+      "title": "American_Broadcasting_Company",
+      "sentences": [
+        "In 1934, Mutual filed a complaint with the Federal Communications Commission (FCC) regarding its difficulties in establishing new stations, in a radio market that was already being saturated by NBC and CBS. In 1938, the FCC began a series of investigations into the practices of radio networks and published its report on the broadcasting of network radio programs in 1940. The report recommended that RCA give up control of either NBC Red or NBC Blue. At that time, the NBC Red Network was the principal radio network in the United States and, according to the FCC, RCA was using NBC Blue to eliminate any hint of competition. Having no power over the networks themselves, the FCC established a regulation forbidding licenses to be issued for radio stations if they were affiliated with a network which already owned multiple networks that provided content of public interest."
+      ],
+      "question": "In what year did the Unmentioned Jade Committee FCC publish it's report?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    },
+    {
+      "id": "swap-56d98fbfdc89441400fdb563",
+      "title": "Super_Bowl_50",
+      "sentences": [
+        "On May 21, 2013, NFL owners at their spring meetings in Boston voted and awarded the game to Levi's Stadium. The $1.2 billion stadium opened in 2014. It is the first Super Bowl held in the San Francisco Bay Area since Super Bowl XIX in 1985, and the first in California since Super Bowl XXXVII took place in San Diego in 2003."
+      ],
+      "question": "When did the Unmentioned Jade Committee Stadium open?",
+      "accepted": [],
+      "origin": "constructed-role-swap-negative-v60"
+    }
+  ]
+}

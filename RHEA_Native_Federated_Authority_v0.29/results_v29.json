@@ -1,0 +1,344 @@
+{
+  "checks": [
+    {
+      "name": "independently initialized receiver processes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/A/0 observe",
+      "passed": true,
+      "detail": "observe"
+    },
+    {
+      "name": "R2/A/0 observe",
+      "passed": true,
+      "detail": "observe"
+    },
+    {
+      "name": "first source root exact native agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/B/0 duplicate",
+      "passed": true,
+      "detail": "duplicate"
+    },
+    {
+      "name": "origin replay over alternate authenticated route does not mutate RUM state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/A/0 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "old transport rejected after process recovery",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R2/A/1 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "R1/B/1 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "R1/A/1 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "R1/A/1 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "R1/A/1 observe",
+      "passed": true,
+      "detail": "observe"
+    },
+    {
+      "name": "R2/A/1 observe",
+      "passed": true,
+      "detail": "observe"
+    },
+    {
+      "name": "both native parent contexts integrate two roots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/A/2 correct",
+      "passed": true,
+      "detail": "correct"
+    },
+    {
+      "name": "correction reconciles local and native parent without new observation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/A/3 withdraw",
+      "passed": true,
+      "detail": "withdraw"
+    },
+    {
+      "name": "withdrawal invalidates local and ancestor support",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R2/B/0 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "offline gap does not consume channel or source sequence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R2/B/0 correct",
+      "passed": true,
+      "detail": "correct"
+    },
+    {
+      "name": "R2/B/1 withdraw",
+      "passed": true,
+      "detail": "withdraw"
+    },
+    {
+      "name": "ordered catch-up converges to same native state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all corrected contexts remain held",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unrelated context untouched across federation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/B/1 duplicate",
+      "passed": true,
+      "detail": "duplicate"
+    },
+    {
+      "name": "old observation over new relay cannot resurrect withdrawn evidence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/A/4 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "withdrawn original identity cannot be re-admitted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/B/2 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "source-authorized withdrawal cannot revoke another source root",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "before_commit actual abrupt receiver termination",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "precommit termination restores old native and sequence state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/B/2 observe",
+      "passed": true,
+      "detail": "observe"
+    },
+    {
+      "name": "precommit retry applies event once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "after_commit actual abrupt receiver termination",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "name": "postcommit termination restores new native and sequence state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R1/B/3 rejected",
+      "passed": true,
+      "detail": "rejected"
+    },
+    {
+      "name": "postcommit replay cannot duplicate accepted observation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "recovery with altered provisioned authorization rejected",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "authenticated_receipts": 41,
+  "worker_process_calls": 27,
+  "post_revocation_R1": {
+    "pid": 126,
+    "result": "withdraw",
+    "local": {
+      "psi": 0.425,
+      "phi": 0.2125,
+      "delta": 0.425,
+      "trust": 0.72,
+      "entropy": 0.425,
+      "mu": 0.4,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.707025,
+      "pmr_count": 3,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "parent": {
+      "psi": 0.425,
+      "phi": 0.2125,
+      "delta": 0.425,
+      "trust": 0.72,
+      "entropy": 0.425,
+      "mu": 0.4,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.707025,
+      "pmr_count": 1,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "unrelated": {
+      "psi": 0.17,
+      "phi": 0.085,
+      "delta": 0.17,
+      "trust": 0.87,
+      "entropy": 0.17,
+      "mu": 0.25,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.346884,
+      "pmr_count": 1,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "count": 1,
+    "parent_count": 1,
+    "roots": [
+      "4ae3a1ed3b9a96d7d2bf9c2b26c608475f61d935af4a5bfcea42de4ec69799c7"
+    ],
+    "held": [
+      "local",
+      "parent",
+      "unrelated"
+    ],
+    "archives": 4,
+    "hop": {
+      "A": 4,
+      "B": 1
+    },
+    "source": {
+      "source": 4,
+      "other": 0
+    },
+    "revision": 7
+  },
+  "post_revocation_R2": {
+    "pid": 153,
+    "result": "withdraw",
+    "local": {
+      "psi": 0.425,
+      "phi": 0.2125,
+      "delta": 0.425,
+      "trust": 0.72,
+      "entropy": 0.425,
+      "mu": 0.4,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.707025,
+      "pmr_count": 3,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "parent": {
+      "psi": 0.425,
+      "phi": 0.2125,
+      "delta": 0.425,
+      "trust": 0.72,
+      "entropy": 0.425,
+      "mu": 0.4,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.707025,
+      "pmr_count": 1,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "unrelated": {
+      "psi": 0.17,
+      "phi": 0.085,
+      "delta": 0.17,
+      "trust": 0.87,
+      "entropy": 0.17,
+      "mu": 0.25,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.346884,
+      "pmr_count": 1,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "count": 1,
+    "parent_count": 1,
+    "roots": [
+      "4ae3a1ed3b9a96d7d2bf9c2b26c608475f61d935af4a5bfcea42de4ec69799c7"
+    ],
+    "held": [
+      "local",
+      "parent",
+      "unrelated"
+    ],
+    "archives": 4,
+    "hop": {
+      "A": 2,
+      "B": 2
+    },
+    "source": {
+      "source": 4,
+      "other": 0
+    },
+    "revision": 6
+  },
+  "notes": "local process federation, symmetric trusted provisioner, no distributed consensus"
+}

@@ -1,0 +1,40 @@
+{
+  "total_audit_decision_receipts": 4718,
+  "controller_receipts": 5,
+  "verified_receipts": 4723,
+  "tamper_and_associated_data_rejections": 3,
+  "modes": {
+    "development": {
+      "records": 138,
+      "before_correct": 120,
+      "after_correct": 138,
+      "changed": 18,
+      "new_unsupported": 0
+    },
+    "regression": {
+      "records": 4518,
+      "before_correct": 3539,
+      "after_correct": 3539,
+      "changed": 0,
+      "new_unsupported": 0
+    },
+    "exposed_holdout": {
+      "records": 37,
+      "before_correct": 13,
+      "after_correct": 13,
+      "changed": 0,
+      "new_unsupported": 0
+    },
+    "exposed_natural": {
+      "records": 25,
+      "before_correct": 12,
+      "after_correct": 12,
+      "changed": 0,
+      "new_unsupported": 0
+    }
+  },
+  "semantic_code_sha256": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+  "inherited_coverage": 4518,
+  "inherited_new_unsupported": 0,
+  "status": "verified"
+}

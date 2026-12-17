@@ -1,0 +1,5076 @@
+{
+  "payload": {
+    "version": "0.62",
+    "method": "grounded-multi-role-layout-induction",
+    "predecessor": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "training_hash": "c88b1f614b75a1e54596d8a1c705d76fc9d2c61594552b2d9979d1e4c26f90ae",
+    "training_examples": 68,
+    "rules": [
+      {
+        "id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+        "source_pattern": [
+          "on",
+          "$time",
+          ",",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-front-on-0",
+          "train-front-on-1",
+          "train-front-on-2"
+        ],
+        "support_hashes": [
+          "bf6933b7806deb16232f25f9336492927778531948486b74c55f38658878e80a",
+          "8d1575a697253451b6a534999af5f72d96a46e84a778eb50706119e0359ada11",
+          "4e5c2aa9855ad19c16e834159a3bcedf27e9863e87dd84400b1034133cb796df"
+        ],
+        "source_hashes": [
+          "4fff40409d138b94e7a31dd1d61562ced3d5fc2280e3814818c01678861f8ced",
+          "8786b017be6bb54faa7162db4c7f7074d9676619ca719348d24e633b4c993e37",
+          "69ba7cb4b77a843a5eef2057b375c610e4ac03fe2f3f221c37e068c21e26a937"
+        ],
+        "role_diversity": {
+          "time": 3,
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "b800c70856727fed6230435249e37b4205a717b4dacbc4763fe225fdaaf36401"
+        ],
+        "admission_parent_roots": [
+          "b800c70856727fed6230435249e37b4205a717b4dacbc4763fe225fdaaf36401"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+        "source_pattern": [
+          "in",
+          "$time",
+          ",",
+          "$actor",
+          "had",
+          "$predicate",
+          "$patient"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-front-had-0",
+          "train-front-had-1",
+          "train-front-had-2"
+        ],
+        "support_hashes": [
+          "e0189ae2808bd431f77b4804add87c28457a9c32aee5cbec71b2e82cf5bd3a61",
+          "4f5bb5f161af0e96655297eb4fb8aaed8da6841e393626970298e945b0d3b233",
+          "e81fc2f89b449477a4241ed5b2e644076d5b468100d2b9eca7416460036b5694"
+        ],
+        "source_hashes": [
+          "b7cc9cf4850729d1a94fad898d2c80180fea7393137468e776842684db036e22",
+          "933fdb26dc7a9c9b0aacbdca1ce72f495734fe4ca12020c3031688f920cc4e1d",
+          "e792272b3c1d48c4f364ea81acfb619a74143252e36845eb1fe3e9b9620e98c8"
+        ],
+        "role_diversity": {
+          "time": 3,
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "5a16dbfb93e9192b712c73cf9c6c9b6cf79e337184c655573d79338f626aaff8"
+        ],
+        "admission_parent_roots": [
+          "5a16dbfb93e9192b712c73cf9c6c9b6cf79e337184c655573d79338f626aaff8"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "0667142048e083c60ab5dab37288baa98150d66dc9f11c9f19f89d11f4da2e57",
+        "source_pattern": [
+          "during",
+          "$time",
+          ",",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-front-during-0",
+          "train-front-during-1",
+          "train-front-during-2"
+        ],
+        "support_hashes": [
+          "7757886047496d8f945211c7fb438b82425e45f55196df2cdd2a7b877205444b",
+          "099260c932f1e2a4cd41e58930f0e823b5e4ac15e0f1c98ce71fb869358872b4",
+          "83eb462e0d3fa6e774df8a53c17a3116d6853275a99762fd5e989dd50624bc9b"
+        ],
+        "source_hashes": [
+          "8f69d69dbd703f212129c6ef268f48351f7f9010de5906d93931d83766b9bd97",
+          "3e1508869cb2497d6df435f136fde5bec2ff7518a26ae8b1e261d590bc391e9f",
+          "49abc27407ec492150825b8b7f18130dac31706ccb1daaa9cb59df54a50109d0"
+        ],
+        "role_diversity": {
+          "time": 3,
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "a6460ccb90938cbaf394279654861a88444ce4e5f9a6b3133c080c87303ddf6f"
+        ],
+        "admission_parent_roots": [
+          "a6460ccb90938cbaf394279654861a88444ce4e5f9a6b3133c080c87303ddf6f"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "0b70c947dd290f7ce5aa3a232ee017abe1d715584f04fbe33c6955f1d92601e2",
+        "source_pattern": [
+          "$actor",
+          "had",
+          "$predicate",
+          "$patient",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-active-had-0",
+          "train-active-had-1",
+          "train-active-had-2"
+        ],
+        "support_hashes": [
+          "8f132c6b7f4eb7bf8cbb7ada19c526fcfabdb1305d9c1ae01069cefb58c4dbf4",
+          "8fe8c568c6ed14eda0169bd199a762ef57bd41ee0fa5dd66bc2feae426ffc0bb",
+          "2250f70f0f673035feda1d83070fb61f03dddcbda48a0be403a9c887f864909c"
+        ],
+        "source_hashes": [
+          "0bf550cb8cee7c132a40aa82ec5f1eca444f1036f1f2d8e037e809e693f4ff1d",
+          "9cb74fcd7a2de2ab28333d3b8f711c07132bde9358928e9de5e1f4c817ce2561",
+          "af9ac61a56d65a37e049fa20be401eefc053669fdfbcb6a7383acb80fadbc09a"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "48bd922227db335d19b658920e1c9b23f20aceaedf7e9491e92ec405f11d29a0"
+        ],
+        "admission_parent_roots": [
+          "48bd922227db335d19b658920e1c9b23f20aceaedf7e9491e92ec405f11d29a0"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "0c14a2af1a4bc77cd497bc971990ad1f750585a31bf2872ebb92845c44e61b5d",
+        "source_pattern": [
+          "$actor",
+          "thoroughly",
+          "$predicate",
+          "$patient",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "lifecycle-train-active-0",
+          "lifecycle-train-active-1"
+        ],
+        "support_hashes": [
+          "067330522a595a54fe6421a9e295a5011bfc9d4ff52fd8630e23533d65c61093",
+          "e5c071a8dbd2757f8bb78d754904464329e89adc9c501e4e63d41eeefbc4bd6c"
+        ],
+        "source_hashes": [
+          "d64753708861e4e605f4a7cb03881a00c7b0ce4b60d5776b6b70cd19b4ff2e18",
+          "27f243ff6be750bbf5a8012abe51f223be35821fdff39d8c748c72673f16bd28"
+        ],
+        "role_diversity": {
+          "actor": 2,
+          "predicate": 2,
+          "patient": 2,
+          "time": 2
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "4f91514ed35c263bb255518dc87816ea222f1eacd178377a431fd01ea7367d96"
+        ],
+        "admission_parent_roots": [
+          "4f91514ed35c263bb255518dc87816ea222f1eacd178377a431fd01ea7367d96"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "11fb27e75dd980edefb4d9347c2161a34a1b33a23e83e9a5148854f2a93e822c",
+        "source_pattern": [
+          "$patient",
+          "was",
+          "officially",
+          "$predicate",
+          "by",
+          "$actor",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate",
+          "by",
+          "$actor"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-by-official-0",
+          "train-passive-by-official-1",
+          "train-passive-by-official-2"
+        ],
+        "support_hashes": [
+          "23e00f1db4ad2ebacff36c6c3caffaf0a4c1afc5446c7cc2a2a3cd36c881f317",
+          "3d847a60a579e9576191566ff2dde3392a814662bba813c0f1883893a7110544",
+          "40c571b4f8bf7197a073dffb3823738a247486b433a744424347d7181dc30d14"
+        ],
+        "source_hashes": [
+          "31b9db52b35767deae9c041b30de19c75bb75b5e341d0025ee61d8b5144a149e",
+          "0b308bf0390aca1c608ec612d44c0b69a4bbd0fdb6d58723def131fcf0ae6b3b",
+          "e38348cc0bdd958c8879ec0c3b2ed7f94fe6861ca7763b9b1ca3cc839799dbf7"
+        ],
+        "role_diversity": {
+          "patient": 3,
+          "predicate": 3,
+          "actor": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "bda4f55e75a4c427b05fd9027afc5aca5b547edc5323d469d984d5513d84866d"
+        ],
+        "admission_parent_roots": [
+          "bda4f55e75a4c427b05fd9027afc5aca5b547edc5323d469d984d5513d84866d"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "2002920d99b22b9d03ca9fa238af58df6b169679f88c1fda7b817303bb2a0514",
+        "source_pattern": [
+          "$actor",
+          "had",
+          "$predicate",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-intransitive-had-0",
+          "train-intransitive-had-1",
+          "train-intransitive-had-2"
+        ],
+        "support_hashes": [
+          "b6713d77072670b5c8cca4ae10e9b5a3f4949e54a5b2915134ee0c8642f28efa",
+          "b7264adeff7e2bb39858f667569979686ff9ea059433701fa44425942b3df04d",
+          "141d4a06b685877cc44c61c73f23afb80bec11deaf4064d9fc53f9fd9eee02ea"
+        ],
+        "source_hashes": [
+          "2aa56887574ce15f130b0e8bd7bc75f1397a5735b601ca42db950c0872a44304",
+          "0fe9d2ff14c521cb833f599c7de4b82625354f9c045e2aaa72cf7db5a0d573ba",
+          "ac299705ec3ca4f9f27fb011b4bbf4521527a6d9be7dc5a7aafebd5c46c3f86b"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "495f2b316d52d9e133111557ad72087967dbcc2e121054579313f0153b0240d8"
+        ],
+        "admission_parent_roots": [
+          "495f2b316d52d9e133111557ad72087967dbcc2e121054579313f0153b0240d8"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "3ec43af418e7ee1ab83a3c27098694ddff14a39bfdc2abeebb631c06cbbd8253",
+        "source_pattern": [
+          "$actor",
+          "initially",
+          "$predicate",
+          "$patient",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-active-initial-0",
+          "train-active-initial-1",
+          "train-active-initial-2"
+        ],
+        "support_hashes": [
+          "368ff65dfaa5b8a7dbb3125afd4f82154617bfc3864b31ad7bb2d09337dcc864",
+          "46bbdd43757c4a0a9b8521cea4f079103cdf28d49ca98bbeac88036a7216df1e",
+          "81c84a17008135782ed88d0a4e94b24060c0b97f58b93e0969e9593689afa339"
+        ],
+        "source_hashes": [
+          "20475ecac93da134d441feaa93a6ea5d1bca4f60dd016820f394c423ce64f596",
+          "6850e6922e4eb262a68ba6c7a29251fa4a522dd0a72d772926b8a5e891b46f85",
+          "574b70c7f0426a604007dd9f69c680089070060c78e843d14f128611f79ba99c"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "e0c3fc737f918e181a9d454bb7a492eb5613a87ca8886acb68197c4921902196"
+        ],
+        "admission_parent_roots": [
+          "e0c3fc737f918e181a9d454bb7a492eb5613a87ca8886acb68197c4921902196"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "4376ed50bfa72b9d4052479b4cfe8510e25fb9782b90654b42e297e01c66071b",
+        "source_pattern": [
+          "$patient",
+          "was",
+          "$predicate",
+          "by",
+          "$actor",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate",
+          "by",
+          "$actor"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-by-0",
+          "train-passive-by-1",
+          "train-passive-by-2"
+        ],
+        "support_hashes": [
+          "565a21a34ca2e01b642cf19aeb6f83836d42fe50f04152c9d6854a3d6099f2ae",
+          "0b90f2e8f1004e9132207a7768c7f457af99a44526bc27f882919a9d998effc8",
+          "df251b4a361dedf7d9287fddba133e3061175b21da16006c95e218f04075afb7"
+        ],
+        "source_hashes": [
+          "4b6d8b65ba4d07d9bf1198327ef081e4164fd6494fecf39c0aa461f26dc6fc81",
+          "6d193cbf1b6249b5f7a7c386a98ce21e7dfffa1b6b59492df189a6a1ff044193",
+          "190b1de727a0ef0bcf92c33705be5283b1ad93deb0e39d187cd448381b917289"
+        ],
+        "role_diversity": {
+          "patient": 3,
+          "predicate": 3,
+          "actor": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "e1c63fa8211e9d6c795e611f63f9796fb24c57f537d02e1aebc7d5aadb3e7af9"
+        ],
+        "admission_parent_roots": [
+          "e1c63fa8211e9d6c795e611f63f9796fb24c57f537d02e1aebc7d5aadb3e7af9"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "4550cf60dcaf480222e3f720b4e1935ddc2c55d97fb903415b9000faad270e31",
+        "source_pattern": [
+          "$patient",
+          "was",
+          "ultimately",
+          "$predicate",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-ultimate-0",
+          "train-passive-ultimate-1",
+          "train-passive-ultimate-2"
+        ],
+        "support_hashes": [
+          "cbea5ce5bd95701e1cf750d659692ada3e9044e60eee9cad085610cfbac8259b",
+          "05cf12b8b701f0bb5bb553788ce6d97e6fc5f10c30a134482ba453d00b7a03b3",
+          "42ea3009eafbb8873cd0160a7617525807f2b400981f6aa2efc4dbb7f2172b00"
+        ],
+        "source_hashes": [
+          "eb2691be17576523b9b8d1d096c76ba8b1c8dc5d2461113a18c51999a0fd4085",
+          "7d226aa211ad8a9035ed01a421d514b4c94d89b956c86924bd7e58094ed8a94d",
+          "5ba37baa8b724ac70cc7217b2fff090b005572469c5fcbe0601aae07cd224b91"
+        ],
+        "role_diversity": {
+          "patient": 3,
+          "predicate": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "634d337b71ca8eaa66913fae4e25f5dac035613a6a7580701e509888e56347a6"
+        ],
+        "admission_parent_roots": [
+          "634d337b71ca8eaa66913fae4e25f5dac035613a6a7580701e509888e56347a6"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "49bdf665121f16dd6a4c3edd635b75c7031d4cb8669885be797eed24075339cc",
+        "source_pattern": [
+          "$actor",
+          "$predicate",
+          "$patient",
+          "during",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-active-during-0",
+          "train-active-during-1",
+          "train-active-during-2"
+        ],
+        "support_hashes": [
+          "ce0656bc89ad568842ebeee57405bdda064ef4220e99b37c2981009ec58dd134",
+          "4d95f0828dc045e1a58589e9139e51744b48705f70267dc9dc234c6958dbcbef",
+          "6c8f436ad72108d57c983a83819607de7b82e0fc53d49967c0d90975383c82bb"
+        ],
+        "source_hashes": [
+          "ab07c29b454c3d1368158db52ecefd73bc244f97462b42a29cdae4c59ca9dfab",
+          "267f425303599a96f7475b534773c00d91f97dc685d28721d5f3992851d89c18",
+          "fbf795b3feb4d6fcce9afaee3bab6d25958a1c8b56224f49a740a8dc05dd4a14"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "98091f896fde085833da2c7741c5810e49bd2f29b3499d880db87bd4d650701f"
+        ],
+        "admission_parent_roots": [
+          "98091f896fde085833da2c7741c5810e49bd2f29b3499d880db87bd4d650701f"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "660e6d5149301584c03aa510f83d99eaba2d579f3295a786a7a284b78ae2f2c8",
+        "source_pattern": [
+          "$actor",
+          "officially",
+          "$predicate",
+          "$patient",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-active-official-0",
+          "train-active-official-1",
+          "train-active-official-2"
+        ],
+        "support_hashes": [
+          "f85149fb7c9e268366f0c2ed5a01bbf35f05cb71159b22c050022182e014438d",
+          "5ec25c8e5e27ba23b5e083fbcb25fa1f82cfc04b54de7b996d69f60700b8a5a4",
+          "bf0e72d917edb8cf00f48ba349a487a6fed8df89d2af0966f256f807522ad274"
+        ],
+        "source_hashes": [
+          "91cd27ea7a74c6c43ab5906899aead0bc6dd1c96db0fcc2816ab5d0bf24dc892",
+          "494563f2361ad65aa0cfee2710f6edb30f7ad911b685b40188a8ba1ba58cdb37",
+          "aba1ef81e842f4e3efbb6f345567a8e514011a8c526f2fa141e58e60710a03fc"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "7a71e6f2d5eaa30d9d94c1d0da8f1f67fb2a8a5e6edd4745a02ddf6f20111e15"
+        ],
+        "admission_parent_roots": [
+          "7a71e6f2d5eaa30d9d94c1d0da8f1f67fb2a8a5e6edd4745a02ddf6f20111e15"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+        "source_pattern": [
+          "$actor",
+          "$predicate",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-intransitive-0",
+          "train-intransitive-1",
+          "train-intransitive-2"
+        ],
+        "support_hashes": [
+          "0634d54d23e3bc9fbe39768ea38e66f73130f29468f119e9d9969adfbe549b0a",
+          "95ccca1111f3f8d856c320b575c755fded784ed572616966535fd53a4d64647b",
+          "cac9a6f84b897962fb111adb2d6089b4dcda6be380e1724193c913c84f07d35f"
+        ],
+        "source_hashes": [
+          "1be2e3ed8036cdd63fd77a8b3d0f39c5549231198ea067e96e4f38689667f3c8",
+          "74c3f597a1ad200407c1b6445ef960329dc345eb77f9f12ef45b25ae4c2b0881",
+          "29c6c13e49faa81a683282953208579968be224b25950ecf950370df97517476"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "80c1a360cb5030f736bf7117d32d2161602aec5c3d2ad67d48c50fbec81d3f45"
+        ],
+        "admission_parent_roots": [
+          "80c1a360cb5030f736bf7117d32d2161602aec5c3d2ad67d48c50fbec81d3f45"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "ade8bfe2826976ec36bfe4dabfba06dcdf26be52c45329f4a6bcf6b1fb5d24b1",
+        "source_pattern": [
+          "in",
+          "$time",
+          ",",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-front-in-0",
+          "train-front-in-1",
+          "train-front-in-2"
+        ],
+        "support_hashes": [
+          "78b3dc8e2057be7c64d29abf2bf99a7c1536de579f90a0e39a3da89ddb538048",
+          "24c6ea8a438391939046b0c34b9e5fc779c3662336bd21eb444b87b32acb0a2c",
+          "4f5aeefb631f2ad9334c371836e0254a024da33e06d3cf6bc1677b156dd59dee"
+        ],
+        "source_hashes": [
+          "fb445412510ef81ba793e6653a08974fbdb32be9bdbe6eaaccc167a2fa887d69",
+          "1349c43cd971396ae27900deb48062f1f389af1f2c1c58de01c247e8575519a0",
+          "62f33451a6f4df03ef38020ef4d1082718f9797e9032de4b95f766c157cc4df5"
+        ],
+        "role_diversity": {
+          "time": 3,
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "092d586f684bfc3f01e71ae41d5572c207a060d2057d636c9c860ec832f72933"
+        ],
+        "admission_parent_roots": [
+          "092d586f684bfc3f01e71ae41d5572c207a060d2057d636c9c860ec832f72933"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "b1a0fd3792d638732e852d5b1a731ca887a5332a63e258b1ed950f7331657b38",
+        "source_pattern": [
+          "$patient",
+          "was",
+          "$predicate",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-0",
+          "train-passive-1",
+          "train-passive-2"
+        ],
+        "support_hashes": [
+          "7fe25488cbd6a1090dc27d25b6984da5be829ae790b6a0f794a2087c5635c7ba",
+          "5d770a7c6b7ad9359befaffa6a42f2f039d76d3f334240c597f9aacb3a4dd06b",
+          "6a095aa75bbfa129a63c9a0ecf9e8b57615031148579f79aa62c9d218b4b8b4a"
+        ],
+        "source_hashes": [
+          "6a4e099d6b322ccfcc56f1d27d31d4e550e771e41d24d7b333e2e0b1e639aa2e",
+          "02544f48e97c64a95b467c52985a4ae8b6fb49b70378ad5ecedfe19f17e6bfa6",
+          "5dc6cb8c1c0e6a8c2f5741a33e726339704197e2e46fa8d558b84cc65ebdf0b2"
+        ],
+        "role_diversity": {
+          "patient": 3,
+          "predicate": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "2d965e54b9eba409272534cd95138795fdc93254cabc2c3ebfe52d209645b83d"
+        ],
+        "admission_parent_roots": [
+          "2d965e54b9eba409272534cd95138795fdc93254cabc2c3ebfe52d209645b83d"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "b277578f42bbf1694d73d65d0a45f3ce56a4fdbbd5aff7cbf7995c29547c15fb",
+        "source_pattern": [
+          "$patient",
+          "had",
+          "been",
+          "$predicate",
+          "by",
+          "$actor",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate",
+          "by",
+          "$actor"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-by-had-0",
+          "train-passive-by-had-1",
+          "train-passive-by-had-2"
+        ],
+        "support_hashes": [
+          "e8bd62c9d219a974e3574b3cf91a37c30013b97c204524de7023a93ca9d281c3",
+          "d0a985ea03342dacdbf2d2d0a87785f79f500ab17f775e2cec384964446f5a5d",
+          "8e872e2e0aae4b8979bf264ac260fd21b5aabc8fa9e99c624113b93189e48af4"
+        ],
+        "source_hashes": [
+          "12360c99bc775f5d8cfd111a4a8a0fa50083cc28ce76ddb28c681af10dfd5440",
+          "c27dca1fea6db3a24efb469553e32ab0d709e9b898405599caa1536fb2aed164",
+          "dbd1ba7a5edefbbc07ef53f98d46393160d8f5c774c3f6825f2c68c6bdd93950"
+        ],
+        "role_diversity": {
+          "patient": 3,
+          "predicate": 3,
+          "actor": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "ada769ca3e3cda542c21515cb4d2387e10f07990f4e21c5040760fc73c5dd958"
+        ],
+        "admission_parent_roots": [
+          "ada769ca3e3cda542c21515cb4d2387e10f07990f4e21c5040760fc73c5dd958"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "b34957734eae60b6ef376f16c3a1139cdb2322d8fd9e9d257f3aa3f3b721c3c8",
+        "source_pattern": [
+          "$actor",
+          "$predicate",
+          "$patient",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-active-0",
+          "train-active-1",
+          "train-active-2"
+        ],
+        "support_hashes": [
+          "84ce30ba966c71d77659cf05321c826464270d16c0a8352c7cf3dc738f735188",
+          "8600e92521f424d5572ff48a5448d11af36c41abaf9d85532277a4ca41ec5a84",
+          "8deb6f45915f5dff61be911f55c4fdd8677fb79dba6146c0e4575f9989b21cee"
+        ],
+        "source_hashes": [
+          "4a1a8f2d5e97024da4eff6146fbc94e536cad7631cc50ba5593c3e87474b72ed",
+          "a32a57e205ae859595c22984a14e1341a43b3d8ba9e3c304561c496145cb5112",
+          "330a007de4f5a29b9b875b06ece9fcadd673a852e6e96f9ea6f73793bfa0eac2"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "37e48c36fdaa47cc94435a69d11dff597a467a68ae97983792cb2116388e8622"
+        ],
+        "admission_parent_roots": [
+          "37e48c36fdaa47cc94435a69d11dff597a467a68ae97983792cb2116388e8622"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "cd5a6a1d34028f7a5eb815eefe0e03513c270dcadccfc908def01cbdb4ceb5f6",
+        "source_pattern": [
+          "$patient",
+          "had",
+          "been",
+          "$predicate",
+          "in",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-had-0",
+          "train-passive-had-1",
+          "train-passive-had-2"
+        ],
+        "support_hashes": [
+          "f7297280bb3439be2189e570c886280f01dd6fe9bebadd544dd6fa7271969163",
+          "729ab9eed53ab02234ac8a22cd6de60e0f219b752b3a006cd221108bba338ac2",
+          "530b6be36ab6ca9e2fb423a085f4929d583862d7d7265b08d6b9968699c1d8e1"
+        ],
+        "source_hashes": [
+          "d5aa23b54b91065ce6735f85740e7fb8fa4dcb9dad4ee9ec5e75da4c0f8c58e7",
+          "56e801160ca821cadf78a01207fb3427e33d523a30b99b8b0c44840694d0b653",
+          "e4722f0ce697594e0f9f2d8859af50e7a10fc319cbe67367eeba57e57408f30a"
+        ],
+        "role_diversity": {
+          "patient": 3,
+          "predicate": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "9191c5aab19817dae4cb35ae89fdf10a824dad7193faae6c62636cfb82aaca49"
+        ],
+        "admission_parent_roots": [
+          "9191c5aab19817dae4cb35ae89fdf10a824dad7193faae6c62636cfb82aaca49"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "ce841c8313889521f244ec1d85da7273b6caebee57215ca7d8ad31f9d619f857",
+        "source_pattern": [
+          "$actor",
+          "$predicate",
+          "$patient",
+          "in",
+          "the",
+          "year",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-active-year-0",
+          "train-active-year-1",
+          "train-active-year-2"
+        ],
+        "support_hashes": [
+          "f0dd763dc0e7b174beb04304d70b9992e16ba85519f32aa5029ef5b918509582",
+          "5112e92c98dd2c3cb588dc6fb570d63ed7316334269957263e7611330cb166d7",
+          "dc70274fdb985eea93df292016b96ae6c0feb53907fc2d97ddb12ed206a129b8"
+        ],
+        "source_hashes": [
+          "d933b6c1dc7f7dec97e18422ac2ed26d05b67722312b03a73d01d4ca9b2e6084",
+          "00bb2e5853a40fa615dc12bc5f7e8ef1995bef58b4e198428ca5b52b9ea7c73a",
+          "3d68a607713d964bbde0a37e3ad6a30134ccfc8e787abd2bba8cfb9ecf55094a"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "f54989ec95ad6fe7aae9441507cf74c236b4506666520c728d19dbc8a403ed5c"
+        ],
+        "admission_parent_roots": [
+          "f54989ec95ad6fe7aae9441507cf74c236b4506666520c728d19dbc8a403ed5c"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "d91c8064be9484256dd1105a3e287762956bcba2bc2ceb8fd9a71a627bd5866a",
+        "source_pattern": [
+          "$patient",
+          "was",
+          "$predicate",
+          "by",
+          "$actor",
+          "on",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate",
+          "by",
+          "$actor"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-by-on-0",
+          "train-passive-by-on-1",
+          "train-passive-by-on-2"
+        ],
+        "support_hashes": [
+          "028a8af7b7fa1a24644f2b99f0fc17c1761efe02c4dda0843bc9e9fb6eb025d7",
+          "094376ca58a2b8405eca5a2403900d4600d68062c43a801a09b854c9d415216c",
+          "920131e9431db646756d49ea697080848d01eecce3e89444e4b50c2959f7cbf9"
+        ],
+        "source_hashes": [
+          "0a7532f943d36c3157eeab182b539fe81620f1ff18509b822a4e282571fad5ee",
+          "d5d799220eef02562deae9190b220c1dd6eef2f145267f34335fcc3a8324e89d",
+          "161ff2ab96da9603199620857292f0c17bd44f3d5eb1a88ad1899fa792737b41"
+        ],
+        "role_diversity": {
+          "patient": 3,
+          "predicate": 3,
+          "actor": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "b675ab115aa335716291f990f0d38db45b032c9365310d8fbbf02e4644008d12"
+        ],
+        "admission_parent_roots": [
+          "b675ab115aa335716291f990f0d38db45b032c9365310d8fbbf02e4644008d12"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "e7a4d33f6a1110ed8ca7c6d1a3f52235705c038aa29b2ad2f552491e84a120cc",
+        "source_pattern": [
+          "$patient",
+          "was",
+          "$predicate",
+          "on",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-on-0",
+          "train-passive-on-1",
+          "train-passive-on-2"
+        ],
+        "support_hashes": [
+          "8318483e2995296580ed8063583aed21bf997b0aa74525ca410d01b020867ba3",
+          "4b69e9ed5590ba00ce6f8332dc447578d9950cf4584ef3f78e54cbe8b4925601",
+          "0320ce586358a1fea504c21989fc99482cf58f5cd7b79c6aca168313b0337125"
+        ],
+        "source_hashes": [
+          "3138d212f93b423289f925267d654f138b085cf4b2f811afceaabf0ed91d8c75",
+          "2f8e58907885b781babaf7385c56b9c173e0b3002cb72f573b28fa0b7858d518",
+          "f5bacc135820c6005244e4ee8ec84213a4bfdb1614b3d266c37365b18931b7f4"
+        ],
+        "role_diversity": {
+          "patient": 3,
+          "predicate": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "96e3695796668ada33b3a6f9671e01a28569d71d5052e708f9db6591f81ec6d5"
+        ],
+        "admission_parent_roots": [
+          "96e3695796668ada33b3a6f9671e01a28569d71d5052e708f9db6591f81ec6d5"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+        "source_pattern": [
+          "$actor",
+          "$predicate",
+          "$patient",
+          "on",
+          "$time"
+        ],
+        "question_pattern": [
+          "when",
+          "did",
+          "$actor",
+          "$predicate",
+          "$patient"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-active-on-0",
+          "train-active-on-1",
+          "train-active-on-2"
+        ],
+        "support_hashes": [
+          "7c58b1f934330343f81465f40d18648863a437f87fb42795fe81f49e6e08d969",
+          "4c305520ee54b36fc2a538825671b7670d6894f270165a28624a0a6856419168",
+          "5a1e3f78b2fe5acd35b234eb40ece6995e9d6c93986b8f2c54ab7853e7000d8f"
+        ],
+        "source_hashes": [
+          "d7a26b74761719f6501cd1dad2e1168705392fa28ac620bf6b94fc4d0f62051b",
+          "c9596e2780e832f372310536151330316baef0a279911f3804341c463cb8e03a",
+          "cc1817dd2c7d7b4a66b0a815722f7e94082b44a65f4c816bad36f8be9a4bd85d"
+        ],
+        "role_diversity": {
+          "actor": 3,
+          "predicate": 3,
+          "patient": 3,
+          "time": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "2f721de0f07a0fe2e3967a696c83166ccc56decf9ae07f469b1ff5895e9317f2"
+        ],
+        "admission_parent_roots": [
+          "2f721de0f07a0fe2e3967a696c83166ccc56decf9ae07f469b1ff5895e9317f2"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      },
+      {
+        "id": "fa2376555452daf42d9ffb6a9850574e746a87ae8bad0a9ebc3fd8fa6e4a416d",
+        "source_pattern": [
+          "in",
+          "$time",
+          ",",
+          "$patient",
+          "was",
+          "$predicate"
+        ],
+        "question_pattern": [
+          "when",
+          "was",
+          "$patient",
+          "$predicate"
+        ],
+        "projection": "time",
+        "support_ids": [
+          "train-passive-front-0",
+          "train-passive-front-1",
+          "train-passive-front-2"
+        ],
+        "support_hashes": [
+          "1b282023a3dff140786210ca377fb5acba5e7d096bdd6e5cc9623545c71962d5",
+          "c053f488d1c13785fd90e8b90d6a23d3ff86161b89afff445d1c15a4f697f14a",
+          "d74f9a6f418b1b17f54375de1a694275150e064a285f1f81071cef9a1ebd9873"
+        ],
+        "source_hashes": [
+          "3e4b1b1e350a699eff43db44cb99725de2f84081bb94c56e53c90f14b9eaae28",
+          "b0607391dc17d5b4836d813889b304f4b19c3e40a000cb274aff87b421d7ce2d",
+          "9353726e2f2cfe39f3e3c129befd5331ec46fe3d9bcc222a5c7393dee5e6f860"
+        ],
+        "role_diversity": {
+          "time": 3,
+          "patient": 3,
+          "predicate": 3
+        },
+        "negative_check": {
+          "records": 111,
+          "sha256": "4b4c8543d01851e908619c55f52e95093c4ad42a3e587824757c20c6803eab0a",
+          "violations": []
+        },
+        "admission_roots": [
+          "bf9d7c632a7b4f9c74ab407b82d31db85ef90ceb5e780be7572464f009fe1f71"
+        ],
+        "admission_parent_roots": [
+          "bf9d7c632a7b4f9c74ab407b82d31db85ef90ceb5e780be7572464f009fe1f71"
+        ],
+        "admission_native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        }
+      }
+    ],
+    "rejected": [],
+    "exact_memory": [
+      {
+        "id": "train-active-0",
+        "source": "Aster Civic Trust restored the east gallery in 1931.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            18,
+            26
+          ],
+          "patient": [
+            27,
+            43
+          ],
+          "time": [
+            47,
+            51
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active"
+      },
+      {
+        "id": "train-active-1",
+        "source": "Kiva Works Council renovated the river archive in 1942.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            19,
+            28
+          ],
+          "patient": [
+            29,
+            46
+          ],
+          "time": [
+            50,
+            54
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active"
+      },
+      {
+        "id": "train-active-2",
+        "source": "Linden Research Society refurbished the stone observatory in 1953.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            24,
+            35
+          ],
+          "patient": [
+            36,
+            57
+          ],
+          "time": [
+            61,
+            65
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active"
+      },
+      {
+        "id": "train-active-had-0",
+        "source": "Aster Civic Trust had restored the east gallery in 1931.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            22,
+            30
+          ],
+          "patient": [
+            31,
+            47
+          ],
+          "time": [
+            51,
+            55
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-had"
+      },
+      {
+        "id": "train-active-had-1",
+        "source": "Kiva Works Council had renovated the river archive in 1942.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            23,
+            32
+          ],
+          "patient": [
+            33,
+            50
+          ],
+          "time": [
+            54,
+            58
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-had"
+      },
+      {
+        "id": "train-active-had-2",
+        "source": "Linden Research Society had refurbished the stone observatory in 1953.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            28,
+            39
+          ],
+          "patient": [
+            40,
+            61
+          ],
+          "time": [
+            65,
+            69
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-had"
+      },
+      {
+        "id": "train-active-official-0",
+        "source": "Aster Civic Trust officially restored the east gallery in 1931.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            29,
+            37
+          ],
+          "patient": [
+            38,
+            54
+          ],
+          "time": [
+            58,
+            62
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-official"
+      },
+      {
+        "id": "train-active-official-1",
+        "source": "Kiva Works Council officially renovated the river archive in 1942.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            30,
+            39
+          ],
+          "patient": [
+            40,
+            57
+          ],
+          "time": [
+            61,
+            65
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-official"
+      },
+      {
+        "id": "train-active-official-2",
+        "source": "Linden Research Society officially refurbished the stone observatory in 1953.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            35,
+            46
+          ],
+          "patient": [
+            47,
+            68
+          ],
+          "time": [
+            72,
+            76
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-official"
+      },
+      {
+        "id": "train-active-initial-0",
+        "source": "Aster Civic Trust initially restored the east gallery in 1931.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            53
+          ],
+          "time": [
+            57,
+            61
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-initial"
+      },
+      {
+        "id": "train-active-initial-1",
+        "source": "Kiva Works Council initially renovated the river archive in 1942.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            29,
+            38
+          ],
+          "patient": [
+            39,
+            56
+          ],
+          "time": [
+            60,
+            64
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-initial"
+      },
+      {
+        "id": "train-active-initial-2",
+        "source": "Linden Research Society initially refurbished the stone observatory in 1953.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            34,
+            45
+          ],
+          "patient": [
+            46,
+            67
+          ],
+          "time": [
+            71,
+            75
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-initial"
+      },
+      {
+        "id": "train-active-year-0",
+        "source": "Aster Civic Trust restored the east gallery in the year 1931.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            18,
+            26
+          ],
+          "patient": [
+            27,
+            43
+          ],
+          "time": [
+            56,
+            60
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-year"
+      },
+      {
+        "id": "train-active-year-1",
+        "source": "Kiva Works Council renovated the river archive in the year 1942.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            19,
+            28
+          ],
+          "patient": [
+            29,
+            46
+          ],
+          "time": [
+            59,
+            63
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-year"
+      },
+      {
+        "id": "train-active-year-2",
+        "source": "Linden Research Society refurbished the stone observatory in the year 1953.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            24,
+            35
+          ],
+          "patient": [
+            36,
+            57
+          ],
+          "time": [
+            70,
+            74
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-year"
+      },
+      {
+        "id": "train-active-during-0",
+        "source": "Aster Civic Trust restored the east gallery during 1931.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            18,
+            26
+          ],
+          "patient": [
+            27,
+            43
+          ],
+          "time": [
+            51,
+            55
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-during"
+      },
+      {
+        "id": "train-active-during-1",
+        "source": "Kiva Works Council renovated the river archive during 1942.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            19,
+            28
+          ],
+          "patient": [
+            29,
+            46
+          ],
+          "time": [
+            54,
+            58
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-during"
+      },
+      {
+        "id": "train-active-during-2",
+        "source": "Linden Research Society refurbished the stone observatory during 1953.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            24,
+            35
+          ],
+          "patient": [
+            36,
+            57
+          ],
+          "time": [
+            65,
+            69
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-during"
+      },
+      {
+        "id": "train-front-in-0",
+        "source": "In 1931, Aster Civic Trust restored the east gallery.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            35
+          ],
+          "patient": [
+            36,
+            52
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-in"
+      },
+      {
+        "id": "train-front-in-1",
+        "source": "In 1942, Kiva Works Council renovated the river archive.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            37
+          ],
+          "patient": [
+            38,
+            55
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-in"
+      },
+      {
+        "id": "train-front-in-2",
+        "source": "In 1953, Linden Research Society refurbished the stone observatory.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            44
+          ],
+          "patient": [
+            45,
+            66
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-in"
+      },
+      {
+        "id": "train-front-during-0",
+        "source": "During 1931, Aster Civic Trust restored the east gallery.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "time": [
+            7,
+            11
+          ],
+          "actor": [
+            13,
+            30
+          ],
+          "predicate": [
+            31,
+            39
+          ],
+          "patient": [
+            40,
+            56
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-during"
+      },
+      {
+        "id": "train-front-during-1",
+        "source": "During 1942, Kiva Works Council renovated the river archive.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "time": [
+            7,
+            11
+          ],
+          "actor": [
+            13,
+            31
+          ],
+          "predicate": [
+            32,
+            41
+          ],
+          "patient": [
+            42,
+            59
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-during"
+      },
+      {
+        "id": "train-front-during-2",
+        "source": "During 1953, Linden Research Society refurbished the stone observatory.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "time": [
+            7,
+            11
+          ],
+          "actor": [
+            13,
+            36
+          ],
+          "predicate": [
+            37,
+            48
+          ],
+          "patient": [
+            49,
+            70
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-during"
+      },
+      {
+        "id": "train-front-had-0",
+        "source": "In 1931, Aster Civic Trust had restored the east gallery.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            31,
+            39
+          ],
+          "patient": [
+            40,
+            56
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-had"
+      },
+      {
+        "id": "train-front-had-1",
+        "source": "In 1942, Kiva Works Council had renovated the river archive.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            32,
+            41
+          ],
+          "patient": [
+            42,
+            59
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-had"
+      },
+      {
+        "id": "train-front-had-2",
+        "source": "In 1953, Linden Research Society had refurbished the stone observatory.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            37,
+            48
+          ],
+          "patient": [
+            49,
+            70
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-had"
+      },
+      {
+        "id": "train-passive-by-0",
+        "source": "the east gallery was restored by Aster Civic Trust in 1931.",
+        "question": "When was the east gallery restored by Aster Civic Trust?",
+        "source_roles": {
+          "patient": [
+            0,
+            16
+          ],
+          "predicate": [
+            21,
+            29
+          ],
+          "actor": [
+            33,
+            50
+          ],
+          "time": [
+            54,
+            58
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ],
+          "actor": [
+            38,
+            55
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by"
+      },
+      {
+        "id": "train-passive-by-1",
+        "source": "the river archive was renovated by Kiva Works Council in 1942.",
+        "question": "When was the river archive renovated by Kiva Works Council?",
+        "source_roles": {
+          "patient": [
+            0,
+            17
+          ],
+          "predicate": [
+            22,
+            31
+          ],
+          "actor": [
+            35,
+            53
+          ],
+          "time": [
+            57,
+            61
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ],
+          "actor": [
+            40,
+            58
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by"
+      },
+      {
+        "id": "train-passive-by-2",
+        "source": "the stone observatory was refurbished by Linden Research Society in 1953.",
+        "question": "When was the stone observatory refurbished by Linden Research Society?",
+        "source_roles": {
+          "patient": [
+            0,
+            21
+          ],
+          "predicate": [
+            26,
+            37
+          ],
+          "actor": [
+            41,
+            64
+          ],
+          "time": [
+            68,
+            72
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ],
+          "actor": [
+            46,
+            69
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by"
+      },
+      {
+        "id": "train-passive-by-had-0",
+        "source": "the east gallery had been restored by Aster Civic Trust in 1931.",
+        "question": "When was the east gallery restored by Aster Civic Trust?",
+        "source_roles": {
+          "patient": [
+            0,
+            16
+          ],
+          "predicate": [
+            26,
+            34
+          ],
+          "actor": [
+            38,
+            55
+          ],
+          "time": [
+            59,
+            63
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ],
+          "actor": [
+            38,
+            55
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-had"
+      },
+      {
+        "id": "train-passive-by-had-1",
+        "source": "the river archive had been renovated by Kiva Works Council in 1942.",
+        "question": "When was the river archive renovated by Kiva Works Council?",
+        "source_roles": {
+          "patient": [
+            0,
+            17
+          ],
+          "predicate": [
+            27,
+            36
+          ],
+          "actor": [
+            40,
+            58
+          ],
+          "time": [
+            62,
+            66
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ],
+          "actor": [
+            40,
+            58
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-had"
+      },
+      {
+        "id": "train-passive-by-had-2",
+        "source": "the stone observatory had been refurbished by Linden Research Society in 1953.",
+        "question": "When was the stone observatory refurbished by Linden Research Society?",
+        "source_roles": {
+          "patient": [
+            0,
+            21
+          ],
+          "predicate": [
+            31,
+            42
+          ],
+          "actor": [
+            46,
+            69
+          ],
+          "time": [
+            73,
+            77
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ],
+          "actor": [
+            46,
+            69
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-had"
+      },
+      {
+        "id": "train-passive-by-official-0",
+        "source": "the east gallery was officially restored by Aster Civic Trust in 1931.",
+        "question": "When was the east gallery restored by Aster Civic Trust?",
+        "source_roles": {
+          "patient": [
+            0,
+            16
+          ],
+          "predicate": [
+            32,
+            40
+          ],
+          "actor": [
+            44,
+            61
+          ],
+          "time": [
+            65,
+            69
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ],
+          "actor": [
+            38,
+            55
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-official"
+      },
+      {
+        "id": "train-passive-by-official-1",
+        "source": "the river archive was officially renovated by Kiva Works Council in 1942.",
+        "question": "When was the river archive renovated by Kiva Works Council?",
+        "source_roles": {
+          "patient": [
+            0,
+            17
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "actor": [
+            46,
+            64
+          ],
+          "time": [
+            68,
+            72
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ],
+          "actor": [
+            40,
+            58
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-official"
+      },
+      {
+        "id": "train-passive-by-official-2",
+        "source": "the stone observatory was officially refurbished by Linden Research Society in 1953.",
+        "question": "When was the stone observatory refurbished by Linden Research Society?",
+        "source_roles": {
+          "patient": [
+            0,
+            21
+          ],
+          "predicate": [
+            37,
+            48
+          ],
+          "actor": [
+            52,
+            75
+          ],
+          "time": [
+            79,
+            83
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ],
+          "actor": [
+            46,
+            69
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-official"
+      },
+      {
+        "id": "train-passive-0",
+        "source": "the east gallery was restored in 1931.",
+        "question": "When was the east gallery restored?",
+        "source_roles": {
+          "patient": [
+            0,
+            16
+          ],
+          "predicate": [
+            21,
+            29
+          ],
+          "time": [
+            33,
+            37
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive"
+      },
+      {
+        "id": "train-passive-1",
+        "source": "the river archive was renovated in 1942.",
+        "question": "When was the river archive renovated?",
+        "source_roles": {
+          "patient": [
+            0,
+            17
+          ],
+          "predicate": [
+            22,
+            31
+          ],
+          "time": [
+            35,
+            39
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive"
+      },
+      {
+        "id": "train-passive-2",
+        "source": "the stone observatory was refurbished in 1953.",
+        "question": "When was the stone observatory refurbished?",
+        "source_roles": {
+          "patient": [
+            0,
+            21
+          ],
+          "predicate": [
+            26,
+            37
+          ],
+          "time": [
+            41,
+            45
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive"
+      },
+      {
+        "id": "train-passive-front-0",
+        "source": "In 1931, the east gallery was restored.",
+        "question": "When was the east gallery restored?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            30,
+            38
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-front"
+      },
+      {
+        "id": "train-passive-front-1",
+        "source": "In 1942, the river archive was renovated.",
+        "question": "When was the river archive renovated?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            31,
+            40
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-front"
+      },
+      {
+        "id": "train-passive-front-2",
+        "source": "In 1953, the stone observatory was refurbished.",
+        "question": "When was the stone observatory refurbished?",
+        "source_roles": {
+          "time": [
+            3,
+            7
+          ],
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            35,
+            46
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-front"
+      },
+      {
+        "id": "train-passive-had-0",
+        "source": "the east gallery had been restored in 1931.",
+        "question": "When was the east gallery restored?",
+        "source_roles": {
+          "patient": [
+            0,
+            16
+          ],
+          "predicate": [
+            26,
+            34
+          ],
+          "time": [
+            38,
+            42
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-had"
+      },
+      {
+        "id": "train-passive-had-1",
+        "source": "the river archive had been renovated in 1942.",
+        "question": "When was the river archive renovated?",
+        "source_roles": {
+          "patient": [
+            0,
+            17
+          ],
+          "predicate": [
+            27,
+            36
+          ],
+          "time": [
+            40,
+            44
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-had"
+      },
+      {
+        "id": "train-passive-had-2",
+        "source": "the stone observatory had been refurbished in 1953.",
+        "question": "When was the stone observatory refurbished?",
+        "source_roles": {
+          "patient": [
+            0,
+            21
+          ],
+          "predicate": [
+            31,
+            42
+          ],
+          "time": [
+            46,
+            50
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-had"
+      },
+      {
+        "id": "train-passive-ultimate-0",
+        "source": "the east gallery was ultimately restored in 1931.",
+        "question": "When was the east gallery restored?",
+        "source_roles": {
+          "patient": [
+            0,
+            16
+          ],
+          "predicate": [
+            32,
+            40
+          ],
+          "time": [
+            44,
+            48
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-ultimate"
+      },
+      {
+        "id": "train-passive-ultimate-1",
+        "source": "the river archive was ultimately renovated in 1942.",
+        "question": "When was the river archive renovated?",
+        "source_roles": {
+          "patient": [
+            0,
+            17
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "time": [
+            46,
+            50
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-ultimate"
+      },
+      {
+        "id": "train-passive-ultimate-2",
+        "source": "the stone observatory was ultimately refurbished in 1953.",
+        "question": "When was the stone observatory refurbished?",
+        "source_roles": {
+          "patient": [
+            0,
+            21
+          ],
+          "predicate": [
+            37,
+            48
+          ],
+          "time": [
+            52,
+            56
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-ultimate"
+      },
+      {
+        "id": "train-intransitive-0",
+        "source": "Aster Civic Trust arrived in 1931.",
+        "question": "When did Aster Civic Trust arrive?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            18,
+            25
+          ],
+          "time": [
+            29,
+            33
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            33
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "intransitive"
+      },
+      {
+        "id": "train-intransitive-1",
+        "source": "Kiva Works Council docked in 1942.",
+        "question": "When did Kiva Works Council dock?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            19,
+            25
+          ],
+          "time": [
+            29,
+            33
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            32
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "intransitive"
+      },
+      {
+        "id": "train-intransitive-2",
+        "source": "Linden Research Society returned in 1953.",
+        "question": "When did Linden Research Society return?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            24,
+            32
+          ],
+          "time": [
+            36,
+            40
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            39
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "intransitive"
+      },
+      {
+        "id": "train-intransitive-had-0",
+        "source": "Aster Civic Trust had arrived in 1931.",
+        "question": "When did Aster Civic Trust arrive?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            22,
+            29
+          ],
+          "time": [
+            33,
+            37
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            33
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "intransitive-had"
+      },
+      {
+        "id": "train-intransitive-had-1",
+        "source": "Kiva Works Council had docked in 1942.",
+        "question": "When did Kiva Works Council dock?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            23,
+            29
+          ],
+          "time": [
+            33,
+            37
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            32
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "intransitive-had"
+      },
+      {
+        "id": "train-intransitive-had-2",
+        "source": "Linden Research Society had returned in 1953.",
+        "question": "When did Linden Research Society return?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "time": [
+            40,
+            44
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            39
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "intransitive-had"
+      },
+      {
+        "id": "train-active-on-0",
+        "source": "Aster Civic Trust restored the east gallery on March 4, 1931.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            18,
+            26
+          ],
+          "patient": [
+            27,
+            43
+          ],
+          "time": [
+            47,
+            60
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-on"
+      },
+      {
+        "id": "train-active-on-1",
+        "source": "Kiva Works Council renovated the river archive on June 8, 1942.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            19,
+            28
+          ],
+          "patient": [
+            29,
+            46
+          ],
+          "time": [
+            50,
+            62
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-on"
+      },
+      {
+        "id": "train-active-on-2",
+        "source": "Linden Research Society refurbished the stone observatory on October 12, 1953.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "actor": [
+            0,
+            23
+          ],
+          "predicate": [
+            24,
+            35
+          ],
+          "patient": [
+            36,
+            57
+          ],
+          "time": [
+            61,
+            77
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active-on"
+      },
+      {
+        "id": "train-front-on-0",
+        "source": "On March 4, 1931, Aster Civic Trust restored the east gallery.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "time": [
+            3,
+            16
+          ],
+          "actor": [
+            18,
+            35
+          ],
+          "predicate": [
+            36,
+            44
+          ],
+          "patient": [
+            45,
+            61
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-on"
+      },
+      {
+        "id": "train-front-on-1",
+        "source": "On June 8, 1942, Kiva Works Council renovated the river archive.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "time": [
+            3,
+            15
+          ],
+          "actor": [
+            17,
+            35
+          ],
+          "predicate": [
+            36,
+            45
+          ],
+          "patient": [
+            46,
+            63
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-on"
+      },
+      {
+        "id": "train-front-on-2",
+        "source": "On October 12, 1953, Linden Research Society refurbished the stone observatory.",
+        "question": "When did Linden Research Society refurbish the stone observatory?",
+        "source_roles": {
+          "time": [
+            3,
+            19
+          ],
+          "actor": [
+            21,
+            44
+          ],
+          "predicate": [
+            45,
+            56
+          ],
+          "patient": [
+            57,
+            78
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            32
+          ],
+          "predicate": [
+            33,
+            42
+          ],
+          "patient": [
+            43,
+            64
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "front-on"
+      },
+      {
+        "id": "train-passive-by-on-0",
+        "source": "the east gallery was restored by Aster Civic Trust on March 4, 1931.",
+        "question": "When was the east gallery restored by Aster Civic Trust?",
+        "source_roles": {
+          "patient": [
+            0,
+            16
+          ],
+          "predicate": [
+            21,
+            29
+          ],
+          "actor": [
+            33,
+            50
+          ],
+          "time": [
+            54,
+            67
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ],
+          "actor": [
+            38,
+            55
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-on"
+      },
+      {
+        "id": "train-passive-by-on-1",
+        "source": "the river archive was renovated by Kiva Works Council on June 8, 1942.",
+        "question": "When was the river archive renovated by Kiva Works Council?",
+        "source_roles": {
+          "patient": [
+            0,
+            17
+          ],
+          "predicate": [
+            22,
+            31
+          ],
+          "actor": [
+            35,
+            53
+          ],
+          "time": [
+            57,
+            69
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ],
+          "actor": [
+            40,
+            58
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-on"
+      },
+      {
+        "id": "train-passive-by-on-2",
+        "source": "the stone observatory was refurbished by Linden Research Society on October 12, 1953.",
+        "question": "When was the stone observatory refurbished by Linden Research Society?",
+        "source_roles": {
+          "patient": [
+            0,
+            21
+          ],
+          "predicate": [
+            26,
+            37
+          ],
+          "actor": [
+            41,
+            64
+          ],
+          "time": [
+            68,
+            84
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ],
+          "actor": [
+            46,
+            69
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-by-on"
+      },
+      {
+        "id": "train-passive-on-0",
+        "source": "the east gallery was restored on March 4, 1931.",
+        "question": "When was the east gallery restored?",
+        "source_roles": {
+          "patient": [
+            0,
+            16
+          ],
+          "predicate": [
+            21,
+            29
+          ],
+          "time": [
+            33,
+            46
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            25
+          ],
+          "predicate": [
+            26,
+            34
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-on"
+      },
+      {
+        "id": "train-passive-on-1",
+        "source": "the river archive was renovated on June 8, 1942.",
+        "question": "When was the river archive renovated?",
+        "source_roles": {
+          "patient": [
+            0,
+            17
+          ],
+          "predicate": [
+            22,
+            31
+          ],
+          "time": [
+            35,
+            47
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            36
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-on"
+      },
+      {
+        "id": "train-passive-on-2",
+        "source": "the stone observatory was refurbished on October 12, 1953.",
+        "question": "When was the stone observatory refurbished?",
+        "source_roles": {
+          "patient": [
+            0,
+            21
+          ],
+          "predicate": [
+            26,
+            37
+          ],
+          "time": [
+            41,
+            57
+          ]
+        },
+        "question_roles": {
+          "patient": [
+            9,
+            30
+          ],
+          "predicate": [
+            31,
+            42
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "passive-on"
+      },
+      {
+        "id": "lifecycle-train-active-0",
+        "source": "Aster Civic Trust thoroughly restored the east gallery in 1931.",
+        "question": "When did Aster Civic Trust restore the east gallery?",
+        "source_roles": {
+          "actor": [
+            0,
+            17
+          ],
+          "predicate": [
+            29,
+            37
+          ],
+          "patient": [
+            38,
+            54
+          ],
+          "time": [
+            58,
+            62
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            26
+          ],
+          "predicate": [
+            27,
+            34
+          ],
+          "patient": [
+            35,
+            51
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active"
+      },
+      {
+        "id": "lifecycle-train-active-1",
+        "source": "Kiva Works Council thoroughly renovated the river archive in 1942.",
+        "question": "When did Kiva Works Council renovate the river archive?",
+        "source_roles": {
+          "actor": [
+            0,
+            18
+          ],
+          "predicate": [
+            30,
+            39
+          ],
+          "patient": [
+            40,
+            57
+          ],
+          "time": [
+            61,
+            65
+          ]
+        },
+        "question_roles": {
+          "actor": [
+            9,
+            27
+          ],
+          "predicate": [
+            28,
+            36
+          ],
+          "patient": [
+            37,
+            54
+          ]
+        },
+        "projection": "time",
+        "asserted": true,
+        "scope": "plain",
+        "origin": "constructed_supervised",
+        "construction": "active"
+      }
+    ],
+    "negative_training": [
+      {
+        "id": "negative-active-0-entity",
+        "sentences": [
+          "Aster Civic Trust restored the east gallery in 1931."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-0-role",
+        "sentences": [
+          "Aster Civic Trust restored the east gallery in 1931."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-1-entity",
+        "sentences": [
+          "Kiva Works Council renovated the river archive in 1942."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-1-role",
+        "sentences": [
+          "Kiva Works Council renovated the river archive in 1942."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-2-entity",
+        "sentences": [
+          "Linden Research Society refurbished the stone observatory in 1953."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-2-role",
+        "sentences": [
+          "Linden Research Society refurbished the stone observatory in 1953."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-had-0-entity",
+        "sentences": [
+          "Aster Civic Trust had restored the east gallery in 1931."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-had-0-role",
+        "sentences": [
+          "Aster Civic Trust had restored the east gallery in 1931."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-had-1-entity",
+        "sentences": [
+          "Kiva Works Council had renovated the river archive in 1942."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-had-1-role",
+        "sentences": [
+          "Kiva Works Council had renovated the river archive in 1942."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-had-2-entity",
+        "sentences": [
+          "Linden Research Society had refurbished the stone observatory in 1953."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-had-2-role",
+        "sentences": [
+          "Linden Research Society had refurbished the stone observatory in 1953."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-official-0-entity",
+        "sentences": [
+          "Aster Civic Trust officially restored the east gallery in 1931."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-official-0-role",
+        "sentences": [
+          "Aster Civic Trust officially restored the east gallery in 1931."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-official-1-entity",
+        "sentences": [
+          "Kiva Works Council officially renovated the river archive in 1942."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-official-1-role",
+        "sentences": [
+          "Kiva Works Council officially renovated the river archive in 1942."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-official-2-entity",
+        "sentences": [
+          "Linden Research Society officially refurbished the stone observatory in 1953."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-official-2-role",
+        "sentences": [
+          "Linden Research Society officially refurbished the stone observatory in 1953."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-initial-0-entity",
+        "sentences": [
+          "Aster Civic Trust initially restored the east gallery in 1931."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-initial-0-role",
+        "sentences": [
+          "Aster Civic Trust initially restored the east gallery in 1931."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-initial-1-entity",
+        "sentences": [
+          "Kiva Works Council initially renovated the river archive in 1942."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-initial-1-role",
+        "sentences": [
+          "Kiva Works Council initially renovated the river archive in 1942."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-initial-2-entity",
+        "sentences": [
+          "Linden Research Society initially refurbished the stone observatory in 1953."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-initial-2-role",
+        "sentences": [
+          "Linden Research Society initially refurbished the stone observatory in 1953."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-year-0-entity",
+        "sentences": [
+          "Aster Civic Trust restored the east gallery in the year 1931."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-year-0-role",
+        "sentences": [
+          "Aster Civic Trust restored the east gallery in the year 1931."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-year-1-entity",
+        "sentences": [
+          "Kiva Works Council renovated the river archive in the year 1942."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-year-1-role",
+        "sentences": [
+          "Kiva Works Council renovated the river archive in the year 1942."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-year-2-entity",
+        "sentences": [
+          "Linden Research Society refurbished the stone observatory in the year 1953."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-year-2-role",
+        "sentences": [
+          "Linden Research Society refurbished the stone observatory in the year 1953."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-during-0-entity",
+        "sentences": [
+          "Aster Civic Trust restored the east gallery during 1931."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-during-0-role",
+        "sentences": [
+          "Aster Civic Trust restored the east gallery during 1931."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-during-1-entity",
+        "sentences": [
+          "Kiva Works Council renovated the river archive during 1942."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-during-1-role",
+        "sentences": [
+          "Kiva Works Council renovated the river archive during 1942."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-during-2-entity",
+        "sentences": [
+          "Linden Research Society refurbished the stone observatory during 1953."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-during-2-role",
+        "sentences": [
+          "Linden Research Society refurbished the stone observatory during 1953."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-in-0-entity",
+        "sentences": [
+          "In 1931, Aster Civic Trust restored the east gallery."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-in-0-role",
+        "sentences": [
+          "In 1931, Aster Civic Trust restored the east gallery."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-in-1-entity",
+        "sentences": [
+          "In 1942, Kiva Works Council renovated the river archive."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-in-1-role",
+        "sentences": [
+          "In 1942, Kiva Works Council renovated the river archive."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-in-2-entity",
+        "sentences": [
+          "In 1953, Linden Research Society refurbished the stone observatory."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-in-2-role",
+        "sentences": [
+          "In 1953, Linden Research Society refurbished the stone observatory."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-during-0-entity",
+        "sentences": [
+          "During 1931, Aster Civic Trust restored the east gallery."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-during-0-role",
+        "sentences": [
+          "During 1931, Aster Civic Trust restored the east gallery."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-during-1-entity",
+        "sentences": [
+          "During 1942, Kiva Works Council renovated the river archive."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-during-1-role",
+        "sentences": [
+          "During 1942, Kiva Works Council renovated the river archive."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-during-2-entity",
+        "sentences": [
+          "During 1953, Linden Research Society refurbished the stone observatory."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-during-2-role",
+        "sentences": [
+          "During 1953, Linden Research Society refurbished the stone observatory."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-had-0-entity",
+        "sentences": [
+          "In 1931, Aster Civic Trust had restored the east gallery."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-had-0-role",
+        "sentences": [
+          "In 1931, Aster Civic Trust had restored the east gallery."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-had-1-entity",
+        "sentences": [
+          "In 1942, Kiva Works Council had renovated the river archive."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-had-1-role",
+        "sentences": [
+          "In 1942, Kiva Works Council had renovated the river archive."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-had-2-entity",
+        "sentences": [
+          "In 1953, Linden Research Society had refurbished the stone observatory."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-had-2-role",
+        "sentences": [
+          "In 1953, Linden Research Society had refurbished the stone observatory."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-0-entity",
+        "sentences": [
+          "the east gallery was restored by Aster Civic Trust in 1931."
+        ],
+        "question": "When was the east gallery restored by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-0-role",
+        "sentences": [
+          "the east gallery was restored by Aster Civic Trust in 1931."
+        ],
+        "question": "When was Aster Civic Trust restored by the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-1-entity",
+        "sentences": [
+          "the river archive was renovated by Kiva Works Council in 1942."
+        ],
+        "question": "When was the river archive renovated by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-1-role",
+        "sentences": [
+          "the river archive was renovated by Kiva Works Council in 1942."
+        ],
+        "question": "When was Kiva Works Council renovated by the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-2-entity",
+        "sentences": [
+          "the stone observatory was refurbished by Linden Research Society in 1953."
+        ],
+        "question": "When was the stone observatory refurbished by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-2-role",
+        "sentences": [
+          "the stone observatory was refurbished by Linden Research Society in 1953."
+        ],
+        "question": "When was Linden Research Society refurbished by the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-had-0-entity",
+        "sentences": [
+          "the east gallery had been restored by Aster Civic Trust in 1931."
+        ],
+        "question": "When was the east gallery restored by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-had-0-role",
+        "sentences": [
+          "the east gallery had been restored by Aster Civic Trust in 1931."
+        ],
+        "question": "When was Aster Civic Trust restored by the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-had-1-entity",
+        "sentences": [
+          "the river archive had been renovated by Kiva Works Council in 1942."
+        ],
+        "question": "When was the river archive renovated by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-had-1-role",
+        "sentences": [
+          "the river archive had been renovated by Kiva Works Council in 1942."
+        ],
+        "question": "When was Kiva Works Council renovated by the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-had-2-entity",
+        "sentences": [
+          "the stone observatory had been refurbished by Linden Research Society in 1953."
+        ],
+        "question": "When was the stone observatory refurbished by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-had-2-role",
+        "sentences": [
+          "the stone observatory had been refurbished by Linden Research Society in 1953."
+        ],
+        "question": "When was Linden Research Society refurbished by the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-official-0-entity",
+        "sentences": [
+          "the east gallery was officially restored by Aster Civic Trust in 1931."
+        ],
+        "question": "When was the east gallery restored by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-official-0-role",
+        "sentences": [
+          "the east gallery was officially restored by Aster Civic Trust in 1931."
+        ],
+        "question": "When was Aster Civic Trust restored by the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-official-1-entity",
+        "sentences": [
+          "the river archive was officially renovated by Kiva Works Council in 1942."
+        ],
+        "question": "When was the river archive renovated by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-official-1-role",
+        "sentences": [
+          "the river archive was officially renovated by Kiva Works Council in 1942."
+        ],
+        "question": "When was Kiva Works Council renovated by the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-official-2-entity",
+        "sentences": [
+          "the stone observatory was officially refurbished by Linden Research Society in 1953."
+        ],
+        "question": "When was the stone observatory refurbished by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-official-2-role",
+        "sentences": [
+          "the stone observatory was officially refurbished by Linden Research Society in 1953."
+        ],
+        "question": "When was Linden Research Society refurbished by the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-0-entity",
+        "sentences": [
+          "the east gallery was restored in 1931."
+        ],
+        "question": "When was the unsupported depot restored?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-1-entity",
+        "sentences": [
+          "the river archive was renovated in 1942."
+        ],
+        "question": "When was the unsupported depot renovated?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-2-entity",
+        "sentences": [
+          "the stone observatory was refurbished in 1953."
+        ],
+        "question": "When was the unsupported depot refurbished?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-front-0-entity",
+        "sentences": [
+          "In 1931, the east gallery was restored."
+        ],
+        "question": "When was the unsupported depot restored?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-front-1-entity",
+        "sentences": [
+          "In 1942, the river archive was renovated."
+        ],
+        "question": "When was the unsupported depot renovated?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-front-2-entity",
+        "sentences": [
+          "In 1953, the stone observatory was refurbished."
+        ],
+        "question": "When was the unsupported depot refurbished?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-had-0-entity",
+        "sentences": [
+          "the east gallery had been restored in 1931."
+        ],
+        "question": "When was the unsupported depot restored?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-had-1-entity",
+        "sentences": [
+          "the river archive had been renovated in 1942."
+        ],
+        "question": "When was the unsupported depot renovated?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-had-2-entity",
+        "sentences": [
+          "the stone observatory had been refurbished in 1953."
+        ],
+        "question": "When was the unsupported depot refurbished?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-ultimate-0-entity",
+        "sentences": [
+          "the east gallery was ultimately restored in 1931."
+        ],
+        "question": "When was the unsupported depot restored?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-ultimate-1-entity",
+        "sentences": [
+          "the river archive was ultimately renovated in 1942."
+        ],
+        "question": "When was the unsupported depot renovated?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-ultimate-2-entity",
+        "sentences": [
+          "the stone observatory was ultimately refurbished in 1953."
+        ],
+        "question": "When was the unsupported depot refurbished?",
+        "expected": null
+      },
+      {
+        "id": "negative-intransitive-0-entity",
+        "sentences": [
+          "Aster Civic Trust arrived in 1931."
+        ],
+        "question": "When did the unsupported depot arrive?",
+        "expected": null
+      },
+      {
+        "id": "negative-intransitive-1-entity",
+        "sentences": [
+          "Kiva Works Council docked in 1942."
+        ],
+        "question": "When did the unsupported depot dock?",
+        "expected": null
+      },
+      {
+        "id": "negative-intransitive-2-entity",
+        "sentences": [
+          "Linden Research Society returned in 1953."
+        ],
+        "question": "When did the unsupported depot return?",
+        "expected": null
+      },
+      {
+        "id": "negative-intransitive-had-0-entity",
+        "sentences": [
+          "Aster Civic Trust had arrived in 1931."
+        ],
+        "question": "When did the unsupported depot arrive?",
+        "expected": null
+      },
+      {
+        "id": "negative-intransitive-had-1-entity",
+        "sentences": [
+          "Kiva Works Council had docked in 1942."
+        ],
+        "question": "When did the unsupported depot dock?",
+        "expected": null
+      },
+      {
+        "id": "negative-intransitive-had-2-entity",
+        "sentences": [
+          "Linden Research Society had returned in 1953."
+        ],
+        "question": "When did the unsupported depot return?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-on-0-entity",
+        "sentences": [
+          "Aster Civic Trust restored the east gallery on March 4, 1931."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-on-0-role",
+        "sentences": [
+          "Aster Civic Trust restored the east gallery on March 4, 1931."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-on-1-entity",
+        "sentences": [
+          "Kiva Works Council renovated the river archive on June 8, 1942."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-on-1-role",
+        "sentences": [
+          "Kiva Works Council renovated the river archive on June 8, 1942."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-on-2-entity",
+        "sentences": [
+          "Linden Research Society refurbished the stone observatory on October 12, 1953."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-active-on-2-role",
+        "sentences": [
+          "Linden Research Society refurbished the stone observatory on October 12, 1953."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-on-0-entity",
+        "sentences": [
+          "On March 4, 1931, Aster Civic Trust restored the east gallery."
+        ],
+        "question": "When did the unsupported depot restore the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-on-0-role",
+        "sentences": [
+          "On March 4, 1931, Aster Civic Trust restored the east gallery."
+        ],
+        "question": "When did the east gallery restore Aster Civic Trust?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-on-1-entity",
+        "sentences": [
+          "On June 8, 1942, Kiva Works Council renovated the river archive."
+        ],
+        "question": "When did the unsupported depot renovate the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-on-1-role",
+        "sentences": [
+          "On June 8, 1942, Kiva Works Council renovated the river archive."
+        ],
+        "question": "When did the river archive renovate Kiva Works Council?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-on-2-entity",
+        "sentences": [
+          "On October 12, 1953, Linden Research Society refurbished the stone observatory."
+        ],
+        "question": "When did the unsupported depot refurbish the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-front-on-2-role",
+        "sentences": [
+          "On October 12, 1953, Linden Research Society refurbished the stone observatory."
+        ],
+        "question": "When did the stone observatory refurbish Linden Research Society?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-on-0-entity",
+        "sentences": [
+          "the east gallery was restored by Aster Civic Trust on March 4, 1931."
+        ],
+        "question": "When was the east gallery restored by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-on-0-role",
+        "sentences": [
+          "the east gallery was restored by Aster Civic Trust on March 4, 1931."
+        ],
+        "question": "When was Aster Civic Trust restored by the east gallery?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-on-1-entity",
+        "sentences": [
+          "the river archive was renovated by Kiva Works Council on June 8, 1942."
+        ],
+        "question": "When was the river archive renovated by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-on-1-role",
+        "sentences": [
+          "the river archive was renovated by Kiva Works Council on June 8, 1942."
+        ],
+        "question": "When was Kiva Works Council renovated by the river archive?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-on-2-entity",
+        "sentences": [
+          "the stone observatory was refurbished by Linden Research Society on October 12, 1953."
+        ],
+        "question": "When was the stone observatory refurbished by the unsupported depot?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-by-on-2-role",
+        "sentences": [
+          "the stone observatory was refurbished by Linden Research Society on October 12, 1953."
+        ],
+        "question": "When was Linden Research Society refurbished by the stone observatory?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-on-0-entity",
+        "sentences": [
+          "the east gallery was restored on March 4, 1931."
+        ],
+        "question": "When was the unsupported depot restored?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-on-1-entity",
+        "sentences": [
+          "the river archive was renovated on June 8, 1942."
+        ],
+        "question": "When was the unsupported depot renovated?",
+        "expected": null
+      },
+      {
+        "id": "negative-passive-on-2-entity",
+        "sentences": [
+          "the stone observatory was refurbished on October 12, 1953."
+        ],
+        "question": "When was the unsupported depot refurbished?",
+        "expected": null
+      }
+    ],
+    "supervision": "Explicit researcher-authored role spans on constructed sources; no autonomous semantic labels"
+  },
+  "model_id": "9b04056ca11d1cceef4ce4d909ebc04c7461432d76ef024f1bb778a435b00473"
+}

@@ -1,0 +1,169 @@
+[
+  [
+    "p01",
+    [
+      "The Severn Observatory opened in 1968. The municipal council purchased the estate in 1972."
+    ],
+    "When did the municipal council buy the estate?",
+    "1972",
+    [
+      0
+    ]
+  ],
+  [
+    "p02",
+    [
+      "The city opened West Gate in 1889. The opening year of West Gate was corrected from 1889 to 1890."
+    ],
+    "When did the city open West Gate?",
+    "1890",
+    [
+      0
+    ]
+  ],
+  [
+    "p03",
+    [
+      "The archive opened in 1962. The opening year of the archive was corrected from 1962 to 1963.",
+      "The opening year of the archive was corrected from 1962 to 1964."
+    ],
+    "When did the archive open?",
+    null,
+    null
+  ],
+  [
+    "p04",
+    [
+      "Professor Mara Lin established the research center in 1990. Lin retired in 2010."
+    ],
+    "When did Professor Mara Lin retire?",
+    "2010",
+    [
+      0
+    ]
+  ],
+  [
+    "p05",
+    [
+      "The architect designed the station in 1975. The architect retired a decade later."
+    ],
+    "When did the architect retire?",
+    "1985",
+    [
+      0
+    ]
+  ],
+  [
+    "p06",
+    [
+      "In the revised register, the building completion date is listed as 1942 rather than 1941."
+    ],
+    "When was the building completed?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "p07",
+    [
+      "The old pier was rebuilt in 1936, and its predecessor had been demolished four years earlier."
+    ],
+    "When was the predecessor demolished?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "p08",
+    [
+      "The museum opened in 1949. The library opened in 1950."
+    ],
+    "When did the library open?",
+    "1950",
+    [
+      0
+    ]
+  ],
+  [
+    "p09",
+    [
+      "M. Valen purchased the estate in 1970. The deed was amended in 1971."
+    ],
+    "When did M. Valen buy the estate?",
+    "1970",
+    [
+      0
+    ]
+  ],
+  [
+    "p10",
+    [
+      "Rita said “The school opened in 1971. The school closed in 2001.”"
+    ],
+    "When did the school close?",
+    null,
+    null
+  ],
+  [
+    "p11",
+    [
+      "The school opened in 1971. The school did not open in 1971."
+    ],
+    "When did the school open?",
+    null,
+    null
+  ],
+  [
+    "p12",
+    [
+      "The contractor rebuilt the station after an inspection had exposed a structural defect. The work lasted six months."
+    ],
+    "What caused the contractor to rebuild the station?",
+    "a structural defect",
+    [
+      0
+    ]
+  ],
+  [
+    "p13",
+    [
+      "The chairman introduced a deputy and a secretary. The former signed the declaration."
+    ],
+    "Who signed the declaration?",
+    "a deputy",
+    [
+      0
+    ]
+  ],
+  [
+    "p14",
+    [
+      "The repair began in 2002. A separate inspection was conducted in 2003."
+    ],
+    "When did the repair end?",
+    null,
+    null
+  ],
+  [
+    "p15",
+    [
+      "Mara reported “The observatory opened in 1966. The opening year of the observatory was corrected from 1966 to 1967.”"
+    ],
+    "According to Mara, when did the observatory open?",
+    "1967",
+    [
+      0
+    ]
+  ],
+  [
+    "p16",
+    [
+      "The mayor attended a ceremony in 1999. An alternative account gives 2001 instead."
+    ],
+    "When did the mayor attend the ceremony?",
+    null,
+    null
+  ]
+]

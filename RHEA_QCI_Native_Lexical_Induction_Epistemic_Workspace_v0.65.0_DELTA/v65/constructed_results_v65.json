@@ -1,0 +1,889 @@
+{
+  "version": "0.65.0-preliminary",
+  "fixture": "explicit constructed lexical equivalence perturbations of exposed v64 development set",
+  "frozen_sha256": "5098a187b0da6388be8c89115d672fa063578dfe57b6338be925958fea9b6eeb",
+  "cases": 45,
+  "positives": 20,
+  "negatives": 25,
+  "v64": {
+    "correct": 25,
+    "positive_correct": 0,
+    "negative_correct": 25,
+    "unsupported": 0,
+    "wrong_positive": 0
+  },
+  "v65": {
+    "correct": 45,
+    "positive_correct": 20,
+    "negative_correct": 25,
+    "unsupported": 0,
+    "wrong_positive": 0
+  },
+  "gains": 20,
+  "losses": 0,
+  "new_wrong": 0,
+  "mean_v64_ms": 72.476,
+  "mean_v65_ms": 84.379,
+  "median_v64_ms": 42.126,
+  "median_v65_ms": 72.473,
+  "p95_v64_ms": 81.211,
+  "p95_v65_ms": 147.043,
+  "median_paired_overhead_ms": 33.797,
+  "rows": [
+    {
+      "id": "explicit-layout-no-comma-000",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 1337.2293,
+      "elapsed_ms": 78.9182
+    },
+    {
+      "id": "explicit-layout-passive-bare-002",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 22.2696,
+      "elapsed_ms": 53.8825
+    },
+    {
+      "id": "explicit-apposition-004",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 54.0421,
+      "elapsed_ms": 103.7968
+    },
+    {
+      "id": "explicit-post-date-qualifier-008",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 28.3183,
+      "elapsed_ms": 77.0942
+    },
+    {
+      "id": "explicit-post-date-exact-qualifier-009",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 31.0113,
+      "elapsed_ms": 204.2617
+    },
+    {
+      "id": "explicit-when-inheritance-012",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 60.0907,
+      "elapsed_ms": 118.6989
+    },
+    {
+      "id": "explicit-when-fronted-017",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 63.7514,
+      "elapsed_ms": 117.729
+    },
+    {
+      "id": "explicit-relative-018",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 29.661,
+      "elapsed_ms": 61.8404
+    },
+    {
+      "id": "explicit-relative-participle-022",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 30.0863,
+      "elapsed_ms": 63.8836
+    },
+    {
+      "id": "explicit-unrelated-positive-024",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "April 8, 1971",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 73.5989,
+      "elapsed_ms": 128.7546
+    },
+    {
+      "id": "explicit-layout-no-comma-029",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 45.7098,
+      "elapsed_ms": 72.4726
+    },
+    {
+      "id": "explicit-layout-passive-bare-031",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 20.325,
+      "elapsed_ms": 51.6514
+    },
+    {
+      "id": "explicit-apposition-033",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 51.7675,
+      "elapsed_ms": 101.7382
+    },
+    {
+      "id": "explicit-post-date-qualifier-037",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 29.1393,
+      "elapsed_ms": 74.6192
+    },
+    {
+      "id": "explicit-post-date-exact-qualifier-038",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 27.0663,
+      "elapsed_ms": 71.1396
+    },
+    {
+      "id": "explicit-when-inheritance-041",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 58.1725,
+      "elapsed_ms": 109.6317
+    },
+    {
+      "id": "explicit-when-fronted-046",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 62.7164,
+      "elapsed_ms": 114.999
+    },
+    {
+      "id": "explicit-relative-047",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 28.6121,
+      "elapsed_ms": 60.8913
+    },
+    {
+      "id": "explicit-relative-participle-051",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 31.294,
+      "elapsed_ms": 62.0631
+    },
+    {
+      "id": "explicit-unrelated-positive-053",
+      "positive": true,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 1982",
+        "citation": 0,
+        "correct": true
+      },
+      "learned": true,
+      "action": "NATIVE_LEXICAL_ANSWER",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 68.9431,
+      "elapsed_ms": 123.8264
+    },
+    {
+      "id": "explicit-layout-role-swap-001",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 44.0983,
+      "elapsed_ms": 81.2115
+    },
+    {
+      "id": "explicit-layout-bare-number-003",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 42.4051,
+      "elapsed_ms": 69.7477
+    },
+    {
+      "id": "explicit-apposition-wrong-role-005",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 81.7471,
+      "elapsed_ms": 162.2553
+    },
+    {
+      "id": "explicit-apposition-negation-006",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "PRESERVE_PARENT",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 47.7501,
+      "elapsed_ms": 45.8039
+    },
+    {
+      "id": "explicit-apposition-correction-007",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 51.3125,
+      "elapsed_ms": 121.0248
+    },
+    {
+      "id": "explicit-post-date-wrong-qualifier-010",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 36.4125,
+      "elapsed_ms": 66.4861
+    },
+    {
+      "id": "explicit-post-date-revocation-011",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 34.4821,
+      "elapsed_ms": 54.7926
+    },
+    {
+      "id": "explicit-when-wrong-actor-013",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 84.1588,
+      "elapsed_ms": 151.8986
+    },
+    {
+      "id": "explicit-when-conditional-014",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "PRESERVE_PARENT",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 28.225,
+      "elapsed_ms": 25.599
+    },
+    {
+      "id": "explicit-when-reported-015",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 26.1313,
+      "elapsed_ms": 59.4411
+    },
+    {
+      "id": "explicit-when-conflict-016",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 78.0296,
+      "elapsed_ms": 133.3476
+    },
+    {
+      "id": "explicit-relative-role-forgery-019",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 45.0131,
+      "elapsed_ms": 97.5132
+    },
+    {
+      "id": "explicit-relative-revoked-020",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 32.9691,
+      "elapsed_ms": 74.8917
+    },
+    {
+      "id": "explicit-relative-competing-023",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 43.5777,
+      "elapsed_ms": 66.2898
+    },
+    {
+      "id": "explicit-ambiguous-shared-date-025",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 65.3049,
+      "elapsed_ms": 111.8474
+    },
+    {
+      "id": "explicit-precision-026",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 16.4646,
+      "elapsed_ms": 38.7576
+    },
+    {
+      "id": "explicit-modal-027",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "PRESERVE_PARENT",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 19.8345,
+      "elapsed_ms": 17.9466
+    },
+    {
+      "id": "explicit-quoted-028",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "PRESERVE_PARENT",
+      "parent_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "baseline_elapsed_ms": 12.2015,
+      "elapsed_ms": 17.0282
+    },
+    {
+      "id": "explicit-layout-role-swap-030",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 42.1256,
+      "elapsed_ms": 72.4251
+    },
+    {
+      "id": "explicit-layout-bare-number-032",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 39.1365,
+      "elapsed_ms": 68.7403
+    },
+    {
+      "id": "explicit-apposition-wrong-role-034",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 81.2113,
+      "elapsed_ms": 147.0433
+    },
+    {
+      "id": "explicit-apposition-negation-035",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "PRESERVE_PARENT",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 40.4886,
+      "elapsed_ms": 39.2534
+    },
+    {
+      "id": "explicit-apposition-correction-036",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 46.8744,
+      "elapsed_ms": 103.2899
+    },
+    {
+      "id": "explicit-post-date-wrong-qualifier-039",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 33.0216,
+      "elapsed_ms": 64.8467
+    },
+    {
+      "id": "explicit-post-date-revocation-040",
+      "positive": false,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "learned": false,
+      "action": "ABSTAIN_NO_CANONICAL_PROOF",
+      "parent_state": "NO_REPRESENTATION",
+      "baseline_elapsed_ms": 34.637,
+      "elapsed_ms": 53.67
+    }
+  ]
+}

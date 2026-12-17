@@ -1,0 +1,542 @@
+[
+  {
+    "id": "0-0-active-active-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 0 launch the Cera Artifact 0?",
+    "sentences": [
+      "Meri Society 0 designed the Varo Device 0 in 1833, and Faro Institute 0 launched the Cera Artifact 0 in 1850."
+    ],
+    "accepted": [
+      [
+        "1850",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "0-0-active-passive-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 0 launch the Cera Artifact 0?",
+    "sentences": [
+      "Meri Society 0 designed the Varo Device 0 in 1833, and the Cera Artifact 0 was launched by Faro Institute 0 in 1850."
+    ],
+    "accepted": [
+      [
+        "1850",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "0-1-active-active-shared-actor",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 0 launch the Cera Artifact 0?",
+    "sentences": [
+      "Faro Institute 0 designed the Varo Device 0 in 1833 and launched the Cera Artifact 0 in 1850."
+    ],
+    "accepted": [
+      [
+        "1850",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "0-2-active-passive-shared-passive-patient",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 0 launch the Cera Artifact 0?",
+    "sentences": [
+      "the Cera Artifact 0 was designed by Meri Society 0 in 1833 and launched by Faro Institute 0 in 1850."
+    ],
+    "accepted": [
+      [
+        "1850",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "0-0-passive-active-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 0 launched by Faro Institute 0?",
+    "sentences": [
+      "Meri Society 0 designed the Varo Device 0 in 1833, and Faro Institute 0 launched the Cera Artifact 0 in 1850."
+    ],
+    "accepted": [
+      [
+        "1850",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "0-0-passive-passive-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 0 launched by Faro Institute 0?",
+    "sentences": [
+      "Meri Society 0 designed the Varo Device 0 in 1833, and the Cera Artifact 0 was launched by Faro Institute 0 in 1850."
+    ],
+    "accepted": [
+      [
+        "1850",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "0-1-passive-active-shared-actor",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 0 launched by Faro Institute 0?",
+    "sentences": [
+      "Faro Institute 0 designed the Varo Device 0 in 1833 and launched the Cera Artifact 0 in 1850."
+    ],
+    "accepted": [
+      [
+        "1850",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "0-2-passive-passive-shared-passive-patient",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 0 launched by Faro Institute 0?",
+    "sentences": [
+      "the Cera Artifact 0 was designed by Meri Society 0 in 1833 and launched by Faro Institute 0 in 1850."
+    ],
+    "accepted": [
+      [
+        "1850",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "1-0-active-active-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 1 design the Cera Artifact 1?",
+    "sentences": [
+      "Meri Society 1 repaired the Varo Device 1 in 1834, and Faro Institute 1 designed the Cera Artifact 1 in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "1-0-active-passive-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 1 design the Cera Artifact 1?",
+    "sentences": [
+      "Meri Society 1 repaired the Varo Device 1 in 1834, and the Cera Artifact 1 was designed by Faro Institute 1 in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "1-1-active-active-shared-actor",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 1 design the Cera Artifact 1?",
+    "sentences": [
+      "Faro Institute 1 repaired the Varo Device 1 in 1834 and designed the Cera Artifact 1 in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "1-2-active-passive-shared-passive-patient",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 1 design the Cera Artifact 1?",
+    "sentences": [
+      "the Cera Artifact 1 was repaired by Meri Society 1 in 1834 and designed by Faro Institute 1 in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "1-0-passive-active-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 1 designed by Faro Institute 1?",
+    "sentences": [
+      "Meri Society 1 repaired the Varo Device 1 in 1834, and Faro Institute 1 designed the Cera Artifact 1 in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "1-0-passive-passive-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 1 designed by Faro Institute 1?",
+    "sentences": [
+      "Meri Society 1 repaired the Varo Device 1 in 1834, and the Cera Artifact 1 was designed by Faro Institute 1 in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "1-1-passive-active-shared-actor",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 1 designed by Faro Institute 1?",
+    "sentences": [
+      "Faro Institute 1 repaired the Varo Device 1 in 1834 and designed the Cera Artifact 1 in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "1-2-passive-passive-shared-passive-patient",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 1 designed by Faro Institute 1?",
+    "sentences": [
+      "the Cera Artifact 1 was repaired by Meri Society 1 in 1834 and designed by Faro Institute 1 in 1851."
+    ],
+    "accepted": [
+      [
+        "1851",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "2-0-active-active-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 2 repair the Cera Artifact 2?",
+    "sentences": [
+      "Meri Society 2 inspected the Varo Device 2 in 1835, and Faro Institute 2 repaired the Cera Artifact 2 in 1852."
+    ],
+    "accepted": [
+      [
+        "1852",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "2-0-active-passive-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 2 repair the Cera Artifact 2?",
+    "sentences": [
+      "Meri Society 2 inspected the Varo Device 2 in 1835, and the Cera Artifact 2 was repaired by Faro Institute 2 in 1852."
+    ],
+    "accepted": [
+      [
+        "1852",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "2-1-active-active-shared-actor",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 2 repair the Cera Artifact 2?",
+    "sentences": [
+      "Faro Institute 2 inspected the Varo Device 2 in 1835 and repaired the Cera Artifact 2 in 1852."
+    ],
+    "accepted": [
+      [
+        "1852",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "2-2-active-passive-shared-passive-patient",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 2 repair the Cera Artifact 2?",
+    "sentences": [
+      "the Cera Artifact 2 was inspected by Meri Society 2 in 1835 and repaired by Faro Institute 2 in 1852."
+    ],
+    "accepted": [
+      [
+        "1852",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "2-0-passive-active-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 2 repaired by Faro Institute 2?",
+    "sentences": [
+      "Meri Society 2 inspected the Varo Device 2 in 1835, and Faro Institute 2 repaired the Cera Artifact 2 in 1852."
+    ],
+    "accepted": [
+      [
+        "1852",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "2-0-passive-passive-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 2 repaired by Faro Institute 2?",
+    "sentences": [
+      "Meri Society 2 inspected the Varo Device 2 in 1835, and the Cera Artifact 2 was repaired by Faro Institute 2 in 1852."
+    ],
+    "accepted": [
+      [
+        "1852",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "2-1-passive-active-shared-actor",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 2 repaired by Faro Institute 2?",
+    "sentences": [
+      "Faro Institute 2 inspected the Varo Device 2 in 1835 and repaired the Cera Artifact 2 in 1852."
+    ],
+    "accepted": [
+      [
+        "1852",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "2-2-passive-passive-shared-passive-patient",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 2 repaired by Faro Institute 2?",
+    "sentences": [
+      "the Cera Artifact 2 was inspected by Meri Society 2 in 1835 and repaired by Faro Institute 2 in 1852."
+    ],
+    "accepted": [
+      [
+        "1852",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "3-0-active-active-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 3 inspect the Cera Artifact 3?",
+    "sentences": [
+      "Meri Society 3 launched the Varo Device 3 in 1836, and Faro Institute 3 inspected the Cera Artifact 3 in 1853."
+    ],
+    "accepted": [
+      [
+        "1853",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "3-0-active-passive-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 3 inspect the Cera Artifact 3?",
+    "sentences": [
+      "Meri Society 3 launched the Varo Device 3 in 1836, and the Cera Artifact 3 was inspected by Faro Institute 3 in 1853."
+    ],
+    "accepted": [
+      [
+        "1853",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "3-1-active-active-shared-actor",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 3 inspect the Cera Artifact 3?",
+    "sentences": [
+      "Faro Institute 3 launched the Varo Device 3 in 1836 and inspected the Cera Artifact 3 in 1853."
+    ],
+    "accepted": [
+      [
+        "1853",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "3-2-active-passive-shared-passive-patient",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Faro Institute 3 inspect the Cera Artifact 3?",
+    "sentences": [
+      "the Cera Artifact 3 was launched by Meri Society 3 in 1836 and inspected by Faro Institute 3 in 1853."
+    ],
+    "accepted": [
+      [
+        "1853",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "3-0-passive-active-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 3 inspected by Faro Institute 3?",
+    "sentences": [
+      "Meri Society 3 launched the Varo Device 3 in 1836, and Faro Institute 3 inspected the Cera Artifact 3 in 1853."
+    ],
+    "accepted": [
+      [
+        "1853",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "3-0-passive-passive-direct",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 3 inspected by Faro Institute 3?",
+    "sentences": [
+      "Meri Society 3 launched the Varo Device 3 in 1836, and the Cera Artifact 3 was inspected by Faro Institute 3 in 1853."
+    ],
+    "accepted": [
+      [
+        "1853",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "3-1-passive-active-shared-actor",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 3 inspected by Faro Institute 3?",
+    "sentences": [
+      "Faro Institute 3 launched the Varo Device 3 in 1836 and inspected the Cera Artifact 3 in 1853."
+    ],
+    "accepted": [
+      [
+        "1853",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "3-2-passive-passive-shared-passive-patient",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "When was the Cera Artifact 3 inspected by Faro Institute 3?",
+    "sentences": [
+      "the Cera Artifact 3 was launched by Meri Society 3 in 1836 and inspected by Faro Institute 3 in 1853."
+    ],
+    "accepted": [
+      [
+        "1853",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "guard-0",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Sora Group 0 launch the Luno Archive 0?",
+    "sentences": [
+      "Sora Group 0 launched the Luno Archive 0 in 1870, but Nemi Guild 0 might have repaired the Pavo Unit 0 in 1899."
+    ],
+    "accepted": [
+      [
+        "1870",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "guard-1",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Sora Group 1 design the Luno Archive 1?",
+    "sentences": [
+      "Sora Group 1 designed the Luno Archive 1 in 1871, but Nemi Guild 1 might have repaired the Pavo Unit 1 in 1899."
+    ],
+    "accepted": [
+      [
+        "1871",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "guard-2",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Sora Group 2 repair the Luno Archive 2?",
+    "sentences": [
+      "Sora Group 2 repaired the Luno Archive 2 in 1872, but Nemi Guild 2 might have repaired the Pavo Unit 2 in 1899."
+    ],
+    "accepted": [
+      [
+        "1872",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "guard-3",
+    "title": "controlled-seed",
+    "origin": "controlled",
+    "question": "In what year did Sora Group 3 inspect the Luno Archive 3?",
+    "sentences": [
+      "Sora Group 3 inspected the Luno Archive 3 in 1873, but Nemi Guild 3 might have repaired the Pavo Unit 3 in 1899."
+    ],
+    "accepted": [
+      [
+        "1873",
+        0
+      ]
+    ]
+  }
+]

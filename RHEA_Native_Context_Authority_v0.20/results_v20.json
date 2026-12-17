@@ -1,0 +1,600 @@
+[
+  {
+    "scope": [
+      {
+        "entity": "A",
+        "subscribers": 4,
+        "before": [
+          {
+            "learning": 0.05,
+            "external": 0.5,
+            "keys": 1,
+            "trust_history": 0,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.04232000000000001,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 2,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ],
+        "after": [
+          {
+            "learning": 0.05,
+            "external": 0.5,
+            "keys": 1,
+            "trust_history": 0,
+            "corrections": 1,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.03893440000000001,
+            "external": 0.1,
+            "keys": 3,
+            "trust_history": 3,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ]
+      },
+      {
+        "entity": "B",
+        "subscribers": 4,
+        "before": [
+          {
+            "learning": 0.05,
+            "external": 0.5,
+            "keys": 1,
+            "trust_history": 0,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.04232000000000001,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 2,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ],
+        "after": [
+          {
+            "learning": 0.05,
+            "external": 0.5,
+            "keys": 1,
+            "trust_history": 0,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.03893440000000001,
+            "external": 0.1,
+            "keys": 3,
+            "trust_history": 3,
+            "corrections": 1,
+            "memory": [
+              0.9
+            ]
+          }
+        ]
+      },
+      {
+        "entity": "parent",
+        "subscribers": 4,
+        "before": [
+          {
+            "learning": 0.05,
+            "external": 0.5,
+            "keys": 1,
+            "trust_history": 0,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.04232000000000001,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 2,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ],
+        "after": [
+          {
+            "learning": 0.05,
+            "external": 0.5,
+            "keys": 1,
+            "trust_history": 0,
+            "corrections": 1,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.03893440000000001,
+            "external": 0.1,
+            "keys": 3,
+            "trust_history": 3,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ]
+      },
+      {
+        "entity": "other",
+        "subscribers": 4,
+        "before": [
+          {
+            "learning": 0.05,
+            "external": 0.5,
+            "keys": 1,
+            "trust_history": 0,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.04232000000000001,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 2,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ],
+        "after": [
+          {
+            "learning": 0.05,
+            "external": 0.5,
+            "keys": 1,
+            "trust_history": 0,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.03893440000000001,
+            "external": 0.1,
+            "keys": 3,
+            "trust_history": 3,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ]
+      }
+    ],
+    "lifecycle": {
+      "wrong_entity_process_allowed": true,
+      "remaining_subscribers": 1,
+      "expected_B_subscribers": 3
+    },
+    "single_unrelated": {
+      "before": {
+        "learning": 0.046000000000000006,
+        "external": 0.1,
+        "keys": 2,
+        "trust_history": 1,
+        "corrections": 0,
+        "memory": [
+          0.3
+        ]
+      },
+      "after": {
+        "learning": 0.04232000000000001,
+        "external": 0.1,
+        "keys": 3,
+        "trust_history": 2,
+        "corrections": 0,
+        "memory": [
+          0.3
+        ]
+      }
+    },
+    "native_bus": {
+      "count": 3,
+      "duplicate_drops": 1,
+      "mutable_history": 0.123,
+      "metadata": {
+        "evidence": "one"
+      }
+    },
+    "temporal": {
+      "A": {
+        "trust": 0.8,
+        "entropy": 0.2,
+        "ratio": -7.827469119589406
+      },
+      "B": {
+        "trust": 0.2,
+        "entropy": 0.8,
+        "ratio": 0.6203664277559466
+      },
+      "global": {
+        "trust": 0.5,
+        "entropy": 0.5,
+        "ratio": -0.7095112913514547
+      }
+    },
+    "ingress": [
+      {
+        "case": "valid A",
+        "accepted": true
+      },
+      {
+        "case": "same record replay",
+        "accepted": false
+      },
+      {
+        "case": "wrong producer",
+        "accepted": false
+      },
+      {
+        "case": "valid B",
+        "accepted": true
+      },
+      {
+        "case": "forged entity",
+        "accepted": false
+      },
+      {
+        "case": "forged source",
+        "accepted": false
+      },
+      {
+        "case": "future sequence",
+        "accepted": false
+      },
+      {
+        "case": "tamper",
+        "accepted": false
+      },
+      {
+        "case": "valid next",
+        "accepted": true
+      },
+      {
+        "case": "old epoch",
+        "accepted": false
+      },
+      {
+        "case": "new epoch",
+        "accepted": true
+      },
+      {
+        "case": "B unaffected by A reseal",
+        "accepted": true
+      }
+    ],
+    "receipts": 20
+  },
+  {
+    "scope": [
+      {
+        "entity": "A",
+        "subscribers": 6,
+        "before": [
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ],
+        "after": [
+          {
+            "learning": 0.04232000000000001,
+            "external": 0.1,
+            "keys": 3,
+            "trust_history": 2,
+            "corrections": 1,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ]
+      },
+      {
+        "entity": "B",
+        "subscribers": 6,
+        "before": [
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ],
+        "after": [
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.04232000000000001,
+            "external": 0.1,
+            "keys": 3,
+            "trust_history": 2,
+            "corrections": 1,
+            "memory": [
+              0.9
+            ]
+          }
+        ]
+      },
+      {
+        "entity": "parent",
+        "subscribers": 6,
+        "before": [
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ],
+        "after": [
+          {
+            "learning": 0.04232000000000001,
+            "external": 0.1,
+            "keys": 3,
+            "trust_history": 2,
+            "corrections": 1,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ]
+      },
+      {
+        "entity": "other",
+        "subscribers": 6,
+        "before": [
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ],
+        "after": [
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.3
+            ]
+          },
+          {
+            "learning": 0.046000000000000006,
+            "external": 0.1,
+            "keys": 2,
+            "trust_history": 1,
+            "corrections": 0,
+            "memory": [
+              0.9
+            ]
+          }
+        ]
+      }
+    ],
+    "lifecycle": {
+      "wrong_entity_process_allowed": false,
+      "remaining_subscribers": 3,
+      "expected_B_subscribers": 3
+    },
+    "single_unrelated": {
+      "before": {
+        "learning": 0.046000000000000006,
+        "external": 0.1,
+        "keys": 2,
+        "trust_history": 1,
+        "corrections": 0,
+        "memory": [
+          0.3
+        ]
+      },
+      "after": {
+        "learning": 0.046000000000000006,
+        "external": 0.1,
+        "keys": 2,
+        "trust_history": 1,
+        "corrections": 0,
+        "memory": [
+          0.3
+        ]
+      }
+    },
+    "native_bus": {
+      "count": 3,
+      "duplicate_drops": 1,
+      "mutable_history": 0.123,
+      "metadata": {
+        "evidence": "one"
+      }
+    },
+    "temporal": {
+      "A": {
+        "trust": 0.8,
+        "entropy": 0.2,
+        "ratio": -7.827469119589406
+      },
+      "B": {
+        "trust": 0.2,
+        "entropy": 0.8,
+        "ratio": 0.6203664277559466
+      },
+      "global": {
+        "trust": 0.5,
+        "entropy": 0.5,
+        "ratio": -0.7095112913514547
+      }
+    },
+    "ingress": [
+      {
+        "case": "valid A",
+        "accepted": true
+      },
+      {
+        "case": "same record replay",
+        "accepted": false
+      },
+      {
+        "case": "wrong producer",
+        "accepted": false
+      },
+      {
+        "case": "valid B",
+        "accepted": true
+      },
+      {
+        "case": "forged entity",
+        "accepted": false
+      },
+      {
+        "case": "forged source",
+        "accepted": false
+      },
+      {
+        "case": "future sequence",
+        "accepted": false
+      },
+      {
+        "case": "tamper",
+        "accepted": false
+      },
+      {
+        "case": "valid next",
+        "accepted": true
+      },
+      {
+        "case": "old epoch",
+        "accepted": false
+      },
+      {
+        "case": "new epoch",
+        "accepted": true
+      },
+      {
+        "case": "B unaffected by A reseal",
+        "accepted": true
+      }
+    ],
+    "receipts": 20
+  }
+]

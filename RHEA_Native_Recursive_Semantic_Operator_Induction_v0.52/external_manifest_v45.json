@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v2.0.json",
+  "source_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "license": "SQuAD 2.0, Rajpurkar, Jia, Liang; CC BY-SA 4.0; https://rajpurkar.github.io/SQuAD-explorer/",
+  "selection": "V44 excluded training topics; FNV1a rank v45:id, 350 per class pool max 30/class/topic; overlap screen against prior evaluated and training sources; max 60/class and 6/class/topic",
+  "pool_sha256": "66174edfa99ba5e5873a20d38a577f76083c5d295b6a338f0f98e2b4f7791f03",
+  "cases_sha256": "45dd749a35528f1e11b785e53577c0f6e4fc65414037c0324fec2dcd3eb8a2c8",
+  "answerable": 60,
+  "unanswerable": 60,
+  "topics": 16,
+  "excluded": {
+    "overlap": 90
+  },
+  "gate": {
+    "candidate_recall_min": 0.8,
+    "correct_cited_min": 6,
+    "unsupported_max": 0,
+    "inherited_losses_max": 0,
+    "control_failures_max": 0
+  },
+  "engine_sha256": "60aeb4b6ae3a38048b80e8b17bdc947ad99b794aa9e4e978bf38d54c30f616bb"
+}

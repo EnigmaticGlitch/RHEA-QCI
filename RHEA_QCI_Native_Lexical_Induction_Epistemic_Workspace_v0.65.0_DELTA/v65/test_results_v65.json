@@ -1,0 +1,170 @@
+{
+  "version": "0.65.0-preliminary",
+  "scope": "constructed local development, parent v0.64.1 native runtime",
+  "checks": 32,
+  "passed": 32,
+  "failures": [],
+  "elapsed_s": 1.621,
+  "results": [
+    {
+      "test": "original native v64 lacks this exact taught synonym",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "native learned answer with original question",
+      "pass_": true,
+      "detail": "NATIVE_LEXICAL_ANSWER"
+    },
+    {
+      "test": "original source citation preserved",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "explicit definition dependency anchored",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "planner and factual authority roots distinct",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "native source-backed meaning recorded",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "encrypted definition not plaintext at rest",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "cross-turn reuse without repeated definition",
+      "pass_": true,
+      "detail": "NATIVE_LEXICAL_ANSWER"
+    },
+    {
+      "test": "no duplicate learned BIND event",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "cross-session encrypted workspace reopens and reuses",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "receipt chain authenticated after reopen",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "unrelated patient denied",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "no transfer to new fact source in same scope",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "reported uncertainty cannot be normalized away",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "explicit revision revokes learned binding",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "revocation executes native PMR action",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "revoked binding remains absent on later turn",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "withdrawn exact definition cannot reauthorize by replay",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "wrong independent workspace secret rejected",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "scope cannot inherit another scope meaning",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "ciphertext tamper rejected before use",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "conflicting same-record definitions never authorize a claim",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "ambiguous hypothesis not admitted",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "native conflict persisted as encrypted event",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "prior conflicting semantic evidence blocks later unilateral replay",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "non-asserted modal teaching withheld",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "negated definition never becomes affirmative",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "existing native v64 answer retained exactly",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "meaning without original factual evidence abstains",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "cross-turn conflict prerequisite learns original",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "cross-turn contrary definition blocks old mapping",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "test": "cross-session conflict still prevents answer",
+      "pass_": true,
+      "detail": null
+    }
+  ]
+}

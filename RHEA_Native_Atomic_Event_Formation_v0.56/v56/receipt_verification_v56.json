@@ -1,0 +1,9 @@
+{
+  "decision_receipts_authenticated": 4518,
+  "diagnostic_files_authenticated": 12,
+  "diagnostic_chunks_authenticated": 53,
+  "tamper_and_wrong_context_rejected": 2,
+  "inherited_exact_outputs_preserved": 4236,
+  "new_wrong_positive": 0,
+  "fresh_generalization_gate_passed": false
+}

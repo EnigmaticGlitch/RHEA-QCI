@@ -1,0 +1,26 @@
+{
+  "source": "https://raw.githubusercontent.com/huggingface/transformers/main/tests/fixtures/tests_samples/SQUAD/sample.json",
+  "sha256": "cfcf6098b876d45c14c377ef39adf52e254fc2eb12df84e3f60dd1a6c5de5aeb",
+  "included": [
+    "56ddde6b9a695914005b9628",
+    "56ddde6b9a695914005b9629",
+    "56ddde6b9a695914005b962a",
+    "5ad39d53604f3c001a3fe8d3",
+    "5ad39d53604f3c001a3fe8d4",
+    "56e16182e3433e1400422e28",
+    "5ad5316b5b96ef001a10ab76",
+    "56e16839cd28a01900c67887",
+    "56e16839cd28a01900c67888",
+    "56e16839cd28a01900c67889",
+    "5ad532575b96ef001a10ab7f",
+    "5ad532575b96ef001a10ab80"
+  ],
+  "excluded_passage_overlap": [
+    "56dddf4066d3e219004dad5f",
+    "5ad3a266604f3c001a3fea2b"
+  ],
+  "screen": "normalized word sequence equality, containment, or SequenceMatcher ratio >= 0.92 against archived paragraph",
+  "question_ids_overlap": 0,
+  "cases_sha256": "b1f95aa23d9288a2dff65d040de97bd1881aac65682a92b2926b8bf6ecba3bfa",
+  "gold_protocol": "Independent punctuation boundaries; exact annotated answer and a sentence containing that exact labeled character span; any supplied annotation accepted."
+}

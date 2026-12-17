@@ -1,0 +1,30 @@
+{
+  "mode": "exhausted",
+  "start": 0,
+  "stop": 40,
+  "code_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "adapter_sha256": "6e32174bab8773308ab8eda5981822d8c8b544d354716cafdc6b057900219c96",
+  "v58_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 40,
+  "families": {
+    "human-answerable": {
+      "total": 40,
+      "before": 1,
+      "after": 3,
+      "gained": 2,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 60.333415
+    }
+  },
+  "before": 1,
+  "after": 3,
+  "gained": 2,
+  "lost": 0,
+  "changed": 2,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "peak_rss_kib": 1070004,
+  "mean_ms": 60.3334,
+  "p95_ms": 128.7268
+}

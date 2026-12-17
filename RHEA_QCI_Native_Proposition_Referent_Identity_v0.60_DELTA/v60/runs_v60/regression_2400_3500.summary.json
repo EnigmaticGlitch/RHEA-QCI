@@ -1,0 +1,4762 @@
+{
+  "mode": "regression",
+  "start": 2400,
+  "stop": 3500,
+  "code_sha256": "b332f7fc3e1cbee423bacf29cd22bafa160814c022569d9b30a9d95a77c79153",
+  "adapter_sha256": "5ee26f2edf473fba14823210c4f13aa95ee39924f04fea8c97041de6a927a6b6",
+  "parent_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "receipts": 1100,
+  "total": 1100,
+  "correct_before": 893,
+  "correct_after": 893,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "mean_ms": 12.9565,
+  "median_ms": 8.7001,
+  "p95_ms": 33.5205,
+  "peak_rss_kib": 1094024,
+  "families": {
+    "alignment-active-active-front-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-front-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-front-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-front-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-front-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-front-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-front-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-front-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-front-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-post-predicate-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-pre-predicate-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-active-tail-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-front-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-post-predicate-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-pre-predicate-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-active-passive-tail-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-0-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-0-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-0-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-0-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-1-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-1-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-1-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-1-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-2-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-2-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-2-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-2-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-3-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-3-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-3-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-child-3-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-front-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-post-predicate-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-pre-predicate-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-active-tail-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-front-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-post-predicate-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-pre-predicate-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-actor-swap": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-disagreement": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-late-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-negative": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-opaque-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-owned-quote": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-passive-passive-tail-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-0-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-0-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-0-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-0-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-1-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-1-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-1-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-1-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-2-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-2-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-2-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-2-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-3-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-3-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-3-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-relative-3-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-0-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-0-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-0-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-0-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-1-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-1-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-1-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-1-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-2-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-2-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-2-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-2-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-3-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-3-nested-owner": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-3-supported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "alignment-spatial-3-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v45-frozen-prose": {
+      "total": 120,
+      "correct_before": 62,
+      "correct_after": 62,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v46-frozen-prose": {
+      "total": 120,
+      "correct_before": 61,
+      "correct_after": 61,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v47-frozen-prose": {
+      "total": 120,
+      "correct_before": 62,
+      "correct_after": 62,
+      "gained": 0,
+      "lost": 0
+    },
+    "external-v48-frozen-prose": {
+      "total": 67,
+      "correct_before": 35,
+      "correct_after": 35,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-conflict-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-conflict-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-conflict-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-history-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-history-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-history-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-leak-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-leak-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-leak-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-quote-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-quote-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-quote-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-wrong-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-acronym-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-count-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-count-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-count-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-count-category-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-count-category-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-count-category-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-of-to-poss-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-of-to-poss-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-of-to-poss-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-of-to-poss-wrong-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-of-to-poss-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-of-to-poss-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-property-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-property-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-property-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-to-of-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-to-of-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-to-of-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-wrong-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-poss-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-ambiguous-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-ambiguous-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-ambiguous-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-conflict-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-conflict-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-conflict-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-history-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-history-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-history-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-later-anchor-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-later-anchor-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-later-anchor-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-leak-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-leak-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-leak-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-negation-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-negation-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-negation-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-no-anchor-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-no-anchor-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-no-anchor-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-object-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-object-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-object-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-object-wrong-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-object-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-object-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-quote-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-quote-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-quote-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-scope-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-scope-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-scope-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-time-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-time-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-time-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-type-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-type-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-type-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-wrong-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-pronoun-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-quantified-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-quantified-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-quantified-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-quantified-category-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-quantified-category-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-quantified-category-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-title-actor-swap-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-title-actor-swap-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-title-actor-swap-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-title-object-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-title-object-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-title-object-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-agent-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-agent-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-agent-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-patient-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-patient-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-patient-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-patient-swap-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-patient-swap-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-patient-swap-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-swap-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-swap-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-voice-swap-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-modality-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-modality-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-modality-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-modified-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-modified-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-modified-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-nonfactive-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-nonfactive-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-nonfactive-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-predicate-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-predicate-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "normalization-when-predicate-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-active-what-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-active-what-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-active-what-object-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-active-what-object-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-active-who-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-active-who-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-active-who-swap-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-active-who-swap-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-conjunction-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-conjunction-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-conjunction-cross-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-conjunction-cross-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-conjunction-cross-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-conjunction-role-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-conjunction-role-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-conjunction-role-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-count-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-count-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-count-category-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-count-category-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-dated-object-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-dated-object-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-dated-object-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-dated-object-wrong-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-dated-object-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-dated-object-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-measure-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-measure-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-measure-time-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-measure-time-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-compound-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-compound-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-compound-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-conditional-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-conditional-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-conditional-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-conflict-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-conflict-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-conflict-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-duplicate-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-duplicate-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-duplicate-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-malformed-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-malformed-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-malformed-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-negation-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-negation-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-negation-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-nested-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-nested-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-nested-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-nested-no-leak-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-nested-no-leak-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-nested-no-leak-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-no-leak-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-no-leak-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-no-leak-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-past-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-past-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-past-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-quote-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-quote-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-quote-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-reported-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-reported-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-reported-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-unit-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-money-unit-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-loc-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-loc-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-loc-swap-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-loc-swap-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-loc-time-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-loc-time-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-what-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-what-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-what-prep-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-what-prep-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-who-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-who-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-who-direction-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-passive-who-direction-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-range-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-range-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-range-conflict-0": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-range-conflict-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-range-conflict-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-range-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-range-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-street-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-street-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-street-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-street-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-superlative-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-superlative-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-superlative-wrong-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-superlative-wrong-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-apposition-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-apposition-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-apposition-swap-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-apposition-swap-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-front-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-front-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-swap-1": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "operator-year-swap-2": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-duplicate": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-first-not-asserted": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-first-qualifier": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-global-conditional": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-global-reported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-active-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-active-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-active-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-active-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-active-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-active-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-active-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-passive-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-passive-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-passive-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-passive-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-passive-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-passive-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-active-passive-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-active-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-active-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-active-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-active-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-active-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-active-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-active-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-passive-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-passive-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-passive-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-passive-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-passive-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-passive-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-independent-passive-passive-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-local-modal-affirmed": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-local-modal-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-local-neg-affirmed": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-local-neg-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-local-related-neg": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-nominal-ambiguous": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-same-record-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-shared-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-shared-actor-passive": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-shared-actor-wrong-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-shared-actor-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-shared-passive": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-shared-passive-active": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-shared-passive-wrong-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-shared-passive-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-triple": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-0-triple-middle": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-duplicate": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-first-not-asserted": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-first-qualifier": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-global-conditional": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-global-reported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-active-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-active-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-active-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-active-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-active-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-active-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-active-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-passive-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-passive-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-passive-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-passive-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-passive-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-passive-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-active-passive-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-active-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-active-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-active-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-active-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-active-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-active-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-active-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-passive-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-passive-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-passive-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-passive-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-passive-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-passive-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-independent-passive-passive-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-local-modal-affirmed": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-local-modal-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-local-neg-affirmed": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-local-neg-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-local-related-neg": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-nominal-ambiguous": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-same-record-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-shared-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-shared-actor-passive": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-shared-actor-wrong-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-shared-actor-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-shared-passive": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-shared-passive-active": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-shared-passive-wrong-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-shared-passive-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-triple": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-1-triple-middle": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-duplicate": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-first-not-asserted": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-first-qualifier": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-global-conditional": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-global-reported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-active-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-active-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-active-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-active-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-active-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-active-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-active-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-passive-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-passive-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-passive-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-passive-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-passive-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-passive-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-active-passive-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-active-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-active-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-active-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-active-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-active-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-active-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-active-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-passive-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-passive-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-passive-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-passive-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-passive-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-passive-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-independent-passive-passive-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-local-modal-affirmed": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-local-modal-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-local-neg-affirmed": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-local-neg-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-local-related-neg": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-nominal-ambiguous": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-same-record-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-shared-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-shared-actor-passive": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-shared-actor-wrong-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-shared-actor-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-shared-passive": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-shared-passive-active": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-shared-passive-wrong-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-shared-passive-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-triple": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-2-triple-middle": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-duplicate": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-first-not-asserted": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-first-qualifier": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-global-conditional": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-global-reported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-historical": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-active-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-active-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-active-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-active-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-active-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-active-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-active-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-passive-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-passive-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-passive-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-passive-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-passive-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-passive-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-active-passive-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-active-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-active-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-active-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-active-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-active-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-active-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-active-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-passive-first": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-passive-owned": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-passive-quoted-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-passive-second": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-passive-swapped-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-passive-swapped-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-independent-passive-passive-wrong-date-premise": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-late-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-local-modal-affirmed": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-local-modal-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-local-neg-affirmed": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-local-neg-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-local-related-neg": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-nominal-ambiguous": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-same-record-conflict": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-shared-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-shared-actor-passive": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-shared-actor-wrong-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-shared-actor-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-shared-passive": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-shared-passive-active": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-shared-passive-wrong-actor": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-shared-passive-wrong-patient": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-triple": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-3-triple-middle": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-guard-before": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-guarded-global": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-guarded-passive-shared": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-guarded-passive-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-nested-authority": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-nested-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-related-undated-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-related-undated-repeat": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-undated-before": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-undated-independent": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-0-undated-shared": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-guard-before": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-guarded-global": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-guarded-passive-shared": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-guarded-passive-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-nested-authority": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-nested-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-related-undated-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-related-undated-repeat": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-undated-before": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-undated-independent": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-1-undated-shared": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-guard-before": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-guarded-global": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-guarded-passive-shared": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-guarded-passive-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-nested-authority": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-nested-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-related-undated-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-related-undated-repeat": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-undated-before": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-undated-independent": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-2-undated-shared": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-guard-before": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-guarded-global": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-guarded-passive-shared": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-guarded-passive-unsupported": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-nested-authority": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-nested-leak": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-related-undated-negation": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-related-undated-repeat": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-undated-before": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-undated-independent": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    },
+    "ownership-extra-3-undated-shared": {
+      "total": 1,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}

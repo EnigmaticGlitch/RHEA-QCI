@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "0523a4d68ebd5273279c9f8e0039c71d07038b711b130ba510f3bf499c6600b8",
+  "engine_sha256": "c56677c6f4146d14643561ae2d1a84161e7d217c05592819cc07d5de0c8db388",
+  "cases_sha256": "1a6d14375b13b1338525689dbabfe3d978dfa0edca8d1cc7321ec8818deb47a2",
+  "training_sha256": "c83af85084311c0c07d41110b7a2ebfd44404913e199b087e91fd43c9be7c1b0",
+  "refit": {
+    "positive_examples": 3037,
+    "negative_examples": 1201,
+    "proposals": 22206,
+    "eligible": 15,
+    "dominated": 3,
+    "negative_veto": 1,
+    "pmr_veto": 0,
+    "admitted": 11
+  },
+  "production_replayed": 120,
+  "pool_digests": 120,
+  "diagnostic_sha256": "ec0b84d2cf8bfe58665734da7206286342dd281dc4679f69c2e466c22dc52029"
+}

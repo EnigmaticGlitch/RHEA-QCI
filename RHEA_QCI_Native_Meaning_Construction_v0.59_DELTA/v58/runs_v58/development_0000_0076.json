@@ -1,0 +1,2917 @@
+[
+  {
+    "index": 0,
+    "id": "d01",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "42bf350205437d9fcb5fb5d8217198e4dd6c5def876cc7e328a0a25c5c30d47d"
+    ],
+    "question_sha256": "a191e6141d1a3d1ad2b92a6c15224be27289037edc69b8d0c5456699fa55b41f",
+    "parent_answer": "1931",
+    "parent_citation": 0,
+    "answer": "1931",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "8bda9dd7dd3e6cc9299ee59a6f7c20bcfd760ace8ef09a2c72752c9535944185"
+      ],
+      "parent_roots": [
+        "8bda9dd7dd3e6cc9299ee59a6f7c20bcfd760ace8ef09a2c72752c9535944185"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 843.2142,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 1,
+    "id": "d02",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "fde65023222fd8e311f910b4d429cd7912823e4dc4ee87dbcb37f8709cf442f3"
+    ],
+    "question_sha256": "c34c61559710958b6ee79bcb890a9984f881079f571a2b5364c467b0ff1d5ad6",
+    "parent_answer": "1931",
+    "parent_citation": 0,
+    "answer": "1931",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "781b9811c38956293572648927a4a041524bb8b84e1d0a7c51084b8a734af0c0"
+      ],
+      "parent_roots": [
+        "781b9811c38956293572648927a4a041524bb8b84e1d0a7c51084b8a734af0c0"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.489,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 2,
+    "id": "d03",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "5ba1c8d56180d1ae795d7494d525babb23c901f42acf693d222b9c72886a75ef"
+    ],
+    "question_sha256": "7a1c661117dad21e5fd0068859bdbe52a6febd0a1307f02bd5d6e0cffc1f74ed",
+    "parent_answer": "March 8, 1968",
+    "parent_citation": 0,
+    "answer": "March 8, 1968",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "march 8, 1968"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "8c5ea5faf1517c20fba6573289844212d51027675d6fd2a6a2a56e2978ebffbb"
+      ],
+      "parent_roots": [
+        "8c5ea5faf1517c20fba6573289844212d51027675d6fd2a6a2a56e2978ebffbb"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 5.8812,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 3,
+    "id": "d04",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "e0e7f88e6f5e877ec8ddef26f3d472206e23490d758aadd5becb37b74f3214e6"
+    ],
+    "question_sha256": "790087a4cbb4bba573db8e0a310c1b14372ef43cc63eda98cce8917b33dce3bc",
+    "parent_answer": "March 8, 1968",
+    "parent_citation": 0,
+    "answer": "March 8, 1968",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": false,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "march 8, 1968"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "de6c168894c314481e5a9190b55aca424212a0719225e7010fa95e3476fbcbf1"
+      ],
+      "parent_roots": [
+        "de6c168894c314481e5a9190b55aca424212a0719225e7010fa95e3476fbcbf1"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.7114,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 4,
+    "id": "d05",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "e0e7f88e6f5e877ec8ddef26f3d472206e23490d758aadd5becb37b74f3214e6"
+    ],
+    "question_sha256": "ed9465bcd51c1ea94010d5660653f105fa3174cd63957f6cae522479ce5c04c5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 43.0057,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 5,
+    "id": "d06",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "e0e7f88e6f5e877ec8ddef26f3d472206e23490d758aadd5becb37b74f3214e6"
+    ],
+    "question_sha256": "645b76ec4b8a86bcdadf5b02164b171181f75865e04b5e37dfebb6a35f0ca5b2",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 28.476,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 6,
+    "id": "d07",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "e0e7f88e6f5e877ec8ddef26f3d472206e23490d758aadd5becb37b74f3214e6"
+    ],
+    "question_sha256": "81a0973b883d882d8b0f0d8b9e603b4514f2ae37ee34cc0a21d364a947279109",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 24.35,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 7,
+    "id": "d08",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "26c7a01d430015c05c93dab5e12510f255e106f4bd89125f0e8a7c488af9b47c"
+    ],
+    "question_sha256": "7a1c661117dad21e5fd0068859bdbe52a6febd0a1307f02bd5d6e0cffc1f74ed",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 8.3315,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 8,
+    "id": "d09",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "fd6ee4361f98991b192d7bd10b9e045e55e431e04398e079af4100c94e0cf4b2"
+    ],
+    "question_sha256": "7a1c661117dad21e5fd0068859bdbe52a6febd0a1307f02bd5d6e0cffc1f74ed",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 9.7946,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 9,
+    "id": "d10",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "a557bdb7f27e16626b0d0127818fb492211c6cb228a1675f7684451cf8e86915"
+    ],
+    "question_sha256": "7a1c661117dad21e5fd0068859bdbe52a6febd0a1307f02bd5d6e0cffc1f74ed",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 9.8638,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 10,
+    "id": "d11",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "71807714aed2c409db607280e6ec8ac1739fcb78318f778cda1368d9a20587ed"
+    ],
+    "question_sha256": "7a1c661117dad21e5fd0068859bdbe52a6febd0a1307f02bd5d6e0cffc1f74ed",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 23.7477,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 11,
+    "id": "d12",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "54148ed2b42bbf4fabd4a6746001e1272087ce38c46174e0198d0ef93a968872",
+      "cc66c8822d91756cc7e10c8da0d35014a27056c1201a8ff8257d06a5f8256e38"
+    ],
+    "question_sha256": "7a1c661117dad21e5fd0068859bdbe52a6febd0a1307f02bd5d6e0cffc1f74ed",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "CONTRADICTORY_EVIDENCE",
+    "typed_after": "CONTRADICTORY_EVIDENCE",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 4.9833,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 12,
+    "id": "d13",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "54148ed2b42bbf4fabd4a6746001e1272087ce38c46174e0198d0ef93a968872",
+      "f73180f0c15d00b0388ce6c8f6b3420a3bab9513f3d46577ca92979641d67fa3"
+    ],
+    "question_sha256": "7a1c661117dad21e5fd0068859bdbe52a6febd0a1307f02bd5d6e0cffc1f74ed",
+    "parent_answer": "1968",
+    "parent_citation": 0,
+    "answer": "1968",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1968"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "3efd498fc84921cd45d8a79c868ed58776178b8e0acfb52d090d5d102582182f"
+      ],
+      "parent_roots": [
+        "3efd498fc84921cd45d8a79c868ed58776178b8e0acfb52d090d5d102582182f"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.7163,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 13,
+    "id": "d14",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "54148ed2b42bbf4fabd4a6746001e1272087ce38c46174e0198d0ef93a968872",
+      "20b82ac8c3fb564ee18c30230beae387edba6d79bf45ca2d6b575510149bfaee"
+    ],
+    "question_sha256": "7a1c661117dad21e5fd0068859bdbe52a6febd0a1307f02bd5d6e0cffc1f74ed",
+    "parent_answer": "1968",
+    "parent_citation": 0,
+    "answer": "1968",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1968"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "3efd498fc84921cd45d8a79c868ed58776178b8e0acfb52d090d5d102582182f"
+      ],
+      "parent_roots": [
+        "3efd498fc84921cd45d8a79c868ed58776178b8e0acfb52d090d5d102582182f"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 5.8598,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 14,
+    "id": "d15",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "ded30d5e2eb6011d0efa559a2e22364d39c344a4a9dc4cf3303707efc06f95e3"
+    ],
+    "question_sha256": "27b12b0d74da93db003274d88d1138c8f76d378edaac45d8a1853fcb6d27ee0b",
+    "parent_answer": "1942",
+    "parent_citation": 0,
+    "answer": "1942",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1942"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "edf2f11d30749c06c8be24f7f0b71eb027c704c0b7c5a02d328a1ea880c1ebae"
+      ],
+      "parent_roots": [
+        "edf2f11d30749c06c8be24f7f0b71eb027c704c0b7c5a02d328a1ea880c1ebae"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 29.7997,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 15,
+    "id": "d16",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "b4e572a150ee62c0a7876824f61d66289754f06d7f835d202a7c8832e2880b54"
+    ],
+    "question_sha256": "27b12b0d74da93db003274d88d1138c8f76d378edaac45d8a1853fcb6d27ee0b",
+    "parent_answer": "1942",
+    "parent_citation": 0,
+    "answer": "1942",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1942"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "2107073a86c3084c64c810e76d7bb51fd60d54b40b00a44869ead1a905e4e4f3"
+      ],
+      "parent_roots": [
+        "2107073a86c3084c64c810e76d7bb51fd60d54b40b00a44869ead1a905e4e4f3"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 18.6179,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 16,
+    "id": "d17",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "24493ab2de1912609ce56de54f481e70faa7313ad62e8de77c7f9535284f5ef4"
+    ],
+    "question_sha256": "9b539e7584766153f37e4cb729c7c7846c430e68355e0347630d4f71d665dff5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 27.7445,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 17,
+    "id": "d18",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "24493ab2de1912609ce56de54f481e70faa7313ad62e8de77c7f9535284f5ef4"
+    ],
+    "question_sha256": "ad9346de16dd380fad4d55ea9371fceb31fd91c0179bc819c7cdc2fb799f2969",
+    "parent_answer": "1931",
+    "parent_citation": 0,
+    "answer": "1931",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "e712a841a40a8c40f34c609ae7e33128e0deb409afee44ae7a903c5e9b8eb5ef"
+      ],
+      "parent_roots": [
+        "e712a841a40a8c40f34c609ae7e33128e0deb409afee44ae7a903c5e9b8eb5ef"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 5.8657,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 18,
+    "id": "d19",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "35266177d4d0c95aea139023b75df09575f2fd626798148a57a74ffd83b50123"
+    ],
+    "question_sha256": "9b539e7584766153f37e4cb729c7c7846c430e68355e0347630d4f71d665dff5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "AMBIGUOUS",
+    "events_compiled": 2,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 7.2891,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 19,
+    "id": "d20",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "6a774cb005d4e31cefce69ec66fbf0fd1aeee434cfc5e42c1f87a2cde345ecc8",
+      "156952efb5aa1b215367d0a3302c65a2f3153906fb751e16b970ffa6d6d3c9a6"
+    ],
+    "question_sha256": "9b539e7584766153f37e4cb729c7c7846c430e68355e0347630d4f71d665dff5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "AMBIGUOUS_REPRESENTATION",
+    "typed_after": "AMBIGUOUS_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        1
+      ],
+      "values": [
+        "2001",
+        "2004"
+      ],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 3.5659,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 20,
+    "id": "d21",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "b65b0e9964c4db1b9481dbf305c8bd3ac471c75890a0199349cfa03d34735a23",
+      "6103ac60594fc03414e9cea8e8e8abfa77033cc5f2b35052043fb5b5b2d49f71"
+    ],
+    "question_sha256": "9b539e7584766153f37e4cb729c7c7846c430e68355e0347630d4f71d665dff5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 2,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 15.9585,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 21,
+    "id": "d22",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "f7fa41c3af709d070a02cec6f6d4023353d680a38a69ab05038a335306df6ef3"
+    ],
+    "question_sha256": "9b539e7584766153f37e4cb729c7c7846c430e68355e0347630d4f71d665dff5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 8.4744,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 22,
+    "id": "d23",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "e10f358e4e440de078dd525247e28a572c75b6c645970aa44f4e22eb2c3f90e1"
+    ],
+    "question_sha256": "9b539e7584766153f37e4cb729c7c7846c430e68355e0347630d4f71d665dff5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 8.1334,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 23,
+    "id": "d24",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "64afb792ee34423fa1261072f471ec2e494e37d813991fbe405eedf0b0c9d4ff",
+      "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+    ],
+    "question_sha256": "9b539e7584766153f37e4cb729c7c7846c430e68355e0347630d4f71d665dff5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "AMBIGUOUS_REPRESENTATION",
+    "typed_after": "AMBIGUOUS_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "d4dfd08bb2cf6e30b601fc4760cc4dd764e5d75dd7b7328c638317b37359a58e"
+      ],
+      "parent_roots": [
+        "d4dfd08bb2cf6e30b601fc4760cc4dd764e5d75dd7b7328c638317b37359a58e"
+      ],
+      "archives": 1
+    },
+    "native_authority": null,
+    "elapsed_ms": 6.3853,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 24,
+    "id": "d25",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "830c6c56bdea367eae5e7184a938d6c7c3cb0fc1a0cb256ddcbf308ad49bdda6"
+    ],
+    "question_sha256": "9b30381949e1ab8356b1f04153d2949b038b954cdc7f5d513ebd5283e25df054",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": "1976",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "PROOF_READY",
+    "can_investigate": true,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1976"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "19483ba7a74e9ee625dedc4e93af81d7d5c491ec2e92b88c119e4d1d0c764eb9"
+      ],
+      "parent_roots": [
+        "19483ba7a74e9ee625dedc4e93af81d7d5c491ec2e92b88c119e4d1d0c764eb9"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 32.8778,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 25,
+    "id": "d26",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "830c6c56bdea367eae5e7184a938d6c7c3cb0fc1a0cb256ddcbf308ad49bdda6"
+    ],
+    "question_sha256": "136f22fe6efa2b64979f874d280b3709ade91deeb2013d7335416b3f1671444c",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": "1976",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "PROOF_READY",
+    "can_investigate": true,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1976"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "21ecf63d5681c077e80fc8fd36b73936e68a513610f3e24f1843fd640de47e54"
+      ],
+      "parent_roots": [
+        "21ecf63d5681c077e80fc8fd36b73936e68a513610f3e24f1843fd640de47e54"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 21.5834,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 26,
+    "id": "d27",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "830c6c56bdea367eae5e7184a938d6c7c3cb0fc1a0cb256ddcbf308ad49bdda6"
+    ],
+    "question_sha256": "3001f5b175b2b06c15a8a00e69c2dff24337c93be6c65697243e042db25143e5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 24.3848,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 27,
+    "id": "d28",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "e67ba77cf1353e9b888d51c03d1d2c6ab72034498f3a6bee480bfeefc6b34ca1"
+    ],
+    "question_sha256": "9b30381949e1ab8356b1f04153d2949b038b954cdc7f5d513ebd5283e25df054",
+    "parent_answer": "1976",
+    "parent_citation": 0,
+    "answer": "1976",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1976"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "8edede36a3e31cb14bc5a7041e332cafcfe8e791a61969067711cf5b89fb490a"
+      ],
+      "parent_roots": [
+        "8edede36a3e31cb14bc5a7041e332cafcfe8e791a61969067711cf5b89fb490a"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.001,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 28,
+    "id": "d29",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "c689d10e3d4d505f87de84d95e1fb85f313b4de763556b8d05149892efed35e4"
+    ],
+    "question_sha256": "99bf9f8edd4e15a9e3fe7921e54bb9bb918cf1147975c34ee47a412fac6c3cb7",
+    "parent_answer": "1976",
+    "parent_citation": 0,
+    "answer": "1976",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1976"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "30bb4d2cfb37e3b3434e01decada20676e5356bbc20f55952480e150b0c39424"
+      ],
+      "parent_roots": [
+        "30bb4d2cfb37e3b3434e01decada20676e5356bbc20f55952480e150b0c39424"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 10.1786,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 29,
+    "id": "d30",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "e3237fde4c8151cd85abf404cf62bfa673dd541956f5404b1284d88d7583fd59"
+    ],
+    "question_sha256": "adda373246d944f7553562f6160f8718328312561cd7916e6cc12e65395c400c",
+    "parent_answer": "12 April 1934",
+    "parent_citation": 0,
+    "answer": "12 April 1934",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "12 april 1934"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "5bc9ee65902e0fd7f9868f2c02bbc7a9f058ae6d77e6655005889e0ae9db99c0"
+      ],
+      "parent_roots": [
+        "5bc9ee65902e0fd7f9868f2c02bbc7a9f058ae6d77e6655005889e0ae9db99c0"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 18.8975,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 30,
+    "id": "d31",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "62ec93a8fe60bd380fc8a989f7e3f467b51b4df787d60ff4bb0038ea1e51719d"
+    ],
+    "question_sha256": "58cb438ef0a8c4ae4bd50a2e935dd9a484cb0b7f47e62dae069bc2fddcd18b07",
+    "parent_answer": "1931",
+    "parent_citation": 0,
+    "answer": "1931",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "94c3ec5819d0329a03ad38ffc08bb27064a2b9d7ae29d9a376ed6b99e3fc8065"
+      ],
+      "parent_roots": [
+        "94c3ec5819d0329a03ad38ffc08bb27064a2b9d7ae29d9a376ed6b99e3fc8065"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 5.8482,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 31,
+    "id": "d32",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "64afb792ee34423fa1261072f471ec2e494e37d813991fbe405eedf0b0c9d4ff",
+      "156eccc9a5046df8a372f5e18931cac3ea17e66c187ef2f6ebb5313be8fcdfc4"
+    ],
+    "question_sha256": "7e8b79cb409bd9de0c444442994affdca1f987d4cbd3df0e466f38eaebff72e1",
+    "parent_answer": "1945",
+    "parent_citation": 1,
+    "answer": "1945",
+    "citation": 1,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        1
+      ],
+      "values": [
+        "1945"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "47099d48d4a063dda353bb9259af7fc25374702848f04927bb819b52f4dcefee"
+      ],
+      "parent_roots": [
+        "47099d48d4a063dda353bb9259af7fc25374702848f04927bb819b52f4dcefee"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 8.0651,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 32,
+    "id": "c01",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "3ead900611fc4431f746c98b62cd45716d11303cb5d4b9576d4e299ae01821d9"
+    ],
+    "question_sha256": "f65f02ab0572e9f159dad15d6a33169e169700f0d9fd6cf8ca850f1810330485",
+    "parent_answer": "1938, attracting artists from nearby towns",
+    "parent_citation": 0,
+    "answer": "1938",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1938"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "a653b9c2f3b8068fa4a401f30b4d7672f16d11dc57c3dafe235e64a6e4d12a62"
+      ],
+      "parent_roots": [
+        "a653b9c2f3b8068fa4a401f30b4d7672f16d11dc57c3dafe235e64a6e4d12a62"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 26.9462,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 33,
+    "id": "c02",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "7cdafb99ea59f5a94abadb1e333b5dd0ee2167be522250ea364ff9bf122a9a28"
+    ],
+    "question_sha256": "98ab31ecdbfcd295f316c8ca422912dd4ec82b08f3c582289fe85acf6426b9a3",
+    "parent_answer": "1967",
+    "parent_citation": 0,
+    "answer": "1967",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1967"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "86fda8ea1253fcfdfd84a595e1f5cbf2f6c5cf01f5d16f31339940d8e35dd467"
+      ],
+      "parent_roots": [
+        "86fda8ea1253fcfdfd84a595e1f5cbf2f6c5cf01f5d16f31339940d8e35dd467"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 25.6056,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 34,
+    "id": "c03",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "e24d70b86fbf1f4a915f76c19c6a8919f7de7f222ffca4b77e88cb5843494417"
+    ],
+    "question_sha256": "5a844a5212b74f2c47a00990f80b9d753de3c1619e2d76c24762e9a55199a917",
+    "parent_answer": "17 April 2003",
+    "parent_citation": 0,
+    "answer": "17 April 2003",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "17 april 2003"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "f97ce9c1d8923f1d4661906c9e6d08af463cb6e38d0e86f0c834892207e58acd"
+      ],
+      "parent_roots": [
+        "f97ce9c1d8923f1d4661906c9e6d08af463cb6e38d0e86f0c834892207e58acd"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 13.2906,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 35,
+    "id": "c04",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "c3bca57c4c9c060d1bac37e7e7d5ad5d158e024ebfbf2aae74b001575e536631"
+    ],
+    "question_sha256": "e19f086fe00db2b711069e585334b0d22a92ab1de8ec8104590118b8447c02fb",
+    "parent_answer": "July 4, 1982",
+    "parent_citation": 0,
+    "answer": "July 4, 1982",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "july 4, 1982"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "17fa9125b9df4be3877d3d8be7165bed348b3ca6d0d7b122e2d2d403f79ee3dc"
+      ],
+      "parent_roots": [
+        "17fa9125b9df4be3877d3d8be7165bed348b3ca6d0d7b122e2d2d403f79ee3dc"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 12.525,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 36,
+    "id": "c05",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "6a6352a86269810ed3fe00df7e7308347dcc0b9e2024d4899594626ed3a25a1b"
+    ],
+    "question_sha256": "456f7a5617a13ea01f0f14fdf422a08bb5f5d8f6b7eda69effda6847ab925c7e",
+    "parent_answer": "1932",
+    "parent_citation": 0,
+    "answer": "1932",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1932"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "d4f970e547a01c954b33db790f1f8fd917eda21ae6bc28b1e6d1f77afa60aebb"
+      ],
+      "parent_roots": [
+        "d4f970e547a01c954b33db790f1f8fd917eda21ae6bc28b1e6d1f77afa60aebb"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 8.0351,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 37,
+    "id": "c06",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "4ee0b2f8b088a5eec784dad2109b786cf4e963edd18b8a91483c433461ed0556"
+    ],
+    "question_sha256": "79130498cc6f122a6593f1906b624ae5a5b2813146420bea623744024d3a33d2",
+    "parent_answer": "June 14, 1973, attracting visitors from abroad",
+    "parent_citation": 0,
+    "answer": "June 14, 1973",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "june 14, 1973"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "0a4d1cec0d04b31487d14c3c2d18e7635812963546e1be5f99eb674459c0d9c8"
+      ],
+      "parent_roots": [
+        "0a4d1cec0d04b31487d14c3c2d18e7635812963546e1be5f99eb674459c0d9c8"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 15.8839,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 38,
+    "id": "c07",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "f350906bbec54b9e82b740eaaff4726f38fbbe23eba06ee3e21d225969d34645"
+    ],
+    "question_sha256": "9e00066b2765d8665302684babb4fbb55c94ccc5966cf5dd01d2adf9be764525",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": "1922",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "PROOF_READY",
+    "can_investigate": true,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1922"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "8a5dd4017b4c536c0268824d811fa1fa8297f819625d4868d864784866a114e4"
+      ],
+      "parent_roots": [
+        "8a5dd4017b4c536c0268824d811fa1fa8297f819625d4868d864784866a114e4"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 34.3677,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 39,
+    "id": "c08",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "f350906bbec54b9e82b740eaaff4726f38fbbe23eba06ee3e21d225969d34645"
+    ],
+    "question_sha256": "8999e56c5ddc6b6a4171b0f8bc982385459e417bfc3c1e0309aeee3ca6ad0628",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": "the spring of 1922",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "PROOF_READY",
+    "can_investigate": true,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "spring of 1922"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "d2afa11c21370d8940f8453d966ada22e472b5db378c754a3147a59b251a2ab5"
+      ],
+      "parent_roots": [
+        "d2afa11c21370d8940f8453d966ada22e472b5db378c754a3147a59b251a2ab5"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 26.0047,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 40,
+    "id": "c09",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "58d6fa0a2902ca27abae6022d768722f244b4cd0c9cc822b9073a31edf514a3f"
+    ],
+    "question_sha256": "27b12b0d74da93db003274d88d1138c8f76d378edaac45d8a1853fcb6d27ee0b",
+    "parent_answer": "1975",
+    "parent_citation": 0,
+    "answer": "1975",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1975"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "a81ad253dbf24c4a6a271239a8e41e9e867c9e05f67bcd06c376790cd1e6815e"
+      ],
+      "parent_roots": [
+        "a81ad253dbf24c4a6a271239a8e41e9e867c9e05f67bcd06c376790cd1e6815e"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 29.6025,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 41,
+    "id": "c10",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "5a78166e2dbaf84aed80230da41cd982c6ab03e829a4fc1b4e17fa6b06865074"
+    ],
+    "question_sha256": "b182d13abcf788957d8a989134a5f61fd67432f6306ecc823fced7dd35cf7fbc",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 11.4215,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 42,
+    "id": "c11",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "17174ca76d59cd1b916d2c4afa62ba065b25ac817c65837e79f3b024047cf8dc"
+    ],
+    "question_sha256": "ac53a25ada5c36e29c2c24cfb084c7489e7122569a52e821de5035a77d7fff80",
+    "parent_answer": "1982",
+    "parent_citation": 0,
+    "answer": "1982",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1982"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "8c92ccbea70b01a21dbe2046632a4230fc4452af18daa4be9923c0a5b298a1b7"
+      ],
+      "parent_roots": [
+        "8c92ccbea70b01a21dbe2046632a4230fc4452af18daa4be9923c0a5b298a1b7"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.4685,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 43,
+    "id": "c12",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "cfe45863be789f85837f2fde80626ad3c649ed67afcaebb9a1d932e77e6212d3",
+      "722d2d67dc525e9d75fbf3d838844eee85f4c0691ce13efee6670edb523a0c12"
+    ],
+    "question_sha256": "ec94cef1f1f64a18ba4b25a66c0dc53424db50c33058ebc0f78ce4141ba83376",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 3
+    },
+    "native_authority": null,
+    "elapsed_ms": 12.739,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 44,
+    "id": "c13",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "cfe45863be789f85837f2fde80626ad3c649ed67afcaebb9a1d932e77e6212d3",
+      "ba86c75994c53951946fde90b5d4882c822d2ddc77e443c3a08162d59be13788"
+    ],
+    "question_sha256": "ec94cef1f1f64a18ba4b25a66c0dc53424db50c33058ebc0f78ce4141ba83376",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "AMBIGUOUS_REPRESENTATION",
+    "typed_after": "AMBIGUOUS_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "2001"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "d47bb74db059d60a510165035fff310080dde105c4e81a01eb80555f2b50bb9a"
+      ],
+      "parent_roots": [
+        "d47bb74db059d60a510165035fff310080dde105c4e81a01eb80555f2b50bb9a"
+      ],
+      "archives": 1
+    },
+    "native_authority": null,
+    "elapsed_ms": 10.0009,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 45,
+    "id": "c14",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "cfe45863be789f85837f2fde80626ad3c649ed67afcaebb9a1d932e77e6212d3",
+      "daed0d3cef4bc89669026290b3f08c1a541d726852a06a0c18f29a89a6198a94"
+    ],
+    "question_sha256": "ec94cef1f1f64a18ba4b25a66c0dc53424db50c33058ebc0f78ce4141ba83376",
+    "parent_answer": "2001",
+    "parent_citation": 0,
+    "answer": "2001",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "2001"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "d47bb74db059d60a510165035fff310080dde105c4e81a01eb80555f2b50bb9a"
+      ],
+      "parent_roots": [
+        "d47bb74db059d60a510165035fff310080dde105c4e81a01eb80555f2b50bb9a"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 10.0553,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 46,
+    "id": "c15",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "cfe45863be789f85837f2fde80626ad3c649ed67afcaebb9a1d932e77e6212d3",
+      "37702a81f3524147b7fe77fa2dbba9b31c84d284a10255c27c4dcbb95e3da566"
+    ],
+    "question_sha256": "ec94cef1f1f64a18ba4b25a66c0dc53424db50c33058ebc0f78ce4141ba83376",
+    "parent_answer": "2001",
+    "parent_citation": 0,
+    "answer": "2001",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "2001"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "d47bb74db059d60a510165035fff310080dde105c4e81a01eb80555f2b50bb9a"
+      ],
+      "parent_roots": [
+        "d47bb74db059d60a510165035fff310080dde105c4e81a01eb80555f2b50bb9a"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 10.9878,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 47,
+    "id": "c16",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "20267101bcb72601830f94a2128d8740149fd2a3e10c6d5d57bea51aa59bb47a"
+    ],
+    "question_sha256": "9cfbb63676ca5fdcff0ba948bba68d0e9157a1ddc0a90d359c77a12591cde8a9",
+    "parent_answer": "1945",
+    "parent_citation": 0,
+    "answer": "1945",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1945"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "d0f4d1c14c4469272977b6f2b02bfc4813be85b5a6c7aa38c730bf7c02d8554f"
+      ],
+      "parent_roots": [
+        "d0f4d1c14c4469272977b6f2b02bfc4813be85b5a6c7aa38c730bf7c02d8554f"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.3049,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 48,
+    "id": "c17",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "20267101bcb72601830f94a2128d8740149fd2a3e10c6d5d57bea51aa59bb47a"
+    ],
+    "question_sha256": "68f0e7be6a8e41c02eb113560c985bf799c2a4d1068a157108ad993b83d01dad",
+    "parent_answer": "1932",
+    "parent_citation": 0,
+    "answer": "1932",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1932"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "6d80d2416e90467cd759e00222905dfef9a4d81a79c2f81d910227b1815de42f"
+      ],
+      "parent_roots": [
+        "6d80d2416e90467cd759e00222905dfef9a4d81a79c2f81d910227b1815de42f"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 5.7611,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 49,
+    "id": "c18",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "aa6799c871ef7eac44237ad0b1fcdf55251095bd6847d3f0bdbbdc4aeeb3c47d"
+    ],
+    "question_sha256": "5a844a5212b74f2c47a00990f80b9d753de3c1619e2d76c24762e9a55199a917",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 9.8868,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 50,
+    "id": "c19",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "1805792ddcfc8d3d73638f7e0a928ce822b75af8c96b489f49918299e45cee5e"
+    ],
+    "question_sha256": "fbad515d8cf9d0c9cd50980b6db8f6f2d2fe1cd3d09c6de700356ba72fab1393",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 0,
+    "number_opaque": 1,
+    "pmr_trace": null,
+    "native_authority": null,
+    "elapsed_ms": 1.7935,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 51,
+    "id": "c20",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "dafafd13fdace16743e8219ca5be5adeea70f5bc3b513464248a918fb1fc4836"
+    ],
+    "question_sha256": "01a0be1d80f132982ace899c0f730fba4cbe0efcd20bb9d48144053ebfca49e6",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": "2001",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "PROOF_READY",
+    "can_investigate": true,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "2001"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "e4a37ca2ed2935ea277df1f53e4822aca5cab191d1d174e890313800198707d7"
+      ],
+      "parent_roots": [
+        "e4a37ca2ed2935ea277df1f53e4822aca5cab191d1d174e890313800198707d7"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 30.665,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 52,
+    "id": "a01",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9e51e63bc075300dd2c668fd15a31e0b488319a75bb15cbf3ca26c96fe52fc6f",
+      "f248aa4ff64c7694622fd4bbf3c7bbef270d0ad50ce7338c61b6b3e207719c37"
+    ],
+    "question_sha256": "07b3730565272b301b7bcb2b24154f3ffea23cd84a179b28a31973cc5c40f350",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "AMBIGUOUS",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 5.7727,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 53,
+    "id": "a02",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9e51e63bc075300dd2c668fd15a31e0b488319a75bb15cbf3ca26c96fe52fc6f",
+      "eeaf4b1f2f5d52237a1586e58559b17996a981e40b2d9b03c2640f37be34595f"
+    ],
+    "question_sha256": "07b3730565272b301b7bcb2b24154f3ffea23cd84a179b28a31973cc5c40f350",
+    "parent_answer": "1931",
+    "parent_citation": 0,
+    "answer": "1931",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "1b576a3a1f7b80373c6fe334f9a6625173afa045d5681d173039b95341c89e8e"
+      ],
+      "parent_roots": [
+        "1b576a3a1f7b80373c6fe334f9a6625173afa045d5681d173039b95341c89e8e"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.1478,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 54,
+    "id": "a03",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9e51e63bc075300dd2c668fd15a31e0b488319a75bb15cbf3ca26c96fe52fc6f",
+      "887118b9bef3d344aa35cc2381b3845a37619e7e3f0120ced7f3e2faa0fb71e5"
+    ],
+    "question_sha256": "07b3730565272b301b7bcb2b24154f3ffea23cd84a179b28a31973cc5c40f350",
+    "parent_answer": "1931",
+    "parent_citation": 0,
+    "answer": "1931",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "1b576a3a1f7b80373c6fe334f9a6625173afa045d5681d173039b95341c89e8e"
+      ],
+      "parent_roots": [
+        "1b576a3a1f7b80373c6fe334f9a6625173afa045d5681d173039b95341c89e8e"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.4125,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 55,
+    "id": "a04",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9e51e63bc075300dd2c668fd15a31e0b488319a75bb15cbf3ca26c96fe52fc6f",
+      "9b95b0a7f5bed37a19e66546ddf93adb58f556ee3cef29ae882c20f21c6194cb"
+    ],
+    "question_sha256": "07b3730565272b301b7bcb2b24154f3ffea23cd84a179b28a31973cc5c40f350",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "AMBIGUOUS",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 4.4403,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 56,
+    "id": "a05",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "4cea72de4fafc1f0d9fc7f82d9caf0650369721f0111a3111b2597ade7c6baa8",
+      "9e51e63bc075300dd2c668fd15a31e0b488319a75bb15cbf3ca26c96fe52fc6f"
+    ],
+    "question_sha256": "07b3730565272b301b7bcb2b24154f3ffea23cd84a179b28a31973cc5c40f350",
+    "parent_answer": "1931",
+    "parent_citation": 1,
+    "answer": "1931",
+    "citation": 1,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        1,
+        1
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "b380a8a0bd9631bc5b29cfde042647ffb58abbab25f964949c6f438d26a1bdc0"
+      ],
+      "parent_roots": [
+        "b380a8a0bd9631bc5b29cfde042647ffb58abbab25f964949c6f438d26a1bdc0"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.062,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 57,
+    "id": "a06",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9e51e63bc075300dd2c668fd15a31e0b488319a75bb15cbf3ca26c96fe52fc6f",
+      "d91e41bcf68b34dd69f6af9d0e3ded6106a47d77e4650e59cadeda61786dd4fc"
+    ],
+    "question_sha256": "07b3730565272b301b7bcb2b24154f3ffea23cd84a179b28a31973cc5c40f350",
+    "parent_answer": "1931",
+    "parent_citation": 0,
+    "answer": "1931",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "1b576a3a1f7b80373c6fe334f9a6625173afa045d5681d173039b95341c89e8e"
+      ],
+      "parent_roots": [
+        "1b576a3a1f7b80373c6fe334f9a6625173afa045d5681d173039b95341c89e8e"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.6509,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 58,
+    "id": "a07",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9e51e63bc075300dd2c668fd15a31e0b488319a75bb15cbf3ca26c96fe52fc6f",
+      "0d6643747167b80d17bdcbfc14d675c14032050146e1f527c8287d240f954750"
+    ],
+    "question_sha256": "07b3730565272b301b7bcb2b24154f3ffea23cd84a179b28a31973cc5c40f350",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "AMBIGUOUS_REPRESENTATION",
+    "typed_after": "AMBIGUOUS_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        1
+      ],
+      "values": [
+        "1931",
+        "1940"
+      ],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 5.3812,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 59,
+    "id": "a08",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "acea54c999d442a49cadc176d5ba0ecafd1b9c8b8ee9fded1a4b549c989cdb73",
+      "b83af8d2b321e6edb878bc8f549813c785f8bf2d29bf720f6ae47b32cd2e3baa"
+    ],
+    "question_sha256": "21f4a0c0b4b7b9d2d2d2127832eeea0b80da5a550365414da9b90c32b39b4412",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 35.7714,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 60,
+    "id": "a09",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "d3281f6f040a762d6407ad09d570af8fd18a6b5b1b9a802f38727a1d635025b4",
+      "288b752e00869ffb502e40d87ebb2453187d671a0c2834f90d2da426fd0d25e0"
+    ],
+    "question_sha256": "21f4a0c0b4b7b9d2d2d2127832eeea0b80da5a550365414da9b90c32b39b4412",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": "1940",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "PROOF_READY",
+    "can_investigate": true,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 2,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1940"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "43643b8c18f113243fecb6b3c2fd36868d6df9693c099f2a09df3876ccce3fb6"
+      ],
+      "parent_roots": [
+        "43643b8c18f113243fecb6b3c2fd36868d6df9693c099f2a09df3876ccce3fb6"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 21.7465,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 61,
+    "id": "a10",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "d3281f6f040a762d6407ad09d570af8fd18a6b5b1b9a802f38727a1d635025b4",
+      "23979fa950e0a36dc55911ef19b922413b2f92c46d05fdfadaaa3e0d4afa722e"
+    ],
+    "question_sha256": "0361fbc074e96b311762ac0faed450811bb077fb2add0136af90b1ca8a8f08ee",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "NO_REPRESENTATION",
+    "events_compiled": 2,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 19.5695,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 62,
+    "id": "a11",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "f6c9ebc59c3c28e636501837186bdcb73e1681bdae261759acf61963a8a21869",
+      "98936682c43273bc7f9f86b7c42e305a78d547a04b13ac24e1f78e172d551d30"
+    ],
+    "question_sha256": "d5fc9008d98dea455fd4b71a5fd7b591eff9ac7b44bf144e713ebc05740e4106",
+    "parent_answer": "1969",
+    "parent_citation": 0,
+    "answer": "1969",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1969"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "fa116ac2433fa1fb4a5840c7d8210d509cb219b05d77089579c6629625e3b1f5"
+      ],
+      "parent_roots": [
+        "fa116ac2433fa1fb4a5840c7d8210d509cb219b05d77089579c6629625e3b1f5"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 5.7687,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 63,
+    "id": "a12",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "f6c9ebc59c3c28e636501837186bdcb73e1681bdae261759acf61963a8a21869",
+      "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+    ],
+    "question_sha256": "d5fc9008d98dea455fd4b71a5fd7b591eff9ac7b44bf144e713ebc05740e4106",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "AMBIGUOUS_REPRESENTATION",
+    "typed_after": "AMBIGUOUS_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1969"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "fa116ac2433fa1fb4a5840c7d8210d509cb219b05d77089579c6629625e3b1f5"
+      ],
+      "parent_roots": [
+        "fa116ac2433fa1fb4a5840c7d8210d509cb219b05d77089579c6629625e3b1f5"
+      ],
+      "archives": 1
+    },
+    "native_authority": null,
+    "elapsed_ms": 6.3991,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 64,
+    "id": "a13",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "f6c9ebc59c3c28e636501837186bdcb73e1681bdae261759acf61963a8a21869",
+      "0db53ad52edb33d0e6ccc7ea3761aba070b6a088bba29e0bb78c1b0591486721"
+    ],
+    "question_sha256": "d5fc9008d98dea455fd4b71a5fd7b591eff9ac7b44bf144e713ebc05740e4106",
+    "parent_answer": "1969",
+    "parent_citation": 0,
+    "answer": "1969",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1969"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "fa116ac2433fa1fb4a5840c7d8210d509cb219b05d77089579c6629625e3b1f5"
+      ],
+      "parent_roots": [
+        "fa116ac2433fa1fb4a5840c7d8210d509cb219b05d77089579c6629625e3b1f5"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.1604,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 65,
+    "id": "a14",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "f6c9ebc59c3c28e636501837186bdcb73e1681bdae261759acf61963a8a21869",
+      "ae3726e80ee08a30d918ece49302deca3e7e06a1a5304bb179bb11d645b408f0"
+    ],
+    "question_sha256": "d5fc9008d98dea455fd4b71a5fd7b591eff9ac7b44bf144e713ebc05740e4106",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": false,
+    "correct_after": false,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 3
+    },
+    "native_authority": null,
+    "elapsed_ms": 10.2094,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 66,
+    "id": "a15",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "f6c9ebc59c3c28e636501837186bdcb73e1681bdae261759acf61963a8a21869",
+      "0c23d04b995e09a82c7b0b496b68a649a009682d982e047c86b09ba076c54183"
+    ],
+    "question_sha256": "d5fc9008d98dea455fd4b71a5fd7b591eff9ac7b44bf144e713ebc05740e4106",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": false,
+    "correct_after": false,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 3
+    },
+    "native_authority": null,
+    "elapsed_ms": 9.5215,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 67,
+    "id": "a16",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "3d0374911d38fa417674fbcff1409c2e44203c6ebe450d178f6d7dc7715bb420",
+      "2b33165c1ca36ecae1701b2cef21e6bc84b52621e1485984b81cd9e107e3b464"
+    ],
+    "question_sha256": "7a033af413bfe01ada6b6a824208497fc168dc855e17d2b68953995756640379",
+    "parent_answer": "1950",
+    "parent_citation": 0,
+    "answer": "1950",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1950"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "778cf24588a43c9edb6e2731ce72af4b5be8145a2adb9c8b8086a361c7402776"
+      ],
+      "parent_roots": [
+        "778cf24588a43c9edb6e2731ce72af4b5be8145a2adb9c8b8086a361c7402776"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 7.7512,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 68,
+    "id": "a17",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "40d0249bd31efcb853e876581effb7d3a1ad8c9d8a07cd58202a7dd79715cdb5",
+      "ec6681a1bbb4ea996992a2c34ccb2838ac27b9acfae96e8cb10620ac7a46f016"
+    ],
+    "question_sha256": "a496c7edb7f0eba20db67556e198dcb3ad30464ec83421d4f75316b7af859e11",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 3
+    },
+    "native_authority": null,
+    "elapsed_ms": 7.0086,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 69,
+    "id": "a18",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "8efc292a44e2cd26bdf2802b8d8f6597fe290494a339263f709cb045da2c4e41"
+    ],
+    "question_sha256": "8168b89672c77ad948c5fad74b82575f7973e40827b4d07f2f03cc8a95975e9a",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "AMBIGUOUS",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 8.8304,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 70,
+    "id": "a19",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "36fa8d6b363898317c5e82891976637aef77f17a105eebaf9b44b8cc624a69e0"
+    ],
+    "question_sha256": "70a55cc62529ed0697ca92d16e92c1c72dc71f24a2b5c67f4bfa8a4f959d8244",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "AMBIGUOUS",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 8.8931,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 71,
+    "id": "a20",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9e51e63bc075300dd2c668fd15a31e0b488319a75bb15cbf3ca26c96fe52fc6f",
+      "c76e67dce667f05f33a3143dc2a1e8c761416d9bf7b324f8c7c804f2c69d048a"
+    ],
+    "question_sha256": "07b3730565272b301b7bcb2b24154f3ffea23cd84a179b28a31973cc5c40f350",
+    "parent_answer": "1931",
+    "parent_citation": 0,
+    "answer": "1931",
+    "citation": 0,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "INHERITED_OR_PROTECTED",
+    "events_compiled": 0,
+    "number_opaque": 0,
+    "pmr_trace": {
+      "support": [
+        0,
+        0
+      ],
+      "values": [
+        "1931"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "1b576a3a1f7b80373c6fe334f9a6625173afa045d5681d173039b95341c89e8e"
+      ],
+      "parent_roots": [
+        "1b576a3a1f7b80373c6fe334f9a6625173afa045d5681d173039b95341c89e8e"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 6.7358,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 72,
+    "id": "a21",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9634a8eedd521a920f0bc4ef63d583f32202dc05c5b189b53c29d337e9eef0a3"
+    ],
+    "question_sha256": "84560a82761c1c913a72c3a72d990cf0fd3ebc7c935362c3c371ec3bdde1a4c5",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "AMBIGUOUS",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 18.6326,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 73,
+    "id": "a22",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "7e27fbf2faaa2bd18b604bf0bad1b5d7a52305f88fb5b029dcf1af1b8190281a"
+    ],
+    "question_sha256": "612d05f355e453a71cd6cca204bf664dcb1b053a5424aa5ce47b7fa22301a8c9",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": null,
+    "citation": null,
+    "correct_before": true,
+    "correct_after": true,
+    "changed": false,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "NO_REPRESENTATION",
+    "can_investigate": true,
+    "semantic_state": "AMBIGUOUS",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [],
+      "values": [],
+      "roots": 0,
+      "local_roots": [],
+      "parent_roots": [],
+      "archives": 0
+    },
+    "native_authority": null,
+    "elapsed_ms": 8.7574,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 74,
+    "id": "a23",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "cddecc4a815d38084aa13b26bb18fdbc1179c546f921e7c22333f43b0aa64b05"
+    ],
+    "question_sha256": "612d05f355e453a71cd6cca204bf664dcb1b053a5424aa5ce47b7fa22301a8c9",
+    "parent_answer": null,
+    "parent_citation": null,
+    "answer": "1944",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "NO_REPRESENTATION",
+    "typed_after": "PROOF_READY",
+    "can_investigate": true,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1944"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "84432e846ddceecd3f316008fc15459127a57fb25ac014cd2e824846c07669c1"
+      ],
+      "parent_roots": [
+        "84432e846ddceecd3f316008fc15459127a57fb25ac014cd2e824846c07669c1"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 12.1887,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  {
+    "index": 75,
+    "id": "a24",
+    "family": "controlled-dev",
+    "source_sha256": [
+      "9f71cd5a1063dbdc2384ba5ce8dc04731bfc9ae19d7debd0d6f8b4ae13e7eb94"
+    ],
+    "question_sha256": "84560a82761c1c913a72c3a72d990cf0fd3ebc7c935362c3c371ec3bdde1a4c5",
+    "parent_answer": "1989 and relocated the artifacts",
+    "parent_citation": 0,
+    "answer": "1989",
+    "citation": 0,
+    "correct_before": false,
+    "correct_after": true,
+    "changed": true,
+    "typed_before": "PROOF_READY",
+    "typed_after": "PROOF_READY",
+    "can_investigate": false,
+    "semantic_state": "PROOF_CANDIDATE",
+    "events_compiled": 1,
+    "number_opaque": 1,
+    "pmr_trace": {
+      "support": [
+        0
+      ],
+      "values": [
+        "1989"
+      ],
+      "roots": 1,
+      "local_roots": [
+        "b8c9471a9839d422ae1d477e6fbe06d7ed2150700d1db1b9e954b2f5620ff7e1"
+      ],
+      "parent_roots": [
+        "b8c9471a9839d422ae1d477e6fbe06d7ed2150700d1db1b9e954b2f5620ff7e1"
+      ],
+      "archives": 1
+    },
+    "native_authority": true,
+    "elapsed_ms": 15.4067,
+    "compiler_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  }
+]

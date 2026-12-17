@@ -1,0 +1,1540 @@
+{
+  "rules": [
+    {
+      "id": "d3969ec0175315ce2e94d77f7230a3bead30314aa2ab337f84c37b6f1eeafefd",
+      "q": [
+        "how",
+        "many",
+        "seats",
+        "were",
+        "allocated",
+        "to",
+        "<X>"
+      ],
+      "s": [
+        "the",
+        "seating",
+        "allotment",
+        "for",
+        "<X>",
+        "comprised",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-capacity-0",
+        "synthetic-capacity-1",
+        "synthetic-capacity-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 6
+    },
+    {
+      "id": "3fa8e6bb0d7a83426be66953a628a74063670567e5615c87f387ca85ed4b604d",
+      "q": [
+        "what",
+        "are",
+        "<X>",
+        "law"
+      ],
+      "s": [
+        "<X>",
+        "law",
+        "are",
+        "<A>"
+      ],
+      "evidence": [
+        "5725c28a271a42140099d14f",
+        "57268b43dd62a815002e88f1"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 2
+    },
+    {
+      "id": "b66786e45fdb4e14f69cefddbfe7e2d9ad722ed1291bf4c8bdbc3eec5921471c",
+      "q": [
+        "what",
+        "are",
+        "the",
+        "<X>",
+        "law"
+      ],
+      "s": [
+        "the",
+        "<X>",
+        "law",
+        "are",
+        "<A>"
+      ],
+      "evidence": [
+        "5725c28a271a42140099d14f",
+        "57268b43dd62a815002e88f1"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 2
+    },
+    {
+      "id": "3b211f667cff68e499a06734fcf0c31ee6b93c63ecbdef3e0124789253ff5d35",
+      "q": [
+        "what",
+        "is",
+        "the",
+        "process",
+        "<X>"
+      ],
+      "s": [
+        "<A>",
+        "is",
+        "the",
+        "process",
+        "<X>"
+      ],
+      "evidence": [
+        "57273a465951b619008f86ff",
+        "57274046dd62a815002e9a12"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 2
+    },
+    {
+      "id": "8434d20a14837f5a968381e1348ab83055369ded86a06b6822ad2846e0df63a0",
+      "q": [
+        "what",
+        "is",
+        "the",
+        "process",
+        "of",
+        "<X>"
+      ],
+      "s": [
+        "<A>",
+        "is",
+        "the",
+        "process",
+        "of",
+        "<X>"
+      ],
+      "evidence": [
+        "57273a465951b619008f86ff",
+        "57274046dd62a815002e9a12"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 2
+    },
+    {
+      "id": "4c063c88ae027c83b6244717c71e04fa62eca025de874813cbe137e579a06c6c",
+      "q": [
+        "what",
+        "nickname",
+        "was",
+        "assigned",
+        "to",
+        "<X>"
+      ],
+      "s": [
+        "the",
+        "informal",
+        "designation",
+        "for",
+        "<X>",
+        "was",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-designation-0",
+        "synthetic-designation-1",
+        "synthetic-designation-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 4
+    },
+    {
+      "id": "18e755c4d436ed6cfff94cc10b6407f45bc1bb678d529e7aa4761cb1292bde81",
+      "q": [
+        "what",
+        "was",
+        "the",
+        "average",
+        "<X>",
+        "size"
+      ],
+      "s": [
+        "the",
+        "average",
+        "<X>",
+        "size",
+        "was",
+        "<A>"
+      ],
+      "evidence": [
+        "5725f8f5ec44d21400f3d7b4",
+        "5725f8f5ec44d21400f3d7b5"
+      ],
+      "anchors": 2,
+      "answers": 2,
+      "fixed": 4
+    },
+    {
+      "id": "8db56d7e2cb1092333e04bc210f4b9aca286ce749ae7d984504df328545f75c3",
+      "q": [
+        "when",
+        "did",
+        "<X>",
+        "commence",
+        "operations"
+      ],
+      "s": [
+        "operational",
+        "commencement",
+        "for",
+        "<X>",
+        "occurred",
+        "in",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-inauguration-0",
+        "synthetic-inauguration-1",
+        "synthetic-inauguration-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 5
+    },
+    {
+      "id": "873ce1f57b41977a334ae689dcfe00485b2b3e3e59fda937f54f62b047896368",
+      "q": [
+        "where",
+        "did",
+        "<X>",
+        "originate"
+      ],
+      "s": [
+        "the",
+        "documented",
+        "provenance",
+        "of",
+        "<X>",
+        "traces",
+        "to",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-origin-0",
+        "synthetic-origin-1",
+        "synthetic-origin-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 4
+    },
+    {
+      "id": "d2d88bb3263392ec31872eaeebb912edd25c8193c1901c7bcc37b1018f38868b",
+      "q": [
+        "which",
+        "institution",
+        "underwrote",
+        "<X>"
+      ],
+      "s": [
+        "financial",
+        "backing",
+        "for",
+        "<X>",
+        "came",
+        "from",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-underwriting-0",
+        "synthetic-underwriting-1",
+        "synthetic-underwriting-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 5
+    },
+    {
+      "id": "03bc534eaacb7b35efde9d49e9d8880a512d8f7c298605a86aec001d8cc58481",
+      "q": [
+        "who",
+        "assumed",
+        "custody",
+        "of",
+        "<X>"
+      ],
+      "s": [
+        "responsibility",
+        "for",
+        "safekeeping",
+        "<X>",
+        "passed",
+        "to",
+        "<A>"
+      ],
+      "evidence": [
+        "synthetic-custody-0",
+        "synthetic-custody-1",
+        "synthetic-custody-2"
+      ],
+      "anchors": 3,
+      "answers": 3,
+      "fixed": 5
+    }
+  ],
+  "quarantine": [
+    {
+      "id": "d24ed8874da4340239e0c0d37c372f5f3a6571c584dc625b5ffc2554875ac1ac",
+      "reason": "negative training evidence",
+      "negative_ids": [
+        "synthetic-negative-quarantine"
+      ]
+    }
+  ],
+  "learning": {
+    "positive_examples": 3037,
+    "negative_examples": 1201,
+    "proposals": 22206,
+    "eligible": 15,
+    "dominated": 3,
+    "negative_veto": 1,
+    "pmr_veto": 0,
+    "admitted": 11,
+    "seconds": 6.21998158400001
+  },
+  "relational_rules": [
+    {
+      "key": [
+        "agent",
+        "active-agent",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "3b2eb37b739010fc39d29c36947fe3a74448b9f8dfcd71410fd3b6f9aab5da12",
+      "supports": [
+        "seed50-0",
+        "seed50-108",
+        "seed50-135",
+        "seed50-27",
+        "seed50-54",
+        "seed50-81"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "agent",
+        "active-dated-agent",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "d38038f1dede6596718394032e2c455c48c2892bac7c5a2463e9842ead2248bb",
+      "supports": [
+        "seed50-114",
+        "seed50-141",
+        "seed50-33",
+        "seed50-6",
+        "seed50-60",
+        "seed50-87"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "agent",
+        "appositive-agent",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "1ce1e1d01d5adf861bba79a1152954bf0e5357905f0625948c68022b5a336376",
+      "supports": [
+        "seed50-112",
+        "seed50-139",
+        "seed50-31",
+        "seed50-4",
+        "seed50-58",
+        "seed50-85"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "agent",
+        "passive-agent",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "c8df3b16c0e1bf65810cb9286feda60362e17705558cfb455c8f24d92d8b9052",
+      "supports": [
+        "seed50-110",
+        "seed50-137",
+        "seed50-2",
+        "seed50-29",
+        "seed50-56",
+        "seed50-83"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "agent",
+        "passive-dated-agent",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "7a082404392f89af2d96acfc7f1470864eba76d9e807ae5a4c38954eafac6be7",
+      "supports": [
+        "seed50-163",
+        "seed50-173",
+        "seed50-183",
+        "seed50-193",
+        "seed50-203",
+        "seed50-213"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "attribute",
+        "attribute-of",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "ab36d2ee3ce55a3851ead846efff8b88e9ec373d118eaf0ca52b526ed31f31d6",
+      "supports": [
+        "seed50-170",
+        "seed50-180",
+        "seed50-190",
+        "seed50-200",
+        "seed50-210",
+        "seed50-220"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "attribute",
+        "attribute-possessive",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "daa80ac8ebe6a16165d9b05ecc730268318fb01aea356763b8c5bb774bba811e",
+      "supports": [
+        "seed50-169",
+        "seed50-179",
+        "seed50-189",
+        "seed50-199",
+        "seed50-209",
+        "seed50-219"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "attribute",
+        "attribute-with",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "f3fbd11f2b42721079b0101c0971a685303649fa6ced6a12cf282770de99df2d",
+      "supports": [
+        "seed50-171",
+        "seed50-181",
+        "seed50-191",
+        "seed50-201",
+        "seed50-211",
+        "seed50-221"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "count-location",
+        "count-existential",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "d54843b21673692b005618eb6feca17c105b8257d46e5a9c320302b248f7d764",
+      "supports": [
+        "seed50-100",
+        "seed50-127",
+        "seed50-154",
+        "seed50-19",
+        "seed50-46",
+        "seed50-73"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "count-location",
+        "count-front",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "81225f43cf2686c63e95c0dc3a03af7f8b40ca86c2297fdd21e66a628a73ca5e",
+      "supports": [
+        "seed50-101",
+        "seed50-128",
+        "seed50-155",
+        "seed50-20",
+        "seed50-47",
+        "seed50-74"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "definition",
+        "definition-copula",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "5801578a6efb0805f6f2777a32ff3ec50414294c77d16df9d33f60dda399c99a",
+      "supports": [
+        "5725c28a271a42140099d14d",
+        "5726446a89cfff1900a8404d",
+        "seed50-168",
+        "seed50-178",
+        "seed50-188",
+        "seed50-198",
+        "seed50-208",
+        "seed50-218"
+      ],
+      "distinct_anchors": 8,
+      "distinct_predicates": 1,
+      "corpus_support": 2
+    },
+    {
+      "key": [
+        "descriptor",
+        "descriptor-apposition",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "50d8d3d61e4a5041da30bd161bf2e75c50ef1a7ff4922645614a881bfe552dcb",
+      "supports": [
+        "seed50-102",
+        "seed50-129",
+        "seed50-156",
+        "seed50-21",
+        "seed50-48",
+        "seed50-75"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "descriptor",
+        "descriptor-inverse",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "e45e3f11d66b6f806af14a0d5996e804cfbd4d2754911f200ce13078ff2199b4",
+      "supports": [
+        "5725f8f5ec44d21400f3d7b5",
+        "57268b43dd62a815002e88f1",
+        "seed50-104",
+        "seed50-131",
+        "seed50-158",
+        "seed50-170",
+        "seed50-180",
+        "seed50-190",
+        "seed50-200",
+        "seed50-210",
+        "seed50-220",
+        "seed50-23",
+        "seed50-50",
+        "seed50-77"
+      ],
+      "distinct_anchors": 14,
+      "distinct_predicates": 1,
+      "corpus_support": 2
+    },
+    {
+      "key": [
+        "label",
+        "label-apposition",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "18046efb5822c6bb8d5fcf6302780598d6cb70db53cb78e0c5a5f3bd568ff9dd",
+      "supports": [
+        "seed50-105",
+        "seed50-132",
+        "seed50-159",
+        "seed50-24",
+        "seed50-51",
+        "seed50-78"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "label",
+        "label-copula",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "993c160c4a72cc7deb66e5fdd1d8f9b3dceb1993d7423cff4897ea2c89a27af1",
+      "supports": [
+        "seed50-106",
+        "seed50-133",
+        "seed50-160",
+        "seed50-25",
+        "seed50-52",
+        "seed50-79"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "location",
+        "location-copula",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "08ba1ee3fb32dd4e0ac13165e80b2b2ecb223f8a0d4bdaf2f42027b3270da4d1",
+      "supports": [
+        "seed50-166",
+        "seed50-176",
+        "seed50-186",
+        "seed50-196",
+        "seed50-206",
+        "seed50-216"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "location",
+        "location-described",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "b427ab5a0c37361dbe409454c890e71e620fcbcaf2cba22c29a3cfac9962e1e9",
+      "supports": [
+        "seed50-165",
+        "seed50-175",
+        "seed50-185",
+        "seed50-195",
+        "seed50-205",
+        "seed50-215"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 1,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "object",
+        "active-dated-object",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "5268921ae9354c1b47f8487053fec5d09ffeee9b3cd31bf627f8ca7e0cfe4b73",
+      "supports": [
+        "seed50-10",
+        "seed50-118",
+        "seed50-145",
+        "seed50-37",
+        "seed50-64",
+        "seed50-91"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "7036ada2690eaa6f5ceda2a0eabd25a951cf5a05068b98dcba4d3d39e71dfac3",
+      "supports": [
+        "seed50-107",
+        "seed50-11",
+        "seed50-116",
+        "seed50-119",
+        "seed50-134",
+        "seed50-143",
+        "seed50-146",
+        "seed50-161",
+        "seed50-26",
+        "seed50-35",
+        "seed50-38",
+        "seed50-53",
+        "seed50-62",
+        "seed50-65",
+        "seed50-8",
+        "seed50-80",
+        "seed50-89",
+        "seed50-92"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 7,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "object",
+        "passive-object",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "538009a089e2d0b5503237eca463b484b2c7bbcb88c310e0a2393cf93aa2ff67",
+      "supports": [
+        "seed50-117",
+        "seed50-144",
+        "seed50-36",
+        "seed50-63",
+        "seed50-9",
+        "seed50-90"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "time-active",
+        "active-date-front",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "61be28a465222c31ab22b221c389ffd1aeb21d63d6405ae42c05da42630e9bb8",
+      "supports": [
+        "seed50-125",
+        "seed50-152",
+        "seed50-17",
+        "seed50-44",
+        "seed50-71",
+        "seed50-98"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "time-active",
+        "active-date-tail",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "511f0b05760bb293ad081c1bb91bbb279b93e59ee381e3f19a31736e0f13ace7",
+      "supports": [
+        "5725cfd0271a42140099d227",
+        "seed50-124",
+        "seed50-151",
+        "seed50-16",
+        "seed50-43",
+        "seed50-70",
+        "seed50-97"
+      ],
+      "distinct_anchors": 7,
+      "distinct_predicates": 7,
+      "corpus_support": 1
+    },
+    {
+      "key": [
+        "time-passive",
+        "active-date-front",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "f471d12cb609c6b89d2c9a26fd8935679cc0acc273f1bed8d48d989849810299",
+      "supports": [
+        "seed50-123",
+        "seed50-15",
+        "seed50-150",
+        "seed50-42",
+        "seed50-69",
+        "seed50-96"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "time-passive",
+        "active-date-tail",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "820e5017d73c7abab15cb0d4d259b42e0ac7a2740eb0899a2c784b7b19893478",
+      "supports": [
+        "seed50-122",
+        "seed50-14",
+        "seed50-149",
+        "seed50-41",
+        "seed50-68",
+        "seed50-95"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "time-passive",
+        "appositive-date",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "506a21f845537c97fbed97d82f83a33d394705e6d4093495448e73c06a37306e",
+      "supports": [
+        "seed50-164",
+        "seed50-174",
+        "seed50-184",
+        "seed50-194",
+        "seed50-204",
+        "seed50-214"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "time-passive",
+        "passive-by-date",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "697bb407cdf022d79671b075952726e1237dad14b39801df1b32959c3bbb14ed",
+      "supports": [
+        "seed50-162",
+        "seed50-172",
+        "seed50-182",
+        "seed50-192",
+        "seed50-202",
+        "seed50-212"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "time-passive",
+        "passive-date-front",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "b99021e99c4285f097dbf46826fa504523f5eac351f098be5073e2e9a25d6aed",
+      "supports": [
+        "seed50-121",
+        "seed50-13",
+        "seed50-148",
+        "seed50-40",
+        "seed50-67",
+        "seed50-94"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "time-passive",
+        "passive-date-tail",
+        "morphology",
+        "",
+        ""
+      ],
+      "id": "0a0d5c07fc6ff5a5a3bbcd5829a08c2db0a7b857d2f96b45f6ecdf6022e9b346",
+      "supports": [
+        "seed50-12",
+        "seed50-120",
+        "seed50-147",
+        "seed50-39",
+        "seed50-66",
+        "seed50-93"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    },
+    {
+      "key": [
+        "agent-relative",
+        "date-restriction",
+        "structural",
+        "",
+        ""
+      ],
+      "id": "f21c0d72fae69efb75f1ed60656643d8df7e64f6bf6432e8d5c52c7d427f7e9a",
+      "supports": [
+        "seed50-222",
+        "seed50-223",
+        "seed50-224",
+        "seed50-225",
+        "seed50-226",
+        "seed50-227"
+      ],
+      "distinct_anchors": 6,
+      "distinct_predicates": 6,
+      "corpus_support": 0
+    }
+  ],
+  "relational_learning": {
+    "examples": 4466,
+    "queries_planned": 1403,
+    "matched_queries": 203,
+    "positive_schemas": 31,
+    "negative_schemas": 1,
+    "eligible": 28,
+    "contradiction_veto": 1,
+    "insufficient_predicates": 1,
+    "insufficient": 1,
+    "admitted": 28,
+    "join": {
+      "positive": 6,
+      "counterexamples": [],
+      "admitted": true
+    }
+  },
+  "relational_quarantine": [
+    {
+      "id": "6b3960a11de60c6e2cf14434cab18a062335b2d9be046b0d9dcecd821050b24c",
+      "key": [
+        "descriptor",
+        "descriptor-direct",
+        "structural",
+        "",
+        ""
+      ],
+      "counterexamples": [
+        "5730b8ca8ab72b1400f9c704"
+      ],
+      "supports": [
+        "57273a465951b619008f86ff",
+        "57274046dd62a815002e9a12",
+        "seed50-22",
+        "seed50-49",
+        "seed50-76",
+        "seed50-103",
+        "seed50-130",
+        "seed50-157"
+      ]
+    }
+  ],
+  "clause_rules": [],
+  "clause_learning": {
+    "examples": 4238,
+    "planned": 1224,
+    "matched": 8,
+    "positive_keys": 0,
+    "negative_keys": 1,
+    "admitted": 0,
+    "quarantined": 0
+  },
+  "clause_quarantine": [],
+  "operator_rules": [
+    {
+      "schema": "active-oblique-what",
+      "id": "351799f358fe4d78ebc0e3bd7e406907290a22c2cd6b89afe771ae1689930b98",
+      "supports": [
+        "active-what-0",
+        "active-what-1",
+        "active-what-2",
+        "active-what-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "active-oblique-who",
+      "id": "b29eac3a15721c1d67d2d81698fafd64b735281a1353771eac6bf78f3f53b115",
+      "supports": [
+        "active-who-0",
+        "active-who-1",
+        "active-who-2",
+        "active-who-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "active-range",
+      "id": "7aaec58d54fb7efb93fa621a65a30099bd555049662aaf88db0243d30ee02a7e",
+      "supports": [
+        "range-0",
+        "range-1",
+        "range-2",
+        "range-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "active-year",
+      "id": "ce7b411896cd6a3d59d13d7591faac88f33827c97be23d92fc10e70e6096d617",
+      "supports": [
+        "57273e50dd62a815002e9a04",
+        "year-0",
+        "year-apposition-0",
+        "year-1",
+        "year-apposition-1",
+        "year-2",
+        "year-apposition-2",
+        "year-3",
+        "year-apposition-3"
+      ],
+      "distinct_subjects": 5,
+      "distinct_predicates": 5,
+      "natural_support": 1
+    },
+    {
+      "schema": "conjoined-agent",
+      "id": "2192a1a6a9b6203a4c6c85f47f00bac0c428abb237c431073e4fbbffa741b28c",
+      "supports": [
+        "conjunction-0",
+        "conjunction-1",
+        "conjunction-2",
+        "conjunction-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "count-action",
+      "id": "db7580fc67e752082678c4ad9af8e64aeb856afc92782a94b22109abccd0f011",
+      "supports": [
+        "count-0",
+        "count-1",
+        "count-2",
+        "count-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "dated-object",
+      "id": "81e5577c97dc20827c8a1f30937fce8735d1419f5a74e0dba2a806e23cf4805e",
+      "supports": [
+        "dated-object-0",
+        "dated-object-1",
+        "dated-object-2",
+        "dated-object-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "measure-interval",
+      "id": "45d174c2ee0a78a6e97f650f8d2fe5d608e6e29e1c79d0ad4fbba8b8e0e92b74",
+      "supports": [
+        "measure-0",
+        "measure-1",
+        "measure-2",
+        "measure-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "money",
+      "id": "7028414a6b051cc7c9ca49d4b8fb6ab11cacf6a6e5487a18127eb7bc014cb165",
+      "supports": [
+        "money-0",
+        "money-1",
+        "money-2",
+        "money-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "passive-location",
+      "id": "63a0ce0703cd331a81d756ab21f11cbfdc5a6626e645a17f3bc12dfc5c2198d2",
+      "supports": [
+        "passive-loc-0",
+        "passive-loc-1",
+        "passive-loc-2",
+        "passive-loc-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "passive-oblique-what",
+      "id": "c1cc76a542c90621bd597b5f7cd4f50d3d7b92e8c3ab8d91377c83a9f249f042",
+      "supports": [
+        "passive-what-0",
+        "passive-what-1",
+        "passive-what-2",
+        "passive-what-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "passive-oblique-who",
+      "id": "a050ba8141c07ecd659c821029a8af935f6263b24e53a51de176f583a11c0fa1",
+      "supports": [
+        "5728510f4b864d1900164936",
+        "passive-who-0",
+        "passive-who-1",
+        "passive-who-2",
+        "passive-who-3"
+      ],
+      "distinct_subjects": 5,
+      "distinct_predicates": 5,
+      "natural_support": 1
+    },
+    {
+      "schema": "passive-street",
+      "id": "0251d4f142693fd76ec95df5e30ca8c2d8befce8a940cfe8b7560357442342b8",
+      "supports": [
+        "street-0",
+        "street-1",
+        "street-2",
+        "street-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "superlative",
+      "id": "63592cf4d6708ffe633332e4c2c5f94da89a4f4c51cb43a454a7fa4274729a9e",
+      "supports": [
+        "superlative-0",
+        "superlative-1",
+        "superlative-2",
+        "superlative-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 1,
+      "natural_support": 0
+    }
+  ],
+  "operator_learning": {
+    "examples": 4362,
+    "planned": 316,
+    "candidate_matched": 62,
+    "proposed_schemas": 14,
+    "counterexample_schemas": 14,
+    "admitted": 14,
+    "quarantined": 0
+  },
+  "operator_quarantine": [],
+  "normalization_rules": [
+    {
+      "key": [
+        "acronym",
+        "parenthetical",
+        "literal",
+        "structural"
+      ],
+      "id": "85c8231f4bbc858e0d7098135d7a05ec5e6678bf4acb0304ac2a38a2eeb26fdd",
+      "supports": [
+        "5728683b3acd2414000df9b1",
+        "57060a6e52bb8914006897f9",
+        "derived-f9f085f4b1829cad61a6",
+        "derived-945f1058064519423979",
+        "derived-6e5d271f7a849ce9e849",
+        "derived-9f21afd8067193c28877",
+        "derived-22df3d4b201f411442f9",
+        "derived-1a89db2dbd5220ef4bc8",
+        "derived-426d48c7aaf2cceb256a",
+        "derived-c9bb9bfa54c06d7ae582",
+        "derived-a1cf899bf3c5ccc3f85a",
+        "derived-746402de8a850cd77bd4",
+        "derived-47438180a4743130c250",
+        "derived-21c02c806747b2305ade",
+        "derived-5c38e5f5f89ec0b606ea",
+        "derived-1b49bddbf737f90ec799",
+        "acronym-0",
+        "acronym-1",
+        "acronym-2",
+        "acronym-3"
+      ],
+      "subjects": 17,
+      "topics": 8,
+      "natural_support": 2
+    },
+    {
+      "key": [
+        "agent",
+        "agent-passive",
+        "literal",
+        "morph"
+      ],
+      "id": "2a696ab701ce44804b5ddc092bb744a0ad7b791f43526843fea60059433ffbc4",
+      "supports": [
+        "voice-agent-0",
+        "voice-agent-1",
+        "voice-agent-2",
+        "voice-agent-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "count",
+        "count",
+        "literal",
+        "morph"
+      ],
+      "id": "608659ac0685e83cb0f58794ffc3d43424ff8dab1b2984d14b2f4a754906ec99",
+      "supports": [
+        "5726a3c6f1498d1400e8e5b1",
+        "count-0",
+        "count-2",
+        "count-3"
+      ],
+      "subjects": 4,
+      "topics": 2,
+      "natural_support": 1
+    },
+    {
+      "key": [
+        "definition",
+        "classification",
+        "literal",
+        "structural"
+      ],
+      "id": "6045978cf653f0df6fd2893370640176a3a449ca76ae60dfa92f7f96f940ddf7",
+      "supports": [
+        "57264228ec44d21400f3dcf5",
+        "5726446a89cfff1900a8404d",
+        "derived-9190f71831a4906ea922",
+        "derived-184d467a2ec28e228834",
+        "derived-9f8a42509270ceddda47",
+        "derived-f803d943e14c6b8ecd47",
+        "derived-532cc09b18dc373b1641",
+        "derived-f8c36b80399dbd53e86c",
+        "derived-7a0aed6495d1483602ee",
+        "derived-d6fed89db8b334f7b595",
+        "derived-970e2a8334fa20274362"
+      ],
+      "subjects": 11,
+      "topics": 8,
+      "natural_support": 2
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "anaphora",
+        "morph"
+      ],
+      "id": "4d9ebed79cbce280f6b3aa372083f54227b3a10ba6ee2b07c68e8ec044fe06a2",
+      "supports": [
+        "pronoun-object-0",
+        "pronoun-object-2",
+        "pronoun-object-3"
+      ],
+      "subjects": 3,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "literal",
+        "morph"
+      ],
+      "id": "6b06b4b03b8cfdec099fbe6120b7c12fb6b643aa7d727e5150aae3d215635be2",
+      "supports": [
+        "title-object-0",
+        "title-object-2",
+        "title-object-3"
+      ],
+      "subjects": 3,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "patient",
+        "patient-active",
+        "literal",
+        "morph"
+      ],
+      "id": "bfc14176e08f737ade3e206e4acaa6c3609d0a240ff604e9b58224f00634c0d5",
+      "supports": [
+        "voice-patient-0",
+        "voice-patient-1",
+        "voice-patient-2",
+        "voice-patient-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "property",
+        "of",
+        "literal",
+        "structural"
+      ],
+      "id": "424ad59bcba28cdac1d4f65e37d506a479879a26f31c7a41cb2a0e778a5a402b",
+      "supports": [
+        "57268b43dd62a815002e88f1",
+        "of-to-poss-0",
+        "of-to-poss-1",
+        "of-to-poss-2",
+        "of-to-poss-3"
+      ],
+      "subjects": 5,
+      "topics": 2,
+      "natural_support": 1
+    },
+    {
+      "key": [
+        "property",
+        "possessive",
+        "literal",
+        "structural"
+      ],
+      "id": "fe2f07136e5599bb7f03947a29f1fb05693e706da545c4f32c9a05da61fe9c38",
+      "supports": [
+        "derived-7764676d41f96e557ba6",
+        "derived-5c6842fb53344198c818",
+        "derived-cd290bcf503005cace0c",
+        "poss-to-of-0",
+        "poss-to-of-1",
+        "poss-to-of-2",
+        "poss-to-of-3"
+      ],
+      "subjects": 7,
+      "topics": 4,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "quantified-subject",
+        "quantified-subject",
+        "literal",
+        "structural"
+      ],
+      "id": "1c6d9b260ce2e8985ded07b173f368631c8ca961a79764f5af5ac8079965bd35",
+      "supports": [
+        "quantified-0",
+        "quantified-1",
+        "quantified-2",
+        "quantified-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "time",
+        "time-tail",
+        "anaphora",
+        "morph"
+      ],
+      "id": "c33ee87842172566d83004caee8c415e28ef3bf9b9a19490e31d351634744291",
+      "supports": [
+        "pronoun-time-0",
+        "pronoun-time-2",
+        "pronoun-time-3"
+      ],
+      "subjects": 3,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "time",
+        "time-when",
+        "literal",
+        "morph"
+      ],
+      "id": "22391b097bcd858c2cada2e6cdfaab165c076174b42b609a9b09ea69227d500c",
+      "supports": [
+        "when-0",
+        "when-1",
+        "when-2",
+        "when-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "time",
+        "time-when-modified",
+        "literal",
+        "morph"
+      ],
+      "id": "8e4cb0b817d6b4e0d6fc8e4b473afb0f5be24006900c275da512ac3f520ae99c",
+      "supports": [
+        "when-modified-0",
+        "when-modified-1",
+        "when-modified-2",
+        "when-modified-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    }
+  ],
+  "normalization_learning": {
+    "examples": 4364,
+    "planned": 1225,
+    "candidate_matched": 95,
+    "proposed": 19,
+    "counterexample_keys": 5,
+    "admitted": 13,
+    "quarantined": 0,
+    "insufficient": 6,
+    "natural_only": 0,
+    "lexical_admitted": 0
+  },
+  "normalization_quarantine": [],
+  "normalization_insufficient": [
+    {
+      "key": [
+        "count",
+        "count",
+        "literal",
+        "lexical",
+        "open",
+        "opened"
+      ],
+      "supports": 1,
+      "natural": 0
+    },
+    {
+      "key": [
+        "definition",
+        "numeric-definition",
+        "literal",
+        "structural"
+      ],
+      "supports": 2,
+      "natural": 2
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "anaphora",
+        "lexical",
+        "open",
+        "opened"
+      ],
+      "supports": 1,
+      "natural": 0
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "literal",
+        "lexical",
+        "open",
+        "opened"
+      ],
+      "supports": 1,
+      "natural": 0
+    },
+    {
+      "key": [
+        "time",
+        "time-front",
+        "literal",
+        "morph"
+      ],
+      "supports": 1,
+      "natural": 1
+    },
+    {
+      "key": [
+        "time",
+        "time-tail",
+        "anaphora",
+        "lexical",
+        "open",
+        "opened"
+      ],
+      "supports": 1,
+      "natural": 0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count_reported": 5,
+  "cuda_driver_utility_available": false,
+  "actual_backend": "scalar CPU for native PMR + Python symbolic semantics",
+  "cuda_executed": false,
+  "torch_executed_for_semantics": false,
+  "avx2_executed_for_semantics": false,
+  "acceleration_policy": "CUDA > Torch > AVX2 > CPU when compatible native kernel exists; fallback is CPU for this symbolic path",
+  "torch_version": "2.10.0+cpu",
+  "torch_cuda_available": false,
+  "numpy_version": "2.3.5",
+  "numpy_avx2_supported": true
+}

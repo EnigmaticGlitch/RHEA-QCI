@@ -1,0 +1,87 @@
+{
+  "mode": "audit",
+  "run": "audit_final",
+  "range": [
+    0,
+    43
+  ],
+  "records": 43,
+  "positives": 13,
+  "negatives": 30,
+  "methods": {
+    "parent": {
+      "correct": 27,
+      "positive_correct": 12,
+      "unsupported": 15,
+      "wrong_positive": 1,
+      "emitted": 28,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 0,
+      "representation_correct": null
+    },
+    "exact": {
+      "correct": 42,
+      "positive_correct": 12,
+      "unsupported": 0,
+      "wrong_positive": 0,
+      "emitted": 12,
+      "new_correct": 15,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 16,
+      "representation_correct": 30
+    },
+    "untyped": {
+      "correct": 41,
+      "positive_correct": 12,
+      "unsupported": 1,
+      "wrong_positive": 0,
+      "emitted": 13,
+      "new_correct": 15,
+      "lost_correct": 1,
+      "newly_wrong": [
+        13
+      ],
+      "output_vetoes": 16,
+      "representation_correct": 37
+    },
+    "typed": {
+      "correct": 42,
+      "positive_correct": 12,
+      "unsupported": 0,
+      "wrong_positive": 0,
+      "emitted": 12,
+      "new_correct": 15,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 16,
+      "representation_correct": 39
+    },
+    "partial": {
+      "correct": 42,
+      "positive_correct": 12,
+      "unsupported": 0,
+      "wrong_positive": 0,
+      "emitted": 12,
+      "new_correct": 15,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 16,
+      "representation_correct": 35
+    }
+  },
+  "code_sha256": {
+    "typed_structure_v62.py": "e00744f932d3461d483868fc8c74aae507929e65835828d9a4121a2285b9a178",
+    "probe_v62.py": "fd553a8e3ad5b5032cedb44628fb763f241c7e076b1a0253ba771a8c198c486c",
+    "evaluate_v62.py": "6d7f0344906294f6ef5f4794dfdc5b9d3783d67fc6c0b12f9051eee0a0ad7bfd"
+  },
+  "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "median_ms": 168.911384,
+  "mean_ms": 194.453568,
+  "p95_ms": 285.2214,
+  "parent_mean_ms": 139.38863641860465,
+  "extra_mean_ms": 55.06493158139535,
+  "peak_rss_kib": 837580
+}

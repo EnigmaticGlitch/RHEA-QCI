@@ -1,0 +1,85 @@
+{
+  "initial_engine_sha256": "9e70d6f1b542ec1381e20488b520771a1bc95259293f9f2b32e0a34f7c9918ab",
+  "audit_fixture_sha256": "5eb95cf6c197502ed9e3b67c1b86f16d1860bafce13de595c512f8cc3bf2f512",
+  "direct_compiler_candidates_on_unsupported_or_wrong": [
+    {
+      "id": "audit-different-date-novel-did",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-different-date-adverb",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-different-date-fronted-adverb",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-different-date-suffix",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-two-date-unmatched",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-same-date-qualification",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-deictic-typography",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-deictic-rehearsal",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-deictic-fiction",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-deictic-invention",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-deictic-counterfactual",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    },
+    {
+      "id": "audit-deictic-date-revision",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": "1958"
+    },
+    {
+      "id": "audit-echo-question-source",
+      "state": "PROOF_CANDIDATE",
+      "value": "1957",
+      "expected": null
+    }
+  ],
+  "scope": "Direct compiler structural diagnostic using plain-claim ownership stub; not full RHEA pipeline, no PMR call. Full pipeline may additionally veto. Never count these as emitted answers or regression failures."
+}

@@ -1,0 +1,3242 @@
+[
+  {
+    "index": 0,
+    "id": "572ff430a23a5019007fcbac",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 29,
+        "total": 1258,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 29,
+        "total": 1258,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 29,
+        "total": 1258,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 29,
+        "total": 1258,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 1,
+    "id": "5726449f1125e71900ae192a",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1530,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": 5,
+        "total": 2057,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1530,
+        "within_cap": false
+      },
+      "both": {
+        "rank": 5,
+        "total": 2057,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 2,
+    "id": "5ad4d8d65b96ef001a10a363",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1693,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1693,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1693,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1693,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 3,
+    "id": "5a58f69e3e1742001a15cee1",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 999,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 999,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 999,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 999,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 4,
+    "id": "5ad4d52a5b96ef001a10a263",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1533,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1533,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1533,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1533,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 5,
+    "id": "5ad3b911604f3c001a3fee64",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1370,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1924,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1370,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1924,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 6,
+    "id": "5733638fd058e614000b59eb",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 44,
+        "total": 890,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 44,
+        "total": 1339,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 44,
+        "total": 890,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 44,
+        "total": 1339,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 7,
+    "id": "5ad40ac5604f3c001a3fffca",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 855,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 855,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 855,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 855,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 8,
+    "id": "5ad4d5e15b96ef001a10a298",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1158,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1158,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1158,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1158,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 9,
+    "id": "5728fc9e1d04691400778f11",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1056,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": 304,
+        "total": 2914,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1056,
+        "within_cap": false
+      },
+      "both": {
+        "rank": 304,
+        "total": 2914,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 10,
+    "id": "5a8221dc31013a001a335230",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1610,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1610,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1610,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1610,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 11,
+    "id": "5733f5264776f419006615a4",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 50,
+        "total": 1241,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 50,
+        "total": 1241,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 50,
+        "total": 1241,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 50,
+        "total": 1241,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 12,
+    "id": "5a83acb4e60761001a2eb861",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 13,
+    "id": "572ff935b2c2fd140056869c",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 2,
+        "total": 962,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 2,
+        "total": 962,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 2,
+        "total": 962,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 2,
+        "total": 962,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 14,
+    "id": "572fe41e04bcaa1900d76e4e",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 53,
+        "total": 1292,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 53,
+        "total": 1292,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 53,
+        "total": 1292,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 53,
+        "total": 1292,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 15,
+    "id": "572fae4b04bcaa1900d76be1",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 24,
+        "total": 1212,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 24,
+        "total": 1212,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 24,
+        "total": 1212,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 24,
+        "total": 1212,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 16,
+    "id": "5a83acb4e60761001a2eb862",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 17,
+    "id": "5726deed5951b619008f80c7",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 23,
+        "total": 1163,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 23,
+        "total": 1163,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 23,
+        "total": 1163,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 23,
+        "total": 1163,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 18,
+    "id": "5ad4ec305b96ef001a10a66c",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1141,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1141,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1141,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1141,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 19,
+    "id": "57339902d058e614000b5e74",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 452,
+        "total": 981,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 452,
+        "total": 981,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 452,
+        "total": 981,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 452,
+        "total": 981,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 20,
+    "id": "572860e03acd2414000df978",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 240,
+        "total": 1489,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 240,
+        "total": 1489,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 240,
+        "total": 1489,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 240,
+        "total": 1489,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 21,
+    "id": "56e19557e3433e1400422ff0",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 28,
+        "total": 629,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 28,
+        "total": 629,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 28,
+        "total": 629,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 28,
+        "total": 629,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 22,
+    "id": "5734025d4776f419006616c4",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 109,
+        "total": 1193,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 109,
+        "total": 1193,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 109,
+        "total": 1193,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 109,
+        "total": 1193,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 23,
+    "id": "5a820c4931013a001a335149",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1893,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1893,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1893,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1893,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 24,
+    "id": "5ad3b260604f3c001a3fed07",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 835,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 835,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 835,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 835,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 25,
+    "id": "572878942ca10214002da3a4",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 3,
+        "total": 1677,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 3,
+        "total": 1677,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 3,
+        "total": 1677,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 3,
+        "total": 1677,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 26,
+    "id": "57339902d058e614000b5e73",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 1,
+        "total": 981,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 1,
+        "total": 981,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 1,
+        "total": 981,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 1,
+        "total": 981,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 27,
+    "id": "5a8221dc31013a001a335232",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1610,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1610,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1610,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1610,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 28,
+    "id": "5728fc9e1d04691400778f14",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 67,
+        "total": 1056,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 67,
+        "total": 2914,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 67,
+        "total": 1056,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 67,
+        "total": 2914,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 29,
+    "id": "5ad4d8845b96ef001a10a348",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1273,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1273,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1273,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1273,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 30,
+    "id": "5ad4d9be5b96ef001a10a3b0",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 890,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1339,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 890,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1339,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 31,
+    "id": "5727c0402ca10214002d9565",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 911,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": 4,
+        "total": 2356,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 911,
+        "within_cap": false
+      },
+      "both": {
+        "rank": 4,
+        "total": 2356,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 32,
+    "id": "57264efddd62a815002e8134",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 18,
+        "total": 1123,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 18,
+        "total": 1123,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 18,
+        "total": 1123,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 18,
+        "total": 1123,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 33,
+    "id": "5729f1fcaf94a219006aa6d7",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 17,
+        "total": 1079,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 17,
+        "total": 1533,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 17,
+        "total": 1079,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 17,
+        "total": 1533,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 34,
+    "id": "5ad4b1895b96ef001a109dc8",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1418,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1418,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1418,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1418,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 35,
+    "id": "572fe4a304bcaa1900d76e56",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 407,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": 9,
+        "total": 843,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 407,
+        "within_cap": false
+      },
+      "both": {
+        "rank": 9,
+        "total": 843,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 36,
+    "id": "57264845f1498d1400e8db0b",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 9,
+        "total": 1172,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 9,
+        "total": 1172,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 9,
+        "total": 1172,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 9,
+        "total": 1172,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 37,
+    "id": "572659535951b619008f7040",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 38,
+        "total": 1427,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 38,
+        "total": 1427,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 38,
+        "total": 1427,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 38,
+        "total": 1427,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 38,
+    "id": "5ad4d10e5b96ef001a10a1a2",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1079,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1533,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1079,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1533,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 39,
+    "id": "5728ec6a4b864d19001650aa",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 41,
+        "total": 832,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 41,
+        "total": 1560,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 41,
+        "total": 832,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 41,
+        "total": 1560,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 40,
+    "id": "5ad3b911604f3c001a3fee65",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1370,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1924,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1370,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1924,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 41,
+    "id": "5ad3a893604f3c001a3feafb",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 687,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1619,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 687,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1619,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 42,
+    "id": "5a58f69e3e1742001a15cee2",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 999,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 999,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 999,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 999,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 43,
+    "id": "5a678908f038b7001ab0c298",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 960,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 960,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 984,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 984,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 44,
+    "id": "5ad3a2e3604f3c001a3fea3c",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 793,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1063,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 793,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1063,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 45,
+    "id": "57339902d058e614000b5e72",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 4,
+        "total": 981,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 4,
+        "total": 981,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 4,
+        "total": 981,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 4,
+        "total": 981,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 46,
+    "id": "5a83acb4e60761001a2eb863",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 2832,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 47,
+    "id": "572f7b33947a6a140053c9a2",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 37,
+        "total": 945,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 37,
+        "total": 945,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 37,
+        "total": 945,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 37,
+        "total": 945,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 48,
+    "id": "5ad3b08b604f3c001a3fecb4",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1574,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1574,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1574,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1574,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 49,
+    "id": "57339a554776f41900660e74",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 2,
+        "total": 993,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 2,
+        "total": 993,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 2,
+        "total": 993,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 2,
+        "total": 993,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 50,
+    "id": "5ad4ca605b96ef001a10a0cb",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 866,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 866,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 866,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 866,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 51,
+    "id": "5a6683d5f038b7001ab0bf22",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1572,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 3263,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1572,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 3263,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 52,
+    "id": "5a839ccfe60761001a2eb823",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 2173,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 2173,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 2173,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 2173,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 53,
+    "id": "5ad27d5dd7d075001a4296bf",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 715,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1093,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 715,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1093,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 54,
+    "id": "5733fe73d058e614000b673d",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 9,
+        "total": 1294,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 9,
+        "total": 1294,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 9,
+        "total": 1294,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 9,
+        "total": 1294,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 55,
+    "id": "5ad0415577cf76001a686f05",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 2456,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 2456,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 2456,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 2456,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 56,
+    "id": "5726f48df1498d1400e8f0dc",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 44,
+        "total": 797,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 44,
+        "total": 1151,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 44,
+        "total": 797,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 44,
+        "total": 1151,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 57,
+    "id": "57265360dd62a815002e819e",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 1,
+        "total": 347,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 1,
+        "total": 1029,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 1,
+        "total": 347,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 1,
+        "total": 1029,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 58,
+    "id": "5727cd0f4b864d1900163d72",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 5,
+        "total": 1610,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 5,
+        "total": 1610,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 5,
+        "total": 1610,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 5,
+        "total": 1610,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 59,
+    "id": "5ad40397604f3c001a3ffd86",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1280,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1280,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1280,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1280,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 60,
+    "id": "57265642f1498d1400e8dc68",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 42,
+        "total": 1625,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 42,
+        "total": 1625,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 42,
+        "total": 1625,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 42,
+        "total": 1625,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 61,
+    "id": "5ad547945b96ef001a10ac1a",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 531,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 531,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 531,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 531,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 62,
+    "id": "5ad50c9f5b96ef001a10aae1",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1046,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1319,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1046,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1319,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 63,
+    "id": "5ad28253d7d075001a429836",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1258,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1258,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1258,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1258,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 64,
+    "id": "56e181d9e3433e1400422fa1",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 143,
+        "total": 731,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 143,
+        "total": 731,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 143,
+        "total": 731,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 143,
+        "total": 731,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 65,
+    "id": "5a2eccc9a83784001a7d24a3",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 66,
+    "id": "5ad0403c77cf76001a686eed",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1132,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1491,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1132,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1491,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 67,
+    "id": "57339902d058e614000b5e71",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 6,
+        "total": 981,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 6,
+        "total": 981,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 6,
+        "total": 981,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 6,
+        "total": 981,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 68,
+    "id": "5ad4f4d95b96ef001a10a792",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 883,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 883,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 883,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 883,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 69,
+    "id": "572f57c704bcaa1900d7686d",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 7,
+        "total": 407,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 7,
+        "total": 843,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 7,
+        "total": 407,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 7,
+        "total": 843,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 70,
+    "id": "5ad27d5dd7d075001a4296be",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 715,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1093,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 715,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1093,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 71,
+    "id": "5726ea985951b619008f8261",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 39,
+        "total": 1087,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 39,
+        "total": 1125,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 39,
+        "total": 1087,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 39,
+        "total": 1125,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 72,
+    "id": "5ad40397604f3c001a3ffd83",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1280,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1280,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1280,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1280,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 73,
+    "id": "5a6ce4164eec6b001a80a682",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 670,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 670,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 670,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 670,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 74,
+    "id": "5ad4d8d65b96ef001a10a364",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1693,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1693,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1693,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1693,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 75,
+    "id": "57264cc6dd62a815002e80e7",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 69,
+        "total": 842,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 89,
+        "total": 1181,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 69,
+        "total": 842,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 89,
+        "total": 1181,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 76,
+    "id": "56e181d9e3433e1400422fa4",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 19,
+        "total": 731,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 19,
+        "total": 731,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 19,
+        "total": 731,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 19,
+        "total": 731,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 77,
+    "id": "5729f8516aef05140015516c",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 2,
+        "total": 1548,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 2,
+        "total": 1548,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 2,
+        "total": 1548,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 2,
+        "total": 1548,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 78,
+    "id": "5728827b2ca10214002da42e",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 1,
+        "total": 878,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 1,
+        "total": 878,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 1,
+        "total": 878,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 1,
+        "total": 878,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 79,
+    "id": "56e1dc62cd28a01900c67bce",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 7,
+        "total": 1068,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 7,
+        "total": 1068,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 7,
+        "total": 1068,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 7,
+        "total": 1068,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 80,
+    "id": "56e1ce08e3433e14004231a4",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 8,
+        "total": 893,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 8,
+        "total": 893,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 8,
+        "total": 893,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 8,
+        "total": 893,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 81,
+    "id": "56e1c7e2cd28a01900c67b76",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 3,
+        "total": 491,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 3,
+        "total": 491,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 3,
+        "total": 491,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 3,
+        "total": 491,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 82,
+    "id": "5a6ce6164eec6b001a80a69d",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1087,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1125,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1087,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1125,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 83,
+    "id": "5726dcbddd62a815002e9323",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 2,
+        "total": 1294,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 2,
+        "total": 1294,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 2,
+        "total": 1294,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 2,
+        "total": 1294,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 84,
+    "id": "5a665870846392001a1e1af6",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 603,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1898,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 603,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1898,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 85,
+    "id": "5a2eccc9a83784001a7d24a2",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 86,
+    "id": "572905ce1d04691400778f85",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 6,
+        "total": 1482,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 6,
+        "total": 1482,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 6,
+        "total": 1482,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 6,
+        "total": 1482,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 87,
+    "id": "5ad4081b604f3c001a3ffed9",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1792,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 2916,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1792,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 2916,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 88,
+    "id": "5727aec03acd2414000de992",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1252,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1252,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": 57,
+        "total": 1267,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 57,
+        "total": 1267,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 89,
+    "id": "57265e11708984140094c3bc",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 10,
+        "total": 720,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 10,
+        "total": 811,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 10,
+        "total": 767,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 10,
+        "total": 858,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 90,
+    "id": "5ad407de604f3c001a3ffebb",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1816,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1816,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1816,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1816,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 91,
+    "id": "572fc6f204bcaa1900d76cf5",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 22,
+        "total": 1056,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 22,
+        "total": 1056,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 22,
+        "total": 1056,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 22,
+        "total": 1056,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 92,
+    "id": "5ad53b9d5b96ef001a10abcc",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1364,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1364,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1364,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1364,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 93,
+    "id": "5728f3724b864d1900165118",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 43,
+        "total": 1874,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 43,
+        "total": 1874,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 43,
+        "total": 1874,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 43,
+        "total": 1874,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 94,
+    "id": "5a82458131013a001a33538b",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1841,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1841,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1841,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1841,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 95,
+    "id": "5a67986af038b7001ab0c311",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 731,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 731,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 731,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 731,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 96,
+    "id": "5a6cb89e4eec6b001a80a642",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 946,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 946,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 946,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 946,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 97,
+    "id": "5a82458131013a001a33538a",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1841,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1841,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1841,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1841,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 98,
+    "id": "5727c8863acd2414000dec4b",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 17,
+        "total": 1893,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 17,
+        "total": 1893,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 17,
+        "total": 1893,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 17,
+        "total": 1893,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 99,
+    "id": "5727aec03acd2414000de995",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 4,
+        "total": 1252,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 4,
+        "total": 1252,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 4,
+        "total": 1267,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 4,
+        "total": 1267,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 100,
+    "id": "5ad0403c77cf76001a686eee",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1132,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1491,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1132,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1491,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 101,
+    "id": "5729fd111d046914007796a8",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 15,
+        "total": 1275,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 15,
+        "total": 1275,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 15,
+        "total": 1275,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 15,
+        "total": 1275,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 102,
+    "id": "572878942ca10214002da3a2",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 430,
+        "total": 1677,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 430,
+        "total": 1677,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 430,
+        "total": 1677,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 430,
+        "total": 1677,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 103,
+    "id": "57264845f1498d1400e8db0c",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 29,
+        "total": 1172,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 29,
+        "total": 1172,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 29,
+        "total": 1172,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 29,
+        "total": 1172,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 104,
+    "id": "5733f1784776f41900661577",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 256,
+        "total": 1062,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 256,
+        "total": 1062,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 256,
+        "total": 1062,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 256,
+        "total": 1062,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 105,
+    "id": "5726f48df1498d1400e8f0de",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 797,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": 190,
+        "total": 1151,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 797,
+        "within_cap": false
+      },
+      "both": {
+        "rank": 190,
+        "total": 1151,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 106,
+    "id": "5ad02cfc77cf76001a686ce2",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1928,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1928,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1928,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1928,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 107,
+    "id": "5ad292f0d7d075001a429ad7",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 962,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 962,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 962,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 962,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 108,
+    "id": "57264845f1498d1400e8db0d",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 5,
+        "total": 1172,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 5,
+        "total": 1172,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 5,
+        "total": 1172,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 5,
+        "total": 1172,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 109,
+    "id": "5727cd0f4b864d1900163d74",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 407,
+        "total": 1610,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 407,
+        "total": 1610,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 407,
+        "total": 1610,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 407,
+        "total": 1610,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 110,
+    "id": "5ad27d5dd7d075001a4296bc",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 715,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1093,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 715,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1093,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 111,
+    "id": "5a38bf63a4b263001a8c18fb",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1123,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1123,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1123,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1123,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 112,
+    "id": "5ad40ac5604f3c001a3fffcb",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 855,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 855,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 855,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 855,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 113,
+    "id": "5728e07e3acd2414000e00eb",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 603,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": 7,
+        "total": 1898,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 603,
+        "within_cap": false
+      },
+      "both": {
+        "rank": 7,
+        "total": 1898,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 114,
+    "id": "5726e5c95951b619008f81ce",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 1,
+        "total": 974,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 1,
+        "total": 974,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 1,
+        "total": 974,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 1,
+        "total": 974,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 115,
+    "id": "5ad54a375b96ef001a10ac4a",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1571,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 2007,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1571,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 2007,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 116,
+    "id": "572881022ca10214002da419",
+    "answerable": true,
+    "stages": {
+      "original": {
+        "rank": 23,
+        "total": 855,
+        "within_cap": true
+      },
+      "quote_access": {
+        "rank": 23,
+        "total": 855,
+        "within_cap": true
+      },
+      "currency_access": {
+        "rank": 23,
+        "total": 855,
+        "within_cap": true
+      },
+      "both": {
+        "rank": 23,
+        "total": 855,
+        "within_cap": true
+      }
+    }
+  },
+  {
+    "index": 117,
+    "id": "5a2eccc9a83784001a7d249f",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1168,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 118,
+    "id": "5a6683d5f038b7001ab0bf20",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1572,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 3263,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1572,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 3263,
+        "within_cap": false
+      }
+    }
+  },
+  {
+    "index": 119,
+    "id": "5a0c8ba8f5590b0018dab461",
+    "answerable": false,
+    "stages": {
+      "original": {
+        "rank": null,
+        "total": 1129,
+        "within_cap": false
+      },
+      "quote_access": {
+        "rank": null,
+        "total": 1129,
+        "within_cap": false
+      },
+      "currency_access": {
+        "rank": null,
+        "total": 1129,
+        "within_cap": false
+      },
+      "both": {
+        "rank": null,
+        "total": 1129,
+        "within_cap": false
+      }
+    }
+  }
+]

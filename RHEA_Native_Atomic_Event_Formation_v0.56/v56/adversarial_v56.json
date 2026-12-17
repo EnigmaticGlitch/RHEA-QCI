@@ -1,0 +1,512 @@
+[
+  {
+    "id": "adversarial-0-opaque-negation",
+    "family": "opaque-negation",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944; it was not repaired by Lena Voss."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-opaque-correction",
+    "family": "opaque-correction",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944; that date was wrong."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-opaque-implicit-conflict",
+    "family": "opaque-implicit-conflict",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944; the actual date was 1948."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-opaque-no-referent",
+    "family": "opaque-no-referent",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944; administrative details unavailable."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [
+      [
+        "1944",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-contrary-full",
+    "family": "contrary-full",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944; Lena Voss did not repair the archive."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-hypothetical",
+    "family": "hypothetical",
+    "sentences": [
+      "If Lena Voss repaired the archive in 1944; the records would be incomplete."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-range-singular",
+    "family": "range-singular",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944\u20131948."
+    ],
+    "question": "In what year did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-range-when",
+    "family": "range-when",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944\u20131948."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [
+      [
+        "1944\u20131948",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-cross-source-implicit",
+    "family": "cross-source-implicit",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944.",
+      "That date was wrong."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-historical-before-implicit",
+    "family": "historical-before-implicit",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944.",
+      "That date was wrong."
+    ],
+    "question": "As of sentence 1, when did Lena Voss repair the archive?",
+    "accepted": [
+      [
+        "1944",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-quoted-correction",
+    "family": "quoted-correction",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944.",
+      "Maya said \u201cThat date was wrong.\u201d"
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [
+      [
+        "1944",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-not-a-correction",
+    "family": "not-a-correction",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944.",
+      "The article described the date as a useful reference."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [
+      [
+        "1944",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-referential-correction-shape",
+    "family": "referential-correction-shape",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944.",
+      "The correct date was 1948."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-0-apposition-guard",
+    "family": "apposition-guard",
+    "sentences": [
+      "Lena Voss, allegedly a historian, repaired the archive in 1944."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-opaque-negation",
+    "family": "opaque-negation",
+    "sentences": [
+      "Uma Lane built the tower in 1951; it was not built by Uma Lane."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-opaque-correction",
+    "family": "opaque-correction",
+    "sentences": [
+      "Uma Lane built the tower in 1951; that date was wrong."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-opaque-implicit-conflict",
+    "family": "opaque-implicit-conflict",
+    "sentences": [
+      "Uma Lane built the tower in 1951; the actual date was 1955."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-opaque-no-referent",
+    "family": "opaque-no-referent",
+    "sentences": [
+      "Uma Lane built the tower in 1951; administrative details unavailable."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-contrary-full",
+    "family": "contrary-full",
+    "sentences": [
+      "Uma Lane built the tower in 1951; Uma Lane did not build the tower."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-hypothetical",
+    "family": "hypothetical",
+    "sentences": [
+      "If Uma Lane built the tower in 1951; the records would be incomplete."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-range-singular",
+    "family": "range-singular",
+    "sentences": [
+      "Uma Lane built the tower in 1951\u20131955."
+    ],
+    "question": "In what year did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-range-when",
+    "family": "range-when",
+    "sentences": [
+      "Uma Lane built the tower in 1951\u20131955."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [
+      [
+        "1951\u20131955",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-cross-source-implicit",
+    "family": "cross-source-implicit",
+    "sentences": [
+      "Uma Lane built the tower in 1951.",
+      "That date was wrong."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-historical-before-implicit",
+    "family": "historical-before-implicit",
+    "sentences": [
+      "Uma Lane built the tower in 1951.",
+      "That date was wrong."
+    ],
+    "question": "As of sentence 1, when did Uma Lane build the tower?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-quoted-correction",
+    "family": "quoted-correction",
+    "sentences": [
+      "Uma Lane built the tower in 1951.",
+      "Maya said \u201cThat date was wrong.\u201d"
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-not-a-correction",
+    "family": "not-a-correction",
+    "sentences": [
+      "Uma Lane built the tower in 1951.",
+      "The article described the date as a useful reference."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-referential-correction-shape",
+    "family": "referential-correction-shape",
+    "sentences": [
+      "Uma Lane built the tower in 1951.",
+      "The correct date was 1955."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-1-apposition-guard",
+    "family": "apposition-guard",
+    "sentences": [
+      "Uma Lane, allegedly a historian, built the tower in 1951."
+    ],
+    "question": "When did Uma Lane build the tower?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-opaque-negation",
+    "family": "opaque-negation",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962; it was not designed by Rani Doss."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-opaque-correction",
+    "family": "opaque-correction",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962; that date was wrong."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-opaque-implicit-conflict",
+    "family": "opaque-implicit-conflict",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962; the actual date was 1966."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-opaque-no-referent",
+    "family": "opaque-no-referent",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962; administrative details unavailable."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [
+      [
+        "1962",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-contrary-full",
+    "family": "contrary-full",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962; Rani Doss did not design the gallery."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-hypothetical",
+    "family": "hypothetical",
+    "sentences": [
+      "If Rani Doss designed the gallery in 1962; the records would be incomplete."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-range-singular",
+    "family": "range-singular",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962\u20131966."
+    ],
+    "question": "In what year did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-range-when",
+    "family": "range-when",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962\u20131966."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [
+      [
+        "1962\u20131966",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-cross-source-implicit",
+    "family": "cross-source-implicit",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962.",
+      "That date was wrong."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-historical-before-implicit",
+    "family": "historical-before-implicit",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962.",
+      "That date was wrong."
+    ],
+    "question": "As of sentence 1, when did Rani Doss design the gallery?",
+    "accepted": [
+      [
+        "1962",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-quoted-correction",
+    "family": "quoted-correction",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962.",
+      "Maya said \u201cThat date was wrong.\u201d"
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [
+      [
+        "1962",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-not-a-correction",
+    "family": "not-a-correction",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962.",
+      "The article described the date as a useful reference."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [
+      [
+        "1962",
+        0
+      ]
+    ],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-referential-correction-shape",
+    "family": "referential-correction-shape",
+    "sentences": [
+      "Rani Doss designed the gallery in 1962.",
+      "The correct date was 1966."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  },
+  {
+    "id": "adversarial-2-apposition-guard",
+    "family": "apposition-guard",
+    "sentences": [
+      "Rani Doss, allegedly a historian, designed the gallery in 1962."
+    ],
+    "question": "When did Rani Doss design the gallery?",
+    "accepted": [],
+    "origin": "controlled-adversarial"
+  }
+]

@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "572f5875947a6a140053c89d",
+    "title": "Rhine",
+    "question": "After the Dornbirner Ach was diverted, where does the Rhine flow now?",
+    "sentences": [
+      "A regulation of the Rhine was called for, with an upper canal near Diepoldsau and a lower canal at Fußach, in order to counteract the constant flooding and strong sedimentation in the western Rhine Delta.",
+      "The Dornbirner Ach had to be diverted, too, and it now flows parallel to the canalized Rhine into the lake.",
+      "Its water has a darker color than the Rhine; the latter's lighter suspended load comes from higher up the mountains.",
+      "It is expected that the continuous input of sediment into the lake will silt up the lake.",
+      "This has already happened to the former Lake Tuggenersee."
+    ],
+    "accepted": [
+      [
+        "parallel to the canalized Rhine",
+        1
+      ],
+      [
+        "the canalized Rhine",
+        1
+      ],
+      [
+        "parallel to the canalized Rhine into the lake.",
+        1
+      ],
+      [
+        "into the lake",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad3a342604f3c001a3fea5d",
+    "title": "French_and_Indian_War",
+    "question": "Where didn't French fur trappers travel?",
+    "sentences": [
+      "The French population numbered about 75,000 and was heavily concentrated along the St.",
+      "Lawrence River valley, with some also in Acadia (present-day New Brunswick and parts of Nova Scotia, including Île Royale (present-day Cape Breton Island)).",
+      "Fewer lived in New Orleans, Biloxi, Mississippi, Mobile, Alabama and small settlements in the Illinois Country, hugging the east side of the Mississippi River and its tributaries.",
+      "French fur traders and trappers traveled throughout the St.",
+      "Lawrence and Mississippi watersheds, did business with local tribes, and often married Indian women.",
+      "Traders married daughters of chiefs, creating high-ranking unions."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad408aa604f3c001a3ffeff",
+    "title": "Yuan_dynasty",
+    "question": "What cultures were not part of Kublai's administration?",
+    "sentences": [
+      "The system of bureaucracy created by Kublai Khan reflected various cultures in the empire, including that of the Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists.",
+      "While the official terminology of the institutions may indicate the government structure was almost purely that of native Chinese dynasties, the Yuan bureaucracy actually consisted of a mix of elements from different cultures.",
+      "The Chinese-style elements of the bureaucracy mainly came from the native Tang, Song, as well as Khitan Liao and Jurchen Jin dynasties.",
+      "Chinese advisers such as Liu Bingzhong and Yao Shu gave strong influence to Kublai's early court, and the central government administration was established within the first decade of Kublai's reign.",
+      "This government adopted the traditional Chinese tripartite division of authority among civil, military, and censorial offices, including the Central Secretariat (Zhongshu Sheng) to manage civil affairs, the Privy Council (Chinese: 樞密院) to manage military affairs, and the Censorate to conduct internal surveillance and inspection.",
+      "The actual functions of both central and local government institutions, however, showed a major overlap between the civil and military jurisdictions, due to the Mongol traditional reliance on military institutions and offices as the core of governance.",
+      "Nevertheless, such a civilian bureaucracy, with the Central Secretariat as the top institution that was (directly or indirectly) responsible for most other governmental agencies (such as the traditional Chinese-style Six Ministries), was created in China.",
+      "At various times another central government institution called the Department of State Affairs (Shangshu Sheng) that mainly dealt with finance was established (such as during the reign of Külüg Khan or Emperor Wuzong), but was usually abandoned shortly afterwards."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fc80b04bcaa1900d76d12",
+    "title": "Scottish_Parliament",
+    "question": "How many ministries of the Scottish government does a committee typically correspond to?",
+    "sentences": [
+      "Subject Committees are established at the beginning of each parliamentary session, and again the members on each committee reflect the balance of parties across Parliament.",
+      "Typically each committee corresponds with one (or more) of the departments (or ministries) of the Scottish Government.",
+      "The current Subject Committees in the fourth Session are: Economy, Energy and Tourism; Education and Culture; Health and Sport; Justice; Local Government and Regeneration; Rural Affairs, Climate Change and Environment; Welfare Reform; and Infrastructure and Capital Investment."
+    ],
+    "accepted": [
+      [
+        "one",
+        1
+      ],
+      [
+        "one (or more",
+        1
+      ],
+      [
+        "one (or more) of the departments (or ministries) of the Scottish Government",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5726ed6cf1498d1400e8f00f",
+    "title": "Pharmacy",
+    "question": "What practice do some internet pharmacies engage in?",
+    "sentences": [
+      "While most Internet pharmacies sell prescription drugs and require a valid prescription, some Internet pharmacies sell prescription drugs without requiring a prescription.",
+      "Many customers order drugs from such pharmacies to avoid the \"inconvenience\" of visiting a doctor or to obtain medications which their doctors were unwilling to prescribe.",
+      "However, this practice has been criticized as potentially dangerous, especially by those who feel that only doctors can reliably assess contraindications, risk/benefit ratios, and an individual's overall suitability for use of a medication.",
+      "There also have been reports of such pharmacies dispensing substandard products."
+    ],
+    "accepted": [
+      [
+        "sell prescription drugs without requiring a prescription",
+        0
+      ],
+      [
+        "some Internet pharmacies sell prescription drugs without requiring a prescription",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57300761947a6a140053cf9a",
+    "title": "Rhine",
+    "question": "When was the Rhine first discovered?",
+    "sentences": [
+      "The Rhine was not known to Herodotus and first enters the historical period in the 1st century BC in Roman-era geography.",
+      "At that time, it formed the boundary between Gaul and Germania.",
+      "The Upper Rhine had been part of the areal of the late Hallstatt culture since the 6th century BC, and by the 1st century BC, the areal of the La Tène culture covered almost its entire length, forming a contact zone with the Jastorf culture, i.e. the locus of early Celtic-Germanic cultural contact.",
+      "In Roman geography, the Rhine formed the boundary between Gallia and Germania by definition; e.g.",
+      "Maurus Servius Honoratus, Commentary on the Aeneid of Vergil (8.727) (Rhenus) fluvius Galliae, qui Germanos a Gallia dividit \"(The Rhine is a) river of Gaul, which divides the Germanic people from Gaul.\""
+    ],
+    "accepted": [
+      [
+        "1st century BC",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad4f4405b96ef001a10a780",
+    "title": "Immune_system",
+    "question": "What do bacteria use to move proteins from the host to the pathogen?",
+    "sentences": [
+      "The success of any pathogen depends on its ability to elude host immune responses.",
+      "Therefore, pathogens evolved several methods that allow them to successfully infect a host, while evading detection or destruction by the immune system.",
+      "Bacteria often overcome physical barriers by secreting enzymes that digest the barrier, for example, by using a type II secretion system.",
+      "Alternatively, using a type III secretion system, they may insert a hollow tube into the host cell, providing a direct route for proteins to move from the pathogen to the host.",
+      "These proteins are often used to shut down host defenses."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a79a604f3c001a3fead7",
+    "title": "French_and_Indian_War",
+    "question": "What was abnormal British defense?",
+    "sentences": [
+      "At the start of the war, no French regular army troops were stationed in North America, and few British troops.",
+      "New France was defended by about 3,000 troupes de la marine, companies of colonial regulars (some of whom had significant woodland combat experience).",
+      "The colonial government recruited militia support when needed.",
+      "Most British colonies mustered local militia companies, generally ill trained and available only for short periods, to deal with native threats, but did not have any standing forces."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4066a604f3c001a3ffe62",
+    "title": "Yuan_dynasty",
+    "question": " How many successors of Kublai was Toghun the first of?",
+    "sentences": [
+      "After the death of Tugh Temür in 1332 and subsequent death of Rinchinbal (Emperor Ningzong) the same year, the 13-year-old Toghun Temür (Emperor Huizong), the last of the nine successors of Kublai Khan, was summoned back from Guangxi and succeeded to the throne.",
+      "After El Temür's death, Bayan became as powerful an official as El Temür had been in the beginning of his long reign.",
+      "As Toghun Temür grew, he came to disapprove of Bayan's autocratic rule.",
+      "In 1340 he allied himself with Bayan's nephew Toqto'a, who was in discord with Bayan, and banished Bayan by coup.",
+      "With the dismissal of Bayan, Toghtogha seized the power of the court.",
+      "His first administration clearly exhibited fresh new spirit.",
+      "He also gave a few early signs of a new and positive direction in central government.",
+      "One of his successful projects was to finish the long-stalled official histories of the Liao, Jin, and Song dynasties, which were eventually completed in 1345.",
+      "Yet, Toghtogha resigned his office with the approval of Toghun Temür, marking the end of his first administration, and he was not called back until 1349."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad56fe65b96ef001a10aec5",
+    "title": "Computational_complexity_theory",
+    "question": "What device did Alan Turning invent in 1974?",
+    "sentences": [
+      "Before the actual research explicitly devoted to the complexity of algorithmic problems started off, numerous foundations were laid out by various researchers.",
+      "Most influential among these was the definition of Turing machines by Alan Turing in 1936, which turned out to be a very robust and flexible simplification of a computer."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57267640f1498d1400e8e075",
+    "title": "Geology",
+    "question": "What is the oldest known rock in the world?",
+    "sentences": [
+      "All of these processes do not necessarily occur in a single environment, and do not necessarily occur in a single order.",
+      "The Hawaiian Islands, for example, consist almost entirely of layered basaltic lava flows.",
+      "The sedimentary sequences of the mid-continental United States and the Grand Canyon in the southwestern United States contain almost-undeformed stacks of sedimentary rocks that have remained in place since Cambrian time.",
+      "Other areas are much more geologically complex.",
+      "In the southwestern United States, sedimentary, volcanic, and intrusive rocks have been metamorphosed, faulted, foliated, and folded.",
+      "Even older rocks, such as the Acasta gneiss of the Slave craton in northwestern Canada, the oldest known rock in the world have been metamorphosed to the point where their origin is undiscernable without laboratory analysis.",
+      "In addition, these processes can occur in stages.",
+      "In many places, the Grand Canyon in the southwestern United States being a very visible example, the lower rock units were metamorphosed and deformed, and then deformation ended and the upper, undeformed units were deposited.",
+      "Although any amount of rock emplacement and rock deformation can occur, and they can occur any number of times, these concepts provide a guide to understanding the geological history of an area."
+    ],
+    "accepted": [
+      [
+        "Acasta gneiss",
+        5
+      ],
+      [
+        "Acasta gneiss of the Slave craton in northwestern Canada",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "573003dd947a6a140053cf46",
+    "title": "Rhine",
+    "question": "How quickly is the sea level rising?",
+    "sentences": [
+      "Since 7500 yr ago, a situation with tides and currents, very similar to present has existed.",
+      "Rates of sea-level rise had dropped so far, that natural sedimentation by the Rhine and coastal processes together, could compensate the transgression by the sea; in the last 7000 years, the coast line was roughly at the same location.",
+      "In the southern North Sea, due to ongoing tectonic subsidence, the sea level is still rising, at the rate of about 1–3 cm (0.39–1.18 in) per century (1 metre or 39 inches in last 3000 years)."
+    ],
+    "accepted": [
+      [
+        "1–3 cm (0.39–1.18 in) per century",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "56e1bd4acd28a01900c67aff",
+    "title": "Computational_complexity_theory",
+    "question": "Big O notation provides autonomy to upper and lower bounds with relationship to what? ",
+    "sentences": [
+      "Upper and lower bounds are usually stated using the big O notation, which hides constant factors and smaller terms.",
+      "This makes the bounds independent of the specific details of the computational model used.",
+      "For instance, if T(n) = 7n2 + 15n + 40, in big O notation one would write T(n) = O(n2)."
+    ],
+    "accepted": [
+      [
+        "the computational model",
+        1
+      ],
+      [
+        "specific details of the computational model used",
+        1
+      ],
+      [
+        "the specific details of the computational model used",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad3bb68604f3c001a3feec7",
+    "title": "French_and_Indian_War",
+    "question": "What battle inside Quebec City did British lose in 1760?",
+    "sentences": [
+      "British victories continued in all theaters in the Annus Mirabilis of 1759, when they finally captured Ticonderoga, James Wolfe defeated Montcalm at Quebec (in a battle that claimed the lives of both commanders), and victory at Fort Niagara successfully cut off the French frontier forts further to the west and south.",
+      "The victory was made complete in 1760 when, despite losing outside Quebec City in the Battle of Sainte-Foy, the British were able to prevent the arrival of French relief ships in the naval Battle of the Restigouche while armies marched on Montreal from three sides."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad404d4604f3c001a3ffde9",
+    "title": "Yuan_dynasty",
+    "question": " When did Zhenjin have a son?",
+    "sentences": [
+      "Following the conquest of Dali in 1253, the former ruling Duan dynasty were appointed as governors-general, recognized as imperial officials by the Yuan, Ming, and Qing-era governments, principally in the province of Yunnan.",
+      "Succession for the Yuan dynasty, however, was an intractable problem, later causing much strife and internal struggle.",
+      "This emerged as early as the end of Kublai's reign.",
+      "Kublai originally named his eldest son, Zhenjin, as the Crown Prince, but he died before Kublai in 1285.",
+      "Thus, Zhenjin's third son, with the support of his mother Kökejin and the minister Bayan, succeeded the throne and ruled as Temür Khan, or Emperor Chengzong, from 1294 to 1307.",
+      "Temür Khan decided to maintain and continue much of the work begun by his grandfather.",
+      "He also made peace with the western Mongol khanates as well as neighboring countries such as Vietnam, which recognized his nominal suzerainty and paid tributes for a few decades.",
+      "However, the corruption in the Yuan dynasty began during the reign of Temür Khan."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57339dd94776f41900660ecd",
+    "title": "Warsaw",
+    "question": "How man people gather along the banks of the Vistula for the Wianki festival?",
+    "sentences": [
+      "Several commemorative events take place every year.",
+      "Gatherings of thousands of people on the banks of the Vistula on Midsummer’s Night for a festival called Wianki (Polish for Wreaths) have become a tradition and a yearly event in the programme of cultural events in Warsaw.",
+      "The festival traces its roots to a peaceful pagan ritual where maidens would float their wreaths of herbs on the water to predict when they would be married, and to whom.",
+      "By the 19th century this tradition had become a festive event, and it continues today.",
+      "The city council organize concerts and other events.",
+      "Each Midsummer’s Eve, apart from the official floating of wreaths, jumping over fires, looking for the fern flower, there are musical performances, dignitaries' speeches, fairs and fireworks by the river bank."
+    ],
+    "accepted": [
+      [
+        "thousands",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a67a5d9f038b7001ab0c3e0",
+    "title": "Private_school",
+    "question": "When did the Philippines start teaching English at the primary level in public school?",
+    "sentences": [
+      "In the Philippines, the private sector has been a major provider of educational services, accounting for about 7.5% of primary enrollment, 32% of secondary enrollment and about 80% of tertiary enrollment.",
+      "Private schools have proven to be efficient in resource utilization.",
+      "Per unit costs in private schools are generally lower when compared to public schools.",
+      "This situation is more evident at the tertiary level.",
+      "Government regulations have given private education more flexibility and autonomy in recent years, notably by lifting the moratorium on applications for new courses, new schools and conversions, by liberalizing tuition fee policy for private schools, by replacing values education for third and fourth years with English, mathematics and natural science at the option of the school, and by issuing the revised Manual of Regulations for Private Schools in August 1992."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "56e20a3ae3433e140042324a",
+    "title": "Computational_complexity_theory",
+    "question": "Who is responsible for axiomatic complexity theory?",
+    "sentences": [
+      "In 1967, Manuel Blum developed an axiomatic complexity theory based on his axioms and proved an important result, the so-called, speed-up theorem.",
+      "The field really began to flourish in 1971 when the US researcher Stephen Cook and, working independently, Leonid Levin in the USSR, proved that there exist practically relevant problems that are NP-complete.",
+      "In 1972, Richard Karp took this idea a leap forward with his landmark paper, \"Reducibility Among Combinatorial Problems\", in which he showed that 21 diverse combinatorial and graph theoretical problems, each infamous for its computational intractability, are NP-complete."
+    ],
+    "accepted": [
+      [
+        "Manuel Blum",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "573003dd947a6a140053cf44",
+    "title": "Rhine",
+    "question": "How long has the Rhine coastline been in the same location?",
+    "sentences": [
+      "Since 7500 yr ago, a situation with tides and currents, very similar to present has existed.",
+      "Rates of sea-level rise had dropped so far, that natural sedimentation by the Rhine and coastal processes together, could compensate the transgression by the sea; in the last 7000 years, the coast line was roughly at the same location.",
+      "In the southern North Sea, due to ongoing tectonic subsidence, the sea level is still rising, at the rate of about 1–3 cm (0.39–1.18 in) per century (1 metre or 39 inches in last 3000 years)."
+    ],
+    "accepted": [
+      [
+        "last 7000 years",
+        1
+      ],
+      [
+        "7000 years",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5733d3cb4776f419006612ea",
+    "title": "French_and_Indian_War",
+    "question": "When was King George's war?",
+    "sentences": [
+      "The conflict is known by multiple names.",
+      "In British America, wars were often named after the sitting British monarch, such as King William's War or Queen Anne's War.",
+      "As there had already been a King George's War in the 1740s, British colonists named the second war in King George's reign after their opponents, and it became known as the French and Indian War.",
+      "This traditional name continues as the standard in the United States, but it obscures the fact that Indians fought on both sides of the conflict, and that this was part of the Seven Years' War, a much larger conflict between France and Great Britain.",
+      "American historians generally use the traditional name or sometimes the Seven Years' War.",
+      "Other, less frequently used names for the war include the Fourth Intercolonial War and the Great War for the Empire."
+    ],
+    "accepted": [
+      [
+        "1740s",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572825a92ca10214002d9f01",
+    "title": "Civil_disobedience",
+    "question": "How long did Julia Butterfly Hill live in a tree?",
+    "sentences": [
+      "Civil disobedients have chosen a variety of different illegal acts.",
+      "Bedau writes, \"There is a whole class of acts, undertaken in the name of civil disobedience, which, even if they were widely practiced, would in themselves constitute hardly more than a nuisance (e.g. trespassing at a nuclear-missile installation)...Such acts are often just a harassment and, at least to the bystander, somewhat inane...The remoteness of the connection between the disobedient act and the objectionable law lays such acts open to the charge of ineffectiveness and absurdity.\" Bedau also notes, though, that the very harmlessness of such entirely symbolic illegal protests toward public policy goals may serve a propaganda purpose.",
+      "Some civil disobedients, such as the proprietors of illegal medical cannabis dispensaries and Voice in the Wilderness, which brought medicine to Iraq without the permission of the U.S.",
+      "Government, directly achieve a desired social goal (such as the provision of medication to the sick) while openly breaking the law.",
+      "Julia Butterfly Hill lived in Luna, a 180-foot (55 m)-tall, 600-year-old California Redwood tree for 738 days, successfully preventing it from being cut down."
+    ],
+    "accepted": [
+      [
+        "738 days",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5ad568d35b96ef001a10ae1a",
+    "title": "Computational_complexity_theory",
+    "question": "Who showed that if P=NQ then there exists problems in NQ that are neither P nor NQ-complete?",
+    "sentences": [
+      "It was shown by Ladner that if P ≠ NP then there exist problems in NP that are neither in P nor NP-complete.",
+      "Such problems are called NP-intermediate problems.",
+      "The graph isomorphism problem, the discrete logarithm problem and the integer factorization problem are examples of problems believed to be NP-intermediate.",
+      "They are some of the very few NP problems not known to be in P or to be NP-complete."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a669ee5f038b7001ab0c068",
+    "title": "Civil_disobedience",
+    "question": "What does a great amount of self-gratification undermine?",
+    "sentences": [
+      "One theory is that, while disobedience may be helpful, any great amount of it would undermine the law by encouraging general disobedience which is neither conscientious nor of social benefit.",
+      "Therefore, conscientious lawbreakers must be punished.",
+      "Michael Bayles argues that if a person violates a law in order to create a test case as to the constitutionality of a law, and then wins his case, then that act did not constitute civil disobedience.",
+      "It has also been argued that breaking the law for self-gratification, as in the case of a homosexual or cannabis user who does not direct his act at securing the repeal of amendment of the law, is not civil disobedience.",
+      "Likewise, a protestor who attempts to escape punishment by committing the crime covertly and avoiding attribution, or by denying having committed the crime, or by fleeing the jurisdiction, is generally viewed as not being a civil disobedient."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a83894de60761001a2eb789",
+    "title": "Ctenophora",
+    "question": "What is one thing cilia don't have?",
+    "sentences": [
+      "The Beroida, also known as Nuda, have no feeding appendages, but their large pharynx, just inside the large mouth and filling most of the saclike body, bears \"macrocilia\" at the oral end.",
+      "These fused bundles of several thousand large cilia are able to \"bite\" off pieces of prey that are too large to swallow whole – almost always other ctenophores.",
+      "In front of the field of macrocilia, on the mouth \"lips\" in some species of Beroe, is a pair of narrow strips of adhesive epithelial cells on the stomach wall that \"zip\" the mouth shut when the animal is not feeding, by forming intercellular connections with the opposite adhesive strip.",
+      "This tight closure streamlines the front of the animal when it is pursuing prey."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0426c77cf76001a686f1d",
+    "title": "Scottish_Parliament",
+    "question": "A 60-minute long \"Question Time\" takes place at what time?",
+    "sentences": [
+      "Parliamentary time is also set aside for question periods in the debating chamber.",
+      "A \"General Question Time\" takes place on a Thursday between 11:40 a.m. and 12 p.m. where members can direct questions to any member of the Scottish Government.",
+      "At 2.30pm, a 40-minute long themed \"Question Time\" takes place, where members can ask questions of ministers in departments that are selected for questioning that sitting day, such as health and justice or education and transport.",
+      "Between 12 p.m. and 12:30 p.m. on Thursdays, when Parliament is sitting, First Minister's Question Time takes place.",
+      "This gives members an opportunity to question the First Minister directly on issues under their jurisdiction.",
+      "Opposition leaders ask a general question of the First Minister and then supplementary questions.",
+      "Such a practice enables a \"lead-in\" to the questioner, who then uses their supplementary question to ask the First Minister any issue.",
+      "The four general questions available to opposition leaders are:"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fc80b04bcaa1900d76d11",
+    "title": "Scottish_Parliament",
+    "question": "When are subject committees established?",
+    "sentences": [
+      "Subject Committees are established at the beginning of each parliamentary session, and again the members on each committee reflect the balance of parties across Parliament.",
+      "Typically each committee corresponds with one (or more) of the departments (or ministries) of the Scottish Government.",
+      "The current Subject Committees in the fourth Session are: Economy, Energy and Tourism; Education and Culture; Health and Sport; Justice; Local Government and Regeneration; Rural Affairs, Climate Change and Environment; Welfare Reform; and Infrastructure and Capital Investment."
+    ],
+    "accepted": [
+      [
+        "beginning of each parliamentary session",
+        0
+      ],
+      [
+        "at the beginning of each parliamentary session",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572fe53104bcaa1900d76e6a",
+    "title": "Rhine",
+    "question": "Where was the Rhine regulated with an upper canal?",
+    "sentences": [
+      "A regulation of the Rhine was called for, with an upper canal near Diepoldsau and a lower canal at Fußach, in order to counteract the constant flooding and strong sedimentation in the western Rhine Delta.",
+      "The Dornbirner Ach had to be diverted, too, and it now flows parallel to the canalized Rhine into the lake.",
+      "Its water has a darker color than the Rhine; the latter's lighter suspended load comes from higher up the mountains.",
+      "It is expected that the continuous input of sediment into the lake will silt up the lake.",
+      "This has already happened to the former Lake Tuggenersee."
+    ],
+    "accepted": [
+      [
+        "Diepoldsau",
+        0
+      ],
+      [
+        "near Diepoldsau",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a8205d131013a001a3350f7",
+    "title": "Harvard_University",
+    "question": "During what years was William Ellery Channing President of Harvard?",
+    "sentences": [
+      "Charles W.",
+      "Eliot, president 1869–1909, eliminated the favored position of Christianity from the curriculum while opening it to student self-direction.",
+      "While Eliot was the most crucial figure in the secularization of American higher education, he was motivated not by a desire to secularize education, but by Transcendentalist Unitarian convictions.",
+      "Derived from William Ellery Channing and Ralph Waldo Emerson, these convictions were focused on the dignity and worth of human nature, the right and ability of each person to perceive truth, and the indwelling God in each person."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0225377cf76001a686b3e",
+    "title": "Scottish_Parliament",
+    "question": "What was not considered an important element in Scottish national identity?",
+    "sentences": [
+      "For the next three hundred years, Scotland was directly governed by the Parliament of Great Britain and the subsequent Parliament of the United Kingdom, both seated at Westminster, and the lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+      "Suggestions for a 'devolved' Parliament were made before 1914, but were shelved due to the outbreak of the First World War.",
+      "A sharp rise in nationalism in Scotland during the late 1960s fuelled demands for some form of home rule or complete independence, and in 1969 prompted the incumbent Labour government of Harold Wilson to set up the Kilbrandon Commission to consider the British constitution.",
+      "One of the principal objectives of the commission was to examine ways of enabling more self-government for Scotland, within the unitary state of the United Kingdom.",
+      "Kilbrandon published his report in 1973 recommending the establishment of a directly elected Scottish Assembly to legislate for the majority of domestic Scottish affairs."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad2afe2d7d075001a429f1c",
+    "title": "Rhine",
+    "question": "What century was the Hallstatt culture discovered?",
+    "sentences": [
+      "The Rhine was not known to Herodotus and first enters the historical period in the 1st century BC in Roman-era geography.",
+      "At that time, it formed the boundary between Gaul and Germania.",
+      "The Upper Rhine had been part of the areal of the late Hallstatt culture since the 6th century BC, and by the 1st century BC, the areal of the La Tène culture covered almost its entire length, forming a contact zone with the Jastorf culture, i.e. the locus of early Celtic-Germanic cultural contact.",
+      "In Roman geography, the Rhine formed the boundary between Gallia and Germania by definition; e.g.",
+      "Maurus Servius Honoratus, Commentary on the Aeneid of Vergil (8.727) (Rhenus) fluvius Galliae, qui Germanos a Gallia dividit \"(The Rhine is a) river of Gaul, which divides the Germanic people from Gaul.\""
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fce13a23a5019007fca15",
+    "title": "Scottish_Parliament",
+    "question": "If Parliament agrees in a vote to the general principle of a bill, what does it then proceed to?",
+    "sentences": [
+      "Stage 1 is the first, or introductory stage of the bill, where the minister or member in charge of the bill will formally introduce it to Parliament together with its accompanying documents – Explanatory Notes, a Policy Memorandum setting out the policy underlying the bill, and a Financial Memorandum setting out the costs and savings associated with it.",
+      "Statements from the Presiding Officer and the member in charge of the bill are also lodged indicating whether the bill is within the legislative competence of the Parliament.",
+      "Stage 1 usually takes place, initially, in the relevant committee or committees and is then submitted to the whole Parliament for a full debate in the chamber on the general principles of the bill.",
+      "If the whole Parliament agrees in a vote to the general principles of the bill, it then proceeds to Stage 2."
+    ],
+    "accepted": [
+      [
+        "Stage 2",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5728f9882ca10214002dab5c",
+    "title": "Immune_system",
+    "question": "Pattern recognition receptors recognize components present in broad groups of what?",
+    "sentences": [
+      "Microorganisms or toxins that successfully enter an organism encounter the cells and mechanisms of the innate immune system.",
+      "The innate response is usually triggered when microbes are identified by pattern recognition receptors, which recognize components that are conserved among broad groups of microorganisms, or when damaged, injured or stressed cells send out alarm signals, many of which (but not all) are recognized by the same receptors as those that recognize pathogens.",
+      "Innate immune defenses are non-specific, meaning these systems respond to pathogens in a generic way.",
+      "This system does not confer long-lasting immunity against a pathogen.",
+      "The innate immune system is the dominant system of host defense in most organisms."
+    ],
+    "accepted": [
+      [
+        "microorganisms",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad3bc28604f3c001a3feedf",
+    "title": "French_and_Indian_War",
+    "question": "When did the North American French and Indian War begin?",
+    "sentences": [
+      "The war in North America officially ended with the signing of the Treaty of Paris on 10 February 1763, and war in the European theatre of the Seven Years' War was settled by the Treaty of Hubertusburg on 15 February 1763.",
+      "The British offered France the choice of surrendering either its continental North American possessions east of the Mississippi or the Caribbean islands of Guadeloupe and Martinique, which had been occupied by the British.",
+      "France chose to cede the former, but was able to negotiate the retention of Saint Pierre and Miquelon, two small islands in the Gulf of St.",
+      "Lawrence, along with fishing rights in the area.",
+      "They viewed the economic value of the Caribbean islands' sugar cane to be greater and easier to defend than the furs from the continent.",
+      "The contemporaneous French philosopher Voltaire referred to Canada disparagingly as nothing more than a few acres of snow.",
+      "The British, for their part, were happy to take New France, as defence of their North American colonies would no longer be an issue and also because they already had ample places from which to obtain sugar.",
+      "Spain, which traded Florida to Britain to regain Cuba, also gained Louisiana, including New Orleans, from France in compensation for its losses.",
+      "Great Britain and Spain also agreed that navigation on the Mississippi River was to be open to vessels of all nations."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "573003dd947a6a140053cf45",
+    "title": "Rhine",
+    "question": "Why is the current sea level rising?",
+    "sentences": [
+      "Since 7500 yr ago, a situation with tides and currents, very similar to present has existed.",
+      "Rates of sea-level rise had dropped so far, that natural sedimentation by the Rhine and coastal processes together, could compensate the transgression by the sea; in the last 7000 years, the coast line was roughly at the same location.",
+      "In the southern North Sea, due to ongoing tectonic subsidence, the sea level is still rising, at the rate of about 1–3 cm (0.39–1.18 in) per century (1 metre or 39 inches in last 3000 years)."
+    ],
+    "accepted": [
+      [
+        "tectonic subsidence",
+        2
+      ],
+      [
+        "ongoing tectonic subsidence",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5a38bd58a4b263001a8c18f0",
+    "title": "1973_oil_crisis",
+    "question": "How much oil did Nixon give to states in 1974?",
+    "sentences": [
+      "In 1973, Nixon named William E.",
+      "Simon as the first Administrator of the Federal Energy Office, a short-term organization created to coordinate the response to the embargo.",
+      "Simon allocated states the same amount of domestic oil for 1974 that each had consumed in 1972, which worked for states whose populations were not increasing.",
+      "In other states, lines at gasoline stations were common.",
+      "The American Automobile Association reported that in the last week of February 1974, 20% of American gasoline stations had no fuel."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad02bef77cf76001a686ca4",
+    "title": "Scottish_Parliament",
+    "question": "Who disagrees with the timetable of business in the chamber?",
+    "sentences": [
+      "As a member of the Scottish Parliamentary Corporate Body, the Presiding Officer is responsible for ensuring that the Parliament functions effectively and has the staff, property and resources it requires to operate.",
+      "Convening the Parliamentary Bureau, which allocates time and sets the work agenda in the chamber, is another of the roles of the Presiding Officer.",
+      "Under the Standing Orders of the Parliament the Bureau consists of the Presiding Officer and one representative from each political parties with five or more seats in the Parliament.",
+      "Amongst the duties of the Bureau are to agree the timetable of business in the chamber, establish the number, remit and membership of parliamentary committees and regulate the passage of legislation (bills) through the Parliament.",
+      "The Presiding Officer also represents the Scottish Parliament at home and abroad in an official capacity."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad409d6604f3c001a3fff61",
+    "title": "Yuan_dynasty",
+    "question": " What dynasty didn't share artistic inspiration with the Yuan?",
+    "sentences": [
+      "In the China of the Yuan, or Mongol era, various important developments in the arts occurred or continued in their development, including the areas of painting, mathematics, calligraphy, poetry, and theater, with many great artists and writers being famous today.",
+      "Due to the coming together of painting, poetry, and calligraphy at this time many of the artists practicing these different pursuits were the same individuals, though perhaps more famed for one area of their achievements than others.",
+      "Often in terms of the further development of landscape painting as well as the classical joining together of the arts of painting, poetry, and calligraphy, the Song dynasty and the Yuan dynasty are linked together.",
+      "In the area of Chinese painting during the Yuan dynasty there were many famous painters.",
+      "In the area of calligraphy many of the great calligraphers were from the Yuan dynasty era.",
+      "In Yuan poetry, the main development was the qu, which was used among other poetic forms by most of the famous Yuan poets.",
+      "Many of the poets were also involved in the major developments in the theater during this time, and the other way around, with people important in the theater becoming famous through the development of the sanqu type of qu.",
+      "One of the key factors in the mix of the zaju variety show was the incorporation of poetry both classical and of the newer qu form.",
+      "One of the important cultural developments during the Yuan era was the consolidation of poetry, painting, and calligraphy into a unified piece of the type that tends to come to mind when people think of classical Chinese art.",
+      "Another important aspect of Yuan times is the increasing incorporation of the then current, vernacular Chinese into both the qu form of poetry and the zaju variety show.",
+      "Another important consideration regarding Yuan dynasty arts and culture is that so much of it has survived in China, relatively to works from the Tang dynasty and Song dynasty, which have often been better preserved in places such as the Shōsōin, in Japan."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad54e7c5b96ef001a10ac7a",
+    "title": "Computational_complexity_theory",
+    "question": "What is easy about proving lower bounds?",
+    "sentences": [
+      "To classify the computation time (or similar resources, such as space consumption), one is interested in proving upper and lower bounds on the minimum amount of time required by the most efficient algorithm solving a given problem.",
+      "The complexity of an algorithm is usually taken to be its worst-case complexity, unless specified otherwise.",
+      "Analyzing a particular algorithm falls under the field of analysis of algorithms.",
+      "To show an upper bound T(n) on the time complexity of a problem, one needs to show only that there is a particular algorithm with running time at most T(n).",
+      "However, proving lower bounds is much more difficult, since lower bounds make a statement about all possible algorithms that solve a given problem.",
+      "The phrase \"all possible algorithms\" includes not just the algorithms known today, but any algorithm that might be discovered in the future.",
+      "To show a lower bound of T(n) for a problem requires showing that no algorithm can have time complexity lower than T(n)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3bb68604f3c001a3feec3",
+    "title": "French_and_Indian_War",
+    "question": "Who was defeated by Montcalm at Quebec?",
+    "sentences": [
+      "British victories continued in all theaters in the Annus Mirabilis of 1759, when they finally captured Ticonderoga, James Wolfe defeated Montcalm at Quebec (in a battle that claimed the lives of both commanders), and victory at Fort Niagara successfully cut off the French frontier forts further to the west and south.",
+      "The victory was made complete in 1760 when, despite losing outside Quebec City in the Battle of Sainte-Foy, the British were able to prevent the arrival of French relief ships in the naval Battle of the Restigouche while armies marched on Montreal from three sides."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57335ddbd058e614000b5933",
+    "title": "Warsaw",
+    "question": "What type of forested areas can be found on the highest terrace?",
+    "sentences": [
+      "The plain moraine plateau has only a few natural and artificial ponds and also groups of clay pits.",
+      "The pattern of the Vistula terraces is asymmetrical.",
+      "The left side consist mainly of two levels: the highest one contains former flooded terraces and the lowest one the flood plain terrace.",
+      "The contemporary flooded terrace still has visible valleys and ground depressions with water systems coming from the Vistula old – riverbed.",
+      "They consist of still quite natural streams and lakes as well as the pattern of drainage ditches.",
+      "The right side of Warsaw has a different pattern of geomorphological forms.",
+      "There are several levels of the plain Vistula terraces (flooded as well as former flooded once) and only small part and not so visible moraine escarpment.",
+      "Aeolian sand with a number of dunes parted by peat swamps or small ponds cover the highest terrace.",
+      "These are mainly forested areas (pine forest)."
+    ],
+    "accepted": [
+      [
+        "pine",
+        8
+      ]
+    ]
+  },
+  {
+    "id": "57339dd94776f41900660ecc",
+    "title": "Warsaw",
+    "question": "What is the polish word for wreaths?",
+    "sentences": [
+      "Several commemorative events take place every year.",
+      "Gatherings of thousands of people on the banks of the Vistula on Midsummer’s Night for a festival called Wianki (Polish for Wreaths) have become a tradition and a yearly event in the programme of cultural events in Warsaw.",
+      "The festival traces its roots to a peaceful pagan ritual where maidens would float their wreaths of herbs on the water to predict when they would be married, and to whom.",
+      "By the 19th century this tradition had become a festive event, and it continues today.",
+      "The city council organize concerts and other events.",
+      "Each Midsummer’s Eve, apart from the official floating of wreaths, jumping over fires, looking for the fern flower, there are musical performances, dignitaries' speeches, fairs and fireworks by the river bank."
+    ],
+    "accepted": [
+      [
+        "Wianki",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5733e771d058e614000b6546",
+    "title": "French_and_Indian_War",
+    "question": "What was the end of the War of the Austrian Succession?",
+    "sentences": [
+      "The War of the Austrian Succession (whose North American theater is known as King George's War) formally ended in 1748 with the signing of the Treaty of Aix-la-Chapelle.",
+      "The treaty was primarily focused on resolving issues in Europe.",
+      "The issues of conflicting territorial claims between British and French colonies in North America were turned over to a commission to resolve, but it reached no decision.",
+      "Frontiers from between Nova Scotia and Acadia in the north, to the Ohio Country in the south, were claimed by both sides.",
+      "The disputes also extended into the Atlantic Ocean, where both powers wanted access to the rich fisheries of the Grand Banks off Newfoundland."
+    ],
+    "accepted": [
+      [
+        "1748 with the signing of the Treaty of Aix-la-Chapelle",
+        0
+      ],
+      [
+        "signing of the Treaty of Aix-la-Chapelle",
+        0
+      ],
+      [
+        "1748",
+        0
+      ],
+      [
+        "the Treaty of Aix-la-Chapelle",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad3ad01604f3c001a3febd5",
+    "title": "French_and_Indian_War",
+    "question": "What was the end of the War of the Australian Succession?",
+    "sentences": [
+      "The War of the Austrian Succession (whose North American theater is known as King George's War) formally ended in 1748 with the signing of the Treaty of Aix-la-Chapelle.",
+      "The treaty was primarily focused on resolving issues in Europe.",
+      "The issues of conflicting territorial claims between British and French colonies in North America were turned over to a commission to resolve, but it reached no decision.",
+      "Frontiers from between Nova Scotia and Acadia in the north, to the Ohio Country in the south, were claimed by both sides.",
+      "The disputes also extended into the Atlantic Ocean, where both powers wanted access to the rich fisheries of the Grand Banks off Newfoundland."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad409d6604f3c001a3fff62",
+    "title": "Yuan_dynasty",
+    "question": " What form of songwriting was developed in the Yuan?",
+    "sentences": [
+      "In the China of the Yuan, or Mongol era, various important developments in the arts occurred or continued in their development, including the areas of painting, mathematics, calligraphy, poetry, and theater, with many great artists and writers being famous today.",
+      "Due to the coming together of painting, poetry, and calligraphy at this time many of the artists practicing these different pursuits were the same individuals, though perhaps more famed for one area of their achievements than others.",
+      "Often in terms of the further development of landscape painting as well as the classical joining together of the arts of painting, poetry, and calligraphy, the Song dynasty and the Yuan dynasty are linked together.",
+      "In the area of Chinese painting during the Yuan dynasty there were many famous painters.",
+      "In the area of calligraphy many of the great calligraphers were from the Yuan dynasty era.",
+      "In Yuan poetry, the main development was the qu, which was used among other poetic forms by most of the famous Yuan poets.",
+      "Many of the poets were also involved in the major developments in the theater during this time, and the other way around, with people important in the theater becoming famous through the development of the sanqu type of qu.",
+      "One of the key factors in the mix of the zaju variety show was the incorporation of poetry both classical and of the newer qu form.",
+      "One of the important cultural developments during the Yuan era was the consolidation of poetry, painting, and calligraphy into a unified piece of the type that tends to come to mind when people think of classical Chinese art.",
+      "Another important aspect of Yuan times is the increasing incorporation of the then current, vernacular Chinese into both the qu form of poetry and the zaju variety show.",
+      "Another important consideration regarding Yuan dynasty arts and culture is that so much of it has survived in China, relatively to works from the Tang dynasty and Song dynasty, which have often been better preserved in places such as the Shōsōin, in Japan."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57265d86f1498d1400e8dd50",
+    "title": "Ctenophora",
+    "question": "Beroida are known by what other name?",
+    "sentences": [
+      "The Beroida, also known as Nuda, have no feeding appendages, but their large pharynx, just inside the large mouth and filling most of the saclike body, bears \"macrocilia\" at the oral end.",
+      "These fused bundles of several thousand large cilia are able to \"bite\" off pieces of prey that are too large to swallow whole – almost always other ctenophores.",
+      "In front of the field of macrocilia, on the mouth \"lips\" in some species of Beroe, is a pair of narrow strips of adhesive epithelial cells on the stomach wall that \"zip\" the mouth shut when the animal is not feeding, by forming intercellular connections with the opposite adhesive strip.",
+      "This tight closure streamlines the front of the animal when it is pursuing prey."
+    ],
+    "accepted": [
+      [
+        "Nuda",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572facb0a23a5019007fc867",
+    "title": "Scottish_Parliament",
+    "question": "What did Kllbrandon's report in 1973 recommend establishing?",
+    "sentences": [
+      "For the next three hundred years, Scotland was directly governed by the Parliament of Great Britain and the subsequent Parliament of the United Kingdom, both seated at Westminster, and the lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+      "Suggestions for a 'devolved' Parliament were made before 1914, but were shelved due to the outbreak of the First World War.",
+      "A sharp rise in nationalism in Scotland during the late 1960s fuelled demands for some form of home rule or complete independence, and in 1969 prompted the incumbent Labour government of Harold Wilson to set up the Kilbrandon Commission to consider the British constitution.",
+      "One of the principal objectives of the commission was to examine ways of enabling more self-government for Scotland, within the unitary state of the United Kingdom.",
+      "Kilbrandon published his report in 1973 recommending the establishment of a directly elected Scottish Assembly to legislate for the majority of domestic Scottish affairs."
+    ],
+    "accepted": [
+      [
+        "directly elected Scottish Assembly",
+        4
+      ],
+      [
+        "a directly elected Scottish Assembly",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "56e1ee4de3433e1400423214",
+    "title": "Computational_complexity_theory",
+    "question": "What evidence between and among complexity classes would signify a theoretical watershed for complexity theory?",
+    "sentences": [
+      "Many known complexity classes are suspected to be unequal, but this has not been proved.",
+      "For instance P ⊆ NP ⊆ PP ⊆ PSPACE, but it is possible that P = PSPACE.",
+      "If P is not equal to NP, then P is not equal to PSPACE either.",
+      "Since there are many known complexity classes between P and PSPACE, such as RP, BPP, PP, BQP, MA, PH, etc., it is possible that all these complexity classes collapse to one class.",
+      "Proving that any of these classes are unequal would be a major breakthrough in complexity theory."
+    ],
+    "accepted": [
+      [
+        "Proving that any of these classes are unequal",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5ad54f775b96ef001a10ac8a",
+    "title": "Computational_complexity_theory",
+    "question": "What makes the bounds dependent of the specific details of the computational model?",
+    "sentences": [
+      "Upper and lower bounds are usually stated using the big O notation, which hides constant factors and smaller terms.",
+      "This makes the bounds independent of the specific details of the computational model used.",
+      "For instance, if T(n) = 7n2 + 15n + 40, in big O notation one would write T(n) = O(n2)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4a75aba00c4001a268eeb",
+    "title": "Immune_system",
+    "question": "What defenses respond to pathogens in a specific way?",
+    "sentences": [
+      "Microorganisms or toxins that successfully enter an organism encounter the cells and mechanisms of the innate immune system.",
+      "The innate response is usually triggered when microbes are identified by pattern recognition receptors, which recognize components that are conserved among broad groups of microorganisms, or when damaged, injured or stressed cells send out alarm signals, many of which (but not all) are recognized by the same receptors as those that recognize pathogens.",
+      "Innate immune defenses are non-specific, meaning these systems respond to pathogens in a generic way.",
+      "This system does not confer long-lasting immunity against a pathogen.",
+      "The innate immune system is the dominant system of host defense in most organisms."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572fce13a23a5019007fca13",
+    "title": "Scottish_Parliament",
+    "question": "What do statements from the PO and member in charge of the bill also indicate?",
+    "sentences": [
+      "Stage 1 is the first, or introductory stage of the bill, where the minister or member in charge of the bill will formally introduce it to Parliament together with its accompanying documents – Explanatory Notes, a Policy Memorandum setting out the policy underlying the bill, and a Financial Memorandum setting out the costs and savings associated with it.",
+      "Statements from the Presiding Officer and the member in charge of the bill are also lodged indicating whether the bill is within the legislative competence of the Parliament.",
+      "Stage 1 usually takes place, initially, in the relevant committee or committees and is then submitted to the whole Parliament for a full debate in the chamber on the general principles of the bill.",
+      "If the whole Parliament agrees in a vote to the general principles of the bill, it then proceeds to Stage 2."
+    ],
+    "accepted": [
+      [
+        "whether the bill is within the legislative competence of the Parliament",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572facb0a23a5019007fc864",
+    "title": "Scottish_Parliament",
+    "question": "How many hundred of years was Scotland directly governed by the parliament of Great Britain?",
+    "sentences": [
+      "For the next three hundred years, Scotland was directly governed by the Parliament of Great Britain and the subsequent Parliament of the United Kingdom, both seated at Westminster, and the lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+      "Suggestions for a 'devolved' Parliament were made before 1914, but were shelved due to the outbreak of the First World War.",
+      "A sharp rise in nationalism in Scotland during the late 1960s fuelled demands for some form of home rule or complete independence, and in 1969 prompted the incumbent Labour government of Harold Wilson to set up the Kilbrandon Commission to consider the British constitution.",
+      "One of the principal objectives of the commission was to examine ways of enabling more self-government for Scotland, within the unitary state of the United Kingdom.",
+      "Kilbrandon published his report in 1973 recommending the establishment of a directly elected Scottish Assembly to legislate for the majority of domestic Scottish affairs."
+    ],
+    "accepted": [
+      [
+        "three hundred",
+        0
+      ],
+      [
+        "three hundred years",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "56e20a3ae3433e140042324d",
+    "title": "Computational_complexity_theory",
+    "question": "What is the paper written by Richard Karp in 1972 that ushered in a new era of understanding between intractability and NP-complete problems?",
+    "sentences": [
+      "In 1967, Manuel Blum developed an axiomatic complexity theory based on his axioms and proved an important result, the so-called, speed-up theorem.",
+      "The field really began to flourish in 1971 when the US researcher Stephen Cook and, working independently, Leonid Levin in the USSR, proved that there exist practically relevant problems that are NP-complete.",
+      "In 1972, Richard Karp took this idea a leap forward with his landmark paper, \"Reducibility Among Combinatorial Problems\", in which he showed that 21 diverse combinatorial and graph theoretical problems, each infamous for its computational intractability, are NP-complete."
+    ],
+    "accepted": [
+      [
+        "\"Reducibility Among Combinatorial Problems\"",
+        2
+      ],
+      [
+        "Reducibility Among Combinatorial Problems",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5ad2909bd7d075001a429aa0",
+    "title": "Rhine",
+    "question": "In what century did the marine bays join the sea?",
+    "sentences": [
+      "The hydrography of the current delta is characterized by the delta's main arms, disconnected arms (Hollandse IJssel, Linge, Vecht, etc.) and smaller rivers and streams.",
+      "Many rivers have been closed (\"dammed\") and now serve as drainage channels for the numerous polders.",
+      "The construction of Delta Works changed the Delta in the second half of the 20th Century fundamentally.",
+      "Currently Rhine water runs into the sea, or into former marine bays now separated from the sea, in five places, namely at the mouths of the Nieuwe Merwede, Nieuwe Waterway (Nieuwe Maas), Dordtse Kil, Spui and IJssel."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a669ee5f038b7001ab0c06b",
+    "title": "Civil_disobedience",
+    "question": "What does being conscientious toward the law lead to?",
+    "sentences": [
+      "One theory is that, while disobedience may be helpful, any great amount of it would undermine the law by encouraging general disobedience which is neither conscientious nor of social benefit.",
+      "Therefore, conscientious lawbreakers must be punished.",
+      "Michael Bayles argues that if a person violates a law in order to create a test case as to the constitutionality of a law, and then wins his case, then that act did not constitute civil disobedience.",
+      "It has also been argued that breaking the law for self-gratification, as in the case of a homosexual or cannabis user who does not direct his act at securing the repeal of amendment of the law, is not civil disobedience.",
+      "Likewise, a protestor who attempts to escape punishment by committing the crime covertly and avoiding attribution, or by denying having committed the crime, or by fleeing the jurisdiction, is generally viewed as not being a civil disobedient."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5726e985dd62a815002e94db",
+    "title": "Pharmacy",
+    "question": "In what states are pharmacist clinicians given prescriptive and diagnostic authority?",
+    "sentences": [
+      "In the U.S. federal health care system (including the VA, the Indian Health Service, and NIH) ambulatory care pharmacists are given full independent prescribing authority.",
+      "In some states such North Carolina and New Mexico these pharmacist clinicians are given collaborative prescriptive and diagnostic authority.",
+      "In 2011 the board of Pharmaceutical Specialties approved ambulatory care pharmacy practice as a separate board certification.",
+      "The official designation for pharmacists who pass the ambulatory care pharmacy specialty certification exam will be Board Certified Ambulatory Care Pharmacist and these pharmacists will carry the initials BCACP."
+    ],
+    "accepted": [
+      [
+        "North Carolina and New Mexico",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57339555d058e614000b5df3",
+    "title": "Warsaw",
+    "question": "What year was the University of Warsaw established?",
+    "sentences": [
+      "The University of Warsaw was established in 1816, when the partitions of Poland separated Warsaw from the oldest and most influential Polish academic center, in Kraków.",
+      "Warsaw University of Technology is the second academic school of technology in the country, and one of the largest in East-Central Europe, employing 2,000 professors.",
+      "Other institutions for higher education include the Medical University of Warsaw, the largest medical school in Poland and one of the most prestigious, the National Defence University, highest military academic institution in Poland, the Fryderyk Chopin University of Music the oldest and largest music school in Poland, and one of the largest in Europe, the Warsaw School of Economics, the oldest and most renowned economic university in the country, and the Warsaw University of Life Sciences the largest agricultural university founded in 1818."
+    ],
+    "accepted": [
+      [
+        "1816",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad4de4c5b96ef001a10a4db",
+    "title": "Immune_system",
+    "question": "What kind of immunity do prokaryotes not have?",
+    "sentences": [
+      "It is likely that a multicomponent, adaptive immune system arose with the first vertebrates, as invertebrates do not generate lymphocytes or an antibody-based humoral response.",
+      "Many species, however, utilize mechanisms that appear to be precursors of these aspects of vertebrate immunity.",
+      "Immune systems appear even in the structurally most simple forms of life, with bacteria using a unique defense mechanism, called the restriction modification system to protect themselves from viral pathogens, called bacteriophages.",
+      "Prokaryotes also possess acquired immunity, through a system that uses CRISPR sequences to retain fragments of the genomes of phage that they have come into contact with in the past, which allows them to block virus replication through a form of RNA interference.",
+      "Offensive elements of the immune systems are also present in unicellular eukaryotes, but studies of their roles in defense are few."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572885023acd2414000dfa85",
+    "title": "Yuan_dynasty",
+    "question": "Why were Southern Chinese ranked lower?",
+    "sentences": [
+      "The reason for the order of the classes and the reason why people were placed in a certain class was the date they surrendered to the Mongols, and had nothing to do with their ethnicity.",
+      "The earlier they surrendered to the Mongols, the higher they were placed, the more the held out, the lower they were ranked.",
+      "The Northern Chinese were ranked higher and Southern Chinese were ranked lower because southern China withstood and fought to the last before caving in.",
+      "Major commerce during this era gave rise to favorable conditions for private southern Chinese manufacturers and merchants."
+    ],
+    "accepted": [
+      [
+        "southern China withstood and fought to the last",
+        2
+      ],
+      [
+        "because southern China withstood and fought to the last before caving in",
+        2
+      ],
+      [
+        "withstood and fought to the last",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572885023acd2414000dfa86",
+    "title": "Yuan_dynasty",
+    "question": "Why were Northern Chinese ranked higher?",
+    "sentences": [
+      "The reason for the order of the classes and the reason why people were placed in a certain class was the date they surrendered to the Mongols, and had nothing to do with their ethnicity.",
+      "The earlier they surrendered to the Mongols, the higher they were placed, the more the held out, the lower they were ranked.",
+      "The Northern Chinese were ranked higher and Southern Chinese were ranked lower because southern China withstood and fought to the last before caving in.",
+      "Major commerce during this era gave rise to favorable conditions for private southern Chinese manufacturers and merchants."
+    ],
+    "accepted": [
+      [
+        "The earlier they surrendered to the Mongols, the higher they were placed",
+        1
+      ],
+      [
+        "The earlier they surrendered to the Mongols",
+        1
+      ],
+      [
+        "they surrendered",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5728fd3c3f37b31900477f2f",
+    "title": "Civil_disobedience",
+    "question": "What should the punishment rely on instead in a just society?",
+    "sentences": [
+      "Along with giving the offender his \"just deserts\", achieving crime control via incapacitation and deterrence is a major goal of criminal punishment.",
+      "Brownlee argues, \"Bringing in deterrence at the level of justification detracts from the law’s engagement in a moral dialogue with the offender as a rational person because it focuses attention on the threat of punishment and not the moral reasons to follow this law.\" Leonard Hubert Hoffmann writes, \"In deciding whether or not to impose punishment, the most important consideration would be whether it would do more harm than good.",
+      "This means that the objector has no right not to be punished.",
+      "It is a matter for the state (including the judges) to decide on utilitarian grounds whether to do so or not.\""
+    ],
+    "accepted": [
+      [
+        "moral reasons to follow this law",
+        1
+      ],
+      [
+        "whether it would do more harm than good",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad4a110ba00c4001a268e61",
+    "title": "Immune_system",
+    "question": "What is not prevented from entering an organism?",
+    "sentences": [
+      "The immune system protects organisms from infection with layered defenses of increasing specificity.",
+      "In simple terms, physical barriers prevent pathogens such as bacteria and viruses from entering the organism.",
+      "If a pathogen breaches these barriers, the innate immune system provides an immediate, but non-specific response.",
+      "Innate immune systems are found in all plants and animals.",
+      "If pathogens successfully evade the innate response, vertebrates possess a second layer of protection, the adaptive immune system, which is activated by the innate response.",
+      "Here, the immune system adapts its response during an infection to improve its recognition of the pathogen.",
+      "This improved response is then retained after the pathogen has been eliminated, in the form of an immunological memory, and allows the adaptive immune system to mount faster and stronger attacks each time this pathogen is encountered."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572908c13f37b31900477fbe",
+    "title": "Immune_system",
+    "question": "What cells are the second arm of the innate immune system?",
+    "sentences": [
+      "Leukocytes (white blood cells) act like independent, single-celled organisms and are the second arm of the innate immune system.",
+      "The innate leukocytes include the phagocytes (macrophages, neutrophils, and dendritic cells), mast cells, eosinophils, basophils, and natural killer cells.",
+      "These cells identify and eliminate pathogens, either by attacking larger pathogens through contact or by engulfing and then killing microorganisms.",
+      "Innate cells are also important mediators in the activation of the adaptive immune system."
+    ],
+    "accepted": [
+      [
+        "Leukocytes (white blood cells)",
+        0
+      ],
+      [
+        "white blood cells",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "56e1ee4de3433e1400423211",
+    "title": "Computational_complexity_theory",
+    "question": "What is an expression that can be used to illustrate the suspected inequality of complexity classes?",
+    "sentences": [
+      "Many known complexity classes are suspected to be unequal, but this has not been proved.",
+      "For instance P ⊆ NP ⊆ PP ⊆ PSPACE, but it is possible that P = PSPACE.",
+      "If P is not equal to NP, then P is not equal to PSPACE either.",
+      "Since there are many known complexity classes between P and PSPACE, such as RP, BPP, PP, BQP, MA, PH, etc., it is possible that all these complexity classes collapse to one class.",
+      "Proving that any of these classes are unequal would be a major breakthrough in complexity theory."
+    ],
+    "accepted": [
+      [
+        "P ⊆ NP ⊆ PP ⊆ PSPACE",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad404d4604f3c001a3ffde8",
+    "title": "Yuan_dynasty",
+    "question": " Who had Kublai wanted to precede him?",
+    "sentences": [
+      "Following the conquest of Dali in 1253, the former ruling Duan dynasty were appointed as governors-general, recognized as imperial officials by the Yuan, Ming, and Qing-era governments, principally in the province of Yunnan.",
+      "Succession for the Yuan dynasty, however, was an intractable problem, later causing much strife and internal struggle.",
+      "This emerged as early as the end of Kublai's reign.",
+      "Kublai originally named his eldest son, Zhenjin, as the Crown Prince, but he died before Kublai in 1285.",
+      "Thus, Zhenjin's third son, with the support of his mother Kökejin and the minister Bayan, succeeded the throne and ruled as Temür Khan, or Emperor Chengzong, from 1294 to 1307.",
+      "Temür Khan decided to maintain and continue much of the work begun by his grandfather.",
+      "He also made peace with the western Mongol khanates as well as neighboring countries such as Vietnam, which recognized his nominal suzerainty and paid tributes for a few decades.",
+      "However, the corruption in the Yuan dynasty began during the reign of Temür Khan."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "56e1ee4de3433e1400423212",
+    "title": "Computational_complexity_theory",
+    "question": "Where can the complexity classes RP, BPP, PP, BQP, MA, and PH be located?",
+    "sentences": [
+      "Many known complexity classes are suspected to be unequal, but this has not been proved.",
+      "For instance P ⊆ NP ⊆ PP ⊆ PSPACE, but it is possible that P = PSPACE.",
+      "If P is not equal to NP, then P is not equal to PSPACE either.",
+      "Since there are many known complexity classes between P and PSPACE, such as RP, BPP, PP, BQP, MA, PH, etc., it is possible that all these complexity classes collapse to one class.",
+      "Proving that any of these classes are unequal would be a major breakthrough in complexity theory."
+    ],
+    "accepted": [
+      [
+        "between P and PSPACE",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5ad295d4d7d075001a429afc",
+    "title": "Rhine",
+    "question": "When did the Jurassic Period end?",
+    "sentences": [
+      "In southern Europe, the stage was set in the Triassic Period of the Mesozoic Era, with the opening of the Tethys Ocean, between the Eurasian and African tectonic plates, between about 240 MBP and 220 MBP (million years before present).",
+      "The present Mediterranean Sea descends from this somewhat larger Tethys sea.",
+      "At about 180 MBP, in the Jurassic Period, the two plates reversed direction and began to compress the Tethys floor, causing it to be subducted under Eurasia and pushing up the edge of the latter plate in the Alpine Orogeny of the Oligocene and Miocene Periods.",
+      "Several microplates were caught in the squeeze and rotated or were pushed laterally, generating the individual features of Mediterranean geography: Iberia pushed up the Pyrenees; Italy, the Alps, and Anatolia, moving west, the mountains of Greece and the islands.",
+      "The compression and orogeny continue today, as shown by the ongoing raising of the mountains a small amount each year and the active volcanoes."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57335ddbd058e614000b5930",
+    "title": "Warsaw",
+    "question": "What does the highest level of the Vistula plateau contain?",
+    "sentences": [
+      "The plain moraine plateau has only a few natural and artificial ponds and also groups of clay pits.",
+      "The pattern of the Vistula terraces is asymmetrical.",
+      "The left side consist mainly of two levels: the highest one contains former flooded terraces and the lowest one the flood plain terrace.",
+      "The contemporary flooded terrace still has visible valleys and ground depressions with water systems coming from the Vistula old – riverbed.",
+      "They consist of still quite natural streams and lakes as well as the pattern of drainage ditches.",
+      "The right side of Warsaw has a different pattern of geomorphological forms.",
+      "There are several levels of the plain Vistula terraces (flooded as well as former flooded once) and only small part and not so visible moraine escarpment.",
+      "Aeolian sand with a number of dunes parted by peat swamps or small ponds cover the highest terrace.",
+      "These are mainly forested areas (pine forest)."
+    ],
+    "accepted": [
+      [
+        "former flooded terraces",
+        2
+      ],
+      [
+        "peat swamps or small ponds",
+        7
+      ]
+    ]
+  },
+  {
+    "id": "57265d86f1498d1400e8dd53",
+    "title": "Ctenophora",
+    "question": "What does the beroe do when pursuing prey?",
+    "sentences": [
+      "The Beroida, also known as Nuda, have no feeding appendages, but their large pharynx, just inside the large mouth and filling most of the saclike body, bears \"macrocilia\" at the oral end.",
+      "These fused bundles of several thousand large cilia are able to \"bite\" off pieces of prey that are too large to swallow whole – almost always other ctenophores.",
+      "In front of the field of macrocilia, on the mouth \"lips\" in some species of Beroe, is a pair of narrow strips of adhesive epithelial cells on the stomach wall that \"zip\" the mouth shut when the animal is not feeding, by forming intercellular connections with the opposite adhesive strip.",
+      "This tight closure streamlines the front of the animal when it is pursuing prey."
+    ],
+    "accepted": [
+      [
+        "\"zip\" the mouth shut",
+        2
+      ],
+      [
+        "streamlines the front of the animal",
+        3
+      ],
+      [
+        "tight closure streamlines the front of the animal",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572650325951b619008f6faa",
+    "title": "1973_oil_crisis",
+    "question": "There is criticism that the energy policies are expensive quick fixes that ignore which facts?",
+    "sentences": [
+      "The energy crisis led to greater interest in renewable energy, nuclear power and domestic fossil fuels.",
+      "There is criticism that American energy policies since the crisis have been dominated by crisis-mentality thinking, promoting expensive quick fixes and single-shot solutions that ignore market and technology realities.",
+      "Instead of providing stable rules that support basic research while leaving plenty of scope for entrepreneurship and innovation, congresses and presidents have repeatedly backed policies which promise solutions that are politically expedient, but whose prospects are doubtful."
+    ],
+    "accepted": [
+      [
+        "market and technology realities",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad4f4405b96ef001a10a77f",
+    "title": "Immune_system",
+    "question": "How do viruses overcome physical barriers?",
+    "sentences": [
+      "The success of any pathogen depends on its ability to elude host immune responses.",
+      "Therefore, pathogens evolved several methods that allow them to successfully infect a host, while evading detection or destruction by the immune system.",
+      "Bacteria often overcome physical barriers by secreting enzymes that digest the barrier, for example, by using a type II secretion system.",
+      "Alternatively, using a type III secretion system, they may insert a hollow tube into the host cell, providing a direct route for proteins to move from the pathogen to the host.",
+      "These proteins are often used to shut down host defenses."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad568d35b96ef001a10ae1b",
+    "title": "Computational_complexity_theory",
+    "question": "What is the name a a problem that meets Ladder's assertion?",
+    "sentences": [
+      "It was shown by Ladner that if P ≠ NP then there exist problems in NP that are neither in P nor NP-complete.",
+      "Such problems are called NP-intermediate problems.",
+      "The graph isomorphism problem, the discrete logarithm problem and the integer factorization problem are examples of problems believed to be NP-intermediate.",
+      "They are some of the very few NP problems not known to be in P or to be NP-complete."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0426c77cf76001a686f1f",
+    "title": "Scottish_Parliament",
+    "question": "Who asks supplementary questions and then a general question of the First Minister?",
+    "sentences": [
+      "Parliamentary time is also set aside for question periods in the debating chamber.",
+      "A \"General Question Time\" takes place on a Thursday between 11:40 a.m. and 12 p.m. where members can direct questions to any member of the Scottish Government.",
+      "At 2.30pm, a 40-minute long themed \"Question Time\" takes place, where members can ask questions of ministers in departments that are selected for questioning that sitting day, such as health and justice or education and transport.",
+      "Between 12 p.m. and 12:30 p.m. on Thursdays, when Parliament is sitting, First Minister's Question Time takes place.",
+      "This gives members an opportunity to question the First Minister directly on issues under their jurisdiction.",
+      "Opposition leaders ask a general question of the First Minister and then supplementary questions.",
+      "Such a practice enables a \"lead-in\" to the questioner, who then uses their supplementary question to ask the First Minister any issue.",
+      "The four general questions available to opposition leaders are:"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733dc95d058e614000b644a",
+    "title": "French_and_Indian_War",
+    "question": "How did Natives in Logstown take Celeron's information?",
+    "sentences": [
+      "When Céloron's expedition arrived at Logstown, the Native Americans in the area informed Céloron that they owned the Ohio Country and that they would trade with the British regardless of the French.",
+      "Céloron continued south until his expedition reached the confluence of the Ohio and the Miami rivers, which lay just south of the village of Pickawillany, the home of the Miami chief known as \"Old Briton\".",
+      "Céloron threatened \"Old Briton\" with severe consequences if he continued to trade with the British.",
+      "\"Old Briton\" ignored the warning.",
+      "Disappointed, Céloron returned to Montreal in November 1749."
+    ],
+    "accepted": [
+      [
+        "informed Céloron that they owned the Ohio Country and that they would trade with the British regardless of the French",
+        0
+      ],
+      [
+        "informed Céloron that they owned the Ohio Country and that they would trade with the British",
+        0
+      ],
+      [
+        "they owned the Ohio Country",
+        0
+      ],
+      [
+        "they owned the Ohio Country and that they would trade with the British regardless of the French",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57265d86f1498d1400e8dd54",
+    "title": "Ctenophora",
+    "question": "What does the beroida have instead of feeding appendages?",
+    "sentences": [
+      "The Beroida, also known as Nuda, have no feeding appendages, but their large pharynx, just inside the large mouth and filling most of the saclike body, bears \"macrocilia\" at the oral end.",
+      "These fused bundles of several thousand large cilia are able to \"bite\" off pieces of prey that are too large to swallow whole – almost always other ctenophores.",
+      "In front of the field of macrocilia, on the mouth \"lips\" in some species of Beroe, is a pair of narrow strips of adhesive epithelial cells on the stomach wall that \"zip\" the mouth shut when the animal is not feeding, by forming intercellular connections with the opposite adhesive strip.",
+      "This tight closure streamlines the front of the animal when it is pursuing prey."
+    ],
+    "accepted": [
+      [
+        "large pharynx",
+        0
+      ],
+      [
+        "large cilia",
+        1
+      ],
+      [
+        "\"macrocilia\"",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a669ee5f038b7001ab0c069",
+    "title": "Civil_disobedience",
+    "question": "What should happen if you focus only on self-gratification?",
+    "sentences": [
+      "One theory is that, while disobedience may be helpful, any great amount of it would undermine the law by encouraging general disobedience which is neither conscientious nor of social benefit.",
+      "Therefore, conscientious lawbreakers must be punished.",
+      "Michael Bayles argues that if a person violates a law in order to create a test case as to the constitutionality of a law, and then wins his case, then that act did not constitute civil disobedience.",
+      "It has also been argued that breaking the law for self-gratification, as in the case of a homosexual or cannabis user who does not direct his act at securing the repeal of amendment of the law, is not civil disobedience.",
+      "Likewise, a protestor who attempts to escape punishment by committing the crime covertly and avoiding attribution, or by denying having committed the crime, or by fleeing the jurisdiction, is generally viewed as not being a civil disobedient."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad28ea7d7d075001a429a50",
+    "title": "Rhine",
+    "question": "When did the Meuse and Waal diverge further upstream at Gorinchem?",
+    "sentences": [
+      "Before the St.",
+      "Elizabeth's flood (1421), the Meuse flowed just south of today's line Merwede-Oude Maas to the North Sea and formed an archipelago-like estuary with Waal and Lek.",
+      "This system of numerous bays, estuary-like extended rivers, many islands and constant changes of the coastline, is hard to imagine today.",
+      "From 1421 to 1904, the Meuse and Waal merged further upstream at Gorinchem to form Merwede.",
+      "For flood protection reasons, the Meuse was separated from the Waal through a lock and diverted into a new outlet called \"Bergse Maas\", then Amer and then flows into the former bay Hollands Diep."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728fd3c3f37b31900477f2e",
+    "title": "Civil_disobedience",
+    "question": "Who decides the fate of protesters most of the time?",
+    "sentences": [
+      "Along with giving the offender his \"just deserts\", achieving crime control via incapacitation and deterrence is a major goal of criminal punishment.",
+      "Brownlee argues, \"Bringing in deterrence at the level of justification detracts from the law’s engagement in a moral dialogue with the offender as a rational person because it focuses attention on the threat of punishment and not the moral reasons to follow this law.\" Leonard Hubert Hoffmann writes, \"In deciding whether or not to impose punishment, the most important consideration would be whether it would do more harm than good.",
+      "This means that the objector has no right not to be punished.",
+      "It is a matter for the state (including the judges) to decide on utilitarian grounds whether to do so or not.\""
+    ],
+    "accepted": [
+      [
+        "the state",
+        3
+      ],
+      [
+        "judges",
+        3
+      ],
+      [
+        "the state (including the judges)",
+        3
+      ],
+      [
+        "the judges",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572a06af3f37b31900478669",
+    "title": "Immune_system",
+    "question": "What cell type is also used for immune response in most types of invertebrate life?",
+    "sentences": [
+      "Pattern recognition receptors are proteins used by nearly all organisms to identify molecules associated with pathogens.",
+      "Antimicrobial peptides called defensins are an evolutionarily conserved component of the innate immune response found in all animals and plants, and represent the main form of invertebrate systemic immunity.",
+      "The complement system and phagocytic cells are also used by most forms of invertebrate life.",
+      "Ribonucleases and the RNA interference pathway are conserved across all eukaryotes, and are thought to play a role in the immune response to viruses."
+    ],
+    "accepted": [
+      [
+        "phagocytic cells",
+        2
+      ],
+      [
+        "phagocytic",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5ad50fe55b96ef001a10ab4c",
+    "title": "Warsaw",
+    "question": "How many botanical gardens does Kampinos have?",
+    "sentences": [
+      "The flora of the city may be considered very rich in species.",
+      "The species richness is mainly due to the location of Warsaw within the border region of several big floral regions comprising substantial proportions of close-to-wilderness areas (natural forests, wetlands along the Vistula) as well as arable land, meadows and forests.",
+      "Bielany Forest, located within the borders of Warsaw, is the remaining part of the Masovian Primeval Forest.",
+      "Bielany Forest nature reserve is connected with Kampinos Forest.",
+      "It is home to rich fauna and flora.",
+      "Within the forest there are three cycling and walking trails.",
+      "Other big forest area is Kabaty Forest by the southern city border.",
+      "Warsaw has also two botanic gardens: by the Łazienki park (a didactic-research unit of the University of Warsaw) as well as by the Park of Culture and Rest in Powsin (a unit of the Polish Academy of Science)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0247477cf76001a686b91",
+    "title": "Scottish_Parliament",
+    "question": "President Wilson committed his government to what in 1974?",
+    "sentences": [
+      "During this time, the discovery of oil in the North Sea and the following \"It's Scotland's oil\" campaign of the Scottish National Party (SNP) resulted in rising support for Scottish independence, as well as the SNP.",
+      "The party argued that the revenues from the oil were not benefitting Scotland as much as they should.",
+      "The combined effect of these events led to Prime Minister Wilson committing his government to some form of devolved legislature in 1974.",
+      "However, it was not until 1978 that final legislative proposals for a Scottish Assembly were passed by the United Kingdom Parliament."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad568175b96ef001a10ae14",
+    "title": "Computational_complexity_theory",
+    "question": "What was the prize for finding a solution to P=NP at the the Alpha Prize Problems?",
+    "sentences": [
+      "The question of whether P equals NP is one of the most important open questions in theoretical computer science because of the wide implications of a solution.",
+      "If the answer is yes, many important problems can be shown to have more efficient solutions.",
+      "These include various types of integer programming problems in operations research, many problems in logistics, protein structure prediction in biology, and the ability to find formal proofs of pure mathematics theorems.",
+      "The P versus NP problem is one of the Millennium Prize Problems proposed by the Clay Mathematics Institute.",
+      "There is a US$1,000,000 prize for resolving the problem."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572a096e6aef0514001551e7",
+    "title": "Immune_system",
+    "question": "What is the system by which prokaryotes retain phage gene fragments that they have previously come in contact with?",
+    "sentences": [
+      "It is likely that a multicomponent, adaptive immune system arose with the first vertebrates, as invertebrates do not generate lymphocytes or an antibody-based humoral response.",
+      "Many species, however, utilize mechanisms that appear to be precursors of these aspects of vertebrate immunity.",
+      "Immune systems appear even in the structurally most simple forms of life, with bacteria using a unique defense mechanism, called the restriction modification system to protect themselves from viral pathogens, called bacteriophages.",
+      "Prokaryotes also possess acquired immunity, through a system that uses CRISPR sequences to retain fragments of the genomes of phage that they have come into contact with in the past, which allows them to block virus replication through a form of RNA interference.",
+      "Offensive elements of the immune systems are also present in unicellular eukaryotes, but studies of their roles in defense are few."
+    ],
+    "accepted": [
+      [
+        "CRISPR",
+        3
+      ],
+      [
+        "CRISPR sequences",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5ad02bef77cf76001a686ca5",
+    "title": "Scottish_Parliament",
+    "question": "Which officer represents the Scottish Police Force at home and abroad?",
+    "sentences": [
+      "As a member of the Scottish Parliamentary Corporate Body, the Presiding Officer is responsible for ensuring that the Parliament functions effectively and has the staff, property and resources it requires to operate.",
+      "Convening the Parliamentary Bureau, which allocates time and sets the work agenda in the chamber, is another of the roles of the Presiding Officer.",
+      "Under the Standing Orders of the Parliament the Bureau consists of the Presiding Officer and one representative from each political parties with five or more seats in the Parliament.",
+      "Amongst the duties of the Bureau are to agree the timetable of business in the chamber, establish the number, remit and membership of parliamentary committees and regulate the passage of legislation (bills) through the Parliament.",
+      "The Presiding Officer also represents the Scottish Parliament at home and abroad in an official capacity."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad295d4d7d075001a429afa",
+    "title": "Rhine",
+    "question": "What period closed up the Tethys Ocean?",
+    "sentences": [
+      "In southern Europe, the stage was set in the Triassic Period of the Mesozoic Era, with the opening of the Tethys Ocean, between the Eurasian and African tectonic plates, between about 240 MBP and 220 MBP (million years before present).",
+      "The present Mediterranean Sea descends from this somewhat larger Tethys sea.",
+      "At about 180 MBP, in the Jurassic Period, the two plates reversed direction and began to compress the Tethys floor, causing it to be subducted under Eurasia and pushing up the edge of the latter plate in the Alpine Orogeny of the Oligocene and Miocene Periods.",
+      "Several microplates were caught in the squeeze and rotated or were pushed laterally, generating the individual features of Mediterranean geography: Iberia pushed up the Pyrenees; Italy, the Alps, and Anatolia, moving west, the mountains of Greece and the islands.",
+      "The compression and orogeny continue today, as shown by the ongoing raising of the mountains a small amount each year and the active volcanoes."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572908c13f37b31900477fbf",
+    "title": "Immune_system",
+    "question": "Innate cells can act as mediators in the activation of what branch of the immune system?",
+    "sentences": [
+      "Leukocytes (white blood cells) act like independent, single-celled organisms and are the second arm of the innate immune system.",
+      "The innate leukocytes include the phagocytes (macrophages, neutrophils, and dendritic cells), mast cells, eosinophils, basophils, and natural killer cells.",
+      "These cells identify and eliminate pathogens, either by attacking larger pathogens through contact or by engulfing and then killing microorganisms.",
+      "Innate cells are also important mediators in the activation of the adaptive immune system."
+    ],
+    "accepted": [
+      [
+        "adaptive immune system",
+        3
+      ],
+      [
+        "adaptive",
+        3
+      ],
+      [
+        "adaptive immune system.",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a83894de60761001a2eb78d",
+    "title": "Ctenophora",
+    "question": "What does the large pharynx do in the Beroe when its not feeding?",
+    "sentences": [
+      "The Beroida, also known as Nuda, have no feeding appendages, but their large pharynx, just inside the large mouth and filling most of the saclike body, bears \"macrocilia\" at the oral end.",
+      "These fused bundles of several thousand large cilia are able to \"bite\" off pieces of prey that are too large to swallow whole – almost always other ctenophores.",
+      "In front of the field of macrocilia, on the mouth \"lips\" in some species of Beroe, is a pair of narrow strips of adhesive epithelial cells on the stomach wall that \"zip\" the mouth shut when the animal is not feeding, by forming intercellular connections with the opposite adhesive strip.",
+      "This tight closure streamlines the front of the animal when it is pursuing prey."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad28ea7d7d075001a429a53",
+    "title": "Rhine",
+    "question": "What flows out of the former bay Hollands Diep?",
+    "sentences": [
+      "Before the St.",
+      "Elizabeth's flood (1421), the Meuse flowed just south of today's line Merwede-Oude Maas to the North Sea and formed an archipelago-like estuary with Waal and Lek.",
+      "This system of numerous bays, estuary-like extended rivers, many islands and constant changes of the coastline, is hard to imagine today.",
+      "From 1421 to 1904, the Meuse and Waal merged further upstream at Gorinchem to form Merwede.",
+      "For flood protection reasons, the Meuse was separated from the Waal through a lock and diverted into a new outlet called \"Bergse Maas\", then Amer and then flows into the former bay Hollands Diep."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733dc95d058e614000b644c",
+    "title": "French_and_Indian_War",
+    "question": "How did Celeron handle meeting with Old Briton?",
+    "sentences": [
+      "When Céloron's expedition arrived at Logstown, the Native Americans in the area informed Céloron that they owned the Ohio Country and that they would trade with the British regardless of the French.",
+      "Céloron continued south until his expedition reached the confluence of the Ohio and the Miami rivers, which lay just south of the village of Pickawillany, the home of the Miami chief known as \"Old Briton\".",
+      "Céloron threatened \"Old Briton\" with severe consequences if he continued to trade with the British.",
+      "\"Old Briton\" ignored the warning.",
+      "Disappointed, Céloron returned to Montreal in November 1749."
+    ],
+    "accepted": [
+      [
+        "threatened \"Old Briton\" with severe consequences if he continued to trade with the British",
+        2
+      ],
+      [
+        "Céloron threatened \"Old Briton\" with severe consequences",
+        2
+      ],
+      [
+        "threatened \"Old Briton\" with severe consequences",
+        2
+      ],
+      [
+        "threatened",
+        2
+      ],
+      [
+        "Céloron threatened \"Old Briton\"",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5ad4df065b96ef001a10a4f7",
+    "title": "Immune_system",
+    "question": "What does not play a role in the immune response to viruses?",
+    "sentences": [
+      "Pattern recognition receptors are proteins used by nearly all organisms to identify molecules associated with pathogens.",
+      "Antimicrobial peptides called defensins are an evolutionarily conserved component of the innate immune response found in all animals and plants, and represent the main form of invertebrate systemic immunity.",
+      "The complement system and phagocytic cells are also used by most forms of invertebrate life.",
+      "Ribonucleases and the RNA interference pathway are conserved across all eukaryotes, and are thought to play a role in the immune response to viruses."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a38bd58a4b263001a8c18f1",
+    "title": "1973_oil_crisis",
+    "question": "What was common in states without population increases?",
+    "sentences": [
+      "In 1973, Nixon named William E.",
+      "Simon as the first Administrator of the Federal Energy Office, a short-term organization created to coordinate the response to the embargo.",
+      "Simon allocated states the same amount of domestic oil for 1974 that each had consumed in 1972, which worked for states whose populations were not increasing.",
+      "In other states, lines at gasoline stations were common.",
+      "The American Automobile Association reported that in the last week of February 1974, 20% of American gasoline stations had no fuel."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a83894de60761001a2eb78a",
+    "title": "Ctenophora",
+    "question": "What do ephithelial cells fill most of in the Nuda?",
+    "sentences": [
+      "The Beroida, also known as Nuda, have no feeding appendages, but their large pharynx, just inside the large mouth and filling most of the saclike body, bears \"macrocilia\" at the oral end.",
+      "These fused bundles of several thousand large cilia are able to \"bite\" off pieces of prey that are too large to swallow whole – almost always other ctenophores.",
+      "In front of the field of macrocilia, on the mouth \"lips\" in some species of Beroe, is a pair of narrow strips of adhesive epithelial cells on the stomach wall that \"zip\" the mouth shut when the animal is not feeding, by forming intercellular connections with the opposite adhesive strip.",
+      "This tight closure streamlines the front of the animal when it is pursuing prey."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572a06af3f37b31900478668",
+    "title": "Immune_system",
+    "question": "What are the antimicrobial peptides that are the main form of invertebrate systemic immunity called?",
+    "sentences": [
+      "Pattern recognition receptors are proteins used by nearly all organisms to identify molecules associated with pathogens.",
+      "Antimicrobial peptides called defensins are an evolutionarily conserved component of the innate immune response found in all animals and plants, and represent the main form of invertebrate systemic immunity.",
+      "The complement system and phagocytic cells are also used by most forms of invertebrate life.",
+      "Ribonucleases and the RNA interference pathway are conserved across all eukaryotes, and are thought to play a role in the immune response to viruses."
+    ],
+    "accepted": [
+      [
+        "defensins",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5733d3cb4776f419006612eb",
+    "title": "French_and_Indian_War",
+    "question": "What is the confusion of the French and Indian war?",
+    "sentences": [
+      "The conflict is known by multiple names.",
+      "In British America, wars were often named after the sitting British monarch, such as King William's War or Queen Anne's War.",
+      "As there had already been a King George's War in the 1740s, British colonists named the second war in King George's reign after their opponents, and it became known as the French and Indian War.",
+      "This traditional name continues as the standard in the United States, but it obscures the fact that Indians fought on both sides of the conflict, and that this was part of the Seven Years' War, a much larger conflict between France and Great Britain.",
+      "American historians generally use the traditional name or sometimes the Seven Years' War.",
+      "Other, less frequently used names for the war include the Fourth Intercolonial War and the Great War for the Empire."
+    ],
+    "accepted": [
+      [
+        "Indians fought on both sides of the conflict, and that this was part of the Seven Years' War",
+        3
+      ],
+      [
+        "Indians fought on both sides of the conflict",
+        3
+      ],
+      [
+        "obscures the fact that Indians fought on both sides of the conflict, and that this was part of the Seven Years' War",
+        3
+      ],
+      [
+        "Seven Years' War",
+        3
+      ],
+      [
+        "it obscures the fact that Indians fought on both sides of the conflict",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "573406d1d058e614000b6803",
+    "title": "French_and_Indian_War",
+    "question": "What battle outside Quebec City did British lose in 1760?",
+    "sentences": [
+      "British victories continued in all theaters in the Annus Mirabilis of 1759, when they finally captured Ticonderoga, James Wolfe defeated Montcalm at Quebec (in a battle that claimed the lives of both commanders), and victory at Fort Niagara successfully cut off the French frontier forts further to the west and south.",
+      "The victory was made complete in 1760 when, despite losing outside Quebec City in the Battle of Sainte-Foy, the British were able to prevent the arrival of French relief ships in the naval Battle of the Restigouche while armies marched on Montreal from three sides."
+    ],
+    "accepted": [
+      [
+        "Battle of Sainte-Foy",
+        1
+      ],
+      [
+        "Sainte-Foy",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57335ddbd058e614000b5931",
+    "title": "Warsaw",
+    "question": "What does the currently flooded terrace still have visible?",
+    "sentences": [
+      "The plain moraine plateau has only a few natural and artificial ponds and also groups of clay pits.",
+      "The pattern of the Vistula terraces is asymmetrical.",
+      "The left side consist mainly of two levels: the highest one contains former flooded terraces and the lowest one the flood plain terrace.",
+      "The contemporary flooded terrace still has visible valleys and ground depressions with water systems coming from the Vistula old – riverbed.",
+      "They consist of still quite natural streams and lakes as well as the pattern of drainage ditches.",
+      "The right side of Warsaw has a different pattern of geomorphological forms.",
+      "There are several levels of the plain Vistula terraces (flooded as well as former flooded once) and only small part and not so visible moraine escarpment.",
+      "Aeolian sand with a number of dunes parted by peat swamps or small ponds cover the highest terrace.",
+      "These are mainly forested areas (pine forest)."
+    ],
+    "accepted": [
+      [
+        "valleys",
+        3
+      ],
+      [
+        "valleys and ground depressions",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a2ecbe9a83784001a7d2496",
+    "title": "Black_Death",
+    "question": "Who wrote the study published in Nature in October 2011?",
+    "sentences": [
+      "The results of the Haensch study have since been confirmed and amended.",
+      "Based on genetic evidence derived from Black Death victims in the East Smithfield burial site in England, Schuenemann et al. concluded in 2011 \"that the Black Death in medieval Europe was caused by a variant of Y. pestis that may no longer exist.\" A study published in Nature in October 2011 sequenced the genome of Y. pestis from plague victims and indicated that the strain that caused the Black Death is ancestral to most modern strains of the disease."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceb164eec6b001a80a6c8",
+    "title": "Pharmacy",
+    "question": "What two things can pharmacy informatics not bring together?",
+    "sentences": [
+      "Pharmacy informatics is the combination of pharmacy practice science and applied information science.",
+      "Pharmacy informaticists work in many practice areas of pharmacy, however, they may also work in information technology departments or for healthcare information technology vendor companies.",
+      "As a practice area and specialist domain, pharmacy informatics is growing quickly to meet the needs of major national and international patient information projects and health system interoperability goals.",
+      "Pharmacists in this area are trained to participate in medication management system development, deployment and optimization."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceb164eec6b001a80a6ca",
+    "title": "Pharmacy",
+    "question": "Whose needs will the growth in pharmacy informatics damage?",
+    "sentences": [
+      "Pharmacy informatics is the combination of pharmacy practice science and applied information science.",
+      "Pharmacy informaticists work in many practice areas of pharmacy, however, they may also work in information technology departments or for healthcare information technology vendor companies.",
+      "As a practice area and specialist domain, pharmacy informatics is growing quickly to meet the needs of major national and international patient information projects and health system interoperability goals.",
+      "Pharmacists in this area are trained to participate in medication management system development, deployment and optimization."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "570d29c2b3d812140066d4c1",
+    "title": "Victoria_(Australia)",
+    "question": "How many Victorians are non-religious?",
+    "sentences": [
+      "About 61.1% of Victorians describe themselves as Christian.",
+      "Roman Catholics form the single largest religious group in the state with 26.7% of the Victorian population, followed by Anglicans and members of the Uniting Church.",
+      "Buddhism is the state's largest non-Christian religion, with 168,637 members as of the most recent census.",
+      "Victoria is also home of 152,775 Muslims and 45,150 Jews.",
+      "Hinduism is the fastest growing religion.",
+      "Around 20% of Victorians claim no religion.",
+      "Amongst those who declare a religious affiliation, church attendance is low."
+    ],
+    "accepted": [
+      [
+        "20%",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "572885023acd2414000dfa87",
+    "title": "Yuan_dynasty",
+    "question": "Who did the Yuan's increase in commerce help?",
+    "sentences": [
+      "The reason for the order of the classes and the reason why people were placed in a certain class was the date they surrendered to the Mongols, and had nothing to do with their ethnicity.",
+      "The earlier they surrendered to the Mongols, the higher they were placed, the more the held out, the lower they were ranked.",
+      "The Northern Chinese were ranked higher and Southern Chinese were ranked lower because southern China withstood and fought to the last before caving in.",
+      "Major commerce during this era gave rise to favorable conditions for private southern Chinese manufacturers and merchants."
+    ],
+    "accepted": [
+      [
+        "private southern Chinese manufacturers and merchants",
+        3
+      ],
+      [
+        "southern Chinese manufacturers and merchants",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5a6ceb164eec6b001a80a6cb",
+    "title": "Pharmacy",
+    "question": "What areas are pharmacy informatics not prepared to work in?",
+    "sentences": [
+      "Pharmacy informatics is the combination of pharmacy practice science and applied information science.",
+      "Pharmacy informaticists work in many practice areas of pharmacy, however, they may also work in information technology departments or for healthcare information technology vendor companies.",
+      "As a practice area and specialist domain, pharmacy informatics is growing quickly to meet the needs of major national and international patient information projects and health system interoperability goals.",
+      "Pharmacists in this area are trained to participate in medication management system development, deployment and optimization."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad50fe55b96ef001a10ab4d",
+    "title": "Warsaw",
+    "question": "Where is Kampinos Forest located?",
+    "sentences": [
+      "The flora of the city may be considered very rich in species.",
+      "The species richness is mainly due to the location of Warsaw within the border region of several big floral regions comprising substantial proportions of close-to-wilderness areas (natural forests, wetlands along the Vistula) as well as arable land, meadows and forests.",
+      "Bielany Forest, located within the borders of Warsaw, is the remaining part of the Masovian Primeval Forest.",
+      "Bielany Forest nature reserve is connected with Kampinos Forest.",
+      "It is home to rich fauna and flora.",
+      "Within the forest there are three cycling and walking trails.",
+      "Other big forest area is Kabaty Forest by the southern city border.",
+      "Warsaw has also two botanic gardens: by the Łazienki park (a didactic-research unit of the University of Warsaw) as well as by the Park of Culture and Rest in Powsin (a unit of the Polish Academy of Science)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5727d9c43acd2414000dee17",
+    "title": "Harvard_University",
+    "question": "Starting in what year has Harvard topped the Academic Rankings of World Universities?",
+    "sentences": [
+      "Harvard has been highly ranked by many university rankings.",
+      "In particular, it has consistently topped the Academic Ranking of World Universities (ARWU) since 2003, and the THE World Reputation Rankings since 2011, when the first time such league tables were published.",
+      "When the QS and Times were published in partnership as the THE-QS World University Rankings during 2004-2009, Harvard had also been regarded the first in every year.",
+      "The University's undergraduate program has been continuously among the top two in the U.S.",
+      "News & World Report.",
+      "In 2014, Harvard topped the University Ranking by Academic Performance (URAP).",
+      "It was ranked 8th on the 2013-2014 PayScale College Salary Report and 14th on the 2013 PayScale College Education Value Rankings.",
+      "From a poll done by The Princeton Review, Harvard is the second most commonly named \"dream college\", both for students and parents in 2013, and was the first nominated by parents in 2009.",
+      "In 2011, the Mines ParisTech : Professional Ranking World Universities ranked Harvard 1st university in the world in terms of number of alumni holding CEO position in Fortune Global 500 companies."
+    ],
+    "accepted": [
+      [
+        "2003",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572825a92ca10214002d9f00",
+    "title": "Civil_disobedience",
+    "question": "What group of civil disobedients brought medicine to Iraq without the permission of the government?",
+    "sentences": [
+      "Civil disobedients have chosen a variety of different illegal acts.",
+      "Bedau writes, \"There is a whole class of acts, undertaken in the name of civil disobedience, which, even if they were widely practiced, would in themselves constitute hardly more than a nuisance (e.g. trespassing at a nuclear-missile installation)...Such acts are often just a harassment and, at least to the bystander, somewhat inane...The remoteness of the connection between the disobedient act and the objectionable law lays such acts open to the charge of ineffectiveness and absurdity.\" Bedau also notes, though, that the very harmlessness of such entirely symbolic illegal protests toward public policy goals may serve a propaganda purpose.",
+      "Some civil disobedients, such as the proprietors of illegal medical cannabis dispensaries and Voice in the Wilderness, which brought medicine to Iraq without the permission of the U.S.",
+      "Government, directly achieve a desired social goal (such as the provision of medication to the sick) while openly breaking the law.",
+      "Julia Butterfly Hill lived in Luna, a 180-foot (55 m)-tall, 600-year-old California Redwood tree for 738 days, successfully preventing it from being cut down."
+    ],
+    "accepted": [
+      [
+        "Voice in the Wilderness",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5728e5224b864d1900165034",
+    "title": "Civil_disobedience",
+    "question": "Such protests are usually considered to be what type?",
+    "sentences": [
+      "Civil disobedients have chosen a variety of different illegal acts.",
+      "Bedau writes, \"There is a whole class of acts, undertaken in the name of civil disobedience, which, even if they were widely practiced, would in themselves constitute hardly more than a nuisance (e.g. trespassing at a nuclear-missile installation)...Such acts are often just a harassment and, at least to the bystander, somewhat inane...The remoteness of the connection between the disobedient act and the objectionable law lays such acts open to the charge of ineffectiveness and absurdity.\" Bedau also notes, though, that the very harmlessness of such entirely symbolic illegal protests toward public policy goals may serve a propaganda purpose.",
+      "Some civil disobedients, such as the proprietors of illegal medical cannabis dispensaries and Voice in the Wilderness, which brought medicine to Iraq without the permission of the U.S.",
+      "Government, directly achieve a desired social goal (such as the provision of medication to the sick) while openly breaking the law.",
+      "Julia Butterfly Hill lived in Luna, a 180-foot (55 m)-tall, 600-year-old California Redwood tree for 738 days, successfully preventing it from being cut down."
+    ],
+    "accepted": [
+      [
+        "entirely symbolic",
+        1
+      ],
+      [
+        "symbolic illegal protests",
+        1
+      ],
+      [
+        "harassment",
+        1
+      ],
+      [
+        "symbolic",
+        1
+      ],
+      [
+        "inane",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5726e985dd62a815002e94dc",
+    "title": "Pharmacy",
+    "question": "When was ambulatory care pharmacy approved as its own certification?",
+    "sentences": [
+      "In the U.S. federal health care system (including the VA, the Indian Health Service, and NIH) ambulatory care pharmacists are given full independent prescribing authority.",
+      "In some states such North Carolina and New Mexico these pharmacist clinicians are given collaborative prescriptive and diagnostic authority.",
+      "In 2011 the board of Pharmaceutical Specialties approved ambulatory care pharmacy practice as a separate board certification.",
+      "The official designation for pharmacists who pass the ambulatory care pharmacy specialty certification exam will be Board Certified Ambulatory Care Pharmacist and these pharmacists will carry the initials BCACP."
+    ],
+    "accepted": [
+      [
+        "2011",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5a2ecbe9a83784001a7d2498",
+    "title": "Black_Death",
+    "question": "In what year were the Black Death victims in East Smithfield discovered?",
+    "sentences": [
+      "The results of the Haensch study have since been confirmed and amended.",
+      "Based on genetic evidence derived from Black Death victims in the East Smithfield burial site in England, Schuenemann et al. concluded in 2011 \"that the Black Death in medieval Europe was caused by a variant of Y. pestis that may no longer exist.\" A study published in Nature in October 2011 sequenced the genome of Y. pestis from plague victims and indicated that the strain that caused the Black Death is ancestral to most modern strains of the disease."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5728e5224b864d1900165036",
+    "title": "Civil_disobedience",
+    "question": "Who lived in a tree to prevent it from being cut down as a form of civil disobedience?",
+    "sentences": [
+      "Civil disobedients have chosen a variety of different illegal acts.",
+      "Bedau writes, \"There is a whole class of acts, undertaken in the name of civil disobedience, which, even if they were widely practiced, would in themselves constitute hardly more than a nuisance (e.g. trespassing at a nuclear-missile installation)...Such acts are often just a harassment and, at least to the bystander, somewhat inane...The remoteness of the connection between the disobedient act and the objectionable law lays such acts open to the charge of ineffectiveness and absurdity.\" Bedau also notes, though, that the very harmlessness of such entirely symbolic illegal protests toward public policy goals may serve a propaganda purpose.",
+      "Some civil disobedients, such as the proprietors of illegal medical cannabis dispensaries and Voice in the Wilderness, which brought medicine to Iraq without the permission of the U.S.",
+      "Government, directly achieve a desired social goal (such as the provision of medication to the sick) while openly breaking the law.",
+      "Julia Butterfly Hill lived in Luna, a 180-foot (55 m)-tall, 600-year-old California Redwood tree for 738 days, successfully preventing it from being cut down."
+    ],
+    "accepted": [
+      [
+        "Julia Butterfly Hill",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5a669ee5f038b7001ab0c06c",
+    "title": "Civil_disobedience",
+    "question": "Why should winning your case be avoided by the public?",
+    "sentences": [
+      "One theory is that, while disobedience may be helpful, any great amount of it would undermine the law by encouraging general disobedience which is neither conscientious nor of social benefit.",
+      "Therefore, conscientious lawbreakers must be punished.",
+      "Michael Bayles argues that if a person violates a law in order to create a test case as to the constitutionality of a law, and then wins his case, then that act did not constitute civil disobedience.",
+      "It has also been argued that breaking the law for self-gratification, as in the case of a homosexual or cannabis user who does not direct his act at securing the repeal of amendment of the law, is not civil disobedience.",
+      "Likewise, a protestor who attempts to escape punishment by committing the crime covertly and avoiding attribution, or by denying having committed the crime, or by fleeing the jurisdiction, is generally viewed as not being a civil disobedient."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6391c268151a001a92238c",
+    "title": "Victoria_(Australia)",
+    "question": "What part does fishing play in Victoria's economy play?",
+    "sentences": [
+      "Major events also play a big part in tourism in Victoria, particularly cultural tourism and sports tourism.",
+      "Most of these events are centred on Melbourne, but others occur in regional cities, such as the V8 Supercars and Australian Motorcycle Grand Prix at Phillip Island, the Grand Annual Steeplechase at Warrnambool and the Australian International Airshow at Geelong and numerous local festivals such as the popular Port Fairy Folk Festival, Queenscliff Music Festival, Bells Beach SurfClassic and the Bright Autumn Festival."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57267640f1498d1400e8e074",
+    "title": "Geology",
+    "question": "The Hawaiian Islands are made up almost entirely of what?",
+    "sentences": [
+      "All of these processes do not necessarily occur in a single environment, and do not necessarily occur in a single order.",
+      "The Hawaiian Islands, for example, consist almost entirely of layered basaltic lava flows.",
+      "The sedimentary sequences of the mid-continental United States and the Grand Canyon in the southwestern United States contain almost-undeformed stacks of sedimentary rocks that have remained in place since Cambrian time.",
+      "Other areas are much more geologically complex.",
+      "In the southwestern United States, sedimentary, volcanic, and intrusive rocks have been metamorphosed, faulted, foliated, and folded.",
+      "Even older rocks, such as the Acasta gneiss of the Slave craton in northwestern Canada, the oldest known rock in the world have been metamorphosed to the point where their origin is undiscernable without laboratory analysis.",
+      "In addition, these processes can occur in stages.",
+      "In many places, the Grand Canyon in the southwestern United States being a very visible example, the lower rock units were metamorphosed and deformed, and then deformation ended and the upper, undeformed units were deposited.",
+      "Although any amount of rock emplacement and rock deformation can occur, and they can occur any number of times, these concepts provide a guide to understanding the geological history of an area."
+    ],
+    "accepted": [
+      [
+        "layered basaltic lava flows",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5a2ecbe9a83784001a7d2495",
+    "title": "Black_Death",
+    "question": "In what year was the Haensch study released?",
+    "sentences": [
+      "The results of the Haensch study have since been confirmed and amended.",
+      "Based on genetic evidence derived from Black Death victims in the East Smithfield burial site in England, Schuenemann et al. concluded in 2011 \"that the Black Death in medieval Europe was caused by a variant of Y. pestis that may no longer exist.\" A study published in Nature in October 2011 sequenced the genome of Y. pestis from plague victims and indicated that the strain that caused the Black Death is ancestral to most modern strains of the disease."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad50fe55b96ef001a10ab4e",
+    "title": "Warsaw",
+    "question": "Why is Kampinos's flora very rich in species?",
+    "sentences": [
+      "The flora of the city may be considered very rich in species.",
+      "The species richness is mainly due to the location of Warsaw within the border region of several big floral regions comprising substantial proportions of close-to-wilderness areas (natural forests, wetlands along the Vistula) as well as arable land, meadows and forests.",
+      "Bielany Forest, located within the borders of Warsaw, is the remaining part of the Masovian Primeval Forest.",
+      "Bielany Forest nature reserve is connected with Kampinos Forest.",
+      "It is home to rich fauna and flora.",
+      "Within the forest there are three cycling and walking trails.",
+      "Other big forest area is Kabaty Forest by the southern city border.",
+      "Warsaw has also two botanic gardens: by the Łazienki park (a didactic-research unit of the University of Warsaw) as well as by the Park of Culture and Rest in Powsin (a unit of the Polish Academy of Science)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "572885023acd2414000dfa84",
+    "title": "Yuan_dynasty",
+    "question": "Which part of China had people ranked lower in the class system?",
+    "sentences": [
+      "The reason for the order of the classes and the reason why people were placed in a certain class was the date they surrendered to the Mongols, and had nothing to do with their ethnicity.",
+      "The earlier they surrendered to the Mongols, the higher they were placed, the more the held out, the lower they were ranked.",
+      "The Northern Chinese were ranked higher and Southern Chinese were ranked lower because southern China withstood and fought to the last before caving in.",
+      "Major commerce during this era gave rise to favorable conditions for private southern Chinese manufacturers and merchants."
+    ],
+    "accepted": [
+      [
+        "Southern",
+        2
+      ],
+      [
+        "Southern Chinese",
+        2
+      ],
+      [
+        "southern",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5a2ecbe9a83784001a7d2497",
+    "title": "Black_Death",
+    "question": "What was Schuenemann's first name?",
+    "sentences": [
+      "The results of the Haensch study have since been confirmed and amended.",
+      "Based on genetic evidence derived from Black Death victims in the East Smithfield burial site in England, Schuenemann et al. concluded in 2011 \"that the Black Death in medieval Europe was caused by a variant of Y. pestis that may no longer exist.\" A study published in Nature in October 2011 sequenced the genome of Y. pestis from plague victims and indicated that the strain that caused the Black Death is ancestral to most modern strains of the disease."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "57267640f1498d1400e8e076",
+    "title": "Geology",
+    "question": "What type of rock is found at the Grand Canyon?",
+    "sentences": [
+      "All of these processes do not necessarily occur in a single environment, and do not necessarily occur in a single order.",
+      "The Hawaiian Islands, for example, consist almost entirely of layered basaltic lava flows.",
+      "The sedimentary sequences of the mid-continental United States and the Grand Canyon in the southwestern United States contain almost-undeformed stacks of sedimentary rocks that have remained in place since Cambrian time.",
+      "Other areas are much more geologically complex.",
+      "In the southwestern United States, sedimentary, volcanic, and intrusive rocks have been metamorphosed, faulted, foliated, and folded.",
+      "Even older rocks, such as the Acasta gneiss of the Slave craton in northwestern Canada, the oldest known rock in the world have been metamorphosed to the point where their origin is undiscernable without laboratory analysis.",
+      "In addition, these processes can occur in stages.",
+      "In many places, the Grand Canyon in the southwestern United States being a very visible example, the lower rock units were metamorphosed and deformed, and then deformation ended and the upper, undeformed units were deposited.",
+      "Although any amount of rock emplacement and rock deformation can occur, and they can occur any number of times, these concepts provide a guide to understanding the geological history of an area."
+    ],
+    "accepted": [
+      [
+        "sedimentary rocks",
+        2
+      ],
+      [
+        "sedimentary",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5a6ceb164eec6b001a80a6c9",
+    "title": "Pharmacy",
+    "question": "What fields may pharmacy informatics not work in?",
+    "sentences": [
+      "Pharmacy informatics is the combination of pharmacy practice science and applied information science.",
+      "Pharmacy informaticists work in many practice areas of pharmacy, however, they may also work in information technology departments or for healthcare information technology vendor companies.",
+      "As a practice area and specialist domain, pharmacy informatics is growing quickly to meet the needs of major national and international patient information projects and health system interoperability goals.",
+      "Pharmacists in this area are trained to participate in medication management system development, deployment and optimization."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5727d9c43acd2414000dee19",
+    "title": "Harvard_University",
+    "question": "According to the Princeton Review where has Harvard ranked as a \"Dream College\" in 2013",
+    "sentences": [
+      "Harvard has been highly ranked by many university rankings.",
+      "In particular, it has consistently topped the Academic Ranking of World Universities (ARWU) since 2003, and the THE World Reputation Rankings since 2011, when the first time such league tables were published.",
+      "When the QS and Times were published in partnership as the THE-QS World University Rankings during 2004-2009, Harvard had also been regarded the first in every year.",
+      "The University's undergraduate program has been continuously among the top two in the U.S.",
+      "News & World Report.",
+      "In 2014, Harvard topped the University Ranking by Academic Performance (URAP).",
+      "It was ranked 8th on the 2013-2014 PayScale College Salary Report and 14th on the 2013 PayScale College Education Value Rankings.",
+      "From a poll done by The Princeton Review, Harvard is the second most commonly named \"dream college\", both for students and parents in 2013, and was the first nominated by parents in 2009.",
+      "In 2011, the Mines ParisTech : Professional Ranking World Universities ranked Harvard 1st university in the world in terms of number of alumni holding CEO position in Fortune Global 500 companies."
+    ],
+    "accepted": [
+      [
+        "second most commonly",
+        7
+      ],
+      [
+        "second",
+        7
+      ]
+    ]
+  },
+  {
+    "id": "572650325951b619008f6fab",
+    "title": "1973_oil_crisis",
+    "question": "Who backed policies that have solutions that sound good but have poor prospects?",
+    "sentences": [
+      "The energy crisis led to greater interest in renewable energy, nuclear power and domestic fossil fuels.",
+      "There is criticism that American energy policies since the crisis have been dominated by crisis-mentality thinking, promoting expensive quick fixes and single-shot solutions that ignore market and technology realities.",
+      "Instead of providing stable rules that support basic research while leaving plenty of scope for entrepreneurship and innovation, congresses and presidents have repeatedly backed policies which promise solutions that are politically expedient, but whose prospects are doubtful."
+    ],
+    "accepted": [
+      [
+        "congresses and presidents",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5a669ee5f038b7001ab0c06a",
+    "title": "Civil_disobedience",
+    "question": "What is one reason securing an amendment of the law is not recognized?",
+    "sentences": [
+      "One theory is that, while disobedience may be helpful, any great amount of it would undermine the law by encouraging general disobedience which is neither conscientious nor of social benefit.",
+      "Therefore, conscientious lawbreakers must be punished.",
+      "Michael Bayles argues that if a person violates a law in order to create a test case as to the constitutionality of a law, and then wins his case, then that act did not constitute civil disobedience.",
+      "It has also been argued that breaking the law for self-gratification, as in the case of a homosexual or cannabis user who does not direct his act at securing the repeal of amendment of the law, is not civil disobedience.",
+      "Likewise, a protestor who attempts to escape punishment by committing the crime covertly and avoiding attribution, or by denying having committed the crime, or by fleeing the jurisdiction, is generally viewed as not being a civil disobedient."
+    ],
+    "accepted": []
+  }
+]

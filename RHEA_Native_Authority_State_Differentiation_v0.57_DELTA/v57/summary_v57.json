@@ -1,0 +1,59 @@
+{
+  "cached_authenticated_total": 4518,
+  "live_replay_requested": 261,
+  "parent_sha256": "e35078f3d0a0bd651140805f89dca392400d362f16746e053158db33ac9a6fd3",
+  "v56_archive_sha256": "c7ad9415b64d2c7d730d4b7dc95750f91a9dd8891c6888a6883eca429611e227",
+  "live_replay_tested": 261,
+  "v56_exact_reproduced": 261,
+  "typed_states": {
+    "PROOF_READY": 94,
+    "NO_REPRESENTATION": 137,
+    "CONTRADICTORY_EVIDENCE": 8,
+    "AMBIGUOUS_REPRESENTATION": 16,
+    "OUTPUT_TYPE_MISMATCH": 6
+  },
+  "changed": 0,
+  "lost": 0,
+  "unsupported": 0,
+  "changed_records": [],
+  "lost_records": [],
+  "unsupported_records": [],
+  "curated_total": 12,
+  "curated_v56_correct": 12,
+  "curated_strict_correct": 12,
+  "curated_broad_correct": 8,
+  "session_three_steps": [
+    {
+      "addition": null,
+      "selected": "1931",
+      "state": "PROOF_READY",
+      "answer": "1931",
+      "citation": 0,
+      "ledger_hash": "a6256acd009d7fc1c17400f6a83042146726e1303c97cfc04feb53e087b15a42",
+      "parents_match": true
+    },
+    {
+      "addition": "That date was wrong.",
+      "selected": null,
+      "state": "AUTHORITY_REVOKED",
+      "answer": null,
+      "citation": null,
+      "ledger_hash": "22ded0e9cb7b650b96eb2c23195b5328ce73d54e8a9fe321fb45a9d4447ab8a1",
+      "parents_match": true
+    },
+    {
+      "addition": "The correct date was 1942.",
+      "selected": null,
+      "state": "AUTHORITY_REVOKED",
+      "answer": null,
+      "citation": null,
+      "ledger_hash": "70147980d0c836bee423a15eafd7209e0eff02b7cc38d2f4347ab4e36de7eb81",
+      "parents_match": true
+    }
+  ],
+  "receipts": 261,
+  "crypto_context": "v57/<index>",
+  "crypto_purpose": "semantic-audit",
+  "fresh_correct": 1,
+  "full_generalization_claim": false
+}

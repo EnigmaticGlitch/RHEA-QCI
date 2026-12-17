@@ -1,0 +1,3450 @@
+[
+  {
+    "index": 0,
+    "id": "prospective-01-p1",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "February 9, 1870",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 333.551091,
+    "extra_ms": {
+      "local": 40.579688,
+      "dependency": 44.72234
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6d16a6af73d8f78959c2f28c1245ef379e41e053ab5a87a0211e06fbeeea8ef0",
+      "f7ff0e002d9418d09b7991a2e87794c40770bc13f03dd017239f0a78c4468002",
+      "c57de57c6bafe5c478104512d6f3c45019d8d801076bd7f7bfd3eea82902179c",
+      "cee552bdf1db8e1286f66e30cf16f00501b1a07ab7518b2b446a861f289c925f"
+    ],
+    "question_hash": "96d0ac31657c0fa3c6f3accdcd153731254e247a77df6560b82b2588fcb97d45"
+  },
+  {
+    "index": 1,
+    "id": "prospective-01-p2",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "1890",
+    "gold": 1,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 57.488607,
+    "extra_ms": {
+      "local": 37.731646,
+      "dependency": 28.196876
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6d16a6af73d8f78959c2f28c1245ef379e41e053ab5a87a0211e06fbeeea8ef0",
+      "f7ff0e002d9418d09b7991a2e87794c40770bc13f03dd017239f0a78c4468002",
+      "c57de57c6bafe5c478104512d6f3c45019d8d801076bd7f7bfd3eea82902179c",
+      "cee552bdf1db8e1286f66e30cf16f00501b1a07ab7518b2b446a861f289c925f"
+    ],
+    "question_hash": "421e403f1eefca6bf1e127cf8b9e70a195a1b4684a2ef83618c17342ca545b9d"
+  },
+  {
+    "index": 2,
+    "id": "prospective-01-p3",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "1940",
+    "gold": 2,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 54.829936,
+    "extra_ms": {
+      "local": 28.464588,
+      "dependency": 28.044599
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6d16a6af73d8f78959c2f28c1245ef379e41e053ab5a87a0211e06fbeeea8ef0",
+      "f7ff0e002d9418d09b7991a2e87794c40770bc13f03dd017239f0a78c4468002",
+      "c57de57c6bafe5c478104512d6f3c45019d8d801076bd7f7bfd3eea82902179c",
+      "cee552bdf1db8e1286f66e30cf16f00501b1a07ab7518b2b446a861f289c925f"
+    ],
+    "question_hash": "9180d0f10f6a3eb48cf45fff4886e4b187a64ce16fe6dc66dfe1aaa6cfe67add"
+  },
+  {
+    "index": 3,
+    "id": "prospective-01-n1",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 13.149844,
+    "extra_ms": {
+      "local": 57.238241,
+      "dependency": 56.991982
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6d16a6af73d8f78959c2f28c1245ef379e41e053ab5a87a0211e06fbeeea8ef0",
+      "f7ff0e002d9418d09b7991a2e87794c40770bc13f03dd017239f0a78c4468002",
+      "c57de57c6bafe5c478104512d6f3c45019d8d801076bd7f7bfd3eea82902179c",
+      "cee552bdf1db8e1286f66e30cf16f00501b1a07ab7518b2b446a861f289c925f"
+    ],
+    "question_hash": "c67610cebbfb40bb6857cacbfea44d67cd2fc9b832a249900d655823c725005e"
+  },
+  {
+    "index": 4,
+    "id": "prospective-01-n2",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      },
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 41.547152,
+    "extra_ms": {
+      "local": 0.009133,
+      "dependency": 0.006189
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6d16a6af73d8f78959c2f28c1245ef379e41e053ab5a87a0211e06fbeeea8ef0",
+      "f7ff0e002d9418d09b7991a2e87794c40770bc13f03dd017239f0a78c4468002",
+      "c57de57c6bafe5c478104512d6f3c45019d8d801076bd7f7bfd3eea82902179c",
+      "cee552bdf1db8e1286f66e30cf16f00501b1a07ab7518b2b446a861f289c925f"
+    ],
+    "question_hash": "3f86794331f9966eedf3849efca31e2c79135055e152a028b42648681301156c"
+  },
+  {
+    "index": 5,
+    "id": "prospective-01-n3",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              217
+            ]
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              293
+            ]
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              131
+            ]
+          },
+          {
+            "source": 4,
+            "span": [
+              0,
+              214
+            ]
+          }
+        ]
+      },
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              217
+            ]
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              293
+            ]
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              131
+            ]
+          },
+          {
+            "source": 4,
+            "span": [
+              0,
+              214
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 25.665518,
+    "extra_ms": {
+      "local": 12.955203,
+      "dependency": 25.835563
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "3bee310be803006541e055ccbabbe5a86dc31fcdc04d69a27a10da4c775779e6",
+      "142dac82004104cc89985f298def04902e88b20d66967494897371a158fe4438",
+      "330920b58119f835dda8f5a35ee9810e5200565a2545c8abd888f41e6bf539a9",
+      "623b0ce20d0c34068a80c6e4e6d2a4f678c665d40733616e63a0a4586b4394aa",
+      "7be3c8a329d3449e82f820c8efdbcc97efeb67bd94861f4dca19eb1381fd1914"
+    ],
+    "question_hash": "96d0ac31657c0fa3c6f3accdcd153731254e247a77df6560b82b2588fcb97d45"
+  },
+  {
+    "index": 6,
+    "id": "prospective-02-p1",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "March 20, 1980",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 1.457928,
+    "extra_ms": {
+      "local": 15.850578,
+      "dependency": 13.34001
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "44ad3e5c8dc01167a6825650515632dbd43e1ef2f91e6c965fb26807b5e8b38a",
+      "505e6502acd1eaf23d334bf8284238c746b4567f3abe3bef2cccb7b413622c2c",
+      "2b68ef72fb3cafd62745fb3d11adabf9b754483e8aa706535612ed5ef4cd09a7",
+      "d98e3d2c5c615d50043f0db20c7882a4cc3725f1ef86c9dd24d0d55b47ef750d"
+    ],
+    "question_hash": "ed98b178013e9474108cef2e279123be158aeec24ac63a43120ad354125d2404"
+  },
+  {
+    "index": 7,
+    "id": "prospective-02-p2",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "May 18, 1980",
+    "gold": 2,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 63.724255,
+    "extra_ms": {
+      "local": 19.172664,
+      "dependency": 19.341537
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "44ad3e5c8dc01167a6825650515632dbd43e1ef2f91e6c965fb26807b5e8b38a",
+      "505e6502acd1eaf23d334bf8284238c746b4567f3abe3bef2cccb7b413622c2c",
+      "2b68ef72fb3cafd62745fb3d11adabf9b754483e8aa706535612ed5ef4cd09a7",
+      "d98e3d2c5c615d50043f0db20c7882a4cc3725f1ef86c9dd24d0d55b47ef750d"
+    ],
+    "question_hash": "d29500bab017b3c6e1aff0be3d81cdf3527bc053e0cb2e5a9ab8aa0aa0c81ff8"
+  },
+  {
+    "index": 8,
+    "id": "prospective-02-p3",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "1978",
+    "gold": 3,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      },
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 23.403503,
+    "extra_ms": {
+      "local": 0.031617,
+      "dependency": 0.005549
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "44ad3e5c8dc01167a6825650515632dbd43e1ef2f91e6c965fb26807b5e8b38a",
+      "505e6502acd1eaf23d334bf8284238c746b4567f3abe3bef2cccb7b413622c2c",
+      "2b68ef72fb3cafd62745fb3d11adabf9b754483e8aa706535612ed5ef4cd09a7",
+      "d98e3d2c5c615d50043f0db20c7882a4cc3725f1ef86c9dd24d0d55b47ef750d"
+    ],
+    "question_hash": "f7f4dac9df26c29ed030e84f328db998a6a0cfba899e311f25ac3c43a921ef80"
+  },
+  {
+    "index": 9,
+    "id": "prospective-02-n1",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 75.415671,
+    "extra_ms": {
+      "local": 16.458811,
+      "dependency": 17.622598
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "44ad3e5c8dc01167a6825650515632dbd43e1ef2f91e6c965fb26807b5e8b38a",
+      "505e6502acd1eaf23d334bf8284238c746b4567f3abe3bef2cccb7b413622c2c",
+      "2b68ef72fb3cafd62745fb3d11adabf9b754483e8aa706535612ed5ef4cd09a7",
+      "d98e3d2c5c615d50043f0db20c7882a4cc3725f1ef86c9dd24d0d55b47ef750d"
+    ],
+    "question_hash": "532164a9416f02c2863a43d63ef63a30a4fdfdcdade0bd606c3785059867f0ed"
+  },
+  {
+    "index": 10,
+    "id": "prospective-02-n2",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 17.205892,
+    "extra_ms": {
+      "local": 8.236952,
+      "dependency": 8.510992
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "44ad3e5c8dc01167a6825650515632dbd43e1ef2f91e6c965fb26807b5e8b38a",
+      "505e6502acd1eaf23d334bf8284238c746b4567f3abe3bef2cccb7b413622c2c",
+      "2b68ef72fb3cafd62745fb3d11adabf9b754483e8aa706535612ed5ef4cd09a7",
+      "d98e3d2c5c615d50043f0db20c7882a4cc3725f1ef86c9dd24d0d55b47ef750d"
+    ],
+    "question_hash": "a186038fb2a35dec560ee729afaa7c83501fed5fe2eb4be00dc2ca20c9a12aee"
+  },
+  {
+    "index": 11,
+    "id": "prospective-02-n3",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 1.761334,
+    "extra_ms": {
+      "local": 13.414052,
+      "dependency": 13.402103
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "44ad3e5c8dc01167a6825650515632dbd43e1ef2f91e6c965fb26807b5e8b38a",
+      "505e6502acd1eaf23d334bf8284238c746b4567f3abe3bef2cccb7b413622c2c",
+      "2b68ef72fb3cafd62745fb3d11adabf9b754483e8aa706535612ed5ef4cd09a7",
+      "d98e3d2c5c615d50043f0db20c7882a4cc3725f1ef86c9dd24d0d55b47ef750d",
+      "731c8f886f59b2366c814ab0b095ea90be3aed8505348dac505bf8eb37df15f5"
+    ],
+    "question_hash": "ed98b178013e9474108cef2e279123be158aeec24ac63a43120ad354125d2404"
+  },
+  {
+    "index": 12,
+    "id": "prospective-03-p1",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "March 20, 1879",
+    "gold": 1,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 52.550856,
+    "extra_ms": {
+      "local": 15.766381,
+      "dependency": 16.135565
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "707b4d89c9ed2e2b63a27d27aac8651a892a7e9c3c3edc79b2d6ac1fe14589e7",
+      "151d44d877d50bf2d647bc4ddc55808e1d705124b44a1414840e0cdeef79de69",
+      "22c5c5504ff4a2fe773fc1f38053049ffc3eeb5609aac6a41a8d7e57914b6ae4"
+    ],
+    "question_hash": "4e7f9c3f40399a6a6c7bf69ddfa8640c4fc8aadf468bcff2d5adf470bf11920c"
+  },
+  {
+    "index": 13,
+    "id": "prospective-03-p2",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "April 3",
+    "gold": 2,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 1.793321,
+    "extra_ms": {
+      "local": 0.138118,
+      "dependency": 0.108363
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "707b4d89c9ed2e2b63a27d27aac8651a892a7e9c3c3edc79b2d6ac1fe14589e7",
+      "151d44d877d50bf2d647bc4ddc55808e1d705124b44a1414840e0cdeef79de69",
+      "22c5c5504ff4a2fe773fc1f38053049ffc3eeb5609aac6a41a8d7e57914b6ae4"
+    ],
+    "question_hash": "ff73a795ef39842b1580363b88981ba4aacf48a2424cbea3819f1fb4454e594b"
+  },
+  {
+    "index": 14,
+    "id": "prospective-03-p3",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "May 24",
+    "gold": 2,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 1.118549,
+    "extra_ms": {
+      "local": 0.289114,
+      "dependency": 0.114072
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "707b4d89c9ed2e2b63a27d27aac8651a892a7e9c3c3edc79b2d6ac1fe14589e7",
+      "151d44d877d50bf2d647bc4ddc55808e1d705124b44a1414840e0cdeef79de69",
+      "22c5c5504ff4a2fe773fc1f38053049ffc3eeb5609aac6a41a8d7e57914b6ae4"
+    ],
+    "question_hash": "0442f9abae8da3c00a09be1ae843e4a9a43eacb803a49687bbb286bfbf58c737"
+  },
+  {
+    "index": 15,
+    "id": "prospective-03-n1",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 48.411744,
+    "extra_ms": {
+      "local": 14.870416,
+      "dependency": 14.571428
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "707b4d89c9ed2e2b63a27d27aac8651a892a7e9c3c3edc79b2d6ac1fe14589e7",
+      "151d44d877d50bf2d647bc4ddc55808e1d705124b44a1414840e0cdeef79de69",
+      "22c5c5504ff4a2fe773fc1f38053049ffc3eeb5609aac6a41a8d7e57914b6ae4"
+    ],
+    "question_hash": "6102b649621c06fc447a274384a20ed360065f78a08e3c0a5e1a8c0ff3a76ca6"
+  },
+  {
+    "index": 16,
+    "id": "prospective-03-n2",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 54.403997,
+    "extra_ms": {
+      "local": 10.64786,
+      "dependency": 10.269402
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "707b4d89c9ed2e2b63a27d27aac8651a892a7e9c3c3edc79b2d6ac1fe14589e7",
+      "151d44d877d50bf2d647bc4ddc55808e1d705124b44a1414840e0cdeef79de69",
+      "22c5c5504ff4a2fe773fc1f38053049ffc3eeb5609aac6a41a8d7e57914b6ae4"
+    ],
+    "question_hash": "7ab24a76fbf98b95ec22986e8679df1cfacaba9d0cbbabd0df27cee5a58e82fe"
+  },
+  {
+    "index": 17,
+    "id": "prospective-03-n3",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              114
+            ]
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              143
+            ]
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              93
+            ]
+          }
+        ]
+      },
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              114
+            ]
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              143
+            ]
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              93
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 14.195033,
+    "extra_ms": {
+      "local": 5.385973,
+      "dependency": 5.174335
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "3bee310be803006541e055ccbabbe5a86dc31fcdc04d69a27a10da4c775779e6",
+      "c14c09a072fa9b8fda29788e53c3e362362b64a074110802365c0ed208cab3c0",
+      "cb927c98902ae0ea22cf12bb2877749194cad9303496b5f195d356788e409743",
+      "ecfdde0cf9b046c717a7ff120fe55b71507bb9f6e81286b1aad7f7e589289a6b"
+    ],
+    "question_hash": "4e7f9c3f40399a6a6c7bf69ddfa8640c4fc8aadf468bcff2d5adf470bf11920c"
+  },
+  {
+    "index": 18,
+    "id": "prospective-04-p1",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "1876",
+    "gold": 0,
+    "parent": {
+      "answer": "1876",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1876",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1876",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1876",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 51.503504,
+    "extra_ms": {
+      "local": 12.095763,
+      "dependency": 12.331026
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "fc1e7eb700caf6034121c37a00c8275a398bd830e4f7695aa381135c36142331",
+      "8556962110d2f9c2c250ea13cea8d6b447088b15f774ce423eac9a78ef259378",
+      "7c578ab17d1beed680b2d541f37e9eb0959d05a5f83ea10dfee48ac9e2917401",
+      "f03710a5e50a7e0dda8244d0b35352ee804b92eabd4325edef6f01c2191c69b6",
+      "425448b75312b1951f70e8064e10c0de3816d4f9258ab984816bee5d3b5893bd"
+    ],
+    "question_hash": "fabbb3e4c9f3333cebac5d7e62b1de5795ee39ff9ac1e93c760c40fd6a35bd07"
+  },
+  {
+    "index": 19,
+    "id": "prospective-04-p2",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "July 4, 1884",
+    "gold": 3,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 32.63042,
+    "extra_ms": {
+      "local": 17.756448,
+      "dependency": 13.75913
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "fc1e7eb700caf6034121c37a00c8275a398bd830e4f7695aa381135c36142331",
+      "8556962110d2f9c2c250ea13cea8d6b447088b15f774ce423eac9a78ef259378",
+      "7c578ab17d1beed680b2d541f37e9eb0959d05a5f83ea10dfee48ac9e2917401",
+      "f03710a5e50a7e0dda8244d0b35352ee804b92eabd4325edef6f01c2191c69b6",
+      "425448b75312b1951f70e8064e10c0de3816d4f9258ab984816bee5d3b5893bd"
+    ],
+    "question_hash": "f3972f09b5ef08fd93629120dc41dff0c359430d660e3146d9a97a7e54152d14"
+  },
+  {
+    "index": 20,
+    "id": "prospective-04-p3",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "June 17, 1885",
+    "gold": 4,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 4,
+            "claim": [
+              0,
+              54
+            ],
+            "node": 4,
+            "roles": {
+              "actor": {
+                "text": "The Statue",
+                "span": [
+                  0,
+                  10
+                ]
+              },
+              "predicate": {
+                "text": "arrived",
+                "span": [
+                  11,
+                  18
+                ]
+              },
+              "patient": {
+                "text": "in New York Harbor",
+                "span": [
+                  19,
+                  37
+                ]
+              },
+              "time": {
+                "text": "June 17, 1885",
+                "span": [
+                  41,
+                  54
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "the Statue",
+                "span": [
+                  9,
+                  19
+                ]
+              },
+              "predicate": {
+                "text": "arrive",
+                "span": [
+                  20,
+                  26
+                ]
+              },
+              "patient": {
+                "text": "in New York Harbor",
+                "span": [
+                  27,
+                  45
+                ]
+              }
+            },
+            "value": "June 17, 1885",
+            "value_span": [
+              41,
+              54
+            ],
+            "scope": [],
+            "rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "query_rule_id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "3821570b73e3ad4856386be2e2fa5919c944f6a52332206622a11996a1686f23",
+            "dependencies": [
+              4
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "span": [
+              0,
+              106
+            ],
+            "kind": "distinct-typed-proposition",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 1,
+            "span": [
+              0,
+              102
+            ],
+            "kind": "no-identified-dependency",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              93
+            ],
+            "kind": "no-identified-dependency",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              191
+            ],
+            "kind": "related-unresolved",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 4,
+            "span": [
+              60,
+              86
+            ],
+            "kind": "unresolved-sibling",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 3,
+            "span": [
+              0,
+              191
+            ],
+            "kind": "related-unresolved",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 4,
+            "span": [
+              60,
+              86
+            ],
+            "kind": "unresolved-sibling",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          }
+        ]
+      }
+    },
+    "base_ms": 1.475755,
+    "extra_ms": {
+      "local": 18.428778,
+      "dependency": 15.504539
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "fc1e7eb700caf6034121c37a00c8275a398bd830e4f7695aa381135c36142331",
+      "8556962110d2f9c2c250ea13cea8d6b447088b15f774ce423eac9a78ef259378",
+      "7c578ab17d1beed680b2d541f37e9eb0959d05a5f83ea10dfee48ac9e2917401",
+      "f03710a5e50a7e0dda8244d0b35352ee804b92eabd4325edef6f01c2191c69b6",
+      "425448b75312b1951f70e8064e10c0de3816d4f9258ab984816bee5d3b5893bd"
+    ],
+    "question_hash": "adb2b2636ae1976655a154125e27efc395ba0810a3ad082842652688097b06c5"
+  },
+  {
+    "index": 21,
+    "id": "prospective-04-n1",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 65.537707,
+    "extra_ms": {
+      "local": 19.421226,
+      "dependency": 15.676166
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "fc1e7eb700caf6034121c37a00c8275a398bd830e4f7695aa381135c36142331",
+      "8556962110d2f9c2c250ea13cea8d6b447088b15f774ce423eac9a78ef259378",
+      "7c578ab17d1beed680b2d541f37e9eb0959d05a5f83ea10dfee48ac9e2917401",
+      "f03710a5e50a7e0dda8244d0b35352ee804b92eabd4325edef6f01c2191c69b6",
+      "425448b75312b1951f70e8064e10c0de3816d4f9258ab984816bee5d3b5893bd"
+    ],
+    "question_hash": "271172618b8f3b579b001ccd0749bb0f566399b7ee82f083b093b171234c9e8c"
+  },
+  {
+    "index": 22,
+    "id": "prospective-04-n2",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 22.553788,
+    "extra_ms": {
+      "local": 17.458561,
+      "dependency": 13.107651
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "fc1e7eb700caf6034121c37a00c8275a398bd830e4f7695aa381135c36142331",
+      "8556962110d2f9c2c250ea13cea8d6b447088b15f774ce423eac9a78ef259378",
+      "7c578ab17d1beed680b2d541f37e9eb0959d05a5f83ea10dfee48ac9e2917401",
+      "f03710a5e50a7e0dda8244d0b35352ee804b92eabd4325edef6f01c2191c69b6",
+      "425448b75312b1951f70e8064e10c0de3816d4f9258ab984816bee5d3b5893bd"
+    ],
+    "question_hash": "7214d9662c0cf6556458dea4bb7f141a08cb93175952320a2de7671d0a668702"
+  },
+  {
+    "index": 23,
+    "id": "prospective-04-n3",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1876",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": "1876",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "GLOBAL_WITHDRAWAL",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 5,
+            "span": [
+              0,
+              88
+            ]
+          }
+        ]
+      },
+      "dependency": {
+        "state": "GLOBAL_WITHDRAWAL",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 5,
+            "span": [
+              0,
+              88
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 36.705556,
+    "extra_ms": {
+      "local": 13.776355,
+      "dependency": 13.067271
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "fc1e7eb700caf6034121c37a00c8275a398bd830e4f7695aa381135c36142331",
+      "8556962110d2f9c2c250ea13cea8d6b447088b15f774ce423eac9a78ef259378",
+      "7c578ab17d1beed680b2d541f37e9eb0959d05a5f83ea10dfee48ac9e2917401",
+      "f03710a5e50a7e0dda8244d0b35352ee804b92eabd4325edef6f01c2191c69b6",
+      "425448b75312b1951f70e8064e10c0de3816d4f9258ab984816bee5d3b5893bd",
+      "731c8f886f59b2366c814ab0b095ea90be3aed8505348dac505bf8eb37df15f5"
+    ],
+    "question_hash": "fabbb3e4c9f3333cebac5d7e62b1de5795ee39ff9ac1e93c760c40fd6a35bd07"
+  },
+  {
+    "index": 24,
+    "id": "prospective-05-p1",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "February 1818",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 48.739306,
+    "extra_ms": {
+      "local": 15.567863,
+      "dependency": 15.327232
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "1ef8e9113704beee7de8b84a0b61494219dd708a9002282e8e477698c197b46d",
+      "8dd3e29c68df52ac580f266191c7d422980934e88b659b405a346b21b063884a",
+      "2a03cb543061fc711b42d8b438ee2971a8d94b5c09b3e25bd01b7c95aad5dc04",
+      "1aab13542d8d0c8140cface619810110f5fd39a15c7a6e14e55b9a6613efe20b",
+      "a1beca6f625301467b0c1a201208616737bb26f881a5af76dbc4f98e3ac27e59",
+      "7bec00b5c43ceb4be9fdb69a7e342fa0191d2a7f381d6f32fe4becfc67e863a8",
+      "676135a6d16bb2b1ec3e97e22ef1890b717863df5f7370926ca9cf2030beb260"
+    ],
+    "question_hash": "23270833bb7999fc08c415eb1464ff38665c384ff4d4e73dd00a7a64fdc28141"
+  },
+  {
+    "index": 25,
+    "id": "prospective-05-p2",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "September 3, 1838",
+    "gold": 2,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 90.740409,
+    "extra_ms": {
+      "local": 19.481738,
+      "dependency": 19.924833
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "1ef8e9113704beee7de8b84a0b61494219dd708a9002282e8e477698c197b46d",
+      "8dd3e29c68df52ac580f266191c7d422980934e88b659b405a346b21b063884a",
+      "2a03cb543061fc711b42d8b438ee2971a8d94b5c09b3e25bd01b7c95aad5dc04",
+      "1aab13542d8d0c8140cface619810110f5fd39a15c7a6e14e55b9a6613efe20b",
+      "a1beca6f625301467b0c1a201208616737bb26f881a5af76dbc4f98e3ac27e59",
+      "7bec00b5c43ceb4be9fdb69a7e342fa0191d2a7f381d6f32fe4becfc67e863a8",
+      "676135a6d16bb2b1ec3e97e22ef1890b717863df5f7370926ca9cf2030beb260"
+    ],
+    "question_hash": "b6ecbc02305e6cc0915875e547a41e9b583bb5f11ad2b8ba9291d9e8496e4194"
+  },
+  {
+    "index": 26,
+    "id": "prospective-05-p3",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "1845",
+    "gold": 5,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 57.897771,
+    "extra_ms": {
+      "local": 16.560113,
+      "dependency": 15.84553
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "1ef8e9113704beee7de8b84a0b61494219dd708a9002282e8e477698c197b46d",
+      "8dd3e29c68df52ac580f266191c7d422980934e88b659b405a346b21b063884a",
+      "2a03cb543061fc711b42d8b438ee2971a8d94b5c09b3e25bd01b7c95aad5dc04",
+      "1aab13542d8d0c8140cface619810110f5fd39a15c7a6e14e55b9a6613efe20b",
+      "a1beca6f625301467b0c1a201208616737bb26f881a5af76dbc4f98e3ac27e59",
+      "7bec00b5c43ceb4be9fdb69a7e342fa0191d2a7f381d6f32fe4becfc67e863a8",
+      "676135a6d16bb2b1ec3e97e22ef1890b717863df5f7370926ca9cf2030beb260"
+    ],
+    "question_hash": "8a9c746dc993838707541360d32220dd81c825987c2e52eed778b1204f404686"
+  },
+  {
+    "index": 27,
+    "id": "prospective-05-n1",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 100.934007,
+    "extra_ms": {
+      "local": 21.848029,
+      "dependency": 21.003061
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "1ef8e9113704beee7de8b84a0b61494219dd708a9002282e8e477698c197b46d",
+      "8dd3e29c68df52ac580f266191c7d422980934e88b659b405a346b21b063884a",
+      "2a03cb543061fc711b42d8b438ee2971a8d94b5c09b3e25bd01b7c95aad5dc04",
+      "1aab13542d8d0c8140cface619810110f5fd39a15c7a6e14e55b9a6613efe20b",
+      "a1beca6f625301467b0c1a201208616737bb26f881a5af76dbc4f98e3ac27e59",
+      "7bec00b5c43ceb4be9fdb69a7e342fa0191d2a7f381d6f32fe4becfc67e863a8",
+      "676135a6d16bb2b1ec3e97e22ef1890b717863df5f7370926ca9cf2030beb260"
+    ],
+    "question_hash": "3c94fb3b482f62dc8edbc6bfe8ab60e4409fcb6240a529d413c3231e8fe2c928"
+  },
+  {
+    "index": 28,
+    "id": "prospective-05-n2",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 75.811214,
+    "extra_ms": {
+      "local": 19.208587,
+      "dependency": 19.325002
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "1ef8e9113704beee7de8b84a0b61494219dd708a9002282e8e477698c197b46d",
+      "8dd3e29c68df52ac580f266191c7d422980934e88b659b405a346b21b063884a",
+      "2a03cb543061fc711b42d8b438ee2971a8d94b5c09b3e25bd01b7c95aad5dc04",
+      "1aab13542d8d0c8140cface619810110f5fd39a15c7a6e14e55b9a6613efe20b",
+      "a1beca6f625301467b0c1a201208616737bb26f881a5af76dbc4f98e3ac27e59",
+      "7bec00b5c43ceb4be9fdb69a7e342fa0191d2a7f381d6f32fe4becfc67e863a8",
+      "676135a6d16bb2b1ec3e97e22ef1890b717863df5f7370926ca9cf2030beb260"
+    ],
+    "question_hash": "dad28eab9ff98d8d71b430ec54fe0a6b30a2a0752976841d69127d38e8ad6020"
+  },
+  {
+    "index": 29,
+    "id": "prospective-05-n3",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              111
+            ]
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              101
+            ]
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              133
+            ]
+          },
+          {
+            "source": 4,
+            "span": [
+              0,
+              56
+            ]
+          },
+          {
+            "source": 5,
+            "span": [
+              0,
+              75
+            ]
+          },
+          {
+            "source": 6,
+            "span": [
+              0,
+              122
+            ]
+          },
+          {
+            "source": 7,
+            "span": [
+              0,
+              77
+            ]
+          }
+        ]
+      },
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              111
+            ]
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              101
+            ]
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              133
+            ]
+          },
+          {
+            "source": 4,
+            "span": [
+              0,
+              56
+            ]
+          },
+          {
+            "source": 5,
+            "span": [
+              0,
+              75
+            ]
+          },
+          {
+            "source": 6,
+            "span": [
+              0,
+              122
+            ]
+          },
+          {
+            "source": 7,
+            "span": [
+              0,
+              77
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 9.72821,
+    "extra_ms": {
+      "local": 0.892099,
+      "dependency": 0.729414
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "3bee310be803006541e055ccbabbe5a86dc31fcdc04d69a27a10da4c775779e6",
+      "a0541bfdfba7be9f50060ab69516474f0f9b1567516f4dba05482ef667e6b13a",
+      "277c3344391f4573189bef9848f31000c68cb16759b5324c9fbf3de1f039ad99",
+      "7ccad646fbdd9eec622651d7adea264e9b0f3e33e939b1e09237bf616de3ebce",
+      "c164a7a51f48da7f84cdf6007816eeae109ef773522b1c32c3c03e4b92875d09",
+      "c66bb66912e98218f62759f8d50c4539ffab36100c48d459f3785aae33956572",
+      "b6b3bbb27ae8318abdba879886fcae3c30dee82dafb054a89bd549f1d1f5bcdd",
+      "81a33ea74970c8e20b9b2d597752adfc413448d439ecf0c9aad76216ed86cae0"
+    ],
+    "question_hash": "23270833bb7999fc08c415eb1464ff38665c384ff4d4e73dd00a7a64fdc28141"
+  },
+  {
+    "index": 30,
+    "id": "prospective-06-p1",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "1981",
+    "gold": 1,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      },
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 15.186111,
+    "extra_ms": {
+      "local": 0.00667,
+      "dependency": 0.005108
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "7010de1766335ef10dc3a0663b56b0791c4541f0ae78022fb69f08b354fb1ed0",
+      "1280dac27ed1fe8e68edf7267a1e30572b4ec26a2ce77df592950721113c1d42",
+      "6677717e02d4f568e11daf272ef338dc28f75a2b7c928bd08e03ed46b2e93569",
+      "2826156f5b557bcd1187cd025f1582146dddec0372e8aa8f8a1b35134eb684f2"
+    ],
+    "question_hash": "f92b88152b3ba89a3a05ea92debd24bab57dff9a753e19daaedf4441ffc7f7ed"
+  },
+  {
+    "index": 31,
+    "id": "prospective-06-p2",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "1984",
+    "gold": 1,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 9.314629,
+    "extra_ms": {
+      "local": 0.80619,
+      "dependency": 1.476135
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "7010de1766335ef10dc3a0663b56b0791c4541f0ae78022fb69f08b354fb1ed0",
+      "1280dac27ed1fe8e68edf7267a1e30572b4ec26a2ce77df592950721113c1d42",
+      "6677717e02d4f568e11daf272ef338dc28f75a2b7c928bd08e03ed46b2e93569",
+      "2826156f5b557bcd1187cd025f1582146dddec0372e8aa8f8a1b35134eb684f2"
+    ],
+    "question_hash": "08ea45331a6a2437737ba38635ce906d3d726c8d260c6f5003b81cda2bad8ddc"
+  },
+  {
+    "index": 32,
+    "id": "prospective-06-p3",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "April 24, 1990",
+    "gold": 3,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 8.701319,
+    "extra_ms": {
+      "local": 0.727531,
+      "dependency": 1.317216
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "7010de1766335ef10dc3a0663b56b0791c4541f0ae78022fb69f08b354fb1ed0",
+      "1280dac27ed1fe8e68edf7267a1e30572b4ec26a2ce77df592950721113c1d42",
+      "6677717e02d4f568e11daf272ef338dc28f75a2b7c928bd08e03ed46b2e93569",
+      "2826156f5b557bcd1187cd025f1582146dddec0372e8aa8f8a1b35134eb684f2"
+    ],
+    "question_hash": "6946a2572b773e0eae40fdbaf2fa1388ae88d848547073b36eaf7ffb41c80c78"
+  },
+  {
+    "index": 33,
+    "id": "prospective-06-n1",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 8.868009,
+    "extra_ms": {
+      "local": 0.716705,
+      "dependency": 1.382625
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "7010de1766335ef10dc3a0663b56b0791c4541f0ae78022fb69f08b354fb1ed0",
+      "1280dac27ed1fe8e68edf7267a1e30572b4ec26a2ce77df592950721113c1d42",
+      "6677717e02d4f568e11daf272ef338dc28f75a2b7c928bd08e03ed46b2e93569",
+      "2826156f5b557bcd1187cd025f1582146dddec0372e8aa8f8a1b35134eb684f2"
+    ],
+    "question_hash": "ff9d0047c6eb1be0c1f7bd4522d1976decdf76f9e286689d65d2009e00a956b1"
+  },
+  {
+    "index": 34,
+    "id": "prospective-06-n2",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      },
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 15.287883,
+    "extra_ms": {
+      "local": 0.005578,
+      "dependency": 0.004927
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "7010de1766335ef10dc3a0663b56b0791c4541f0ae78022fb69f08b354fb1ed0",
+      "1280dac27ed1fe8e68edf7267a1e30572b4ec26a2ce77df592950721113c1d42",
+      "6677717e02d4f568e11daf272ef338dc28f75a2b7c928bd08e03ed46b2e93569",
+      "2826156f5b557bcd1187cd025f1582146dddec0372e8aa8f8a1b35134eb684f2"
+    ],
+    "question_hash": "e63849fb3dead1166800fa9db336029d53f1272af696e4f845dbe92c29efe91c"
+  },
+  {
+    "index": 35,
+    "id": "prospective-06-n3",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      },
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 13.050796,
+    "extra_ms": {
+      "local": 0.009794,
+      "dependency": 0.005018
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "7010de1766335ef10dc3a0663b56b0791c4541f0ae78022fb69f08b354fb1ed0",
+      "1280dac27ed1fe8e68edf7267a1e30572b4ec26a2ce77df592950721113c1d42",
+      "6677717e02d4f568e11daf272ef338dc28f75a2b7c928bd08e03ed46b2e93569",
+      "2826156f5b557bcd1187cd025f1582146dddec0372e8aa8f8a1b35134eb684f2",
+      "731c8f886f59b2366c814ab0b095ea90be3aed8505348dac505bf8eb37df15f5"
+    ],
+    "question_hash": "f92b88152b3ba89a3a05ea92debd24bab57dff9a753e19daaedf4441ffc7f7ed"
+  },
+  {
+    "index": 36,
+    "id": "prospective-07-p1",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "March 18, 1965",
+    "gold": 1,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 78.644857,
+    "extra_ms": {
+      "local": 41.029666,
+      "dependency": 40.591828
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "579d59f0cd687a9403d29ceddbaae1673a91e3008869d0c76e00c16351ec3df0",
+      "8c35e6dfab42020bb08c51fde661593f129e072089ebf4a4633e6e73ea4b7392",
+      "fc51dd580fed0c5afa76c78c1deb0c5c4b672ba5f7bd6d28aa6b8afbf50e2705",
+      "79b33fbbe597555c9d3a8b860cd3fa520df0dbba4f416a0f037fb073453d4bee"
+    ],
+    "question_hash": "b76c91a2f57d454b8ced360e8cf03f3084358e58e0227450f692726bc8ce7de9"
+  },
+  {
+    "index": 37,
+    "id": "prospective-07-p2",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "June 3, 1965",
+    "gold": 2,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 61.179987,
+    "extra_ms": {
+      "local": 40.127823,
+      "dependency": 38.208482
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "579d59f0cd687a9403d29ceddbaae1673a91e3008869d0c76e00c16351ec3df0",
+      "8c35e6dfab42020bb08c51fde661593f129e072089ebf4a4633e6e73ea4b7392",
+      "fc51dd580fed0c5afa76c78c1deb0c5c4b672ba5f7bd6d28aa6b8afbf50e2705",
+      "79b33fbbe597555c9d3a8b860cd3fa520df0dbba4f416a0f037fb073453d4bee"
+    ],
+    "question_hash": "84e2ad95dc8d1eb2bed5a2831eaa8ec105bd34e11f11fbd9da8d114967d8013c"
+  },
+  {
+    "index": 38,
+    "id": "prospective-07-p3",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "June 7, 1965",
+    "gold": 3,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 33.230541,
+    "extra_ms": {
+      "local": 41.519351,
+      "dependency": 31.043449
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "579d59f0cd687a9403d29ceddbaae1673a91e3008869d0c76e00c16351ec3df0",
+      "8c35e6dfab42020bb08c51fde661593f129e072089ebf4a4633e6e73ea4b7392",
+      "fc51dd580fed0c5afa76c78c1deb0c5c4b672ba5f7bd6d28aa6b8afbf50e2705",
+      "79b33fbbe597555c9d3a8b860cd3fa520df0dbba4f416a0f037fb073453d4bee"
+    ],
+    "question_hash": "7be60d0167eb844998c7e838e992babb203bb37e022f2b5e854e0ae1c0d9e755"
+  },
+  {
+    "index": 39,
+    "id": "prospective-07-n1",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 74.501048,
+    "extra_ms": {
+      "local": 40.967252,
+      "dependency": 41.257047
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "579d59f0cd687a9403d29ceddbaae1673a91e3008869d0c76e00c16351ec3df0",
+      "8c35e6dfab42020bb08c51fde661593f129e072089ebf4a4633e6e73ea4b7392",
+      "fc51dd580fed0c5afa76c78c1deb0c5c4b672ba5f7bd6d28aa6b8afbf50e2705",
+      "79b33fbbe597555c9d3a8b860cd3fa520df0dbba4f416a0f037fb073453d4bee"
+    ],
+    "question_hash": "374eb8f31210947c301e5eec82d54f19bb47ce7d9403970292dab4c0d6292b0d"
+  },
+  {
+    "index": 40,
+    "id": "prospective-07-n2",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 34.818214,
+    "extra_ms": {
+      "local": 32.144671,
+      "dependency": 33.077382
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "579d59f0cd687a9403d29ceddbaae1673a91e3008869d0c76e00c16351ec3df0",
+      "8c35e6dfab42020bb08c51fde661593f129e072089ebf4a4633e6e73ea4b7392",
+      "fc51dd580fed0c5afa76c78c1deb0c5c4b672ba5f7bd6d28aa6b8afbf50e2705",
+      "79b33fbbe597555c9d3a8b860cd3fa520df0dbba4f416a0f037fb073453d4bee"
+    ],
+    "question_hash": "86ec5db01d1071e650d8750f81bcf9399573a7391db5ec6686a8eddbc31035a5"
+  },
+  {
+    "index": 41,
+    "id": "prospective-07-n3",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              159
+            ]
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              157
+            ]
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              226
+            ]
+          },
+          {
+            "source": 4,
+            "span": [
+              0,
+              167
+            ]
+          }
+        ]
+      },
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              159
+            ]
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              157
+            ]
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              226
+            ]
+          },
+          {
+            "source": 4,
+            "span": [
+              0,
+              167
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 21.925595,
+    "extra_ms": {
+      "local": 9.28903,
+      "dependency": 9.16169
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "3bee310be803006541e055ccbabbe5a86dc31fcdc04d69a27a10da4c775779e6",
+      "c29ca4eb776cfe8f4048b29cacff1e08e4088cf3964f711862aa7172e83f27b3",
+      "5d3b21b090775b40fba05f4ad9c0ec61ada7b30f9875b0fc3ed44c10d98a5615",
+      "e5f3528b0659ea311a1f36063ffb3828a3962200078a9c43da9f35a30afe9b69",
+      "b844037c4f9d9e21daeb9959e642a29f06daa6e21fbd9e4c03519c25ad02654b"
+    ],
+    "question_hash": "b76c91a2f57d454b8ced360e8cf03f3084358e58e0227450f692726bc8ce7de9"
+  },
+  {
+    "index": 42,
+    "id": "prospective-08-p1",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "September 5, 1931",
+    "gold": 1,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 94.213882,
+    "extra_ms": {
+      "local": 40.842555,
+      "dependency": 24.499899
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "a9f8ff6e348c24ae6c3b28c10fe4a1e52abdc7598da3c493bded94b6de6d59c2",
+      "f2d126a0dc537aebfbcd9450eff64f6fb7b17ef5afce06cff09276f966fdf195",
+      "c443a01d53d070302a8e00e19858cd706e6815091e1090f2fe1b06e845857f3e",
+      "6d48aa6c07ae659313c2d5a71be5a9fe6b86d986b14ccc3984681503382285f8",
+      "629a4a682a2560901d4015fd040f1adde9b095ec1c1123163bae77ebf92968a4"
+    ],
+    "question_hash": "615d1ff968ff2f9a3f0eceb744da126fc99ae190ce7ba9d0dbdcf9f937c30f18"
+  },
+  {
+    "index": 43,
+    "id": "prospective-08-p2",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "February 20, 1933",
+    "gold": 2,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 95.949577,
+    "extra_ms": {
+      "local": 40.123817,
+      "dependency": 25.277124
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "a9f8ff6e348c24ae6c3b28c10fe4a1e52abdc7598da3c493bded94b6de6d59c2",
+      "f2d126a0dc537aebfbcd9450eff64f6fb7b17ef5afce06cff09276f966fdf195",
+      "c443a01d53d070302a8e00e19858cd706e6815091e1090f2fe1b06e845857f3e",
+      "6d48aa6c07ae659313c2d5a71be5a9fe6b86d986b14ccc3984681503382285f8",
+      "629a4a682a2560901d4015fd040f1adde9b095ec1c1123163bae77ebf92968a4"
+    ],
+    "question_hash": "7d8875423379bff1c96922eaaf36872190d41c0fbcd959a76192e3b09d5c7be3"
+  },
+  {
+    "index": 44,
+    "id": "prospective-08-p3",
+    "family": "prospective_federal_prose_v62",
+    "positive": true,
+    "expected": "June 19, 1934",
+    "gold": 3,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 127.076682,
+    "extra_ms": {
+      "local": 44.43717,
+      "dependency": 29.638009
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "a9f8ff6e348c24ae6c3b28c10fe4a1e52abdc7598da3c493bded94b6de6d59c2",
+      "f2d126a0dc537aebfbcd9450eff64f6fb7b17ef5afce06cff09276f966fdf195",
+      "c443a01d53d070302a8e00e19858cd706e6815091e1090f2fe1b06e845857f3e",
+      "6d48aa6c07ae659313c2d5a71be5a9fe6b86d986b14ccc3984681503382285f8",
+      "629a4a682a2560901d4015fd040f1adde9b095ec1c1123163bae77ebf92968a4"
+    ],
+    "question_hash": "5f3f9da1c490e038411d88ff169df2e8fcb349bfec2024551bafcfd8b6a9cfad"
+  },
+  {
+    "index": 45,
+    "id": "prospective-08-n1",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 86.997363,
+    "extra_ms": {
+      "local": 43.302747,
+      "dependency": 37.429082
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "a9f8ff6e348c24ae6c3b28c10fe4a1e52abdc7598da3c493bded94b6de6d59c2",
+      "f2d126a0dc537aebfbcd9450eff64f6fb7b17ef5afce06cff09276f966fdf195",
+      "c443a01d53d070302a8e00e19858cd706e6815091e1090f2fe1b06e845857f3e",
+      "6d48aa6c07ae659313c2d5a71be5a9fe6b86d986b14ccc3984681503382285f8",
+      "629a4a682a2560901d4015fd040f1adde9b095ec1c1123163bae77ebf92968a4"
+    ],
+    "question_hash": "4f080bc889f14834e76271c7868dc0703af5496f084089d4a678fc72b613f0ee"
+  },
+  {
+    "index": 46,
+    "id": "prospective-08-n2",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 131.316985,
+    "extra_ms": {
+      "local": 40.104667,
+      "dependency": 25.70674
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "a9f8ff6e348c24ae6c3b28c10fe4a1e52abdc7598da3c493bded94b6de6d59c2",
+      "f2d126a0dc537aebfbcd9450eff64f6fb7b17ef5afce06cff09276f966fdf195",
+      "c443a01d53d070302a8e00e19858cd706e6815091e1090f2fe1b06e845857f3e",
+      "6d48aa6c07ae659313c2d5a71be5a9fe6b86d986b14ccc3984681503382285f8",
+      "629a4a682a2560901d4015fd040f1adde9b095ec1c1123163bae77ebf92968a4"
+    ],
+    "question_hash": "0a0c38664a0279599e560ad6c18fcfe824aaa0809b6c7313e47052f8603923cd"
+  },
+  {
+    "index": 47,
+    "id": "prospective-08-n3",
+    "family": "prospective_federal_prose_v62",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 89.433258,
+    "extra_ms": {
+      "local": 43.323168,
+      "dependency": 22.830713
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "9d6d50b03ece2a43ae30d8a8c3e8393a4acf978f92635a77c19bba1f95cfd1f1",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "a9f8ff6e348c24ae6c3b28c10fe4a1e52abdc7598da3c493bded94b6de6d59c2",
+      "f2d126a0dc537aebfbcd9450eff64f6fb7b17ef5afce06cff09276f966fdf195",
+      "c443a01d53d070302a8e00e19858cd706e6815091e1090f2fe1b06e845857f3e",
+      "6d48aa6c07ae659313c2d5a71be5a9fe6b86d986b14ccc3984681503382285f8",
+      "629a4a682a2560901d4015fd040f1adde9b095ec1c1123163bae77ebf92968a4",
+      "731c8f886f59b2366c814ab0b095ea90be3aed8505348dac505bf8eb37df15f5"
+    ],
+    "question_hash": "615d1ff968ff2f9a3f0eceb744da126fc99ae190ce7ba9d0dbdcf9f937c30f18"
+  }
+]

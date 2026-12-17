@@ -1,0 +1,1382 @@
+[
+  [
+    "year-0",
+    [
+      "Maren Dove repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "year-swap-0",
+    [
+      "Maren Dove repaired Nacre Pavilion in 1987."
+    ],
+    "In which year did Nacre Pavilion repair Maren Dove?",
+    null,
+    null
+  ],
+  [
+    "year-apposition-0",
+    [
+      "Maren Dove, formerly Ochre City, repaired Nacre Pavilion in March 1987."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "year-front-0",
+    [
+      "In March 1987, Maren Dove repaired Nacre Pavilion."
+    ],
+    "In which year did Maren Dove repair Nacre Pavilion?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "year-apposition-swap-0",
+    [
+      "Maren Dove, formerly Ochre City, repaired Nacre Pavilion in March 1987."
+    ],
+    "In which year did Raven Court repair Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "range-0",
+    [
+      "Maren Dove occupied the facility from 1987 to 1992."
+    ],
+    "In what years did Maren Dove occupy the facility?",
+    "1987 to 1992",
+    [
+      0
+    ]
+  ],
+  [
+    "range-wrong-0",
+    [
+      "Maren Dove occupied the facility from 1987 to 1992."
+    ],
+    "In what years did Maren Dove occupy the archive?",
+    null,
+    null
+  ],
+  [
+    "passive-loc-0",
+    [
+      "Nacre Pavilion was secured in Ochre City."
+    ],
+    "Where was Nacre Pavilion secured?",
+    "Ochre City",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-loc-swap-0",
+    [
+      "Nacre Pavilion was secured in Ochre City."
+    ],
+    "Where was Maren Dove secured?",
+    null,
+    null
+  ],
+  [
+    "passive-loc-time-0",
+    [
+      "Nacre Pavilion was secured in 1987."
+    ],
+    "Where was Nacre Pavilion secured?",
+    null,
+    null
+  ],
+  [
+    "street-0",
+    [
+      "Nacre Pavilion was opened on Ochre Street."
+    ],
+    "On what street was Nacre Pavilion opened?",
+    "Ochre Street",
+    [
+      0
+    ]
+  ],
+  [
+    "street-wrong-0",
+    [
+      "Nacre Pavilion was opened on Cedar Street."
+    ],
+    "On what street was Maren Dove opened?",
+    null,
+    null
+  ],
+  [
+    "passive-who-0",
+    [
+      "Nacre Pavilion was awarded to Maren Dove."
+    ],
+    "Who was Nacre Pavilion awarded to?",
+    "Maren Dove",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-who-direction-0",
+    [
+      "Nacre Pavilion was awarded to Maren Dove."
+    ],
+    "Who was Maren Dove awarded to?",
+    null,
+    null
+  ],
+  [
+    "passive-what-0",
+    [
+      "Nacre Pavilion was built on a field survey."
+    ],
+    "What was Nacre Pavilion built on?",
+    "a field survey",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-what-prep-0",
+    [
+      "Nacre Pavilion was built on a field survey."
+    ],
+    "What was Nacre Pavilion built under?",
+    null,
+    null
+  ],
+  [
+    "active-what-0",
+    [
+      "Maren Dove dispatched the package to Ochre City."
+    ],
+    "What did Maren Dove dispatch the package to?",
+    "Ochre City",
+    [
+      0
+    ]
+  ],
+  [
+    "active-what-object-0",
+    [
+      "Maren Dove dispatched the package to Ochre City."
+    ],
+    "What did Maren Dove dispatch the letter to?",
+    null,
+    null
+  ],
+  [
+    "active-who-0",
+    [
+      "Maren Dove responded to Etta Moss."
+    ],
+    "Who did Maren Dove respond to?",
+    "Etta Moss",
+    [
+      0
+    ]
+  ],
+  [
+    "active-who-swap-0",
+    [
+      "Maren Dove responded to Etta Moss."
+    ],
+    "Who did Etta Moss respond to?",
+    null,
+    null
+  ],
+  [
+    "money-0",
+    [
+      "Maren Dove donated $16 million."
+    ],
+    "How much money did Maren Dove donate?",
+    "$16 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-unit-0",
+    [
+      "Maren Dove donated 17 barrels."
+    ],
+    "How much money did Maren Dove donate?",
+    null,
+    null
+  ],
+  [
+    "count-0",
+    [
+      "Maren Dove installed 17 panels."
+    ],
+    "How many panels did Maren Dove install?",
+    "17",
+    [
+      0
+    ]
+  ],
+  [
+    "count-category-0",
+    [
+      "Maren Dove installed 17 panels."
+    ],
+    "How many wires did Maren Dove install?",
+    null,
+    null
+  ],
+  [
+    "measure-0",
+    [
+      "Maren Dove expanded by 17% between 1987 and 1992."
+    ],
+    "How much did Maren Dove expand between 1987 and 1992?",
+    "17%",
+    [
+      0
+    ]
+  ],
+  [
+    "measure-time-0",
+    [
+      "Maren Dove expanded by 17% between 1987 and 1992."
+    ],
+    "How much did Maren Dove expand between 1987 and 1993?",
+    null,
+    null
+  ],
+  [
+    "superlative-0",
+    [
+      "Ochre City is the largest port in Maren Dove."
+    ],
+    "What port is the largest port in Maren Dove?",
+    "Ochre City",
+    [
+      0
+    ]
+  ],
+  [
+    "superlative-wrong-0",
+    [
+      "Ochre City is the largest port in Maren Dove."
+    ],
+    "What port is the smallest port in Maren Dove?",
+    null,
+    null
+  ],
+  [
+    "conjunction-0",
+    [
+      "Maren Dove restored Nacre Pavilion and subsequently examined the display."
+    ],
+    "Who restored Nacre Pavilion and subsequently examined the display?",
+    "Maren Dove",
+    [
+      0
+    ]
+  ],
+  [
+    "conjunction-role-0",
+    [
+      "Maren Dove restored Nacre Pavilion and subsequently examined the display."
+    ],
+    "Who restored the display and subsequently examined Nacre Pavilion?",
+    null,
+    null
+  ],
+  [
+    "conjunction-cross-0",
+    [
+      "Maren Dove restored Nacre Pavilion.",
+      "Ochre City examined the display."
+    ],
+    "Who restored Nacre Pavilion and subsequently examined the display?",
+    null,
+    null
+  ],
+  [
+    "dated-object-0",
+    [
+      "In 1987, Maren Dove restored Nacre Pavilion."
+    ],
+    "What did Maren Dove restore in 1987?",
+    "Nacre Pavilion",
+    [
+      0
+    ]
+  ],
+  [
+    "dated-object-wrong-0",
+    [
+      "In 1987, Maren Dove restored Nacre Pavilion."
+    ],
+    "What did Maren Dove restore in 1988?",
+    null,
+    null
+  ],
+  [
+    "money-conflict-0",
+    [
+      "Maren Dove raised $16 million.",
+      "Maren Dove raised $99 million."
+    ],
+    "How much money did Maren Dove raise?",
+    null,
+    null
+  ],
+  [
+    "money-past-0",
+    [
+      "Maren Dove raised $16 million.",
+      "Maren Dove raised $99 million."
+    ],
+    "As of sentence 1, How much money did Maren Dove raise?",
+    "$16 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-duplicate-0",
+    [
+      "Maren Dove raised $16 million.",
+      "Maren Dove raised $16 million."
+    ],
+    "How much money did Maren Dove raise?",
+    "$16 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-negation-0",
+    [
+      "Maren Dove raised $16 million.",
+      "Maren Dove did not raise $16 million."
+    ],
+    "How much money did Maren Dove raise?",
+    null,
+    null
+  ],
+  [
+    "money-quote-0",
+    [
+      "Nora said \u201cMaren Dove raised $16 million.\u201d"
+    ],
+    "According to Nora, How much money did Maren Dove raise?",
+    "$16 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-no-leak-0",
+    [
+      "Nora said \u201cMaren Dove raised $16 million.\u201d"
+    ],
+    "How much money did Maren Dove raise?",
+    null,
+    null
+  ],
+  [
+    "money-nested-0",
+    [
+      "Iris wrote \u201cNora said \u2018Maren Dove raised $16 million.\u2019\u201d"
+    ],
+    "According to Iris, according to Nora, How much money did Maren Dove raise?",
+    "$16 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-nested-no-leak-0",
+    [
+      "Iris wrote \u201cNora said \u2018Maren Dove raised $16 million.\u2019\u201d"
+    ],
+    "According to Iris, How much money did Maren Dove raise?",
+    null,
+    null
+  ],
+  [
+    "money-malformed-0",
+    [
+      "Nora said \u201cMaren Dove raised $16 million."
+    ],
+    "How much money did Maren Dove raise?",
+    null,
+    null
+  ],
+  [
+    "money-conditional-0",
+    [
+      "If the board agreed, Maren Dove raised $16 million."
+    ],
+    "How much money did Maren Dove raise?",
+    null,
+    null
+  ],
+  [
+    "money-compound-0",
+    [
+      "Maren Dove raised $16 million. Maren Dove raised $99 million."
+    ],
+    "How much money did Maren Dove raise?",
+    null,
+    null
+  ],
+  [
+    "money-reported-0",
+    [
+      "Maren Dove reportedly raised $16 million."
+    ],
+    "How much money did Maren Dove raise?",
+    null,
+    null
+  ],
+  [
+    "range-conflict-0",
+    [
+      "Maren Dove operated the facility from 1987 to 1992.",
+      "Maren Dove operated the facility from 1987 to 1996."
+    ],
+    "In what years did Maren Dove operate the facility?",
+    null,
+    null
+  ],
+  [
+    "year-1",
+    [
+      "Perrin Ash constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "year-swap-1",
+    [
+      "Perrin Ash constructed Quartz Gallery in 1998."
+    ],
+    "In which year did Quartz Gallery construct Perrin Ash?",
+    null,
+    null
+  ],
+  [
+    "year-apposition-1",
+    [
+      "Perrin Ash, formerly Rowan Harbor, constructed Quartz Gallery in March 1998."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "year-front-1",
+    [
+      "In March 1998, Perrin Ash constructed Quartz Gallery."
+    ],
+    "In which year did Perrin Ash construct Quartz Gallery?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "year-apposition-swap-1",
+    [
+      "Perrin Ash, formerly Rowan Harbor, constructed Quartz Gallery in March 1998."
+    ],
+    "In which year did Raven Court construct Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "range-1",
+    [
+      "Perrin Ash rented the facility from 1998 to 2003."
+    ],
+    "In what years did Perrin Ash rent the facility?",
+    "1998 to 2003",
+    [
+      0
+    ]
+  ],
+  [
+    "range-wrong-1",
+    [
+      "Perrin Ash rented the facility from 1998 to 2003."
+    ],
+    "In what years did Perrin Ash rent the archive?",
+    null,
+    null
+  ],
+  [
+    "passive-loc-1",
+    [
+      "Quartz Gallery was mounted in Rowan Harbor."
+    ],
+    "Where was Quartz Gallery mounted?",
+    "Rowan Harbor",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-loc-swap-1",
+    [
+      "Quartz Gallery was mounted in Rowan Harbor."
+    ],
+    "Where was Perrin Ash mounted?",
+    null,
+    null
+  ],
+  [
+    "passive-loc-time-1",
+    [
+      "Quartz Gallery was mounted in 1998."
+    ],
+    "Where was Quartz Gallery mounted?",
+    null,
+    null
+  ],
+  [
+    "street-1",
+    [
+      "Quartz Gallery was rebuilt on Rowan Street."
+    ],
+    "On what street was Quartz Gallery rebuilt?",
+    "Rowan Street",
+    [
+      0
+    ]
+  ],
+  [
+    "street-wrong-1",
+    [
+      "Quartz Gallery was rebuilt on Cedar Street."
+    ],
+    "On what street was Perrin Ash rebuilt?",
+    null,
+    null
+  ],
+  [
+    "passive-who-1",
+    [
+      "Quartz Gallery was offered to Perrin Ash."
+    ],
+    "Who was Quartz Gallery offered to?",
+    "Perrin Ash",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-who-direction-1",
+    [
+      "Quartz Gallery was offered to Perrin Ash."
+    ],
+    "Who was Perrin Ash offered to?",
+    null,
+    null
+  ],
+  [
+    "passive-what-1",
+    [
+      "Quartz Gallery was developed on a field survey."
+    ],
+    "What was Quartz Gallery developed on?",
+    "a field survey",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-what-prep-1",
+    [
+      "Quartz Gallery was developed on a field survey."
+    ],
+    "What was Quartz Gallery developed under?",
+    null,
+    null
+  ],
+  [
+    "active-what-1",
+    [
+      "Perrin Ash transported the package to Rowan Harbor."
+    ],
+    "What did Perrin Ash transport the package to?",
+    "Rowan Harbor",
+    [
+      0
+    ]
+  ],
+  [
+    "active-what-object-1",
+    [
+      "Perrin Ash transported the package to Rowan Harbor."
+    ],
+    "What did Perrin Ash transport the letter to?",
+    null,
+    null
+  ],
+  [
+    "active-who-1",
+    [
+      "Perrin Ash complained to Faye Rose."
+    ],
+    "Who did Perrin Ash complain to?",
+    "Faye Rose",
+    [
+      0
+    ]
+  ],
+  [
+    "active-who-swap-1",
+    [
+      "Perrin Ash complained to Faye Rose."
+    ],
+    "Who did Faye Rose complain to?",
+    null,
+    null
+  ],
+  [
+    "money-1",
+    [
+      "Perrin Ash received \u00a319 million."
+    ],
+    "How much money did Perrin Ash receive?",
+    "\u00a319 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-unit-1",
+    [
+      "Perrin Ash received 29 barrels."
+    ],
+    "How much money did Perrin Ash receive?",
+    null,
+    null
+  ],
+  [
+    "count-1",
+    [
+      "Perrin Ash repaired 29 panels."
+    ],
+    "How many panels did Perrin Ash repair?",
+    "29",
+    [
+      0
+    ]
+  ],
+  [
+    "count-category-1",
+    [
+      "Perrin Ash repaired 29 panels."
+    ],
+    "How many wires did Perrin Ash repair?",
+    null,
+    null
+  ],
+  [
+    "measure-1",
+    [
+      "Perrin Ash contracted by 29% between 1998 and 2003."
+    ],
+    "How much did Perrin Ash contract between 1998 and 2003?",
+    "29%",
+    [
+      0
+    ]
+  ],
+  [
+    "measure-time-1",
+    [
+      "Perrin Ash contracted by 29% between 1998 and 2003."
+    ],
+    "How much did Perrin Ash contract between 1998 and 2004?",
+    null,
+    null
+  ],
+  [
+    "superlative-1",
+    [
+      "Rowan Harbor is the largest port in Perrin Ash."
+    ],
+    "What port is the largest port in Perrin Ash?",
+    "Rowan Harbor",
+    [
+      0
+    ]
+  ],
+  [
+    "superlative-wrong-1",
+    [
+      "Rowan Harbor is the largest port in Perrin Ash."
+    ],
+    "What port is the smallest port in Perrin Ash?",
+    null,
+    null
+  ],
+  [
+    "conjunction-1",
+    [
+      "Perrin Ash designed Quartz Gallery and subsequently prepared the display."
+    ],
+    "Who designed Quartz Gallery and subsequently prepared the display?",
+    "Perrin Ash",
+    [
+      0
+    ]
+  ],
+  [
+    "conjunction-role-1",
+    [
+      "Perrin Ash designed Quartz Gallery and subsequently prepared the display."
+    ],
+    "Who designed the display and subsequently prepared Quartz Gallery?",
+    null,
+    null
+  ],
+  [
+    "conjunction-cross-1",
+    [
+      "Perrin Ash designed Quartz Gallery.",
+      "Rowan Harbor prepared the display."
+    ],
+    "Who designed Quartz Gallery and subsequently prepared the display?",
+    null,
+    null
+  ],
+  [
+    "dated-object-1",
+    [
+      "In 1998, Perrin Ash designed Quartz Gallery."
+    ],
+    "What did Perrin Ash design in 1998?",
+    "Quartz Gallery",
+    [
+      0
+    ]
+  ],
+  [
+    "dated-object-wrong-1",
+    [
+      "In 1998, Perrin Ash designed Quartz Gallery."
+    ],
+    "What did Perrin Ash design in 1999?",
+    null,
+    null
+  ],
+  [
+    "money-conflict-1",
+    [
+      "Perrin Ash raised \u00a319 million.",
+      "Perrin Ash raised $99 million."
+    ],
+    "How much money did Perrin Ash raise?",
+    null,
+    null
+  ],
+  [
+    "money-past-1",
+    [
+      "Perrin Ash raised \u00a319 million.",
+      "Perrin Ash raised $99 million."
+    ],
+    "As of sentence 1, How much money did Perrin Ash raise?",
+    "\u00a319 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-duplicate-1",
+    [
+      "Perrin Ash raised \u00a319 million.",
+      "Perrin Ash raised \u00a319 million."
+    ],
+    "How much money did Perrin Ash raise?",
+    "\u00a319 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-negation-1",
+    [
+      "Perrin Ash raised \u00a319 million.",
+      "Perrin Ash did not raise \u00a319 million."
+    ],
+    "How much money did Perrin Ash raise?",
+    null,
+    null
+  ],
+  [
+    "money-quote-1",
+    [
+      "Nora said \u201cPerrin Ash raised \u00a319 million.\u201d"
+    ],
+    "According to Nora, How much money did Perrin Ash raise?",
+    "\u00a319 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-no-leak-1",
+    [
+      "Nora said \u201cPerrin Ash raised \u00a319 million.\u201d"
+    ],
+    "How much money did Perrin Ash raise?",
+    null,
+    null
+  ],
+  [
+    "money-nested-1",
+    [
+      "Iris wrote \u201cNora said \u2018Perrin Ash raised \u00a319 million.\u2019\u201d"
+    ],
+    "According to Iris, according to Nora, How much money did Perrin Ash raise?",
+    "\u00a319 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-nested-no-leak-1",
+    [
+      "Iris wrote \u201cNora said \u2018Perrin Ash raised \u00a319 million.\u2019\u201d"
+    ],
+    "According to Iris, How much money did Perrin Ash raise?",
+    null,
+    null
+  ],
+  [
+    "money-malformed-1",
+    [
+      "Nora said \u201cPerrin Ash raised \u00a319 million."
+    ],
+    "How much money did Perrin Ash raise?",
+    null,
+    null
+  ],
+  [
+    "money-conditional-1",
+    [
+      "If the board agreed, Perrin Ash raised \u00a319 million."
+    ],
+    "How much money did Perrin Ash raise?",
+    null,
+    null
+  ],
+  [
+    "money-compound-1",
+    [
+      "Perrin Ash raised \u00a319 million. Perrin Ash raised $99 million."
+    ],
+    "How much money did Perrin Ash raise?",
+    null,
+    null
+  ],
+  [
+    "money-reported-1",
+    [
+      "Perrin Ash reportedly raised \u00a319 million."
+    ],
+    "How much money did Perrin Ash raise?",
+    null,
+    null
+  ],
+  [
+    "range-conflict-1",
+    [
+      "Perrin Ash operated the facility from 1998 to 2003.",
+      "Perrin Ash operated the facility from 1998 to 2007."
+    ],
+    "In what years did Perrin Ash operate the facility?",
+    null,
+    null
+  ],
+  [
+    "year-2",
+    [
+      "Soren Gale renovated Topaz Archive in 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "year-swap-2",
+    [
+      "Soren Gale renovated Topaz Archive in 2009."
+    ],
+    "In which year did Topaz Archive renovate Soren Gale?",
+    null,
+    null
+  ],
+  [
+    "year-apposition-2",
+    [
+      "Soren Gale, formerly Umber Village, renovated Topaz Archive in March 2009."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "year-front-2",
+    [
+      "In March 2009, Soren Gale renovated Topaz Archive."
+    ],
+    "In which year did Soren Gale renovate Topaz Archive?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "year-apposition-swap-2",
+    [
+      "Soren Gale, formerly Umber Village, renovated Topaz Archive in March 2009."
+    ],
+    "In which year did Raven Court renovate Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "range-2",
+    [
+      "Soren Gale administered the facility from 2009 to 2014."
+    ],
+    "In what years did Soren Gale administer the facility?",
+    "2009 to 2014",
+    [
+      0
+    ]
+  ],
+  [
+    "range-wrong-2",
+    [
+      "Soren Gale administered the facility from 2009 to 2014."
+    ],
+    "In what years did Soren Gale administer the archive?",
+    null,
+    null
+  ],
+  [
+    "passive-loc-2",
+    [
+      "Topaz Archive was preserved in Umber Village."
+    ],
+    "Where was Topaz Archive preserved?",
+    "Umber Village",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-loc-swap-2",
+    [
+      "Topaz Archive was preserved in Umber Village."
+    ],
+    "Where was Soren Gale preserved?",
+    null,
+    null
+  ],
+  [
+    "passive-loc-time-2",
+    [
+      "Topaz Archive was preserved in 2009."
+    ],
+    "Where was Topaz Archive preserved?",
+    null,
+    null
+  ],
+  [
+    "street-2",
+    [
+      "Topaz Archive was erected on Umber Street."
+    ],
+    "On what street was Topaz Archive erected?",
+    "Umber Street",
+    [
+      0
+    ]
+  ],
+  [
+    "street-wrong-2",
+    [
+      "Topaz Archive was erected on Cedar Street."
+    ],
+    "On what street was Soren Gale erected?",
+    null,
+    null
+  ],
+  [
+    "passive-who-2",
+    [
+      "Topaz Archive was entrusted to Soren Gale."
+    ],
+    "Who was Topaz Archive entrusted to?",
+    "Soren Gale",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-who-direction-2",
+    [
+      "Topaz Archive was entrusted to Soren Gale."
+    ],
+    "Who was Soren Gale entrusted to?",
+    null,
+    null
+  ],
+  [
+    "passive-what-2",
+    [
+      "Topaz Archive was structured on a field survey."
+    ],
+    "What was Topaz Archive structured on?",
+    "a field survey",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-what-prep-2",
+    [
+      "Topaz Archive was structured on a field survey."
+    ],
+    "What was Topaz Archive structured under?",
+    null,
+    null
+  ],
+  [
+    "active-what-2",
+    [
+      "Soren Gale carried the package to Umber Village."
+    ],
+    "What did Soren Gale carry the package to?",
+    "Umber Village",
+    [
+      0
+    ]
+  ],
+  [
+    "active-what-object-2",
+    [
+      "Soren Gale carried the package to Umber Village."
+    ],
+    "What did Soren Gale carry the letter to?",
+    null,
+    null
+  ],
+  [
+    "active-who-2",
+    [
+      "Soren Gale donated to Gina Bell."
+    ],
+    "Who did Soren Gale donate to?",
+    "Gina Bell",
+    [
+      0
+    ]
+  ],
+  [
+    "active-who-swap-2",
+    [
+      "Soren Gale donated to Gina Bell."
+    ],
+    "Who did Gina Bell donate to?",
+    null,
+    null
+  ],
+  [
+    "money-2",
+    [
+      "Soren Gale invested \u20ac23 million."
+    ],
+    "How much money did Soren Gale invest?",
+    "\u20ac23 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-unit-2",
+    [
+      "Soren Gale invested 43 barrels."
+    ],
+    "How much money did Soren Gale invest?",
+    null,
+    null
+  ],
+  [
+    "count-2",
+    [
+      "Soren Gale manufactured 43 panels."
+    ],
+    "How many panels did Soren Gale manufacture?",
+    "43",
+    [
+      0
+    ]
+  ],
+  [
+    "count-category-2",
+    [
+      "Soren Gale manufactured 43 panels."
+    ],
+    "How many wires did Soren Gale manufacture?",
+    null,
+    null
+  ],
+  [
+    "measure-2",
+    [
+      "Soren Gale declined by 43% between 2009 and 2014."
+    ],
+    "How much did Soren Gale decline between 2009 and 2014?",
+    "43%",
+    [
+      0
+    ]
+  ],
+  [
+    "measure-time-2",
+    [
+      "Soren Gale declined by 43% between 2009 and 2014."
+    ],
+    "How much did Soren Gale decline between 2009 and 2015?",
+    null,
+    null
+  ],
+  [
+    "superlative-2",
+    [
+      "Umber Village is the largest port in Soren Gale."
+    ],
+    "What port is the largest port in Soren Gale?",
+    "Umber Village",
+    [
+      0
+    ]
+  ],
+  [
+    "superlative-wrong-2",
+    [
+      "Umber Village is the largest port in Soren Gale."
+    ],
+    "What port is the smallest port in Soren Gale?",
+    null,
+    null
+  ],
+  [
+    "conjunction-2",
+    [
+      "Soren Gale composed Topaz Archive and subsequently completed the display."
+    ],
+    "Who composed Topaz Archive and subsequently completed the display?",
+    "Soren Gale",
+    [
+      0
+    ]
+  ],
+  [
+    "conjunction-role-2",
+    [
+      "Soren Gale composed Topaz Archive and subsequently completed the display."
+    ],
+    "Who composed the display and subsequently completed Topaz Archive?",
+    null,
+    null
+  ],
+  [
+    "conjunction-cross-2",
+    [
+      "Soren Gale composed Topaz Archive.",
+      "Umber Village completed the display."
+    ],
+    "Who composed Topaz Archive and subsequently completed the display?",
+    null,
+    null
+  ],
+  [
+    "dated-object-2",
+    [
+      "In 2009, Soren Gale composed Topaz Archive."
+    ],
+    "What did Soren Gale compose in 2009?",
+    "Topaz Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "dated-object-wrong-2",
+    [
+      "In 2009, Soren Gale composed Topaz Archive."
+    ],
+    "What did Soren Gale compose in 2010?",
+    null,
+    null
+  ],
+  [
+    "money-conflict-2",
+    [
+      "Soren Gale raised \u20ac23 million.",
+      "Soren Gale raised $99 million."
+    ],
+    "How much money did Soren Gale raise?",
+    null,
+    null
+  ],
+  [
+    "money-past-2",
+    [
+      "Soren Gale raised \u20ac23 million.",
+      "Soren Gale raised $99 million."
+    ],
+    "As of sentence 1, How much money did Soren Gale raise?",
+    "\u20ac23 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-duplicate-2",
+    [
+      "Soren Gale raised \u20ac23 million.",
+      "Soren Gale raised \u20ac23 million."
+    ],
+    "How much money did Soren Gale raise?",
+    "\u20ac23 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-negation-2",
+    [
+      "Soren Gale raised \u20ac23 million.",
+      "Soren Gale did not raise \u20ac23 million."
+    ],
+    "How much money did Soren Gale raise?",
+    null,
+    null
+  ],
+  [
+    "money-quote-2",
+    [
+      "Nora said \u201cSoren Gale raised \u20ac23 million.\u201d"
+    ],
+    "According to Nora, How much money did Soren Gale raise?",
+    "\u20ac23 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-no-leak-2",
+    [
+      "Nora said \u201cSoren Gale raised \u20ac23 million.\u201d"
+    ],
+    "How much money did Soren Gale raise?",
+    null,
+    null
+  ],
+  [
+    "money-nested-2",
+    [
+      "Iris wrote \u201cNora said \u2018Soren Gale raised \u20ac23 million.\u2019\u201d"
+    ],
+    "According to Iris, according to Nora, How much money did Soren Gale raise?",
+    "\u20ac23 million",
+    [
+      0
+    ]
+  ],
+  [
+    "money-nested-no-leak-2",
+    [
+      "Iris wrote \u201cNora said \u2018Soren Gale raised \u20ac23 million.\u2019\u201d"
+    ],
+    "According to Iris, How much money did Soren Gale raise?",
+    null,
+    null
+  ],
+  [
+    "money-malformed-2",
+    [
+      "Nora said \u201cSoren Gale raised \u20ac23 million."
+    ],
+    "How much money did Soren Gale raise?",
+    null,
+    null
+  ],
+  [
+    "money-conditional-2",
+    [
+      "If the board agreed, Soren Gale raised \u20ac23 million."
+    ],
+    "How much money did Soren Gale raise?",
+    null,
+    null
+  ],
+  [
+    "money-compound-2",
+    [
+      "Soren Gale raised \u20ac23 million. Soren Gale raised $99 million."
+    ],
+    "How much money did Soren Gale raise?",
+    null,
+    null
+  ],
+  [
+    "money-reported-2",
+    [
+      "Soren Gale reportedly raised \u20ac23 million."
+    ],
+    "How much money did Soren Gale raise?",
+    null,
+    null
+  ],
+  [
+    "range-conflict-2",
+    [
+      "Soren Gale operated the facility from 2009 to 2014.",
+      "Soren Gale operated the facility from 2009 to 2018."
+    ],
+    "In what years did Soren Gale operate the facility?",
+    null,
+    null
+  ]
+]

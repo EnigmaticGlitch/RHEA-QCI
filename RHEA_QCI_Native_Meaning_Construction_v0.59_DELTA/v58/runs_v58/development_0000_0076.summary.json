@@ -1,0 +1,30 @@
+{
+  "mode": "development",
+  "start": 0,
+  "stop": 76,
+  "code_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 76,
+  "families": {
+    "controlled-dev": {
+      "total": 76,
+      "correct_parent": 63,
+      "correct_v58": 73,
+      "changes": 10,
+      "gained": 10,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 24.285,
+      "p95_ms": 32.878
+    }
+  },
+  "correct_before": 63,
+  "correct_after": 73,
+  "gained": 10,
+  "lost": 0,
+  "changed": 10,
+  "new_false_positives": [],
+  "new_wrong_answers": [
+    3
+  ],
+  "peak_rss_kib": 1068728
+}

@@ -1,0 +1,19 @@
+{
+  "experimental": "same-process ABBA, warm interpreter, randomized per phase, 80 cases x4",
+  "baseline": {
+    "n": 160,
+    "mean_ms": 36.1599,
+    "median_ms": 29.0791,
+    "p95_ms": 89.0674
+  },
+  "optimized": {
+    "n": 160,
+    "mean_ms": 23.9786,
+    "median_ms": 24.9219,
+    "p95_ms": 51.3157
+  },
+  "output_mismatches": 0,
+  "peak_rss_kib": 1086256,
+  "hardware_backend": "CPU; no CUDA/Torch semantic kernels",
+  "mean_speedup_percent": 33.687
+}

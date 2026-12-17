@@ -1,0 +1,146 @@
+{
+  "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "checks": [
+    {
+      "test": "authenticated-model-reload",
+      "passed": true
+    },
+    {
+      "test": "wrong-active-model-id",
+      "passed": true
+    },
+    {
+      "test": "wrong-context",
+      "passed": true
+    },
+    {
+      "test": "wrong-purpose",
+      "passed": true
+    },
+    {
+      "test": "ciphertext-tamper",
+      "passed": true
+    },
+    {
+      "test": "wrong-key",
+      "passed": true
+    },
+    {
+      "test": "semantic-rule-id",
+      "passed": true
+    },
+    {
+      "test": "semantic-source-hash",
+      "passed": true
+    },
+    {
+      "test": "semantic-role-diversity",
+      "passed": true
+    },
+    {
+      "test": "semantic-empty-supports",
+      "passed": true
+    },
+    {
+      "test": "invalid-overlapping-grounding",
+      "passed": true
+    },
+    {
+      "test": "unlicensed-training-example",
+      "passed": true
+    },
+    {
+      "test": "rehashed-plaintext-forgery",
+      "passed": true
+    },
+    {
+      "test": "implicit-rollback",
+      "passed": true
+    },
+    {
+      "test": "stale-head",
+      "passed": true
+    },
+    {
+      "test": "native-grounded-model-extension",
+      "passed": true
+    },
+    {
+      "test": "byte-identical-explicit-rollback",
+      "passed": true
+    },
+    {
+      "test": "acquire-and-rollback-new-layout",
+      "passed": true,
+      "states": [
+        "NO_REPRESENTATION",
+        "PROOF_CANDIDATE",
+        "NO_REPRESENTATION"
+      ]
+    },
+    {
+      "test": "journal-ciphertext-tamper",
+      "passed": true
+    },
+    {
+      "test": "controller-hash-chain",
+      "passed": true
+    }
+  ],
+  "controller_steps": [
+    {
+      "scenario": "new-learned-answer",
+      "expected": "ANSWER",
+      "actual": "ANSWER",
+      "answer": "1964",
+      "citation": 0,
+      "authority": true,
+      "state_digest": "932e969e02765eb4c36d7e4751491e5cc5e948ee5609db0917cdbff32b8322c1"
+    },
+    {
+      "scenario": "correction-revocation",
+      "expected": "REVOKE",
+      "actual": "REVOKE",
+      "answer": null,
+      "citation": null,
+      "authority": false,
+      "state_digest": "d1813377e685c99da0b281a0c259666ea812e449fab5a175d2ca875c9f9b80c2"
+    },
+    {
+      "scenario": "revoked-proof-replay",
+      "expected": "REVOKE",
+      "actual": "REVOKE",
+      "answer": null,
+      "citation": null,
+      "authority": false,
+      "state_digest": "d5515ef9a91e74ea96c0edc88f748be10cc3dfc698a0e60fd4c794bb2ad9ee06"
+    },
+    {
+      "scenario": "competing-propositions",
+      "expected": "REQUEST_DISAMBIGUATION",
+      "actual": "REQUEST_DISAMBIGUATION",
+      "answer": null,
+      "citation": null,
+      "authority": false,
+      "state_digest": "8ad54655de016f5451ab12fc511fa415309a6d8bce328372529a1e4f560ed25e"
+    },
+    {
+      "scenario": "missing-evidence",
+      "expected": "REQUEST_EVIDENCE",
+      "actual": "REQUEST_EVIDENCE",
+      "answer": null,
+      "citation": null,
+      "authority": false,
+      "state_digest": "9e044939283a81cae7292abcaea202a3708666e488cc777f820bb549dbe58701"
+    }
+  ],
+  "passed": true,
+  "code_sha256": {
+    "typed_structure_v62.py": "e00744f932d3461d483868fc8c74aae507929e65835828d9a4121a2285b9a178",
+    "model_journal_v62.py": "e9402d5c93dab291e9da42ec1c7b7e7c06a427f331f754c29a6e259206c8e26f",
+    "cli_v62.py": "9e6f6d14cfeeeceabb3994c90391114e5998b1223429b773add649e0f5b6fcf3",
+    "integrity_controller_v62.py": "368aedb7f8c2a6590bf3c12d2bc117d690ae8719cd452ce3f32a5105b768e6c3"
+  },
+  "lifecycle_test_model_id": "9b04056ca11d1cceef4ce4d909ebc04c7461432d76ef024f1bb778a435b00473",
+  "lifecycle_test_model_is_selected": false
+}

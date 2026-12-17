@@ -1,0 +1,9 @@
+{
+  "fixture_sha256": "d67ced34881bbc2edacdbf39280c4acc704773d15ccc488ea627f6498fbeabae",
+  "records": 48,
+  "positive_span_checks": "passed",
+  "historical_strings_checked": 53310,
+  "exact_passage_overlap_cases": 0,
+  "exact_url_overlap_cases": 0,
+  "interpretation": "Exact string/URL disjointness only; not proof of topic or paraphrase independence."
+}

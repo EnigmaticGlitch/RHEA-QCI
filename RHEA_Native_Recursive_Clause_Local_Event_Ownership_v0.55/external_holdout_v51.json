@@ -1,0 +1,2384 @@
+[
+  {
+    "id": "5727f0b1ff5b5019007d98f2",
+    "title": "Doctor_Who",
+    "question": "In what years did Doctor Who originally show on TV?",
+    "sentences": [
+      "The show is a significant part of British popular culture, and elsewhere it has become a cult television favourite.",
+      "The show has influenced generations of British television professionals, many of whom grew up watching the series.",
+      "The programme originally ran from 1963 to 1989.",
+      "There was an unsuccessful attempt to revive regular production in 1996 with a backdoor pilot, in the form of a television film.",
+      "The programme was relaunched in 2005 by Russell T Davies, who was showrunner and head writer for the first five years of its revival, produced in-house by BBC Wales in Cardiff.",
+      "The first series of the 21st century featured Christopher Eccleston in the title role and was produced by the BBC.",
+      "Doctor Who also spawned spin-offs in multiple media, including Torchwood (2006–2011) and The Sarah Jane Adventures (2007–2011), both created by Russell T Davies; K-9 (2009–2010); and a single pilot episode of K-9 and Company (1981).",
+      "There also have been many spoofs and cultural references to the character in other media."
+    ],
+    "accepted": [
+      [
+        "1963 to 1989",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572928bf6aef051400154af4",
+    "title": "Kenya",
+    "question": "Why do these defections occur?",
+    "sentences": [
+      "Kenya won several medals during the Beijing Olympics, six gold, four silver and four bronze, making it Africa's most successful nation in the 2008 Olympics.",
+      "New athletes gained attention, such as Pamela Jelimo, the women's 800m gold medalist who went ahead to win the IAAF Golden League jackpot, and Samuel Wanjiru who won the men's marathon.",
+      "Retired Olympic and Commonwealth Games champion Kipchoge Keino helped usher in Kenya's ongoing distance dynasty in the 1970s and was followed by Commonwealth Champion Henry Rono's spectacular string of world record performances.",
+      "Lately, there has been controversy in Kenyan athletics circles, with the defection of a number of Kenyan athletes to represent other countries, chiefly Bahrain and Qatar.",
+      "The Kenyan Ministry of Sports has tried to stop the defections, but they have continued anyway, with Bernard Lagat the latest, choosing to represent the United States.",
+      "Most of these defections occur because of economic or financial factors.",
+      "Some elite Kenyan runners who cannot qualify for their country's strong national team find it easier to qualify by running for other countries.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "economic or financial factors",
+        5
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bf59523aeaaa14008c95e4",
+    "title": "Super_Bowl_50",
+    "question": "How much money did the committee raise?",
+    "sentences": [
+      "For the first time, the Super Bowl 50 Host Committee and the NFL have openly sought disabled veteran and lesbian, gay, bisexual and transgender-owned businesses in Business Connect, the Super Bowl program that provides local companies with contracting opportunities in and around the Super Bowl.",
+      "The host committee has already raised over $40 million through sponsors including Apple, Google, Yahoo!, Intel, Gap, Chevron, and Dignity Health."
+    ],
+    "accepted": [
+      [
+        "over $40 million",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57296c5c3f37b31900478380",
+    "title": "Chloroplast",
+    "question": "Where is the chloroplast polypeptide synthesized?",
+    "sentences": [
+      "After a chloroplast polypeptide is synthesized on a ribosome in the cytosol, an enzyme specific to chloroplast proteins phosphorylates, or adds a phosphate group to many (but not all) of them in their transit sequences.",
+      "Phosphorylation helps many proteins bind the polypeptide, keeping it from folding prematurely.",
+      "This is important because it prevents chloroplast proteins from assuming their active form and carrying out their chloroplast functions in the wrong place—the cytosol.",
+      "At the same time, they have to keep just enough shape so that they can be recognized by the chloroplast.",
+      "These proteins also help the polypeptide get imported into the chloroplast."
+    ],
+    "accepted": [
+      [
+        "in the cytosol",
+        0
+      ],
+      [
+        "cytosol",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56d9bc13dc89441400fdb760",
+    "title": "Super_Bowl_50",
+    "question": "Where was the ESPN Deportes Spanish version of Super Bowl 50 available?",
+    "sentences": [
+      "CBS provided digital streams of the game via CBSSports.com, and the CBS Sports apps on tablets, Windows 10, Xbox One and other digital media players (such as Chromecast and Roku).",
+      "Due to Verizon Communications exclusivity, streaming on smartphones was only provided to Verizon Wireless customers via the NFL Mobile service.",
+      "The ESPN Deportes Spanish broadcast was made available through WatchESPN."
+    ],
+    "accepted": [
+      [
+        "WatchESPN.",
+        2
+      ],
+      [
+        "through WatchESPN",
+        2
+      ],
+      [
+        "WatchESPN",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e0ecd37aa994140058e7d6",
+    "title": "Nikola_Tesla",
+    "question": "Where did the Exposition take place?",
+    "sentences": [
+      "In 1893, George Westinghouse won the bid to light the 1893 World's Columbian Exposition in Chicago with alternating current, beating out a General Electric bid by one million dollars.",
+      "This World's Fair devoted a building to electrical exhibits.",
+      "It was a key event in the history of AC power, as Westinghouse demonstrated the safety, reliability, and efficiency of a fully integrated alternating current system to the American public.",
+      "At the Columbian Exposition, under a banner announcing the \"Tesla Polyphase System\", Tesla demonstrated a series of electrical effects previously performed throughout America and Europe,:76 included using high-voltage, high-frequency alternating current to light a wireless gas-discharge lamp.:79 An observer noted:"
+    ],
+    "accepted": [
+      [
+        "Chicago",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5727623a5951b619008f8924",
+    "title": "American_Broadcasting_Company",
+    "question": "What was the resulting channel of the ARTS merger called?",
+    "sentences": [
+      "In 1983, ABC sold KXYZ to the Infinity Broadcasting Corporation.",
+      "On January 4, 1984, The New York Times reported that ABC, through its subsidiary ABC Video Enterprises, had exercised its option to purchase up to 15% (or between $25 million and $30 million) of Getty Oil's shares in ESPN, which would allow it to expand its shares at a later date.",
+      "In June 1984, ABC's executive committee approved the company's interest acquisition in ESPN, and ABC arranged with Getty Oil to obtain an 80% stake in the channel, while selling the remaining 20% to Nabisco.",
+      "That year, ABC and Hearst reached an agreement with RCA to merge ARTS and competing arts service, The Entertainment Channel, into a single cable channel called Arts & Entertainment Television (A&E); the new channel subsequently leased a separate satellite transponder, ending its sharing agreement with Nickelodeon to become a 24-hour service.",
+      "Meanwhile, ABC withdrew from the theme park business for good when it sold the Silver Springs Nature Theme Park."
+    ],
+    "accepted": [
+      [
+        "Arts & Entertainment Television (A&E)",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57276690708984140094dd02",
+    "title": "American_Broadcasting_Company",
+    "question": "What entity was Touchstone Television reorganized into in 2007?",
+    "sentences": [
+      "All of ABC's owned-and-operated stations and affiliates have had their own facilities and studios, but transverse entities have been created to produce national programming.",
+      "As a result, television series were produced by ABC Circle Films beginning in 1962 and by Touchstone Television beginning in 1985, before Touchstone was reorganized as ABC Studios in February 2007.",
+      "Since the 1950s, ABC has had two main production facilities: the ABC Television Center (now The Prospect Studios) on Prospect Avenue in Hollywood, California, shared with the operations of KABC-TV until 1999; and the ABC Television Center, East, a set of studios located throughout the New York City."
+    ],
+    "accepted": [
+      [
+        "ABC Studios",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57291beb1d04691400779053",
+    "title": "Kenya",
+    "question": "What country is the most industrially developed country in the African Great Lakes Region?",
+    "sentences": [
+      "Although Kenya is the most industrially developed country in the African Great Lakes region, manufacturing still accounts for only 14% of the GDP.",
+      "Industrial activity, concentrated around the three largest urban centres, Nairobi, Mombasa and Kisumu, is dominated by food-processing industries such as grain milling, beer production, and sugarcane crushing, and the fabrication of consumer goods, e.g., vehicles from kits.",
+      "There is a cement production industry.[citation needed] Kenya has an oil refinery that processes imported crude petroleum into petroleum products, mainly for the domestic market.",
+      "In addition, a substantial and expanding informal sector commonly referred to as Jua Kali engages in small-scale manufacturing of household goods, motor-vehicle parts, and farm implements.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "Kenya",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bec98e3aeaaa14008c9459",
+    "title": "Super_Bowl_50",
+    "question": "Who picked off Cam Newton and subsequently fumbled the ball?",
+    "sentences": [
+      "The Panthers seemed primed to score on their opening drive of the second half when Newton completed a 45-yard pass to Ted Ginn Jr. on the Denver 35-yard line on their second offensive play.",
+      "But the Broncos defense halted the drive on the 26-yard line, and it ended with no points when Graham Gano hit the uprights on a 44-yard field goal attempt.",
+      "After the miss, Manning completed a pair of passes to Emmanuel Sanders for gains of 25 and 22 yards, setting up McManus' 33-yard field goal that gave the Broncos a 16–7 lead.",
+      "Carolina got off to another strong start after the kickoff, with Newton completing a 42-yard pass to Corey Brown.",
+      "But once again they came up empty, this time as a result of a Newton pass that bounced off the hands of Ginn and was intercepted by safety T.",
+      "J.",
+      "Ward.",
+      "Ward fumbled the ball during the return, but Trevathan recovered it to enable Denver to keep possession."
+    ],
+    "accepted": [
+      [
+        "Ward",
+        6
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57269e8a5951b619008f77f7",
+    "title": "Genghis_Khan",
+    "question": "In which regions in particular did Genghis Khan's armies massacre civilians?",
+    "sentences": [
+      "He came to power by uniting many of the nomadic tribes of Northeast Asia.",
+      "After founding the Mongol Empire and being proclaimed \"Genghis Khan\", he started the Mongol invasions that resulted in the conquest of most of Eurasia.",
+      "These included raids or invasions of the Qara Khitai, Caucasus, Khwarezmid Empire, Western Xia and Jin dynasties.",
+      "These campaigns were often accompanied by wholesale massacres of the civilian populations – especially in the Khwarezmian and Xia controlled lands.",
+      "By the end of his life, the Mongol Empire occupied a substantial portion of Central Asia and China."
+    ],
+    "accepted": [
+      [
+        "Khwarezmian and Xia controlled lands",
+        3
+      ],
+      [
+        "Qara Khitai, Caucasus, Khwarezmid Empire, Western Xia and Jin dynasties",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56d9b43edc89441400fdb701",
+    "title": "Super_Bowl_50",
+    "question": "Who may have been called upon to fund the festival associated with the Super Bowl in Santa Clara?",
+    "sentences": [
+      "In addition, there are $2 million worth of other ancillary events, including a week-long event at the Santa Clara Convention Center, a beer, wine and food festival at Bellomy Field at Santa Clara University, and a pep rally.",
+      "A professional fundraiser will aid in finding business sponsors and individual donors, but still may need the city council to help fund the event.",
+      "Additional funding will be provided by the city council, which has announced plans to set aside seed funding for the event."
+    ],
+    "accepted": [
+      [
+        "city council",
+        1
+      ],
+      [
+        "the city council",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e7770037bdd419002c3fe0",
+    "title": "Teacher",
+    "question": "How much does a Probationer earn, initially?",
+    "sentences": [
+      "For the salary year beginning April 2008, unpromoted teachers in Scotland earned from £20,427 for a Probationer, up to £32,583 after 6 years teaching, but could then go on to earn up to £39,942 as they complete the modules to earn Chartered Teacher Status (requiring at least 6 years at up to two modules per year.) Promotion to Principal Teacher positions attracts a salary of between £34,566 and £44,616; Deputy Head, and Head teachers earn from £40,290 to £78,642.",
+      "Teachers in Scotland can be registered members of trade unions with the main ones being the Educational Institute of Scotland and the Scottish Secondary Teachers' Association."
+    ],
+    "accepted": [
+      [
+        "20,427",
+        0
+      ],
+      [
+        "£20,427",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bf49993aeaaa14008c95b6",
+    "title": "Super_Bowl_50",
+    "question": "What was the name of the hotel the Panthers chose to stay in during Super Bowl 50?",
+    "sentences": [
+      "The Panthers used the San Jose State practice facility and stayed at the San Jose Marriott.",
+      "The Broncos practiced at Stanford University and stayed at the Santa Clara Marriott."
+    ],
+    "accepted": [
+      [
+        "Santa Clara Marriott",
+        1
+      ],
+      [
+        "the San Jose Marriott",
+        0
+      ],
+      [
+        "Marriott",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726ef12dd62a815002e95a1",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "To which year is the Becket Casket dated?",
+    "sentences": [
+      "One of the rarest items in the collection is the 58 cm high Gloucester Candlestick, dated to c1110, made from gilt bronze; with highly elaborate and intricate intertwining branches containing small figures and inscriptions, it is a tour de force of bronze casting.",
+      "Also of importance is the Becket Casket dated c1180 to contain relics of St Thomas Becket, made from gilt copper, with enamelled scenes of the saint's martyrdom.",
+      "Another highlight is the 1351 Reichenau Crozier.",
+      "The Burghley Nef, a salt-cellar, French, dated 1527–28, uses a nautilus shell to form the hull of a vessel, which rests on the tail of a parcelgilt mermaid, who rests on a hexagonal gilt plinth on six claw-and-ball feet.",
+      "Both masts have main and top-sails, and battlemented fighting-tops are made from gold.",
+      "These items are displayed in the new Medieval & Renaissance galleries."
+    ],
+    "accepted": [
+      [
+        "c1180",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f80143aef2371900625d6b",
+    "title": "Martin_Luther",
+    "question": "What church money collector said that the sould would spring from purgatory through monetary donations?",
+    "sentences": [
+      "Luther objected to a saying attributed to Johann Tetzel that \"As soon as the coin in the coffer rings, the soul from purgatory (also attested as 'into heaven') springs.\""
+    ],
+    "accepted": [
+      [
+        "Johann Tetzel",
+        0
+      ],
+      [
+        "Tetzel",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f8225ea6d7ea1400e173f2",
+    "title": "Martin_Luther",
+    "question": "When did Luther appeared before the Diet of Worms?",
+    "sentences": [
+      "The enforcement of the ban on the 95 Theses fell to the secular authorities.",
+      "On 18 April 1521, Luther appeared as ordered before the Diet of Worms.",
+      "This was a general assembly of the estates of the Holy Roman Empire that took place in Worms, a town on the Rhine.",
+      "It was conducted from 28 January to 25 May 1521, with Emperor Charles V presiding.",
+      "Prince Frederick III, Elector of Saxony, obtained a safe conduct for Luther to and from the meeting."
+    ],
+    "accepted": [
+      [
+        "18 April 1521",
+        1
+      ],
+      [
+        "1521",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5729544c3f37b31900478258",
+    "title": "Chloroplast",
+    "question": "What influences chloroplasts' behavior?",
+    "sentences": [
+      "Chloroplasts are highly dynamic—they circulate and are moved around within plant cells, and occasionally pinch in two to reproduce.",
+      "Their behavior is strongly influenced by environmental factors like light color and intensity.",
+      "Chloroplasts, like mitochondria, contain their own DNA, which is thought to be inherited from their ancestor—a photosynthetic cyanobacterium that was engulfed by an early eukaryotic cell.",
+      "Chloroplasts cannot be made by the plant cell and must be inherited by each daughter cell during cell division."
+    ],
+    "accepted": [
+      [
+        "environmental factors like light color and intensity",
+        1
+      ],
+      [
+        "environmental factors",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56bf3fd53aeaaa14008c9591",
+    "title": "Super_Bowl_50",
+    "question": "What team was the winner of Super Bowl XXXIII?",
+    "sentences": [
+      "Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls.",
+      "He is also the oldest quarterback ever to play in a Super Bowl at age 39.",
+      "The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager."
+    ],
+    "accepted": [
+      [
+        "Broncos",
+        2
+      ],
+      [
+        "the Broncos",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5730982f396df919000961e3",
+    "title": "United_Methodist_Church",
+    "question": "What is the United Methodist Church?",
+    "sentences": [
+      "The United Methodist Church (UMC) is a mainline Protestant Methodist denomination.",
+      "In the 19th century its main predecessor was a leader in Evangelicalism.",
+      "Founded in 1968 by the union of the Methodist Church (USA) and the Evangelical United Brethren Church, the UMC traces its roots back to the revival movement of John and Charles Wesley in England as well as the Great Awakening in the United States.",
+      "As such, the church's theological orientation is decidedly Wesleyan.",
+      "It embraces both liturgical and evangelical elements."
+    ],
+    "accepted": [
+      [
+        "mainline Protestant Methodist denomination",
+        0
+      ],
+      [
+        "is a mainline Protestant Methodist denomination",
+        0
+      ],
+      [
+        "a mainline Protestant Methodist denomination",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572914441d04691400779029",
+    "title": "Kenya",
+    "question": "Who warned of the potential impact?",
+    "sentences": [
+      "In December 2014, President Uhuru Kenyatta signed a Security Laws Amendment Bill, which supporters of the law suggested was necessary to guard against armed groups.",
+      "Opposition politicians, human rights groups, and nine Western countries criticised the security bill, arguing that it infringed on democratic freedoms.",
+      "The governments of the United States, Britain, Germany and France also collectively issued a press statement cautioning about the law's potential impact.",
+      "Through the Jubillee Coalition, the Bill was later passed on 19 December in the National Assembly under acrimonious circumstances."
+    ],
+    "accepted": [
+      [
+        "of the United States, Britain, Germany and France",
+        2
+      ],
+      [
+        "governments",
+        2
+      ],
+      [
+        "governments of the United States, Britain, Germany and France",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572909ebaf94a219006a9fc8",
+    "title": "Kenya",
+    "question": "Who is in control of legislative power?",
+    "sentences": [
+      "Kenya is a presidential representative democratic republic.",
+      "The President is both the head of state and head of government, and of a multi-party system.",
+      "Executive power is exercised by the government.",
+      "Legislative power is vested in both the government and the National Assembly and the Senate.",
+      "The Judiciary is independent of the executive and the legislature.",
+      "There was growing concern especially during former president Daniel arap Moi's tenure that the executive was increasingly meddling with the affairs of the judiciary.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "both the government and the National Assembly and the Senate",
+        3
+      ],
+      [
+        "government and the National Assembly and the Senate",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f87392aef2371900626099",
+    "title": "Martin_Luther",
+    "question": "When did Luther write Wir glauben all an einen Gott?",
+    "sentences": [
+      "Luther's 1524 creedal hymn \"Wir glauben all an einen Gott\" (\"We All Believe in One True God\") is a three-stanza confession of faith prefiguring Luther's 1529 three-part explanation of the Apostles' Creed in the Small Catechism.",
+      "Luther's hymn, adapted and expanded from an earlier German creedal hymn, gained widespread use in vernacular Lutheran liturgies as early as 1525.",
+      "Sixteenth-century Lutheran hymnals also included \"Wir glauben all\" among the catechetical hymns, although 18th-century hymnals tended to label the hymn as Trinitarian rather than catechetical, and 20th-century Lutherans rarely use the hymn because of the perceived difficulty of its tune."
+    ],
+    "accepted": [
+      [
+        "1524",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e7667e37bdd419002c3f49",
+    "title": "Teacher",
+    "question": "What is the second aspect of teacher enthusiasm?",
+    "sentences": [
+      "The way a teacher promotes the course they are teaching, the more the student will get out of the subject matter.",
+      "The three most important aspects of teacher enthusiasm are enthusiasm about teaching, enthusiasm about the students, and enthusiasm about the subject matter.",
+      "A teacher must enjoy teaching.",
+      "If they do not enjoy what they are doing, the students will be able to tell.",
+      "They also must enjoy being around their students.",
+      "A teacher who cares for their students is going to help that individual succeed in their life in the future.",
+      "The teacher also needs to be enthusiastic about the subject matter they are teaching.",
+      "For example, a teacher talking about chemistry needs to enjoy the art of chemistry and show that to their students.",
+      "A spark in the teacher may create a spark of excitement in the student as well.",
+      "An enthusiastic teacher has the ability to be very influential in the young students life."
+    ],
+    "accepted": [
+      [
+        "enthusiasm about the students",
+        1
+      ],
+      [
+        "students",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f7f15aa6d7ea1400e172ec",
+    "title": "Martin_Luther",
+    "question": "Who asked Luther to teach theology at the University of Wittenberg?",
+    "sentences": [
+      "In 1507, he was ordained to the priesthood, and in 1508, von Staupitz, first dean of the newly founded University of Wittenberg, sent for Luther, to teach theology.",
+      "He received a bachelor's degree in Biblical studies on 9 March 1508, and another bachelor's degree in the Sentences by Peter Lombard in 1509."
+    ],
+    "accepted": [
+      [
+        "von Staupitz",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56dfb0c8231d4119001abc87",
+    "title": "Nikola_Tesla",
+    "question": "Where did Tesla begin working in 1884?",
+    "sentences": [
+      "In 1882, Tesla began working for the Continental Edison Company in France, designing and making improvements to electrical equipment.",
+      "In June 1884, he relocated to New York City:57–60 where he was hired by Thomas Edison to work at his Edison Machine Works on Manhattan's lower east side.",
+      "Tesla's work for Edison began with simple electrical engineering and quickly progressed to solving more difficult problems."
+    ],
+    "accepted": [
+      [
+        "Edison Machine Works",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572754b5dd62a815002e9b45",
+    "title": "American_Broadcasting_Company",
+    "question": "What was ABC's logo based on after the ABC-UPT merger was finalized?",
+    "sentences": [
+      "The ABC logo has evolved many times since the network's creation in 1943.",
+      "The network's first logo, introduced in 1946, consisted of a television screen containing the letters \"T\" and \"V\", with a vertical ABC microphone in the center, referencing the network's roots in radio.",
+      "When the ABC-UPT merger was finalized in 1953, the network introduced a new logo based on the seal of the Federal Communications Commission, with the letters \"ABC\" enclosed in a circular shield surmounted by the bald eagle.",
+      "In 1957, just before the television network began its first color broadcasts, the ABC logo consisted of a tiny lowercase \"abc\" in the center of a large lowercase letter a, a design known as the \"ABC Circle A\"."
+    ],
+    "accepted": [
+      [
+        "the seal of the Federal Communications Commission",
+        2
+      ],
+      [
+        "1953",
+        2
+      ],
+      [
+        "\"ABC\" enclosed in a circular shield surmounted by the bald eagle",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f8ae099e9bad19000a02ef",
+    "title": "Martin_Luther",
+    "question": "What did Luther try to do for the Jews?",
+    "sentences": [
+      "Luther wrote about the Jews throughout his career, though only a few of his works dealt with them directly.",
+      "Luther rarely encountered Jews during his life, but his attitudes reflected a theological and cultural tradition which saw Jews as a rejected people guilty of the murder of Christ, and he lived within a local community that had expelled Jews some ninety years earlier.",
+      "He considered the Jews blasphemers and liars because they rejected the divinity of Jesus, whereas Christians believed Jesus was the Messiah.",
+      "But Luther believed that all human beings who set themselves against God were equally guilty.",
+      "As early as 1516, he wrote that many people \"are proud with marvelous stupidity when they call the Jews dogs, evildoers, or whatever they like, while they too, and equally, do not realize who or what they are in the sight of God\".",
+      "In 1523, Luther advised kindness toward the Jews in That Jesus Christ was Born a Jew and also aimed to convert them to Christianity.",
+      "When his efforts at conversion failed, he grew increasingly bitter toward them.",
+      "In his 2010 book Bonhoeffer: Pastor, Martyr, Prophet, Spy, Christian author Eric Metaxas claimed that Luther's attitude towards Jews \"unraveled along with his health.\""
+    ],
+    "accepted": [
+      [
+        "convert them to Christianity.",
+        5
+      ],
+      [
+        "convert",
+        5
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5728fd9b3f37b31900477f3b",
+    "title": "Kenya",
+    "question": "Who build the major port city in Kenya?",
+    "sentences": [
+      "The Swahili built Mombasa into a major port city and established trade links with other nearby city-states, as well as commercial centres in Persia, Arabia, and even India.",
+      "By the 15th-century, Portuguese voyager Duarte Barbosa claimed that \"Mombasa is a place of great traffic and has a good harbour in which there are always moored small craft of many kinds and also great ships, both of which are bound from Sofala and others which come from Cambay and Melinde and others which sail to the island of Zanzibar.\""
+    ],
+    "accepted": [
+      [
+        "The Swahili",
+        0
+      ],
+      [
+        "Swahili",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572741aaf1498d1400e8f53e",
+    "title": "American_Broadcasting_Company",
+    "question": "What was Walt Disney's brother's name?",
+    "sentences": [
+      "Walt Disney and his brother Roy contacted Goldenson at the end of 1953 for ABC to agree to finance part of the Disneyland project in exchange for producing a television program for the network.",
+      "Walt wanted ABC to invest $500,000 and accrued a guarantee of $4.5 million in additional loans, a third of the budget intended for the park.",
+      "Around 1954, ABC agreed to finance Disneyland in exchange for the right to broadcast a new Sunday night program, Disneyland, which debuted on the network on October 27, 1954 as the first of many anthology television programs that Disney would broadcast over the course of the next 50 years."
+    ],
+    "accepted": [
+      [
+        "Roy",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56f7eba8a6d7ea1400e172ce",
+    "title": "Martin_Luther",
+    "question": "What did Luther think the study of law meant?",
+    "sentences": [
+      "In accordance with his father's wishes, Luther enrolled in law school at the same university that year but dropped out almost immediately, believing that law represented uncertainty.",
+      "Luther sought assurances about life and was drawn to theology and philosophy, expressing particular interest in Aristotle, William of Ockham, and Gabriel Biel.",
+      "He was deeply influenced by two tutors, Bartholomaeus Arnoldi von Usingen and Jodocus Trutfetter, who taught him to be suspicious of even the greatest thinkers and to test everything himself by experience.",
+      "Philosophy proved to be unsatisfying, offering assurance about the use of reason but none about loving God, which to Luther was more important.",
+      "Reason could not lead men to God, he felt, and he thereafter developed a love-hate relationship with Aristotle over the latter's emphasis on reason.",
+      "For Luther, reason could be used to question men and institutions, but not God.",
+      "Human beings could learn about God only through divine revelation, he believed, and Scripture therefore became increasingly important to him."
+    ],
+    "accepted": [
+      [
+        "uncertainty",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572977fbaf94a219006aa4b0",
+    "title": "Chloroplast",
+    "question": "What can proplastids become?",
+    "sentences": [
+      "Plastid differentiation is not permanent, in fact many interconversions are possible.",
+      "Chloroplasts may be converted to chromoplasts, which are pigment-filled plastids responsible for the bright colors seen in flowers and ripe fruit.",
+      "Starch storing amyloplasts can also be converted to chromoplasts, and it is possible for proplastids to develop straight into chromoplasts.",
+      "Chromoplasts and amyloplasts can also become chloroplasts, like what happens when a carrot or a potato is illuminated.",
+      "If a plant is injured, or something else causes a plant cell to revert to a meristematic state, chloroplasts and other plastids can turn back into proplastids.",
+      "Chloroplast, amyloplast, chromoplast, proplast, etc., are not absolute states—intermediate forms are common."
+    ],
+    "accepted": [
+      [
+        "chromoplasts",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572680ac708984140094c840",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "Which department sponsors the Victoria and Albert Museum?",
+    "sentences": [
+      "The Victoria and Albert Museum (often abbreviated as the V&A), London, is the world's largest museum of decorative arts and design, housing a permanent collection of over 4.5 million objects.",
+      "It was founded in 1852 and named after Queen Victoria and Prince Albert.",
+      "The V&A is located in the Brompton district of the Royal Borough of Kensington and Chelsea, in an area that has become known as \"Albertopolis\" because of its association with Prince Albert, the Albert Memorial and the major cultural institutions with which he was associated.",
+      "These include the Natural History Museum, the Science Museum and the Royal Albert Hall.",
+      "The museum is a non-departmental public body sponsored by the Department for Culture, Media and Sport.",
+      "Like other national British museums, entrance to the museum has been free since 2001."
+    ],
+    "accepted": [
+      [
+        "Department for Culture, Media and Sport",
+        4
+      ],
+      [
+        "Department for Culture, Media and Sport.",
+        4
+      ],
+      [
+        "the Department for Culture, Media and Sport.",
+        4
+      ],
+      [
+        "the Department for Culture, Media and Sport",
+        4
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57309a6c2461fd1900a9cf00",
+    "title": "United_Methodist_Church",
+    "question": "When did Wesley appoint Thomas Coke as bishop?",
+    "sentences": [
+      "Though John Wesley originally wanted the Methodists to stay within the Church of England, the American Revolution decisively separated the Methodists in the American colonies from the life and sacraments of the Anglican Church.",
+      "In 1784, after unsuccessful attempts to have the Church of England send a bishop to start a new church in the colonies, Wesley decisively appointed fellow priest Thomas Coke as superintendent (bishop) to organize a separate Methodist Society.",
+      "Together with Coke, Wesley sent a revision of the Anglican Prayerbook and the Articles of Religion which were received and adopted by the Baltimore Christmas Conference of 1784, officially establishing the Methodist Episcopal Church.",
+      "The conference was held at the Lovely Lane Methodist Church, considered the Mother Church of American Methodism."
+    ],
+    "accepted": [
+      [
+        "1784",
+        1
+      ],
+      [
+        "In 1784",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5725e6f6ec44d21400f3d72c",
+    "title": "Apollo_program",
+    "question": "What was redesigned during the Apollo program being grounded during 1970?",
+    "sentences": [
+      "The success of the first two landings allowed the remaining missions to be crewed with a single veteran as Commander, with two rookies.",
+      "Apollo 13 launched Lovell, Jack Swigert, and Fred Haise in April 1970, headed for the Fra Mauro formation.",
+      "But two days out, a liquid oxygen tank exploded, disabling the Service Module and forcing the crew to use the LM as a \"life boat\" to return to Earth.",
+      "Another NASA review board was convened to determine the cause, which turned out to be a combination of damage of the tank in the factory, and a subcontractor not making a tank component according to updated design specifications.",
+      "Apollo was grounded again, for the remainder of 1970 while the oxygen tank was redesigned and an extra one was added."
+    ],
+    "accepted": [
+      [
+        "oxygen tank",
+        4
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726c7a85951b619008f7ddf",
+    "title": "Genghis_Khan",
+    "question": "Which residents of Bukhara were spared and sent back to Mongolia?",
+    "sentences": [
+      "The city of Bukhara was not heavily fortified, with a moat and a single wall, and the citadel typical of Khwarezmi cities.",
+      "The city leaders opened the gates to the Mongols, though a unit of Turkish defenders held the city's citadel for another twelve days.",
+      "Survivors from the citadel were executed, artisans and craftsmen were sent back to Mongolia, young men who had not fought were drafted into the Mongolian army and the rest of the population was sent into slavery.",
+      "As the Mongol soldiers looted the city, a fire broke out, razing most of the city to the ground.",
+      "Genghis Khan had the city's surviving population assemble in the main mosque of the town, where he declared that he was the flail of God, sent to punish them for their sins."
+    ],
+    "accepted": [
+      [
+        "artisans and craftsmen",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5727780a5951b619008f8a9e",
+    "title": "American_Broadcasting_Company",
+    "question": "How much did advertising revenue increase for ABC between 1953 and 1958?",
+    "sentences": [
+      "It was not until the late 1950s that the ABC network became a serious contender to NBC and CBS, and this was in large part due to the diverse range of programming that met the expectations of the public, such as westerns and detective series.",
+      "Despite an almost 500% increase in advertising revenues between 1953 and 1958, the network only had a national reach of between 10% and 18% of the total U.S. population, as it still had relatively fewer affiliates than NBC and CBS.",
+      "In 1957, ABC Entertainment president Ollie Treiz discovered that the locally produced variety show Bandstand had pulled very strong ratings in the Philadelphia market on WFIL-TV; Treiz ultimately negotiated a deal to take the show national, under the revised title American Bandstand; the show quickly became a social phenomenon by presenting new musical talent and dances to America's youth and helped make a star out of its host, Dick Clark."
+    ],
+    "accepted": [
+      [
+        "500%",
+        1
+      ],
+      [
+        "almost 500%",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5730b9dc8ab72b1400f9c70e",
+    "title": "United_Methodist_Church",
+    "question": "The UMC maintains that war is incompatible with what?",
+    "sentences": [
+      "The United Methodist Church maintains that war is incompatible with Christ's message and teachings.",
+      "Therefore, the Church rejects war as an instrument of national foreign policy, to be employed only as a last resort in the prevention of such evils as genocide, brutal suppression of human rights, and unprovoked international aggression.",
+      "It insists that the first moral duty of all nations is to resolve by peaceful means every dispute that arises between or among them; that human values must outweigh military claims as governments determine their priorities; that the militarization of society must be challenged and stopped; that the manufacture, sale, and deployment of armaments must be reduced and controlled; and that the production, possession, or use of nuclear weapons be condemned.",
+      "Consequently, the United Methodist Church endorses general and complete disarmament under strict and effective international control."
+    ],
+    "accepted": [
+      [
+        "Christ's message and teachings",
+        0
+      ],
+      [
+        "is incompatible with Christ's message and teachings.",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572922206aef051400154a8a",
+    "title": "Kenya",
+    "question": "What is the main religion in Kenya?",
+    "sentences": [
+      "The vast majority of Kenyans are Christian (83%), with 47.7% regarding themselves as Protestant and 23.5% as Roman Catholic of the Latin Rite.",
+      "The Presbyterian Church of East Africa has 3 million followers in Kenya and the surrounding countries.",
+      "There are smaller conservative Reformed churches, the Africa Evangelical Presbyterian Church, the Independent Presbyterian Church in Kenya, and the Reformed Church of East Africa.",
+      "621,200 of Kenyans are Orthodox Christians.",
+      "Notably, Kenya has the highest number of Quakers in the world, with around 133,000 members.",
+      "The only Jewish synagogue in the country is located in the capital, Nairobi."
+    ],
+    "accepted": [
+      [
+        "Christian",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56dfa2c54a1a83140091ebf5",
+    "title": "Nikola_Tesla",
+    "question": "What did Tesla's father originally want him to do?",
+    "sentences": [
+      "In 1873, Tesla returned to his birthtown, Smiljan.",
+      "Shortly after he arrived, Tesla contracted cholera; he was bedridden for nine months and was near death multiple times.",
+      "Tesla's father, in a moment of despair, promised to send him to the best engineering school if he recovered from the illness (his father had originally wanted him to enter the priesthood)."
+    ],
+    "accepted": [
+      [
+        "enter the priesthood",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e775ec00c9c71400d7715d",
+    "title": "Teacher",
+    "question": "What is considered an all graduate profession in Scotland?",
+    "sentences": [
+      "In Scotland, anyone wishing to teach must be registered with the General Teaching Council for Scotland (GTCS).",
+      "Teaching in Scotland is an all graduate profession and the normal route for graduates wishing to teach is to complete a programme of Initial Teacher Education (ITE) at one of the seven Scottish Universities who offer these courses.",
+      "Once successfully completed, \"Provisional Registration\" is given by the GTCS which is raised to \"Full Registration\" status after a year if there is sufficient evidence to show that the \"Standard for Full Registration\" has been met."
+    ],
+    "accepted": [
+      [
+        "Teaching",
+        0
+      ],
+      [
+        "Teaching",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57270541dd62a815002e97cb",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "What do the Devonshire Hunting Tapestries depict?",
+    "sentences": [
+      "The tapestry collection includes a fragment of the Cloth of St Gereon, the oldest known surviving European tapestry.",
+      "A highlight of the collection is the four Devonshire Hunting Tapestries, very rare 15th-century tapestries, woven in the Netherlands, depicting the hunting of various animals; not just their age but their size make these unique.",
+      "Both of the major English centres of tapestry weaving of the 16th and 17th centuries respectively, Sheldon & Mortlake are represented in the collection by several examples.",
+      "Also included are tapestries from John Vanderbank's workshop which was the leading English tapestry manufactory in the late 17th century and early 18th century.",
+      "Some of the finest tapestries are examples from the Gobelins workshop, including a set of 'Jason and the Argonauts' dating from the 1750s.",
+      "Other continental centres of tapestry weaving with work in the collection include Brussels, Tournai, Beauvais, Strasbourg and Florence."
+    ],
+    "accepted": [
+      [
+        "hunting of various animals",
+        1
+      ],
+      [
+        "the hunting of various animals",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57283a392ca10214002da119",
+    "title": "Doctor_Who",
+    "question": "Who holds the record for largest simulcast of a TV drama?",
+    "sentences": [
+      "In 2013, the Peabody Awards honoured Doctor Who with an Institutional Peabody \"for evolving with technology and the times like nothing else in the known television universe.\" The programme is listed in Guinness World Records as the longest-running science fiction television show in the world, the \"most successful\" science fiction series of all time—based on its over-all broadcast ratings, DVD and book sales, and iTunes traffic— and for the largest ever simulcast of a TV drama with its 50th anniversary special.",
+      "During its original run, it was recognised for its imaginative stories, creative low-budget special effects, and pioneering use of electronic music (originally produced by the BBC Radiophonic Workshop)."
+    ],
+    "accepted": [
+      [
+        "Doctor Who",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e0ef90231d4119001ac469",
+    "title": "Nikola_Tesla",
+    "question": "What did Tesla patent in 1891?",
+    "sentences": [
+      "On 30 July 1891, at the age of 35, Tesla became a naturalized citizen of the United States, and established his South Fifth Avenue laboratory, and later another at 46 E.",
+      "Houston Street, in New York.",
+      "He lit electric lamps wirelessly at both locations, demonstrating the potential of wireless power transmission.",
+      "In the same year, he patented the Tesla coil."
+    ],
+    "accepted": [
+      [
+        "the Tesla coil.",
+        3
+      ],
+      [
+        "the Tesla coil",
+        3
+      ],
+      [
+        "Tesla coil",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57267f695951b619008f74c1",
+    "title": "Newcastle_upon_Tyne",
+    "question": "On what street was the Theatre Royal's replacement built?",
+    "sentences": [
+      "The city has a proud history of theatre.",
+      "Stephen Kemble of the famous Kemble family successfully managed the original Theatre Royal, Newcastle for fifteen years (1791–1806).",
+      "He brought members of his famous acting family such as Sarah Siddons and John Kemble out of London to Newcastle.",
+      "Stephen Kemble guided the theatre through many celebrated seasons.",
+      "The original Theatre Royal in Newcastle was opened on 21 January 1788 and was located on Mosley Street.",
+      "It was demolished to make way for Grey Street, where its replacement was built."
+    ],
+    "accepted": [
+      [
+        "Grey Street",
+        5
+      ],
+      [
+        "Mosley Street",
+        4
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e124f1cd28a01900c67650",
+    "title": "Nikola_Tesla",
+    "question": "What type of religious behavior was Tesla against?",
+    "sentences": [
+      "Tesla was raised an Orthodox Christian.",
+      "Later in his life, he did not consider himself to be a \"believer in the orthodox sense,\" and opposed religious fanaticism.",
+      "Despite this, he had a profound respect for both Buddhism and Christianity."
+    ],
+    "accepted": [
+      [
+        "fanaticism",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572774cf5951b619008f8a53",
+    "title": "American_Broadcasting_Company",
+    "question": "After the Capital Cities - ABC merger, Frederick Pierce was named to what position?",
+    "sentences": [
+      "The merger between ABC and Capital Cities received federal approval on September 5, 1985.",
+      "After the ABC/Capital Cities merger was finalized on January 3, 1986, the combined company – which became known as Capital Cities/ABC, Inc. – added four television stations (WPVI-TV/Philadelphia, KTRK-TV/Houston, KFSN-TV/Fresno and WTVD/Raleigh) and several radio stations to ABC's broadcasting portfolio, and also included Fairchild Publications and four newspapers (including The Kansas City Star and Fort Worth Star-Telegram).",
+      "It also initiated several changes in its management: Frederick S.",
+      "Pierce was named president of ABC's broadcasting division; Michael P.",
+      "Millardi became vice president of ABC Broadcasting, and president of ABC Owned Stations and ABC Video Enterprises; John B.",
+      "Sias was appointed president of the ABC Television Network; Brandon Stoddard became president of ABC Entertainment (a position to which he had been appointed in November 1985); and Roone Arledge became president of ABC News and ABC Sports.",
+      "In February 1986, Thomas S.",
+      "Murphy, who had been serving as CEO of Capital Cities since 1964, was appointed chairman and CEO emeritus of ABC.",
+      "Jim Duffy stepped down as ABC Television president for a management position at ABC Communications, a subsidiary that specialized in community service programming, including shows related to literary education."
+    ],
+    "accepted": [
+      [
+        "president of ABC's broadcasting division",
+        3
+      ],
+      [
+        "president",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726b6e05951b619008f7b9c",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "Which architect, famous for designing London's St. Paul Cathedral, is represented in the RIBA collection?",
+    "sentences": [
+      "Not only are all the major British architects of the last four hundred years represented, but many European (especially Italian) and American architects' drawings are held in the collection.",
+      "The RIBA's holdings of over 330 drawings by Andrea Palladio are the largest in the world, other Europeans well represented are Jacques Gentilhatre and Antonio Visentini.",
+      "British architects whose drawings, and in some cases models of their buildings, in the collection, include: Inigo Jones, Sir Christopher Wren, Sir John Vanbrugh, Nicholas Hawksmoor, William Kent, James Gibbs, Robert Adam, Sir William Chambers, James Wyatt, Henry Holland, John Nash, Sir John Soane, Sir Charles Barry, Charles Robert Cockerell, Augustus Welby Northmore Pugin, Sir George Gilbert Scott, John Loughborough Pearson, George Edmund Street, Richard Norman Shaw, Alfred Waterhouse, Sir Edwin Lutyens, Charles Rennie Mackintosh, Charles Holden, Frank Hoar, Lord Richard Rogers, Lord Norman Foster, Sir Nicholas Grimshaw, Zaha Hadid and Alick Horsnell."
+    ],
+    "accepted": [
+      [
+        "Sir Christopher Wren",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57270817708984140094d8c8",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "In which year did the V&A Theatre & Performance galleries open?",
+    "sentences": [
+      "The V&A Theatre & Performance galleries, formerly the Theatre Museum, opened in March 2009.",
+      "The collections are stored by the V&A, and are available for research, exhibitions and other shows.",
+      "They hold the UK's biggest national collection of material about live performance in the UK since Shakespeare's day, covering drama, dance, musical theatre, circus, music hall, rock and pop, and most other forms of live entertainment.",
+      "Types of items displayed include costumes, set models, wigs, prompt books, and posters."
+    ],
+    "accepted": [
+      [
+        "2009",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e74d1f00c9c71400d76f6f",
+    "title": "Teacher",
+    "question": "What would type of activities would require a teacher to take on a supervisor role?",
+    "sentences": [
+      "A teacher's professional duties may extend beyond formal teaching.",
+      "Outside of the classroom teachers may accompany students on field trips, supervise study halls, help with the organization of school functions, and serve as supervisors for extracurricular activities.",
+      "In some education systems, teachers may have responsibility for student discipline."
+    ],
+    "accepted": [
+      [
+        "extracurricular",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "57281cb22ca10214002d9e22",
+    "title": "Doctor_Who",
+    "question": "When was the soundtrack for series 5 released?",
+    "sentences": [
+      "Six soundtrack releases have been released since 2005.",
+      "The first featured tracks from the first two series, the second and third featured music from the third and fourth series respectively.",
+      "The fourth was released on 4 October 2010 as a two disc special edition and contained music from the 2008–2010 specials (The Next Doctor to End of Time Part 2).",
+      "The soundtrack for Series 5 was released on 8 November 2010.",
+      "In February 2011, a soundtrack was released for the 2010 Christmas special: \"A Christmas Carol\", and in December 2011 the soundtrack for Series 6 was released, both by Silva Screen Records."
+    ],
+    "accepted": [
+      [
+        "8 November 2010",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5726938af1498d1400e8e446",
+    "title": "European_Union_law",
+    "question": "Which entity has a monopoly on initiating legislation?",
+    "sentences": [
+      "While the Commission has a monopoly on initiating legislation, the European Parliament and the Council of the European Union have powers of amendment and veto during the legislative process.",
+      "According to the Treaty on European Union articles 9 and 10, the EU observes \"the principle of equality of its citizens\" and is meant to be founded on \"representative democracy\".",
+      "In practice, equality and democracy are deficient because the elected representatives in the Parliament cannot initiate legislation against the Commission's wishes, citizens of smallest countries have ten times the voting weight in Parliament as citizens of the largest countries, and \"qualified majorities\" or consensus of the Council are required to legislate.",
+      "The justification for this \"democratic deficit\" under the Treaties is usually thought to be that completion integration of the European economy and political institutions required the technical coordination of experts, while popular understanding of the EU developed and nationalist sentiments declined post-war.",
+      "Over time, this has meant the Parliament gradually assumed more voice: from being an unelected assembly, to its first direct elections in 1979, to having increasingly more rights in the legislative process.",
+      "Citizens' rights are therefore limited compared to the democratic polities within all European member states: under TEU article 11 citizens and associations have the rights such as publicising their views and submit an initiative that must be considered by the Commission with one million signatures.",
+      "TFEU article 227 contains a further right for citizens to petition the Parliament on issues which affect them.",
+      "Parliament elections, take place every five years, and votes for Members of the European Parliament in member states must be organised by proportional representation or a single transferable vote.",
+      "There are 750 MEPs and their numbers are \"degressively proportional\" according to member state size.",
+      "This means - although the Council is meant to be the body representing member states - in the Parliament citizens of smaller member states have more voice than citizens in larger member states.",
+      "MEPs divide, as they do in national Parliaments, along political party lines: the conservative European People's Party is currently the largest, and the Party of European Socialists leads the opposition.",
+      "Parties do not receive public funds from the EU, as the Court of Justice held in Parti écologiste \"Les Verts\" v Parliament that this was entirely an issue to be regulated by the member states.",
+      "The Parliament's powers include calling inquiries into maladministration or appoint an Ombudsman pending any court proceedings.",
+      "It can require the Commission respond to questions and by a two-thirds majority can censure the whole Commission (as happened to the Santer Commission in 1999).",
+      "In some cases, the Parliament has explicit consultation rights, which the Commission must genuinely follow.",
+      "However its role participation in the legislative process still remains limited because no member can actually or pass legislation without the Commission and Council, meaning power (\"kratia\") is not in the hands of directly elected representatives of the people (\"demos\"): in the EU it is not yet true that \"the administration is in the hands of the many and not of the few.\""
+    ],
+    "accepted": [
+      [
+        "the Commission",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e100b6cd28a01900c67404",
+    "title": "Nikola_Tesla",
+    "question": "What did Astor expect the money be used for?",
+    "sentences": [
+      "In 1899, John Jacob Astor IV invested $100,000 for Tesla to further develop and produce a new lighting system.",
+      "Instead, Tesla used the money to fund his Colorado Springs experiments."
+    ],
+    "accepted": [
+      [
+        "for Tesla to further develop and produce a new lighting system",
+        0
+      ],
+      [
+        "a new lighting system",
+        0
+      ],
+      [
+        "develop and produce a new lighting system",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5728177f2ca10214002d9db1",
+    "title": "Doctor_Who",
+    "question": "Who created the theme used in 1986?",
+    "sentences": [
+      "A different arrangement was recorded by Peter Howell for season 18 (1980), which was in turn replaced by Dominic Glynn's arrangement for the season-long serial The Trial of a Time Lord in season 23 (1986).",
+      "Keff McCulloch provided the new arrangement for the Seventh Doctor's era which lasted from season 24 (1987) until the series' suspension in 1989.",
+      "American composer John Debney created a new arrangement of Ron Grainer's original theme for Doctor Who in 1996.",
+      "For the return of the series in 2005, Murray Gold provided a new arrangement which featured samples from the 1963 original with further elements added; in the 2005 Christmas episode \"The Christmas Invasion\", Gold introduced a modified closing credits arrangement that was used up until the conclusion of the 2007 series.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "Dominic Glynn",
+        0
+      ],
+      [
+        "Dominic Glynn's",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56e7714a00c9c71400d77138",
+    "title": "Teacher",
+    "question": "What is the basic pay for a teacher, in Euros?",
+    "sentences": [
+      "Salaries for primary teachers in Ireland depend mainly on seniority (i.e. holding the position of principal, deputy principal or assistant principal), experience and qualifications.",
+      "Extra pay is also given for teaching through the Irish language, in a Gaeltacht area or on an island.",
+      "The basic pay for a starting teacher is €27,814 p.a., rising incrementally to €53,423 for a teacher with 25 years service.",
+      "A principal of a large school with many years experience and several qualifications (M.A., H.Dip., etc.) could earn over €90,000."
+    ],
+    "accepted": [
+      [
+        "27,814",
+        2
+      ],
+      [
+        "€27,814",
+        2
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "56de48f34396321400ee2770",
+    "title": "Normans",
+    "question": "When did the Venetians take total control of Cyprus?",
+    "sentences": [
+      "The rapid Anglo-Norman conquest proved more important than it seemed.",
+      "The island occupied a key strategic position on the maritime lanes to the Holy Land, whose occupation by the Christians could not continue without support from the sea.",
+      "Shortly after the conquest, Cyprus was sold to the Knights Templar and it was subsequently acquired, in 1192, by Guy de Lusignan and became a stable feudal kingdom.",
+      "It was only in 1489 that the Venetians acquired full control of the island, which remained a Christian stronghold until the fall of Famagusta in 1571."
+    ],
+    "accepted": [
+      [
+        "1489",
+        3
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572834524b864d190016471a",
+    "title": "Doctor_Who",
+    "question": "What was the name of the first Doctor Who radio drama?",
+    "sentences": [
+      "The earliest Doctor Who-related audio release was a 21-minute narrated abridgement of the First Doctor television story The Chase released in 1966.",
+      "Ten years later, the first original Doctor Who audio was released on LP record; Doctor Who and the Pescatons featuring the Fourth Doctor.",
+      "The first commercially available audiobook was an abridged reading of the Fourth Doctor story State of Decay in 1981.",
+      "In 1988, during a hiatus in the television show, Slipback, the first radio drama, was transmitted."
+    ],
+    "accepted": [
+      [
+        "Slipback",
+        3
+      ],
+      [
+        "Doctor Who and the Pescatons",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "572966ebaf94a219006aa392",
+    "title": "Chloroplast",
+    "question": "What is Durinskia's chloroplast?",
+    "sentences": [
+      "Some dinophytes, like Kryptoperidinium and Durinskia have a diatom (heterokontophyte) derived chloroplast.",
+      "These chloroplasts are bounded by up to five membranes, (depending on whether you count the entire diatom endosymbiont as the chloroplast, or just the red algal derived chloroplast inside it).",
+      "The diatom endosymbiont has been reduced relatively little—it still retains its original mitochondria, and has endoplasmic reticulum, ribosomes, a nucleus, and of course, red algal derived chloroplasts—practically a complete cell, all inside the host's endoplasmic reticulum lumen.",
+      "However the diatom endosymbiont can't store its own food—its starch is found in granules in the dinophyte host's cytoplasm instead.",
+      "The diatom endosymbiont's nucleus is present, but it probably can't be called a nucleomorph because it shows no sign of genome reduction, and might have even been expanded.",
+      "Diatoms have been engulfed by dinoflagellates at least three times."
+    ],
+    "accepted": [
+      [
+        "a diatom (heterokontophyte) derived chloroplast",
+        0
+      ],
+      [
+        "diatom (heterokontophyte) derived",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5729735c3f37b319004783fb",
+    "title": "Chloroplast",
+    "question": "When do chloroplasts spread out flat?",
+    "sentences": [
+      "The chloroplasts of plant and algal cells can orient themselves to best suit the available light.",
+      "In low-light conditions, they will spread out in a sheet—maximizing the surface area to absorb light.",
+      "Under intense light, they will seek shelter by aligning in vertical columns along the plant cell's cell wall or turning sideways so that light strikes them edge-on.",
+      "This reduces exposure and protects them from photooxidative damage.",
+      "This ability to distribute chloroplasts so that they can take shelter behind each other or spread out may be the reason why land plants evolved to have many small chloroplasts instead of a few big ones.",
+      "Chloroplast movement is considered one of the most closely regulated stimulus-response systems that can be found in plants.",
+      "Mitochondria have also been observed to follow chloroplasts as they move."
+    ],
+    "accepted": [
+      [
+        "low-light conditions",
+        1
+      ],
+      [
+        "In low-light conditions",
+        1
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "5730aeba069b531400832241",
+    "title": "United_Methodist_Church",
+    "question": "What is the grace that we receive by faith and trust in God?",
+    "sentences": [
+      "Justifying Grace or Accepting Grace is that grace, offered by God to all people, that we receive by faith and trust in Christ, through which God pardons the believer of sin.",
+      "It is in justifying grace we are received by God, in spite of our sin.",
+      "In this reception, we are forgiven through the atoning work of Jesus Christ on the cross.",
+      "The justifying grace cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor.",
+      "Today, justifying grace is also known as conversion, \"accepting Jesus as your personal Lord and Savior,\" or being \"born again\".",
+      "John Wesley originally called this experience the New Birth.",
+      "This experience can occur in different ways; it can be one transforming moment, such as an altar call experience, or it may involve a series of decisions across a period of time."
+    ],
+    "accepted": [
+      [
+        "Justifying Grace or Accepting Grace",
+        0
+      ],
+      [
+        "Justifying Grace",
+        0
+      ]
+    ],
+    "origin": "squad1.1-human-answerable"
+  },
+  {
+    "id": "mismatch-5727f0b1ff5b5019007d98f2",
+    "title": "Super_Bowl_50",
+    "question": "In what years did Doctor Who originally show on TV?",
+    "sentences": [
+      "The Panthers used the San Jose State practice facility and stayed at the San Jose Marriott.",
+      "The Broncos practiced at Stanford University and stayed at the Santa Clara Marriott."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5727f0b1ff5b5019007d98f2",
+    "context_source": "56bf49993aeaaa14008c95b6"
+  },
+  {
+    "id": "mismatch-572928bf6aef051400154af4",
+    "title": "Genghis_Khan",
+    "question": "Why do these defections occur?",
+    "sentences": [
+      "He came to power by uniting many of the nomadic tribes of Northeast Asia.",
+      "After founding the Mongol Empire and being proclaimed \"Genghis Khan\", he started the Mongol invasions that resulted in the conquest of most of Eurasia.",
+      "These included raids or invasions of the Qara Khitai, Caucasus, Khwarezmid Empire, Western Xia and Jin dynasties.",
+      "These campaigns were often accompanied by wholesale massacres of the civilian populations – especially in the Khwarezmian and Xia controlled lands.",
+      "By the end of his life, the Mongol Empire occupied a substantial portion of Central Asia and China."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572928bf6aef051400154af4",
+    "context_source": "57269e8a5951b619008f77f7"
+  },
+  {
+    "id": "mismatch-56bf59523aeaaa14008c95e4",
+    "title": "Chloroplast",
+    "question": "How much money did the committee raise?",
+    "sentences": [
+      "The chloroplasts of plant and algal cells can orient themselves to best suit the available light.",
+      "In low-light conditions, they will spread out in a sheet—maximizing the surface area to absorb light.",
+      "Under intense light, they will seek shelter by aligning in vertical columns along the plant cell's cell wall or turning sideways so that light strikes them edge-on.",
+      "This reduces exposure and protects them from photooxidative damage.",
+      "This ability to distribute chloroplasts so that they can take shelter behind each other or spread out may be the reason why land plants evolved to have many small chloroplasts instead of a few big ones.",
+      "Chloroplast movement is considered one of the most closely regulated stimulus-response systems that can be found in plants.",
+      "Mitochondria have also been observed to follow chloroplasts as they move."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bf59523aeaaa14008c95e4",
+    "context_source": "5729735c3f37b319004783fb"
+  },
+  {
+    "id": "mismatch-57296c5c3f37b31900478380",
+    "title": "Martin_Luther",
+    "question": "Where is the chloroplast polypeptide synthesized?",
+    "sentences": [
+      "Luther objected to a saying attributed to Johann Tetzel that \"As soon as the coin in the coffer rings, the soul from purgatory (also attested as 'into heaven') springs.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57296c5c3f37b31900478380",
+    "context_source": "56f80143aef2371900625d6b"
+  },
+  {
+    "id": "mismatch-56d9bc13dc89441400fdb760",
+    "title": "Martin_Luther",
+    "question": "Where was the ESPN Deportes Spanish version of Super Bowl 50 available?",
+    "sentences": [
+      "Luther's 1524 creedal hymn \"Wir glauben all an einen Gott\" (\"We All Believe in One True God\") is a three-stanza confession of faith prefiguring Luther's 1529 three-part explanation of the Apostles' Creed in the Small Catechism.",
+      "Luther's hymn, adapted and expanded from an earlier German creedal hymn, gained widespread use in vernacular Lutheran liturgies as early as 1525.",
+      "Sixteenth-century Lutheran hymnals also included \"Wir glauben all\" among the catechetical hymns, although 18th-century hymnals tended to label the hymn as Trinitarian rather than catechetical, and 20th-century Lutherans rarely use the hymn because of the perceived difficulty of its tune."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56d9bc13dc89441400fdb760",
+    "context_source": "56f87392aef2371900626099"
+  },
+  {
+    "id": "mismatch-56e0ecd37aa994140058e7d6",
+    "title": "Super_Bowl_50",
+    "question": "Where did the Exposition take place?",
+    "sentences": [
+      "The Panthers seemed primed to score on their opening drive of the second half when Newton completed a 45-yard pass to Ted Ginn Jr. on the Denver 35-yard line on their second offensive play.",
+      "But the Broncos defense halted the drive on the 26-yard line, and it ended with no points when Graham Gano hit the uprights on a 44-yard field goal attempt.",
+      "After the miss, Manning completed a pair of passes to Emmanuel Sanders for gains of 25 and 22 yards, setting up McManus' 33-yard field goal that gave the Broncos a 16–7 lead.",
+      "Carolina got off to another strong start after the kickoff, with Newton completing a 42-yard pass to Corey Brown.",
+      "But once again they came up empty, this time as a result of a Newton pass that bounced off the hands of Ginn and was intercepted by safety T.",
+      "J.",
+      "Ward.",
+      "Ward fumbled the ball during the return, but Trevathan recovered it to enable Denver to keep possession."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e0ecd37aa994140058e7d6",
+    "context_source": "56bec98e3aeaaa14008c9459"
+  },
+  {
+    "id": "mismatch-5727623a5951b619008f8924",
+    "title": "Kenya",
+    "question": "What was the resulting channel of the ARTS merger called?",
+    "sentences": [
+      "Although Kenya is the most industrially developed country in the African Great Lakes region, manufacturing still accounts for only 14% of the GDP.",
+      "Industrial activity, concentrated around the three largest urban centres, Nairobi, Mombasa and Kisumu, is dominated by food-processing industries such as grain milling, beer production, and sugarcane crushing, and the fabrication of consumer goods, e.g., vehicles from kits.",
+      "There is a cement production industry.[citation needed] Kenya has an oil refinery that processes imported crude petroleum into petroleum products, mainly for the domestic market.",
+      "In addition, a substantial and expanding informal sector commonly referred to as Jua Kali engages in small-scale manufacturing of household goods, motor-vehicle parts, and farm implements.[citation needed]"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5727623a5951b619008f8924",
+    "context_source": "57291beb1d04691400779053"
+  },
+  {
+    "id": "mismatch-57276690708984140094dd02",
+    "title": "Genghis_Khan",
+    "question": "What entity was Touchstone Television reorganized into in 2007?",
+    "sentences": [
+      "The city of Bukhara was not heavily fortified, with a moat and a single wall, and the citadel typical of Khwarezmi cities.",
+      "The city leaders opened the gates to the Mongols, though a unit of Turkish defenders held the city's citadel for another twelve days.",
+      "Survivors from the citadel were executed, artisans and craftsmen were sent back to Mongolia, young men who had not fought were drafted into the Mongolian army and the rest of the population was sent into slavery.",
+      "As the Mongol soldiers looted the city, a fire broke out, razing most of the city to the ground.",
+      "Genghis Khan had the city's surviving population assemble in the main mosque of the town, where he declared that he was the flail of God, sent to punish them for their sins."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57276690708984140094dd02",
+    "context_source": "5726c7a85951b619008f7ddf"
+  },
+  {
+    "id": "mismatch-57291beb1d04691400779053",
+    "title": "Normans",
+    "question": "What country is the most industrially developed country in the African Great Lakes Region?",
+    "sentences": [
+      "The rapid Anglo-Norman conquest proved more important than it seemed.",
+      "The island occupied a key strategic position on the maritime lanes to the Holy Land, whose occupation by the Christians could not continue without support from the sea.",
+      "Shortly after the conquest, Cyprus was sold to the Knights Templar and it was subsequently acquired, in 1192, by Guy de Lusignan and became a stable feudal kingdom.",
+      "It was only in 1489 that the Venetians acquired full control of the island, which remained a Christian stronghold until the fall of Famagusta in 1571."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57291beb1d04691400779053",
+    "context_source": "56de48f34396321400ee2770"
+  },
+  {
+    "id": "mismatch-56bec98e3aeaaa14008c9459",
+    "title": "Doctor_Who",
+    "question": "Who picked off Cam Newton and subsequently fumbled the ball?",
+    "sentences": [
+      "A different arrangement was recorded by Peter Howell for season 18 (1980), which was in turn replaced by Dominic Glynn's arrangement for the season-long serial The Trial of a Time Lord in season 23 (1986).",
+      "Keff McCulloch provided the new arrangement for the Seventh Doctor's era which lasted from season 24 (1987) until the series' suspension in 1989.",
+      "American composer John Debney created a new arrangement of Ron Grainer's original theme for Doctor Who in 1996.",
+      "For the return of the series in 2005, Murray Gold provided a new arrangement which featured samples from the 1963 original with further elements added; in the 2005 Christmas episode \"The Christmas Invasion\", Gold introduced a modified closing credits arrangement that was used up until the conclusion of the 2007 series.[citation needed]"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bec98e3aeaaa14008c9459",
+    "context_source": "5728177f2ca10214002d9db1"
+  },
+  {
+    "id": "mismatch-57269e8a5951b619008f77f7",
+    "title": "American_Broadcasting_Company",
+    "question": "In which regions in particular did Genghis Khan's armies massacre civilians?",
+    "sentences": [
+      "All of ABC's owned-and-operated stations and affiliates have had their own facilities and studios, but transverse entities have been created to produce national programming.",
+      "As a result, television series were produced by ABC Circle Films beginning in 1962 and by Touchstone Television beginning in 1985, before Touchstone was reorganized as ABC Studios in February 2007.",
+      "Since the 1950s, ABC has had two main production facilities: the ABC Television Center (now The Prospect Studios) on Prospect Avenue in Hollywood, California, shared with the operations of KABC-TV until 1999; and the ABC Television Center, East, a set of studios located throughout the New York City."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57269e8a5951b619008f77f7",
+    "context_source": "57276690708984140094dd02"
+  },
+  {
+    "id": "mismatch-56d9b43edc89441400fdb701",
+    "title": "Teacher",
+    "question": "Who may have been called upon to fund the festival associated with the Super Bowl in Santa Clara?",
+    "sentences": [
+      "For the salary year beginning April 2008, unpromoted teachers in Scotland earned from £20,427 for a Probationer, up to £32,583 after 6 years teaching, but could then go on to earn up to £39,942 as they complete the modules to earn Chartered Teacher Status (requiring at least 6 years at up to two modules per year.) Promotion to Principal Teacher positions attracts a salary of between £34,566 and £44,616; Deputy Head, and Head teachers earn from £40,290 to £78,642.",
+      "Teachers in Scotland can be registered members of trade unions with the main ones being the Educational Institute of Scotland and the Scottish Secondary Teachers' Association."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56d9b43edc89441400fdb701",
+    "context_source": "56e7770037bdd419002c3fe0"
+  },
+  {
+    "id": "mismatch-56e7770037bdd419002c3fe0",
+    "title": "Doctor_Who",
+    "question": "How much does a Probationer earn, initially?",
+    "sentences": [
+      "The earliest Doctor Who-related audio release was a 21-minute narrated abridgement of the First Doctor television story The Chase released in 1966.",
+      "Ten years later, the first original Doctor Who audio was released on LP record; Doctor Who and the Pescatons featuring the Fourth Doctor.",
+      "The first commercially available audiobook was an abridged reading of the Fourth Doctor story State of Decay in 1981.",
+      "In 1988, during a hiatus in the television show, Slipback, the first radio drama, was transmitted."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e7770037bdd419002c3fe0",
+    "context_source": "572834524b864d190016471a"
+  },
+  {
+    "id": "mismatch-56bf49993aeaaa14008c95b6",
+    "title": "Chloroplast",
+    "question": "What was the name of the hotel the Panthers chose to stay in during Super Bowl 50?",
+    "sentences": [
+      "The chloroplasts of plant and algal cells can orient themselves to best suit the available light.",
+      "In low-light conditions, they will spread out in a sheet—maximizing the surface area to absorb light.",
+      "Under intense light, they will seek shelter by aligning in vertical columns along the plant cell's cell wall or turning sideways so that light strikes them edge-on.",
+      "This reduces exposure and protects them from photooxidative damage.",
+      "This ability to distribute chloroplasts so that they can take shelter behind each other or spread out may be the reason why land plants evolved to have many small chloroplasts instead of a few big ones.",
+      "Chloroplast movement is considered one of the most closely regulated stimulus-response systems that can be found in plants.",
+      "Mitochondria have also been observed to follow chloroplasts as they move."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bf49993aeaaa14008c95b6",
+    "context_source": "5729735c3f37b319004783fb"
+  },
+  {
+    "id": "mismatch-5726ef12dd62a815002e95a1",
+    "title": "Nikola_Tesla",
+    "question": "To which year is the Becket Casket dated?",
+    "sentences": [
+      "In 1873, Tesla returned to his birthtown, Smiljan.",
+      "Shortly after he arrived, Tesla contracted cholera; he was bedridden for nine months and was near death multiple times.",
+      "Tesla's father, in a moment of despair, promised to send him to the best engineering school if he recovered from the illness (his father had originally wanted him to enter the priesthood)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726ef12dd62a815002e95a1",
+    "context_source": "56dfa2c54a1a83140091ebf5"
+  },
+  {
+    "id": "mismatch-56f80143aef2371900625d6b",
+    "title": "Genghis_Khan",
+    "question": "What church money collector said that the sould would spring from purgatory through monetary donations?",
+    "sentences": [
+      "The city of Bukhara was not heavily fortified, with a moat and a single wall, and the citadel typical of Khwarezmi cities.",
+      "The city leaders opened the gates to the Mongols, though a unit of Turkish defenders held the city's citadel for another twelve days.",
+      "Survivors from the citadel were executed, artisans and craftsmen were sent back to Mongolia, young men who had not fought were drafted into the Mongolian army and the rest of the population was sent into slavery.",
+      "As the Mongol soldiers looted the city, a fire broke out, razing most of the city to the ground.",
+      "Genghis Khan had the city's surviving population assemble in the main mosque of the town, where he declared that he was the flail of God, sent to punish them for their sins."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f80143aef2371900625d6b",
+    "context_source": "5726c7a85951b619008f7ddf"
+  },
+  {
+    "id": "mismatch-56f8225ea6d7ea1400e173f2",
+    "title": "Apollo_program",
+    "question": "When did Luther appeared before the Diet of Worms?",
+    "sentences": [
+      "The success of the first two landings allowed the remaining missions to be crewed with a single veteran as Commander, with two rookies.",
+      "Apollo 13 launched Lovell, Jack Swigert, and Fred Haise in April 1970, headed for the Fra Mauro formation.",
+      "But two days out, a liquid oxygen tank exploded, disabling the Service Module and forcing the crew to use the LM as a \"life boat\" to return to Earth.",
+      "Another NASA review board was convened to determine the cause, which turned out to be a combination of damage of the tank in the factory, and a subcontractor not making a tank component according to updated design specifications.",
+      "Apollo was grounded again, for the remainder of 1970 while the oxygen tank was redesigned and an extra one was added."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f8225ea6d7ea1400e173f2",
+    "context_source": "5725e6f6ec44d21400f3d72c"
+  },
+  {
+    "id": "mismatch-5729544c3f37b31900478258",
+    "title": "American_Broadcasting_Company",
+    "question": "What influences chloroplasts' behavior?",
+    "sentences": [
+      "The merger between ABC and Capital Cities received federal approval on September 5, 1985.",
+      "After the ABC/Capital Cities merger was finalized on January 3, 1986, the combined company – which became known as Capital Cities/ABC, Inc. – added four television stations (WPVI-TV/Philadelphia, KTRK-TV/Houston, KFSN-TV/Fresno and WTVD/Raleigh) and several radio stations to ABC's broadcasting portfolio, and also included Fairchild Publications and four newspapers (including The Kansas City Star and Fort Worth Star-Telegram).",
+      "It also initiated several changes in its management: Frederick S.",
+      "Pierce was named president of ABC's broadcasting division; Michael P.",
+      "Millardi became vice president of ABC Broadcasting, and president of ABC Owned Stations and ABC Video Enterprises; John B.",
+      "Sias was appointed president of the ABC Television Network; Brandon Stoddard became president of ABC Entertainment (a position to which he had been appointed in November 1985); and Roone Arledge became president of ABC News and ABC Sports.",
+      "In February 1986, Thomas S.",
+      "Murphy, who had been serving as CEO of Capital Cities since 1964, was appointed chairman and CEO emeritus of ABC.",
+      "Jim Duffy stepped down as ABC Television president for a management position at ABC Communications, a subsidiary that specialized in community service programming, including shows related to literary education."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5729544c3f37b31900478258",
+    "context_source": "572774cf5951b619008f8a53"
+  },
+  {
+    "id": "mismatch-56bf3fd53aeaaa14008c9591",
+    "title": "Doctor_Who",
+    "question": "What team was the winner of Super Bowl XXXIII?",
+    "sentences": [
+      "A different arrangement was recorded by Peter Howell for season 18 (1980), which was in turn replaced by Dominic Glynn's arrangement for the season-long serial The Trial of a Time Lord in season 23 (1986).",
+      "Keff McCulloch provided the new arrangement for the Seventh Doctor's era which lasted from season 24 (1987) until the series' suspension in 1989.",
+      "American composer John Debney created a new arrangement of Ron Grainer's original theme for Doctor Who in 1996.",
+      "For the return of the series in 2005, Murray Gold provided a new arrangement which featured samples from the 1963 original with further elements added; in the 2005 Christmas episode \"The Christmas Invasion\", Gold introduced a modified closing credits arrangement that was used up until the conclusion of the 2007 series.[citation needed]"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56bf3fd53aeaaa14008c9591",
+    "context_source": "5728177f2ca10214002d9db1"
+  },
+  {
+    "id": "mismatch-5730982f396df919000961e3",
+    "title": "Doctor_Who",
+    "question": "What is the United Methodist Church?",
+    "sentences": [
+      "The show is a significant part of British popular culture, and elsewhere it has become a cult television favourite.",
+      "The show has influenced generations of British television professionals, many of whom grew up watching the series.",
+      "The programme originally ran from 1963 to 1989.",
+      "There was an unsuccessful attempt to revive regular production in 1996 with a backdoor pilot, in the form of a television film.",
+      "The programme was relaunched in 2005 by Russell T Davies, who was showrunner and head writer for the first five years of its revival, produced in-house by BBC Wales in Cardiff.",
+      "The first series of the 21st century featured Christopher Eccleston in the title role and was produced by the BBC.",
+      "Doctor Who also spawned spin-offs in multiple media, including Torchwood (2006–2011) and The Sarah Jane Adventures (2007–2011), both created by Russell T Davies; K-9 (2009–2010); and a single pilot episode of K-9 and Company (1981).",
+      "There also have been many spoofs and cultural references to the character in other media."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5730982f396df919000961e3",
+    "context_source": "5727f0b1ff5b5019007d98f2"
+  },
+  {
+    "id": "mismatch-572914441d04691400779029",
+    "title": "Teacher",
+    "question": "Who warned of the potential impact?",
+    "sentences": [
+      "Salaries for primary teachers in Ireland depend mainly on seniority (i.e. holding the position of principal, deputy principal or assistant principal), experience and qualifications.",
+      "Extra pay is also given for teaching through the Irish language, in a Gaeltacht area or on an island.",
+      "The basic pay for a starting teacher is €27,814 p.a., rising incrementally to €53,423 for a teacher with 25 years service.",
+      "A principal of a large school with many years experience and several qualifications (M.A., H.Dip., etc.) could earn over €90,000."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572914441d04691400779029",
+    "context_source": "56e7714a00c9c71400d77138"
+  },
+  {
+    "id": "mismatch-572909ebaf94a219006a9fc8",
+    "title": "United_Methodist_Church",
+    "question": "Who is in control of legislative power?",
+    "sentences": [
+      "Justifying Grace or Accepting Grace is that grace, offered by God to all people, that we receive by faith and trust in Christ, through which God pardons the believer of sin.",
+      "It is in justifying grace we are received by God, in spite of our sin.",
+      "In this reception, we are forgiven through the atoning work of Jesus Christ on the cross.",
+      "The justifying grace cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor.",
+      "Today, justifying grace is also known as conversion, \"accepting Jesus as your personal Lord and Savior,\" or being \"born again\".",
+      "John Wesley originally called this experience the New Birth.",
+      "This experience can occur in different ways; it can be one transforming moment, such as an altar call experience, or it may involve a series of decisions across a period of time."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572909ebaf94a219006a9fc8",
+    "context_source": "5730aeba069b531400832241"
+  },
+  {
+    "id": "mismatch-56f87392aef2371900626099",
+    "title": "Super_Bowl_50",
+    "question": "When did Luther write Wir glauben all an einen Gott?",
+    "sentences": [
+      "In addition, there are $2 million worth of other ancillary events, including a week-long event at the Santa Clara Convention Center, a beer, wine and food festival at Bellomy Field at Santa Clara University, and a pep rally.",
+      "A professional fundraiser will aid in finding business sponsors and individual donors, but still may need the city council to help fund the event.",
+      "Additional funding will be provided by the city council, which has announced plans to set aside seed funding for the event."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f87392aef2371900626099",
+    "context_source": "56d9b43edc89441400fdb701"
+  },
+  {
+    "id": "mismatch-56e7667e37bdd419002c3f49",
+    "title": "Super_Bowl_50",
+    "question": "What is the second aspect of teacher enthusiasm?",
+    "sentences": [
+      "The Panthers used the San Jose State practice facility and stayed at the San Jose Marriott.",
+      "The Broncos practiced at Stanford University and stayed at the Santa Clara Marriott."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e7667e37bdd419002c3f49",
+    "context_source": "56bf49993aeaaa14008c95b6"
+  },
+  {
+    "id": "mismatch-56f7f15aa6d7ea1400e172ec",
+    "title": "Genghis_Khan",
+    "question": "Who asked Luther to teach theology at the University of Wittenberg?",
+    "sentences": [
+      "He came to power by uniting many of the nomadic tribes of Northeast Asia.",
+      "After founding the Mongol Empire and being proclaimed \"Genghis Khan\", he started the Mongol invasions that resulted in the conquest of most of Eurasia.",
+      "These included raids or invasions of the Qara Khitai, Caucasus, Khwarezmid Empire, Western Xia and Jin dynasties.",
+      "These campaigns were often accompanied by wholesale massacres of the civilian populations – especially in the Khwarezmian and Xia controlled lands.",
+      "By the end of his life, the Mongol Empire occupied a substantial portion of Central Asia and China."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f7f15aa6d7ea1400e172ec",
+    "context_source": "57269e8a5951b619008f77f7"
+  },
+  {
+    "id": "mismatch-56dfb0c8231d4119001abc87",
+    "title": "Martin_Luther",
+    "question": "Where did Tesla begin working in 1884?",
+    "sentences": [
+      "Luther's 1524 creedal hymn \"Wir glauben all an einen Gott\" (\"We All Believe in One True God\") is a three-stanza confession of faith prefiguring Luther's 1529 three-part explanation of the Apostles' Creed in the Small Catechism.",
+      "Luther's hymn, adapted and expanded from an earlier German creedal hymn, gained widespread use in vernacular Lutheran liturgies as early as 1525.",
+      "Sixteenth-century Lutheran hymnals also included \"Wir glauben all\" among the catechetical hymns, although 18th-century hymnals tended to label the hymn as Trinitarian rather than catechetical, and 20th-century Lutherans rarely use the hymn because of the perceived difficulty of its tune."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56dfb0c8231d4119001abc87",
+    "context_source": "56f87392aef2371900626099"
+  },
+  {
+    "id": "mismatch-572754b5dd62a815002e9b45",
+    "title": "Doctor_Who",
+    "question": "What was ABC's logo based on after the ABC-UPT merger was finalized?",
+    "sentences": [
+      "Six soundtrack releases have been released since 2005.",
+      "The first featured tracks from the first two series, the second and third featured music from the third and fourth series respectively.",
+      "The fourth was released on 4 October 2010 as a two disc special edition and contained music from the 2008–2010 specials (The Next Doctor to End of Time Part 2).",
+      "The soundtrack for Series 5 was released on 8 November 2010.",
+      "In February 2011, a soundtrack was released for the 2010 Christmas special: \"A Christmas Carol\", and in December 2011 the soundtrack for Series 6 was released, both by Silva Screen Records."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572754b5dd62a815002e9b45",
+    "context_source": "57281cb22ca10214002d9e22"
+  },
+  {
+    "id": "mismatch-56f8ae099e9bad19000a02ef",
+    "title": "American_Broadcasting_Company",
+    "question": "What did Luther try to do for the Jews?",
+    "sentences": [
+      "It was not until the late 1950s that the ABC network became a serious contender to NBC and CBS, and this was in large part due to the diverse range of programming that met the expectations of the public, such as westerns and detective series.",
+      "Despite an almost 500% increase in advertising revenues between 1953 and 1958, the network only had a national reach of between 10% and 18% of the total U.S. population, as it still had relatively fewer affiliates than NBC and CBS.",
+      "In 1957, ABC Entertainment president Ollie Treiz discovered that the locally produced variety show Bandstand had pulled very strong ratings in the Philadelphia market on WFIL-TV; Treiz ultimately negotiated a deal to take the show national, under the revised title American Bandstand; the show quickly became a social phenomenon by presenting new musical talent and dances to America's youth and helped make a star out of its host, Dick Clark."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f8ae099e9bad19000a02ef",
+    "context_source": "5727780a5951b619008f8a9e"
+  },
+  {
+    "id": "mismatch-5728fd9b3f37b31900477f3b",
+    "title": "Chloroplast",
+    "question": "Who build the major port city in Kenya?",
+    "sentences": [
+      "Some dinophytes, like Kryptoperidinium and Durinskia have a diatom (heterokontophyte) derived chloroplast.",
+      "These chloroplasts are bounded by up to five membranes, (depending on whether you count the entire diatom endosymbiont as the chloroplast, or just the red algal derived chloroplast inside it).",
+      "The diatom endosymbiont has been reduced relatively little—it still retains its original mitochondria, and has endoplasmic reticulum, ribosomes, a nucleus, and of course, red algal derived chloroplasts—practically a complete cell, all inside the host's endoplasmic reticulum lumen.",
+      "However the diatom endosymbiont can't store its own food—its starch is found in granules in the dinophyte host's cytoplasm instead.",
+      "The diatom endosymbiont's nucleus is present, but it probably can't be called a nucleomorph because it shows no sign of genome reduction, and might have even been expanded.",
+      "Diatoms have been engulfed by dinoflagellates at least three times."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5728fd9b3f37b31900477f3b",
+    "context_source": "572966ebaf94a219006aa392"
+  },
+  {
+    "id": "mismatch-572741aaf1498d1400e8f53e",
+    "title": "Martin_Luther",
+    "question": "What was Walt Disney's brother's name?",
+    "sentences": [
+      "Luther objected to a saying attributed to Johann Tetzel that \"As soon as the coin in the coffer rings, the soul from purgatory (also attested as 'into heaven') springs.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572741aaf1498d1400e8f53e",
+    "context_source": "56f80143aef2371900625d6b"
+  },
+  {
+    "id": "mismatch-56f7eba8a6d7ea1400e172ce",
+    "title": "Doctor_Who",
+    "question": "What did Luther think the study of law meant?",
+    "sentences": [
+      "Six soundtrack releases have been released since 2005.",
+      "The first featured tracks from the first two series, the second and third featured music from the third and fourth series respectively.",
+      "The fourth was released on 4 October 2010 as a two disc special edition and contained music from the 2008–2010 specials (The Next Doctor to End of Time Part 2).",
+      "The soundtrack for Series 5 was released on 8 November 2010.",
+      "In February 2011, a soundtrack was released for the 2010 Christmas special: \"A Christmas Carol\", and in December 2011 the soundtrack for Series 6 was released, both by Silva Screen Records."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56f7eba8a6d7ea1400e172ce",
+    "context_source": "57281cb22ca10214002d9e22"
+  },
+  {
+    "id": "mismatch-572977fbaf94a219006aa4b0",
+    "title": "United_Methodist_Church",
+    "question": "What can proplastids become?",
+    "sentences": [
+      "The United Methodist Church (UMC) is a mainline Protestant Methodist denomination.",
+      "In the 19th century its main predecessor was a leader in Evangelicalism.",
+      "Founded in 1968 by the union of the Methodist Church (USA) and the Evangelical United Brethren Church, the UMC traces its roots back to the revival movement of John and Charles Wesley in England as well as the Great Awakening in the United States.",
+      "As such, the church's theological orientation is decidedly Wesleyan.",
+      "It embraces both liturgical and evangelical elements."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572977fbaf94a219006aa4b0",
+    "context_source": "5730982f396df919000961e3"
+  },
+  {
+    "id": "mismatch-572680ac708984140094c840",
+    "title": "Martin_Luther",
+    "question": "Which department sponsors the Victoria and Albert Museum?",
+    "sentences": [
+      "Luther's 1524 creedal hymn \"Wir glauben all an einen Gott\" (\"We All Believe in One True God\") is a three-stanza confession of faith prefiguring Luther's 1529 three-part explanation of the Apostles' Creed in the Small Catechism.",
+      "Luther's hymn, adapted and expanded from an earlier German creedal hymn, gained widespread use in vernacular Lutheran liturgies as early as 1525.",
+      "Sixteenth-century Lutheran hymnals also included \"Wir glauben all\" among the catechetical hymns, although 18th-century hymnals tended to label the hymn as Trinitarian rather than catechetical, and 20th-century Lutherans rarely use the hymn because of the perceived difficulty of its tune."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572680ac708984140094c840",
+    "context_source": "56f87392aef2371900626099"
+  },
+  {
+    "id": "mismatch-57309a6c2461fd1900a9cf00",
+    "title": "Super_Bowl_50",
+    "question": "When did Wesley appoint Thomas Coke as bishop?",
+    "sentences": [
+      "The Panthers seemed primed to score on their opening drive of the second half when Newton completed a 45-yard pass to Ted Ginn Jr. on the Denver 35-yard line on their second offensive play.",
+      "But the Broncos defense halted the drive on the 26-yard line, and it ended with no points when Graham Gano hit the uprights on a 44-yard field goal attempt.",
+      "After the miss, Manning completed a pair of passes to Emmanuel Sanders for gains of 25 and 22 yards, setting up McManus' 33-yard field goal that gave the Broncos a 16–7 lead.",
+      "Carolina got off to another strong start after the kickoff, with Newton completing a 42-yard pass to Corey Brown.",
+      "But once again they came up empty, this time as a result of a Newton pass that bounced off the hands of Ginn and was intercepted by safety T.",
+      "J.",
+      "Ward.",
+      "Ward fumbled the ball during the return, but Trevathan recovered it to enable Denver to keep possession."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57309a6c2461fd1900a9cf00",
+    "context_source": "56bec98e3aeaaa14008c9459"
+  },
+  {
+    "id": "mismatch-5725e6f6ec44d21400f3d72c",
+    "title": "United_Methodist_Church",
+    "question": "What was redesigned during the Apollo program being grounded during 1970?",
+    "sentences": [
+      "Justifying Grace or Accepting Grace is that grace, offered by God to all people, that we receive by faith and trust in Christ, through which God pardons the believer of sin.",
+      "It is in justifying grace we are received by God, in spite of our sin.",
+      "In this reception, we are forgiven through the atoning work of Jesus Christ on the cross.",
+      "The justifying grace cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor.",
+      "Today, justifying grace is also known as conversion, \"accepting Jesus as your personal Lord and Savior,\" or being \"born again\".",
+      "John Wesley originally called this experience the New Birth.",
+      "This experience can occur in different ways; it can be one transforming moment, such as an altar call experience, or it may involve a series of decisions across a period of time."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5725e6f6ec44d21400f3d72c",
+    "context_source": "5730aeba069b531400832241"
+  },
+  {
+    "id": "mismatch-5726c7a85951b619008f7ddf",
+    "title": "Chloroplast",
+    "question": "Which residents of Bukhara were spared and sent back to Mongolia?",
+    "sentences": [
+      "Some dinophytes, like Kryptoperidinium and Durinskia have a diatom (heterokontophyte) derived chloroplast.",
+      "These chloroplasts are bounded by up to five membranes, (depending on whether you count the entire diatom endosymbiont as the chloroplast, or just the red algal derived chloroplast inside it).",
+      "The diatom endosymbiont has been reduced relatively little—it still retains its original mitochondria, and has endoplasmic reticulum, ribosomes, a nucleus, and of course, red algal derived chloroplasts—practically a complete cell, all inside the host's endoplasmic reticulum lumen.",
+      "However the diatom endosymbiont can't store its own food—its starch is found in granules in the dinophyte host's cytoplasm instead.",
+      "The diatom endosymbiont's nucleus is present, but it probably can't be called a nucleomorph because it shows no sign of genome reduction, and might have even been expanded.",
+      "Diatoms have been engulfed by dinoflagellates at least three times."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726c7a85951b619008f7ddf",
+    "context_source": "572966ebaf94a219006aa392"
+  },
+  {
+    "id": "mismatch-5727780a5951b619008f8a9e",
+    "title": "Nikola_Tesla",
+    "question": "How much did advertising revenue increase for ABC between 1953 and 1958?",
+    "sentences": [
+      "In 1893, George Westinghouse won the bid to light the 1893 World's Columbian Exposition in Chicago with alternating current, beating out a General Electric bid by one million dollars.",
+      "This World's Fair devoted a building to electrical exhibits.",
+      "It was a key event in the history of AC power, as Westinghouse demonstrated the safety, reliability, and efficiency of a fully integrated alternating current system to the American public.",
+      "At the Columbian Exposition, under a banner announcing the \"Tesla Polyphase System\", Tesla demonstrated a series of electrical effects previously performed throughout America and Europe,:76 included using high-voltage, high-frequency alternating current to light a wireless gas-discharge lamp.:79 An observer noted:"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5727780a5951b619008f8a9e",
+    "context_source": "56e0ecd37aa994140058e7d6"
+  },
+  {
+    "id": "mismatch-5730b9dc8ab72b1400f9c70e",
+    "title": "Martin_Luther",
+    "question": "The UMC maintains that war is incompatible with what?",
+    "sentences": [
+      "In accordance with his father's wishes, Luther enrolled in law school at the same university that year but dropped out almost immediately, believing that law represented uncertainty.",
+      "Luther sought assurances about life and was drawn to theology and philosophy, expressing particular interest in Aristotle, William of Ockham, and Gabriel Biel.",
+      "He was deeply influenced by two tutors, Bartholomaeus Arnoldi von Usingen and Jodocus Trutfetter, who taught him to be suspicious of even the greatest thinkers and to test everything himself by experience.",
+      "Philosophy proved to be unsatisfying, offering assurance about the use of reason but none about loving God, which to Luther was more important.",
+      "Reason could not lead men to God, he felt, and he thereafter developed a love-hate relationship with Aristotle over the latter's emphasis on reason.",
+      "For Luther, reason could be used to question men and institutions, but not God.",
+      "Human beings could learn about God only through divine revelation, he believed, and Scripture therefore became increasingly important to him."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5730b9dc8ab72b1400f9c70e",
+    "context_source": "56f7eba8a6d7ea1400e172ce"
+  },
+  {
+    "id": "mismatch-572922206aef051400154a8a",
+    "title": "American_Broadcasting_Company",
+    "question": "What is the main religion in Kenya?",
+    "sentences": [
+      "Walt Disney and his brother Roy contacted Goldenson at the end of 1953 for ABC to agree to finance part of the Disneyland project in exchange for producing a television program for the network.",
+      "Walt wanted ABC to invest $500,000 and accrued a guarantee of $4.5 million in additional loans, a third of the budget intended for the park.",
+      "Around 1954, ABC agreed to finance Disneyland in exchange for the right to broadcast a new Sunday night program, Disneyland, which debuted on the network on October 27, 1954 as the first of many anthology television programs that Disney would broadcast over the course of the next 50 years."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572922206aef051400154a8a",
+    "context_source": "572741aaf1498d1400e8f53e"
+  },
+  {
+    "id": "mismatch-56dfa2c54a1a83140091ebf5",
+    "title": "Kenya",
+    "question": "What did Tesla's father originally want him to do?",
+    "sentences": [
+      "The Swahili built Mombasa into a major port city and established trade links with other nearby city-states, as well as commercial centres in Persia, Arabia, and even India.",
+      "By the 15th-century, Portuguese voyager Duarte Barbosa claimed that \"Mombasa is a place of great traffic and has a good harbour in which there are always moored small craft of many kinds and also great ships, both of which are bound from Sofala and others which come from Cambay and Melinde and others which sail to the island of Zanzibar.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56dfa2c54a1a83140091ebf5",
+    "context_source": "5728fd9b3f37b31900477f3b"
+  },
+  {
+    "id": "mismatch-56e775ec00c9c71400d7715d",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "What is considered an all graduate profession in Scotland?",
+    "sentences": [
+      "The V&A Theatre & Performance galleries, formerly the Theatre Museum, opened in March 2009.",
+      "The collections are stored by the V&A, and are available for research, exhibitions and other shows.",
+      "They hold the UK's biggest national collection of material about live performance in the UK since Shakespeare's day, covering drama, dance, musical theatre, circus, music hall, rock and pop, and most other forms of live entertainment.",
+      "Types of items displayed include costumes, set models, wigs, prompt books, and posters."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e775ec00c9c71400d7715d",
+    "context_source": "57270817708984140094d8c8"
+  },
+  {
+    "id": "mismatch-57270541dd62a815002e97cb",
+    "title": "Genghis_Khan",
+    "question": "What do the Devonshire Hunting Tapestries depict?",
+    "sentences": [
+      "The city of Bukhara was not heavily fortified, with a moat and a single wall, and the citadel typical of Khwarezmi cities.",
+      "The city leaders opened the gates to the Mongols, though a unit of Turkish defenders held the city's citadel for another twelve days.",
+      "Survivors from the citadel were executed, artisans and craftsmen were sent back to Mongolia, young men who had not fought were drafted into the Mongolian army and the rest of the population was sent into slavery.",
+      "As the Mongol soldiers looted the city, a fire broke out, razing most of the city to the ground.",
+      "Genghis Khan had the city's surviving population assemble in the main mosque of the town, where he declared that he was the flail of God, sent to punish them for their sins."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57270541dd62a815002e97cb",
+    "context_source": "5726c7a85951b619008f7ddf"
+  },
+  {
+    "id": "mismatch-57283a392ca10214002da119",
+    "title": "Kenya",
+    "question": "Who holds the record for largest simulcast of a TV drama?",
+    "sentences": [
+      "Kenya won several medals during the Beijing Olympics, six gold, four silver and four bronze, making it Africa's most successful nation in the 2008 Olympics.",
+      "New athletes gained attention, such as Pamela Jelimo, the women's 800m gold medalist who went ahead to win the IAAF Golden League jackpot, and Samuel Wanjiru who won the men's marathon.",
+      "Retired Olympic and Commonwealth Games champion Kipchoge Keino helped usher in Kenya's ongoing distance dynasty in the 1970s and was followed by Commonwealth Champion Henry Rono's spectacular string of world record performances.",
+      "Lately, there has been controversy in Kenyan athletics circles, with the defection of a number of Kenyan athletes to represent other countries, chiefly Bahrain and Qatar.",
+      "The Kenyan Ministry of Sports has tried to stop the defections, but they have continued anyway, with Bernard Lagat the latest, choosing to represent the United States.",
+      "Most of these defections occur because of economic or financial factors.",
+      "Some elite Kenyan runners who cannot qualify for their country's strong national team find it easier to qualify by running for other countries.[citation needed]"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57283a392ca10214002da119",
+    "context_source": "572928bf6aef051400154af4"
+  },
+  {
+    "id": "mismatch-56e0ef90231d4119001ac469",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "What did Tesla patent in 1891?",
+    "sentences": [
+      "The Victoria and Albert Museum (often abbreviated as the V&A), London, is the world's largest museum of decorative arts and design, housing a permanent collection of over 4.5 million objects.",
+      "It was founded in 1852 and named after Queen Victoria and Prince Albert.",
+      "The V&A is located in the Brompton district of the Royal Borough of Kensington and Chelsea, in an area that has become known as \"Albertopolis\" because of its association with Prince Albert, the Albert Memorial and the major cultural institutions with which he was associated.",
+      "These include the Natural History Museum, the Science Museum and the Royal Albert Hall.",
+      "The museum is a non-departmental public body sponsored by the Department for Culture, Media and Sport.",
+      "Like other national British museums, entrance to the museum has been free since 2001."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e0ef90231d4119001ac469",
+    "context_source": "572680ac708984140094c840"
+  },
+  {
+    "id": "mismatch-57267f695951b619008f74c1",
+    "title": "Doctor_Who",
+    "question": "On what street was the Theatre Royal's replacement built?",
+    "sentences": [
+      "In 2013, the Peabody Awards honoured Doctor Who with an Institutional Peabody \"for evolving with technology and the times like nothing else in the known television universe.\" The programme is listed in Guinness World Records as the longest-running science fiction television show in the world, the \"most successful\" science fiction series of all time—based on its over-all broadcast ratings, DVD and book sales, and iTunes traffic— and for the largest ever simulcast of a TV drama with its 50th anniversary special.",
+      "During its original run, it was recognised for its imaginative stories, creative low-budget special effects, and pioneering use of electronic music (originally produced by the BBC Radiophonic Workshop)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57267f695951b619008f74c1",
+    "context_source": "57283a392ca10214002da119"
+  },
+  {
+    "id": "mismatch-56e124f1cd28a01900c67650",
+    "title": "Kenya",
+    "question": "What type of religious behavior was Tesla against?",
+    "sentences": [
+      "Kenya is a presidential representative democratic republic.",
+      "The President is both the head of state and head of government, and of a multi-party system.",
+      "Executive power is exercised by the government.",
+      "Legislative power is vested in both the government and the National Assembly and the Senate.",
+      "The Judiciary is independent of the executive and the legislature.",
+      "There was growing concern especially during former president Daniel arap Moi's tenure that the executive was increasingly meddling with the affairs of the judiciary.[citation needed]"
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e124f1cd28a01900c67650",
+    "context_source": "572909ebaf94a219006a9fc8"
+  },
+  {
+    "id": "mismatch-572774cf5951b619008f8a53",
+    "title": "Super_Bowl_50",
+    "question": "After the Capital Cities - ABC merger, Frederick Pierce was named to what position?",
+    "sentences": [
+      "In addition, there are $2 million worth of other ancillary events, including a week-long event at the Santa Clara Convention Center, a beer, wine and food festival at Bellomy Field at Santa Clara University, and a pep rally.",
+      "A professional fundraiser will aid in finding business sponsors and individual donors, but still may need the city council to help fund the event.",
+      "Additional funding will be provided by the city council, which has announced plans to set aside seed funding for the event."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572774cf5951b619008f8a53",
+    "context_source": "56d9b43edc89441400fdb701"
+  },
+  {
+    "id": "mismatch-5726b6e05951b619008f7b9c",
+    "title": "Super_Bowl_50",
+    "question": "Which architect, famous for designing London's St. Paul Cathedral, is represented in the RIBA collection?",
+    "sentences": [
+      "In addition, there are $2 million worth of other ancillary events, including a week-long event at the Santa Clara Convention Center, a beer, wine and food festival at Bellomy Field at Santa Clara University, and a pep rally.",
+      "A professional fundraiser will aid in finding business sponsors and individual donors, but still may need the city council to help fund the event.",
+      "Additional funding will be provided by the city council, which has announced plans to set aside seed funding for the event."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726b6e05951b619008f7b9c",
+    "context_source": "56d9b43edc89441400fdb701"
+  },
+  {
+    "id": "mismatch-57270817708984140094d8c8",
+    "title": "European_Union_law",
+    "question": "In which year did the V&A Theatre & Performance galleries open?",
+    "sentences": [
+      "While the Commission has a monopoly on initiating legislation, the European Parliament and the Council of the European Union have powers of amendment and veto during the legislative process.",
+      "According to the Treaty on European Union articles 9 and 10, the EU observes \"the principle of equality of its citizens\" and is meant to be founded on \"representative democracy\".",
+      "In practice, equality and democracy are deficient because the elected representatives in the Parliament cannot initiate legislation against the Commission's wishes, citizens of smallest countries have ten times the voting weight in Parliament as citizens of the largest countries, and \"qualified majorities\" or consensus of the Council are required to legislate.",
+      "The justification for this \"democratic deficit\" under the Treaties is usually thought to be that completion integration of the European economy and political institutions required the technical coordination of experts, while popular understanding of the EU developed and nationalist sentiments declined post-war.",
+      "Over time, this has meant the Parliament gradually assumed more voice: from being an unelected assembly, to its first direct elections in 1979, to having increasingly more rights in the legislative process.",
+      "Citizens' rights are therefore limited compared to the democratic polities within all European member states: under TEU article 11 citizens and associations have the rights such as publicising their views and submit an initiative that must be considered by the Commission with one million signatures.",
+      "TFEU article 227 contains a further right for citizens to petition the Parliament on issues which affect them.",
+      "Parliament elections, take place every five years, and votes for Members of the European Parliament in member states must be organised by proportional representation or a single transferable vote.",
+      "There are 750 MEPs and their numbers are \"degressively proportional\" according to member state size.",
+      "This means - although the Council is meant to be the body representing member states - in the Parliament citizens of smaller member states have more voice than citizens in larger member states.",
+      "MEPs divide, as they do in national Parliaments, along political party lines: the conservative European People's Party is currently the largest, and the Party of European Socialists leads the opposition.",
+      "Parties do not receive public funds from the EU, as the Court of Justice held in Parti écologiste \"Les Verts\" v Parliament that this was entirely an issue to be regulated by the member states.",
+      "The Parliament's powers include calling inquiries into maladministration or appoint an Ombudsman pending any court proceedings.",
+      "It can require the Commission respond to questions and by a two-thirds majority can censure the whole Commission (as happened to the Santer Commission in 1999).",
+      "In some cases, the Parliament has explicit consultation rights, which the Commission must genuinely follow.",
+      "However its role participation in the legislative process still remains limited because no member can actually or pass legislation without the Commission and Council, meaning power (\"kratia\") is not in the hands of directly elected representatives of the people (\"demos\"): in the EU it is not yet true that \"the administration is in the hands of the many and not of the few.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57270817708984140094d8c8",
+    "context_source": "5726938af1498d1400e8e446"
+  },
+  {
+    "id": "mismatch-56e74d1f00c9c71400d76f6f",
+    "title": "Doctor_Who",
+    "question": "What would type of activities would require a teacher to take on a supervisor role?",
+    "sentences": [
+      "Six soundtrack releases have been released since 2005.",
+      "The first featured tracks from the first two series, the second and third featured music from the third and fourth series respectively.",
+      "The fourth was released on 4 October 2010 as a two disc special edition and contained music from the 2008–2010 specials (The Next Doctor to End of Time Part 2).",
+      "The soundtrack for Series 5 was released on 8 November 2010.",
+      "In February 2011, a soundtrack was released for the 2010 Christmas special: \"A Christmas Carol\", and in December 2011 the soundtrack for Series 6 was released, both by Silva Screen Records."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e74d1f00c9c71400d76f6f",
+    "context_source": "57281cb22ca10214002d9e22"
+  },
+  {
+    "id": "mismatch-57281cb22ca10214002d9e22",
+    "title": "American_Broadcasting_Company",
+    "question": "When was the soundtrack for series 5 released?",
+    "sentences": [
+      "The merger between ABC and Capital Cities received federal approval on September 5, 1985.",
+      "After the ABC/Capital Cities merger was finalized on January 3, 1986, the combined company – which became known as Capital Cities/ABC, Inc. – added four television stations (WPVI-TV/Philadelphia, KTRK-TV/Houston, KFSN-TV/Fresno and WTVD/Raleigh) and several radio stations to ABC's broadcasting portfolio, and also included Fairchild Publications and four newspapers (including The Kansas City Star and Fort Worth Star-Telegram).",
+      "It also initiated several changes in its management: Frederick S.",
+      "Pierce was named president of ABC's broadcasting division; Michael P.",
+      "Millardi became vice president of ABC Broadcasting, and president of ABC Owned Stations and ABC Video Enterprises; John B.",
+      "Sias was appointed president of the ABC Television Network; Brandon Stoddard became president of ABC Entertainment (a position to which he had been appointed in November 1985); and Roone Arledge became president of ABC News and ABC Sports.",
+      "In February 1986, Thomas S.",
+      "Murphy, who had been serving as CEO of Capital Cities since 1964, was appointed chairman and CEO emeritus of ABC.",
+      "Jim Duffy stepped down as ABC Television president for a management position at ABC Communications, a subsidiary that specialized in community service programming, including shows related to literary education."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "57281cb22ca10214002d9e22",
+    "context_source": "572774cf5951b619008f8a53"
+  },
+  {
+    "id": "mismatch-5726938af1498d1400e8e446",
+    "title": "Chloroplast",
+    "question": "Which entity has a monopoly on initiating legislation?",
+    "sentences": [
+      "Plastid differentiation is not permanent, in fact many interconversions are possible.",
+      "Chloroplasts may be converted to chromoplasts, which are pigment-filled plastids responsible for the bright colors seen in flowers and ripe fruit.",
+      "Starch storing amyloplasts can also be converted to chromoplasts, and it is possible for proplastids to develop straight into chromoplasts.",
+      "Chromoplasts and amyloplasts can also become chloroplasts, like what happens when a carrot or a potato is illuminated.",
+      "If a plant is injured, or something else causes a plant cell to revert to a meristematic state, chloroplasts and other plastids can turn back into proplastids.",
+      "Chloroplast, amyloplast, chromoplast, proplast, etc., are not absolute states—intermediate forms are common."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5726938af1498d1400e8e446",
+    "context_source": "572977fbaf94a219006aa4b0"
+  },
+  {
+    "id": "mismatch-56e100b6cd28a01900c67404",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "What did Astor expect the money be used for?",
+    "sentences": [
+      "The tapestry collection includes a fragment of the Cloth of St Gereon, the oldest known surviving European tapestry.",
+      "A highlight of the collection is the four Devonshire Hunting Tapestries, very rare 15th-century tapestries, woven in the Netherlands, depicting the hunting of various animals; not just their age but their size make these unique.",
+      "Both of the major English centres of tapestry weaving of the 16th and 17th centuries respectively, Sheldon & Mortlake are represented in the collection by several examples.",
+      "Also included are tapestries from John Vanderbank's workshop which was the leading English tapestry manufactory in the late 17th century and early 18th century.",
+      "Some of the finest tapestries are examples from the Gobelins workshop, including a set of 'Jason and the Argonauts' dating from the 1750s.",
+      "Other continental centres of tapestry weaving with work in the collection include Brussels, Tournai, Beauvais, Strasbourg and Florence."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e100b6cd28a01900c67404",
+    "context_source": "57270541dd62a815002e97cb"
+  },
+  {
+    "id": "mismatch-5728177f2ca10214002d9db1",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "Who created the theme used in 1986?",
+    "sentences": [
+      "One of the rarest items in the collection is the 58 cm high Gloucester Candlestick, dated to c1110, made from gilt bronze; with highly elaborate and intricate intertwining branches containing small figures and inscriptions, it is a tour de force of bronze casting.",
+      "Also of importance is the Becket Casket dated c1180 to contain relics of St Thomas Becket, made from gilt copper, with enamelled scenes of the saint's martyrdom.",
+      "Another highlight is the 1351 Reichenau Crozier.",
+      "The Burghley Nef, a salt-cellar, French, dated 1527–28, uses a nautilus shell to form the hull of a vessel, which rests on the tail of a parcelgilt mermaid, who rests on a hexagonal gilt plinth on six claw-and-ball feet.",
+      "Both masts have main and top-sails, and battlemented fighting-tops are made from gold.",
+      "These items are displayed in the new Medieval & Renaissance galleries."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5728177f2ca10214002d9db1",
+    "context_source": "5726ef12dd62a815002e95a1"
+  },
+  {
+    "id": "mismatch-56e7714a00c9c71400d77138",
+    "title": "Doctor_Who",
+    "question": "What is the basic pay for a teacher, in Euros?",
+    "sentences": [
+      "In 2013, the Peabody Awards honoured Doctor Who with an Institutional Peabody \"for evolving with technology and the times like nothing else in the known television universe.\" The programme is listed in Guinness World Records as the longest-running science fiction television show in the world, the \"most successful\" science fiction series of all time—based on its over-all broadcast ratings, DVD and book sales, and iTunes traffic— and for the largest ever simulcast of a TV drama with its 50th anniversary special.",
+      "During its original run, it was recognised for its imaginative stories, creative low-budget special effects, and pioneering use of electronic music (originally produced by the BBC Radiophonic Workshop)."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56e7714a00c9c71400d77138",
+    "context_source": "57283a392ca10214002da119"
+  },
+  {
+    "id": "mismatch-56de48f34396321400ee2770",
+    "title": "Doctor_Who",
+    "question": "When did the Venetians take total control of Cyprus?",
+    "sentences": [
+      "The earliest Doctor Who-related audio release was a 21-minute narrated abridgement of the First Doctor television story The Chase released in 1966.",
+      "Ten years later, the first original Doctor Who audio was released on LP record; Doctor Who and the Pescatons featuring the Fourth Doctor.",
+      "The first commercially available audiobook was an abridged reading of the Fourth Doctor story State of Decay in 1981.",
+      "In 1988, during a hiatus in the television show, Slipback, the first radio drama, was transmitted."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "56de48f34396321400ee2770",
+    "context_source": "572834524b864d190016471a"
+  },
+  {
+    "id": "mismatch-572834524b864d190016471a",
+    "title": "American_Broadcasting_Company",
+    "question": "What was the name of the first Doctor Who radio drama?",
+    "sentences": [
+      "All of ABC's owned-and-operated stations and affiliates have had their own facilities and studios, but transverse entities have been created to produce national programming.",
+      "As a result, television series were produced by ABC Circle Films beginning in 1962 and by Touchstone Television beginning in 1985, before Touchstone was reorganized as ABC Studios in February 2007.",
+      "Since the 1950s, ABC has had two main production facilities: the ABC Television Center (now The Prospect Studios) on Prospect Avenue in Hollywood, California, shared with the operations of KABC-TV until 1999; and the ABC Television Center, East, a set of studios located throughout the New York City."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572834524b864d190016471a",
+    "context_source": "57276690708984140094dd02"
+  },
+  {
+    "id": "mismatch-572966ebaf94a219006aa392",
+    "title": "United_Methodist_Church",
+    "question": "What is Durinskia's chloroplast?",
+    "sentences": [
+      "The United Methodist Church (UMC) is a mainline Protestant Methodist denomination.",
+      "In the 19th century its main predecessor was a leader in Evangelicalism.",
+      "Founded in 1968 by the union of the Methodist Church (USA) and the Evangelical United Brethren Church, the UMC traces its roots back to the revival movement of John and Charles Wesley in England as well as the Great Awakening in the United States.",
+      "As such, the church's theological orientation is decidedly Wesleyan.",
+      "It embraces both liturgical and evangelical elements."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "572966ebaf94a219006aa392",
+    "context_source": "5730982f396df919000961e3"
+  },
+  {
+    "id": "mismatch-5729735c3f37b319004783fb",
+    "title": "Doctor_Who",
+    "question": "When do chloroplasts spread out flat?",
+    "sentences": [
+      "The earliest Doctor Who-related audio release was a 21-minute narrated abridgement of the First Doctor television story The Chase released in 1966.",
+      "Ten years later, the first original Doctor Who audio was released on LP record; Doctor Who and the Pescatons featuring the Fourth Doctor.",
+      "The first commercially available audiobook was an abridged reading of the Fourth Doctor story State of Decay in 1981.",
+      "In 1988, during a hiatus in the television show, Slipback, the first radio drama, was transmitted."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5729735c3f37b319004783fb",
+    "context_source": "572834524b864d190016471a"
+  },
+  {
+    "id": "mismatch-5730aeba069b531400832241",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "What is the grace that we receive by faith and trust in God?",
+    "sentences": [
+      "The tapestry collection includes a fragment of the Cloth of St Gereon, the oldest known surviving European tapestry.",
+      "A highlight of the collection is the four Devonshire Hunting Tapestries, very rare 15th-century tapestries, woven in the Netherlands, depicting the hunting of various animals; not just their age but their size make these unique.",
+      "Both of the major English centres of tapestry weaving of the 16th and 17th centuries respectively, Sheldon & Mortlake are represented in the collection by several examples.",
+      "Also included are tapestries from John Vanderbank's workshop which was the leading English tapestry manufactory in the late 17th century and early 18th century.",
+      "Some of the finest tapestries are examples from the Gobelins workshop, including a set of 'Jason and the Argonauts' dating from the 1750s.",
+      "Other continental centres of tapestry weaving with work in the collection include Brussels, Tournai, Beauvais, Strasbourg and Florence."
+    ],
+    "accepted": [],
+    "origin": "constructed-cross-topic-mismatch",
+    "question_source": "5730aeba069b531400832241",
+    "context_source": "57270541dd62a815002e97cb"
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9a7",
+    "title": "French_and_Indian_War",
+    "question": "Where wasn't war fought?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [],
+    "origin": "squad2.0-unused-remainder"
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9a9",
+    "title": "French_and_Indian_War",
+    "question": "How did peace start?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [],
+    "origin": "squad2.0-unused-remainder"
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9a8",
+    "title": "French_and_Indian_War",
+    "question": "How didn't war start?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [],
+    "origin": "squad2.0-unused-remainder"
+  },
+  {
+    "id": "5733cff84776f419006612b5",
+    "title": "French_and_Indian_War",
+    "question": "How did war start?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [
+      [
+        "dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio",
+        1
+      ],
+      [
+        "dispute over control of the confluence of the Allegheny and Monongahela rivers",
+        1
+      ],
+      [
+        "dispute over control",
+        1
+      ],
+      [
+        "a dispute over control of the confluence of the Allegheny and Monongahela rivers",
+        1
+      ]
+    ],
+    "origin": "squad2.0-unused-remainder"
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9aa",
+    "title": "French_and_Indian_War",
+    "question": "When did violence end in war?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [],
+    "origin": "squad2.0-unused-remainder"
+  },
+  {
+    "id": "5733cff84776f419006612b4",
+    "title": "French_and_Indian_War",
+    "question": "Where was war fought?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [
+      [
+        "primarily along the frontiers between New France and the British colonies",
+        0
+      ],
+      [
+        "between New France and the British colonies",
+        0
+      ],
+      [
+        "frontiers between New France and the British colonies",
+        0
+      ],
+      [
+        "along the frontiers",
+        0
+      ],
+      [
+        "Virginia in the South to Nova Scotia in the North",
+        0
+      ]
+    ],
+    "origin": "squad2.0-unused-remainder"
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9ab",
+    "title": "French_and_Indian_War",
+    "question": "When didn't violence start in war?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [],
+    "origin": "squad2.0-unused-remainder"
+  },
+  {
+    "id": "5733cff84776f419006612b6",
+    "title": "French_and_Indian_War",
+    "question": "When did violence start in war?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [
+      [
+        "Battle of Jumonville Glen in May 1754,",
+        2
+      ],
+      [
+        "May 1754",
+        2
+      ]
+    ],
+    "origin": "squad2.0-unused-remainder"
+  }
+]

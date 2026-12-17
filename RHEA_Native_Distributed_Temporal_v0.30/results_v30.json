@@ -1,0 +1,1098 @@
+{
+  "checks": [
+    {
+      "name": "R1 A 0: applied",
+      "passed": true
+    },
+    {
+      "name": "R2 A 0: applied",
+      "passed": true
+    },
+    {
+      "name": "R1 A 1: applied",
+      "passed": true
+    },
+    {
+      "name": "R2 A 1: applied",
+      "passed": true
+    },
+    {
+      "name": "same active evidence, independent root order",
+      "passed": true
+    },
+    {
+      "name": "native dynamics retain different histories",
+      "passed": true
+    },
+    {
+      "name": "R1 A 2: scheduled",
+      "passed": true
+    },
+    {
+      "name": "future withdrawal does not change live support",
+      "passed": true
+    },
+    {
+      "name": "R2 A 2: applied",
+      "passed": true
+    },
+    {
+      "name": "late correction changes current evidence",
+      "passed": true
+    },
+    {
+      "name": "R1 A 3: applied",
+      "passed": true
+    },
+    {
+      "name": "R2 A 3: scheduled",
+      "passed": true
+    },
+    {
+      "name": "equal current evidence after late correction, before expiry",
+      "passed": true
+    },
+    {
+      "name": "older knowledge cut retains old evidence",
+      "passed": true
+    },
+    {
+      "name": "validity before original event is empty",
+      "passed": true
+    },
+    {
+      "name": "correction revalidates ancestor support",
+      "passed": true
+    },
+    {
+      "name": "forecast view excludes future withdrawn root",
+      "passed": true
+    },
+    {
+      "name": "R1 B 0: duplicate",
+      "passed": true
+    },
+    {
+      "name": "duplicate scheduling preserves history and native state",
+      "passed": true
+    },
+    {
+      "name": "R1 A 4: rejected",
+      "passed": true
+    },
+    {
+      "name": "source time regression rejected without cursor advance",
+      "passed": true
+    },
+    {
+      "name": "R1 A 4: rejected",
+      "passed": true
+    },
+    {
+      "name": "horizon rollback refused",
+      "passed": true
+    },
+    {
+      "name": "abrupt before_commit",
+      "passed": true
+    },
+    {
+      "name": "precommit crash restores pending schedule and horizon",
+      "passed": true
+    },
+    {
+      "name": "abrupt after_commit",
+      "passed": true
+    },
+    {
+      "name": "postcommit crash retains applied withdrawal",
+      "passed": true
+    },
+    {
+      "name": "final current evidence convergence",
+      "passed": true
+    },
+    {
+      "name": "both parents converge on valid support",
+      "passed": true
+    },
+    {
+      "name": "historical arrival histories preserved",
+      "passed": true
+    },
+    {
+      "name": "unrelated native context preserved",
+      "passed": true
+    },
+    {
+      "name": "reconciliation holds contexts",
+      "passed": true
+    },
+    {
+      "name": "idempotent horizon",
+      "passed": true
+    },
+    {
+      "name": "R2 B 0: duplicate",
+      "passed": true
+    },
+    {
+      "name": "late original replay cannot resurrect",
+      "passed": true
+    },
+    {
+      "name": "R1 A 4: scheduled",
+      "passed": true
+    },
+    {
+      "name": "R2 A 4: scheduled",
+      "passed": true
+    },
+    {
+      "name": "R1 A 5: scheduled",
+      "passed": true
+    },
+    {
+      "name": "R2 A 5: scheduled",
+      "passed": true
+    },
+    {
+      "name": "future observations cannot inflate present evidence",
+      "passed": true
+    },
+    {
+      "name": "strict activation boundary",
+      "passed": true
+    },
+    {
+      "name": "same-tick scheduled events applied in deterministic source order",
+      "passed": true
+    },
+    {
+      "name": "new evidence requires fresh explicit parent propagation",
+      "passed": true
+    },
+    {
+      "name": "R1 A 6: scheduled",
+      "passed": true
+    },
+    {
+      "name": "activation dependency collision fails atomically",
+      "passed": true
+    }
+  ],
+  "authenticated_receipts": 45,
+  "worker_calls": 36,
+  "initial": [
+    {
+      "result": "applied",
+      "horizon": 20,
+      "step": 3,
+      "source": {
+        "a": 1,
+        "b": 1
+      },
+      "applied": {
+        "a": 1,
+        "b": 1
+      },
+      "history": [
+        {
+          "source": "a",
+          "event": {
+            "dependency": "da",
+            "event_time": 7,
+            "op": "observe",
+            "original": "a0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.3
+          },
+          "received": 2,
+          "received_horizon": 20
+        },
+        {
+          "source": "b",
+          "event": {
+            "dependency": "db",
+            "event_time": 8,
+            "op": "observe",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.9
+          },
+          "received": 3,
+          "received_horizon": 20
+        }
+      ],
+      "apply_log": [
+        {
+          "source": "a",
+          "sequence": 0,
+          "horizon": 20,
+          "step": 2
+        },
+        {
+          "source": "b",
+          "sequence": 0,
+          "horizon": 20,
+          "step": 3
+        }
+      ],
+      "view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+          "source": "b",
+          "quantity": "q",
+          "dependency": "db",
+          "value": 0.9,
+          "sigma": 0.05
+        }
+      },
+      "old_view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+          "source": "b",
+          "quantity": "q",
+          "dependency": "db",
+          "value": 0.9,
+          "sigma": 0.05
+        }
+      },
+      "early_view": {},
+      "future_view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+          "source": "b",
+          "quantity": "q",
+          "dependency": "db",
+          "value": 0.9,
+          "sigma": 0.05
+        }
+      },
+      "roots": [
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327"
+      ],
+      "parent": [],
+      "native": {
+        "psi": 0.80325,
+        "phi": 0.401625,
+        "delta": 0.0,
+        "trust": 0.72,
+        "entropy": 0.0,
+        "mu": 0.5,
+        "sigma": 0.028867513459481284,
+        "pmr": 1.2379975,
+        "pmr_count": 1,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "unrelated": {
+        "psi": 0.17,
+        "phi": 0.085,
+        "delta": 0.17,
+        "trust": 0.87,
+        "entropy": 0.17,
+        "mu": 0.25,
+        "sigma": 0.035355339059327376,
+        "pmr": 0.346884,
+        "pmr_count": 1,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "held": [
+        "local",
+        "parent",
+        "unrelated"
+      ],
+      "archives": 0
+    },
+    {
+      "result": "applied",
+      "horizon": 20,
+      "step": 3,
+      "source": {
+        "a": 1,
+        "b": 1
+      },
+      "applied": {
+        "a": 1,
+        "b": 1
+      },
+      "history": [
+        {
+          "source": "b",
+          "event": {
+            "dependency": "db",
+            "event_time": 8,
+            "op": "observe",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.9
+          },
+          "received": 2,
+          "received_horizon": 20
+        },
+        {
+          "source": "a",
+          "event": {
+            "dependency": "da",
+            "event_time": 7,
+            "op": "observe",
+            "original": "a0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.3
+          },
+          "received": 3,
+          "received_horizon": 20
+        }
+      ],
+      "apply_log": [
+        {
+          "source": "b",
+          "sequence": 0,
+          "horizon": 20,
+          "step": 2
+        },
+        {
+          "source": "a",
+          "sequence": 0,
+          "horizon": 20,
+          "step": 3
+        }
+      ],
+      "view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+          "source": "b",
+          "quantity": "q",
+          "dependency": "db",
+          "value": 0.9,
+          "sigma": 0.05
+        }
+      },
+      "old_view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+          "source": "b",
+          "quantity": "q",
+          "dependency": "db",
+          "value": 0.9,
+          "sigma": 0.05
+        }
+      },
+      "early_view": {},
+      "future_view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+          "source": "b",
+          "quantity": "q",
+          "dependency": "db",
+          "value": 0.9,
+          "sigma": 0.05
+        }
+      },
+      "roots": [
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327",
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+      ],
+      "parent": [],
+      "native": {
+        "psi": 0.36975,
+        "phi": 0.37612500000000004,
+        "delta": 0.012749999999999984,
+        "trust": 0.72,
+        "entropy": 0.012749999999999984,
+        "mu": 0.5,
+        "sigma": 0.028867513459481284,
+        "pmr": 0.7048518353125,
+        "pmr_count": 2,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "sealed"
+      },
+      "unrelated": {
+        "psi": 0.17,
+        "phi": 0.085,
+        "delta": 0.17,
+        "trust": 0.87,
+        "entropy": 0.17,
+        "mu": 0.25,
+        "sigma": 0.035355339059327376,
+        "pmr": 0.346884,
+        "pmr_count": 1,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "held": [
+        "local",
+        "parent",
+        "unrelated"
+      ],
+      "archives": 0
+    }
+  ],
+  "final": [
+    {
+      "result": "advanced",
+      "horizon": 50,
+      "step": 7,
+      "source": {
+        "a": 2,
+        "b": 2
+      },
+      "applied": {
+        "a": 2,
+        "b": 2
+      },
+      "history": [
+        {
+          "source": "a",
+          "event": {
+            "dependency": "da",
+            "event_time": 7,
+            "op": "observe",
+            "original": "a0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.3
+          },
+          "received": 2,
+          "received_horizon": 20
+        },
+        {
+          "source": "b",
+          "event": {
+            "dependency": "db",
+            "event_time": 8,
+            "op": "observe",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.9
+          },
+          "received": 3,
+          "received_horizon": 20
+        },
+        {
+          "source": "b",
+          "event": {
+            "event_time": 25,
+            "op": "withdraw",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 1,
+            "valid_from": 50
+          },
+          "received": 4,
+          "received_horizon": 20
+        },
+        {
+          "source": "a",
+          "event": {
+            "dependency": "da",
+            "event_time": 40,
+            "op": "correct",
+            "original": "a0",
+            "quantity": "q",
+            "replacement": "a1",
+            "sequence": 1,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.5
+          },
+          "received": 5,
+          "received_horizon": 20
+        }
+      ],
+      "apply_log": [
+        {
+          "source": "a",
+          "sequence": 0,
+          "horizon": 20,
+          "step": 2
+        },
+        {
+          "source": "b",
+          "sequence": 0,
+          "horizon": 20,
+          "step": 3
+        },
+        {
+          "source": "a",
+          "sequence": 1,
+          "horizon": 20,
+          "step": 5
+        },
+        {
+          "source": "b",
+          "sequence": 1,
+          "horizon": 50,
+          "step": 7
+        }
+      ],
+      "view": {
+        "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.5,
+          "sigma": 0.05
+        }
+      },
+      "old_view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+          "source": "b",
+          "quantity": "q",
+          "dependency": "db",
+          "value": 0.9,
+          "sigma": 0.05
+        }
+      },
+      "early_view": {},
+      "future_view": {
+        "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.5,
+          "sigma": 0.05
+        }
+      },
+      "roots": [
+        "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08"
+      ],
+      "parent": [
+        "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08"
+      ],
+      "native": {
+        "psi": 0.425,
+        "phi": 0.2125,
+        "delta": 0.425,
+        "trust": 0.72,
+        "entropy": 0.425,
+        "mu": 0.4,
+        "sigma": 0.035355339059327376,
+        "pmr": 0.707025,
+        "pmr_count": 2,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "unrelated": {
+        "psi": 0.17,
+        "phi": 0.085,
+        "delta": 0.17,
+        "trust": 0.87,
+        "entropy": 0.17,
+        "mu": 0.25,
+        "sigma": 0.035355339059327376,
+        "pmr": 0.346884,
+        "pmr_count": 1,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "held": [
+        "local",
+        "parent",
+        "unrelated"
+      ],
+      "archives": 4
+    },
+    {
+      "result": "inspect",
+      "horizon": 50,
+      "step": 6,
+      "source": {
+        "a": 2,
+        "b": 2
+      },
+      "applied": {
+        "a": 2,
+        "b": 2
+      },
+      "history": [
+        {
+          "source": "b",
+          "event": {
+            "dependency": "db",
+            "event_time": 8,
+            "op": "observe",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.9
+          },
+          "received": 2,
+          "received_horizon": 20
+        },
+        {
+          "source": "a",
+          "event": {
+            "dependency": "da",
+            "event_time": 7,
+            "op": "observe",
+            "original": "a0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.3
+          },
+          "received": 3,
+          "received_horizon": 20
+        },
+        {
+          "source": "a",
+          "event": {
+            "dependency": "da",
+            "event_time": 40,
+            "op": "correct",
+            "original": "a0",
+            "quantity": "q",
+            "replacement": "a1",
+            "sequence": 1,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.5
+          },
+          "received": 4,
+          "received_horizon": 20
+        },
+        {
+          "source": "b",
+          "event": {
+            "event_time": 25,
+            "op": "withdraw",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 1,
+            "valid_from": 50
+          },
+          "received": 5,
+          "received_horizon": 20
+        }
+      ],
+      "apply_log": [
+        {
+          "source": "b",
+          "sequence": 0,
+          "horizon": 20,
+          "step": 2
+        },
+        {
+          "source": "a",
+          "sequence": 0,
+          "horizon": 20,
+          "step": 3
+        },
+        {
+          "source": "a",
+          "sequence": 1,
+          "horizon": 20,
+          "step": 4
+        },
+        {
+          "source": "b",
+          "sequence": 1,
+          "horizon": 50,
+          "step": 6
+        }
+      ],
+      "view": {
+        "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.5,
+          "sigma": 0.05
+        }
+      },
+      "old_view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+          "source": "b",
+          "quantity": "q",
+          "dependency": "db",
+          "value": 0.9,
+          "sigma": 0.05
+        }
+      },
+      "early_view": {},
+      "future_view": {
+        "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "da",
+          "value": 0.5,
+          "sigma": 0.05
+        }
+      },
+      "roots": [
+        "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08"
+      ],
+      "parent": [
+        "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08"
+      ],
+      "native": {
+        "psi": 0.425,
+        "phi": 0.2125,
+        "delta": 0.425,
+        "trust": 0.72,
+        "entropy": 0.425,
+        "mu": 0.4,
+        "sigma": 0.035355339059327376,
+        "pmr": 0.707025,
+        "pmr_count": 2,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "unrelated": {
+        "psi": 0.17,
+        "phi": 0.085,
+        "delta": 0.17,
+        "trust": 0.87,
+        "entropy": 0.17,
+        "mu": 0.25,
+        "sigma": 0.035355339059327376,
+        "pmr": 0.346884,
+        "pmr_count": 1,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "held": [
+        "local",
+        "parent",
+        "unrelated"
+      ],
+      "archives": 4
+    }
+  ],
+  "batch": {
+    "result": "rejected",
+    "horizon": 60,
+    "step": 12,
+    "source": {
+      "a": 4,
+      "b": 3
+    },
+    "applied": {
+      "a": 3,
+      "b": 3
+    },
+    "history": [
+      {
+        "source": "a",
+        "event": {
+          "dependency": "da",
+          "event_time": 7,
+          "op": "observe",
+          "original": "a0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 10,
+          "value": 0.3
+        },
+        "received": 2,
+        "received_horizon": 20
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "db",
+          "event_time": 8,
+          "op": "observe",
+          "original": "b0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 10,
+          "value": 0.9
+        },
+        "received": 3,
+        "received_horizon": 20
+      },
+      {
+        "source": "b",
+        "event": {
+          "event_time": 25,
+          "op": "withdraw",
+          "original": "b0",
+          "quantity": "q",
+          "sequence": 1,
+          "valid_from": 50
+        },
+        "received": 4,
+        "received_horizon": 20
+      },
+      {
+        "source": "a",
+        "event": {
+          "dependency": "da",
+          "event_time": 40,
+          "op": "correct",
+          "original": "a0",
+          "quantity": "q",
+          "replacement": "a1",
+          "sequence": 1,
+          "sigma": 0.05,
+          "valid_from": 10,
+          "value": 0.5
+        },
+        "received": 5,
+        "received_horizon": 20
+      },
+      {
+        "source": "a",
+        "event": {
+          "dependency": "d2",
+          "event_time": 51,
+          "op": "observe",
+          "original": "a2",
+          "quantity": "q",
+          "sequence": 2,
+          "sigma": 0.05,
+          "valid_from": 60,
+          "value": 0.7
+        },
+        "received": 8,
+        "received_horizon": 50
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "d3",
+          "event_time": 52,
+          "op": "observe",
+          "original": "b2",
+          "quantity": "q",
+          "sequence": 2,
+          "sigma": 0.05,
+          "valid_from": 60,
+          "value": 0.1
+        },
+        "received": 9,
+        "received_horizon": 50
+      },
+      {
+        "source": "a",
+        "event": {
+          "dependency": "d3",
+          "event_time": 61,
+          "op": "observe",
+          "original": "bad",
+          "quantity": "q",
+          "sequence": 3,
+          "sigma": 0.05,
+          "valid_from": 70,
+          "value": 0.2
+        },
+        "received": 12,
+        "received_horizon": 60
+      }
+    ],
+    "apply_log": [
+      {
+        "source": "a",
+        "sequence": 0,
+        "horizon": 20,
+        "step": 2
+      },
+      {
+        "source": "b",
+        "sequence": 0,
+        "horizon": 20,
+        "step": 3
+      },
+      {
+        "source": "a",
+        "sequence": 1,
+        "horizon": 20,
+        "step": 5
+      },
+      {
+        "source": "b",
+        "sequence": 1,
+        "horizon": 50,
+        "step": 7
+      },
+      {
+        "source": "a",
+        "sequence": 2,
+        "horizon": 60,
+        "step": 11
+      },
+      {
+        "source": "b",
+        "sequence": 2,
+        "horizon": 60,
+        "step": 11
+      }
+    ],
+    "view": {
+      "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "da",
+        "value": 0.5,
+        "sigma": 0.05
+      },
+      "cd9597f9c226dfad8c25f85b9ab565d67378af27a3cfb420207f2dd47c448871": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "d2",
+        "value": 0.7,
+        "sigma": 0.05
+      },
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6": {
+        "source": "b",
+        "quantity": "q",
+        "dependency": "d3",
+        "value": 0.1,
+        "sigma": 0.05
+      }
+    },
+    "old_view": {
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "da",
+        "value": 0.3,
+        "sigma": 0.05
+      },
+      "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327": {
+        "source": "b",
+        "quantity": "q",
+        "dependency": "db",
+        "value": 0.9,
+        "sigma": 0.05
+      }
+    },
+    "early_view": {},
+    "future_view": {
+      "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "da",
+        "value": 0.5,
+        "sigma": 0.05
+      }
+    },
+    "roots": [
+      "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08",
+      "cd9597f9c226dfad8c25f85b9ab565d67378af27a3cfb420207f2dd47c448871",
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6"
+    ],
+    "parent": [
+      "d3dd8e02c32a320740b9855a3c892968e749196adefc0a9721f7f597b9c30f08"
+    ],
+    "native": {
+      "psi": 0.1838125,
+      "phi": 0.30971875,
+      "delta": 0.2518125,
+      "trust": 0.72,
+      "entropy": 0.2518125,
+      "mu": 0.39999999999999997,
+      "sigma": 0.025,
+      "pmr": 0.4492338553320312,
+      "pmr_count": 4,
+      "evidence_count": 3,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "unrelated": {
+      "psi": 0.17,
+      "phi": 0.085,
+      "delta": 0.17,
+      "trust": 0.87,
+      "entropy": 0.17,
+      "mu": 0.25,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.346884,
+      "pmr_count": 1,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "held": [
+      "local",
+      "parent",
+      "unrelated"
+    ],
+    "archives": 4
+  }
+}

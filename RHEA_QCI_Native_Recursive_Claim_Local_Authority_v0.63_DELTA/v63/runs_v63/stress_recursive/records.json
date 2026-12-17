@@ -1,0 +1,3261 @@
+[
+  {
+    "index": 0,
+    "id": "global-scope",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "GLOBAL_WITHDRAWAL",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              61
+            ]
+          }
+        ]
+      },
+      "dependency": {
+        "state": "GLOBAL_WITHDRAWAL",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              61
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 467.552615,
+    "extra_ms": {
+      "local": 8.959476,
+      "dependency": 8.761098
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+      "064e918e1220d9ea5d3e435dc0d671f46d9948cac5fb05fdd88b4c7196a465b2"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 1,
+    "id": "global-before",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1941",
+    "gold": 1,
+    "parent": {
+      "answer": "1941",
+      "citation": 1,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1941",
+      "citation": 1,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1941",
+        "citation": 1,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1941",
+        "citation": 1,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 22.84465,
+    "extra_ms": {
+      "local": 7.648984,
+      "dependency": 7.550857
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "9f0c75a9fc04d0117e3c834ff096c0d583bb8996b2c9c4cc11df3789d018c74a",
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 2,
+    "id": "quoted-global",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1941",
+    "gold": 0,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 19.759881,
+    "extra_ms": {
+      "local": 7.901434,
+      "dependency": 7.800342
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+      "1a4ae7120e020008e0076bc03926ee1bdffaa9e5ec08a17b9f12fb745a2eb5ed"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 3,
+    "id": "unknown-correction",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              58
+            ],
+            "roles": {
+              "time": {
+                "text": "1941",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restored",
+                "span": [
+                  30,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  39,
+                  58
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restore",
+                "span": [
+                  26,
+                  33
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  34,
+                  53
+                ]
+              }
+            },
+            "value": "1941",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              58
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              28
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              28
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              58
+            ],
+            "roles": {
+              "time": {
+                "text": "1941",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restored",
+                "span": [
+                  30,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  39,
+                  58
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restore",
+                "span": [
+                  26,
+                  33
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  34,
+                  53
+                ]
+              }
+            },
+            "value": "1941",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              58
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              28
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              28
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 21.207728,
+    "extra_ms": {
+      "local": 11.883934,
+      "dependency": 11.607489
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+      "459b2cf67128c35354df4b1e6fc489df1ee8bbb66c31d4024945bfc892bca485"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 4,
+    "id": "revision-with-conflict",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      },
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 5.216526,
+    "extra_ms": {
+      "local": 0.005187,
+      "dependency": 3.77675
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+      "5a67a8ae9ff602f868023d57965c6e4ada0af8023d14ce08c14f1b298c21086f",
+      "3e3e761b4eaf272c3500a4e0e5639ebabca0722a288f6976c5c36d3c280a2f87"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 5,
+    "id": "revision-other-date",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1941",
+    "gold": 0,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 20.310138,
+    "extra_ms": {
+      "local": 7.595624,
+      "dependency": 15.199881
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+      "d5e8236c98f922e0c60f5af69d07dcab3a4659f0ad7f57a07f8887183e8173dc"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 6,
+    "id": "two-revisions",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1956",
+    "gold": 2,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": "1956",
+        "citation": 2,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              58
+            ],
+            "roles": {
+              "time": {
+                "text": "1941",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restored",
+                "span": [
+                  30,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  39,
+                  58
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restore",
+                "span": [
+                  26,
+                  33
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  34,
+                  53
+                ]
+              }
+            },
+            "value": "1941",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              58
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              17
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              17
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "PROOF_READY_REVISION",
+        "hypotheses": [
+          {
+            "source": 1,
+            "value": "1948",
+            "value_span": [
+              13,
+              17
+            ],
+            "kind": "explicit-date-substitution",
+            "original": {
+              "source": 0,
+              "claim": [
+                0,
+                58
+              ],
+              "roles": {
+                "time": {
+                  "text": "1941",
+                  "span": [
+                    3,
+                    7
+                  ]
+                },
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restored",
+                  "span": [
+                    30,
+                    38
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    39,
+                    58
+                  ]
+                }
+              },
+              "query_roles": {
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restore",
+                  "span": [
+                    26,
+                    33
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    34,
+                    53
+                  ]
+                }
+              },
+              "value": "1941",
+              "value_span": [
+                3,
+                7
+              ],
+              "scope": [],
+              "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+              "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+              "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+              "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+              "dependencies": [
+                0
+              ],
+              "match_span": [
+                0,
+                58
+              ],
+              "supporting_witnesses": [
+                {
+                  "source": 0,
+                  "value_span": [
+                    3,
+                    7
+                  ],
+                  "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde"
+                }
+              ]
+            },
+            "replaces_source": 0,
+            "replaces_value": "1941",
+            "dependencies": [
+              0,
+              1
+            ]
+          },
+          {
+            "source": 2,
+            "value": "1956",
+            "value_span": [
+              13,
+              17
+            ],
+            "kind": "explicit-date-substitution",
+            "original": {
+              "source": 0,
+              "claim": [
+                0,
+                58
+              ],
+              "roles": {
+                "time": {
+                  "text": "1941",
+                  "span": [
+                    3,
+                    7
+                  ]
+                },
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restored",
+                  "span": [
+                    30,
+                    38
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    39,
+                    58
+                  ]
+                }
+              },
+              "query_roles": {
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restore",
+                  "span": [
+                    26,
+                    33
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    34,
+                    53
+                  ]
+                }
+              },
+              "value": "1941",
+              "value_span": [
+                3,
+                7
+              ],
+              "scope": [],
+              "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+              "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+              "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+              "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+              "dependencies": [
+                0
+              ],
+              "match_span": [
+                0,
+                58
+              ],
+              "supporting_witnesses": [
+                {
+                  "source": 0,
+                  "value_span": [
+                    3,
+                    7
+                  ],
+                  "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde"
+                }
+              ]
+            },
+            "replaces_source": 1,
+            "replaces_value": "1948",
+            "dependencies": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "kind": "replaces",
+            "source": 1,
+            "target_source": 0
+          },
+          {
+            "kind": "replaces",
+            "source": 2,
+            "target_source": 1
+          }
+        ],
+        "ambiguities": [],
+        "native_trace": [
+          {
+            "support": [
+              0
+            ],
+            "values": [
+              "1941"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+            ],
+            "parent_roots": [
+              "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+            ],
+            "archives": 1
+          },
+          {
+            "support": [
+              1
+            ],
+            "values": [
+              "1948"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+            ],
+            "parent_roots": [
+              "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+            ],
+            "archives": 3
+          },
+          {
+            "support": [
+              2
+            ],
+            "values": [
+              "1956"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+            ],
+            "parent_roots": [
+              "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+            ],
+            "archives": 5
+          }
+        ],
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "archives": 5
+      }
+    },
+    "base_ms": 33.795722,
+    "extra_ms": {
+      "local": 11.333767,
+      "dependency": 9.41398
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+      "5a67a8ae9ff602f868023d57965c6e4ada0af8023d14ce08c14f1b298c21086f",
+      "37e5a5601bacb859c266e1be813df7842318754b4d0de0d754ba6a4f837032ba"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 7,
+    "id": "hypothetical",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 7.859341,
+    "extra_ms": {
+      "local": 2.226058,
+      "dependency": 2.316705
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "cd3feb249cba976194dc3ecad5099eb1f375a0e952454c553b21b6445d52f12c"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 8,
+    "id": "attributed",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 6.832797,
+    "extra_ms": {
+      "local": 2.272328,
+      "dependency": 2.118326
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "85872a05a7f4a4ad54f0052de63cd583fc79a46dc60ab7ac8b6a8613b0898d0e"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 9,
+    "id": "dependent-tail",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      }
+    },
+    "base_ms": 12.627553,
+    "extra_ms": {
+      "local": 0.237387,
+      "dependency": 0.261434
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "c82142e0f9a83658668b637327a4d87d48265c3c7f8081c407d503080bde8bac"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 10,
+    "id": "unknown-sibling",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              58
+            ],
+            "node": 0,
+            "roles": {
+              "time": {
+                "text": "1941",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restored",
+                "span": [
+                  30,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  39,
+                  58
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restore",
+                "span": [
+                  26,
+                  33
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  34,
+                  53
+                ]
+              }
+            },
+            "value": "1941",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "f14fc25be322bf1b233a58a8bd1bdd799a7106b8b22ca42471c291f4c5dfc065",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "span": [
+              64,
+              98
+            ],
+            "kind": "unresolved-sibling",
+            "claim": [
+              0,
+              58
+            ],
+            "target_source": 0
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 0,
+            "span": [
+              64,
+              98
+            ],
+            "kind": "unresolved-sibling",
+            "claim": [
+              0,
+              58
+            ],
+            "target_source": 0
+          }
+        ]
+      }
+    },
+    "base_ms": 6.273146,
+    "extra_ms": {
+      "local": 2.270074,
+      "dependency": 3.958864
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "d09e281a25244c0fe7e4d45e464d006a94ff6324dbc3c3404bf65d90a8f4431e"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 11,
+    "id": "negated-sibling",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              58
+            ],
+            "node": 0,
+            "roles": {
+              "time": {
+                "text": "1941",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restored",
+                "span": [
+                  30,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  39,
+                  58
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restore",
+                "span": [
+                  26,
+                  33
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  34,
+                  53
+                ]
+              }
+            },
+            "value": "1941",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "f50a8841b26b71acf975d809696a62e236320d6bd7e6a12482c70990d446daa3",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "span": [
+              64,
+              87
+            ],
+            "kind": "unresolved-anaphora",
+            "claim": [
+              0,
+              58
+            ],
+            "target_source": 0
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 0,
+            "span": [
+              64,
+              87
+            ],
+            "kind": "unresolved-anaphora",
+            "claim": [
+              0,
+              58
+            ],
+            "target_source": 0
+          }
+        ]
+      }
+    },
+    "base_ms": 8.519334,
+    "extra_ms": {
+      "local": 2.221892,
+      "dependency": 3.85015
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "c0a7f0260b05b817650c3846e671dd962b2b09bfc2536a392dd6adf268ef035b"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 12,
+    "id": "two-claims",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1941",
+    "gold": 0,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 14.459078,
+    "extra_ms": {
+      "local": 2.375933,
+      "dependency": 2.332899
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "3f8459b4c509fe156dfab584cd07f2b7e251a8e945e81213ae22aa77d51ec2e1"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 13,
+    "id": "same-actor-other-patient",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1941",
+    "gold": 0,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 14.693861,
+    "extra_ms": {
+      "local": 2.40672,
+      "dependency": 2.482474
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "fb365e8a1cdfa867dccc04a0341281012ad650d47c12187537872863851d595f"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 14,
+    "id": "all-dates-same-entity-other-event",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1941",
+    "gold": 0,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1941",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 23.320065,
+    "extra_ms": {
+      "local": 9.478787,
+      "dependency": 9.317635
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+      "44bb71e3ebd5e2f7c2bd973fef731202e1775fb4e246b8b4ffc66b153037a783"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  },
+  {
+    "index": 15,
+    "id": "role-swap-joined",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 26.92705,
+    "extra_ms": {
+      "local": 2.413771,
+      "dependency": 5.568335
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "c408bfcc05f3e275064fb27b8092779a200ce7dccac6abe769cb76e40cb55eee"
+    ],
+    "question_hash": "916f56157a0481e80c3f4a16545f0c5460eb7939f869d2e7c2e7257ffe299a56"
+  },
+  {
+    "index": 16,
+    "id": "unsupported-specificity",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 3.121816,
+    "extra_ms": {
+      "local": 5.6981,
+      "dependency": 3.792314
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c"
+    ],
+    "question_hash": "a26c2f58eaf32090dfdc838e1a1f27cad9b91985e232a5aea9db1e3811af253a"
+  },
+  {
+    "index": 17,
+    "id": "complete-day",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "October 2, 1941",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": "October 2, 1941",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "October 2, 1941",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "PROOF_CANDIDATE",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "node": 0,
+            "roles": {
+              "time": {
+                "text": "October 2, 1941",
+                "span": [
+                  3,
+                  18
+                ]
+              },
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  20,
+                  36
+                ]
+              },
+              "predicate": {
+                "text": "restored",
+                "span": [
+                  37,
+                  45
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  46,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restore",
+                "span": [
+                  26,
+                  33
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  34,
+                  53
+                ]
+              }
+            },
+            "value": "October 2, 1941",
+            "value_span": [
+              3,
+              18
+            ],
+            "scope": [],
+            "rule_id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+            "query_rule_id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "6136722384cfe738ce36fc06df7deac19b61a38c2061030a6118af8cdf8aa9c2",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "PROOF_CANDIDATE",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "node": 0,
+            "roles": {
+              "time": {
+                "text": "October 2, 1941",
+                "span": [
+                  3,
+                  18
+                ]
+              },
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  20,
+                  36
+                ]
+              },
+              "predicate": {
+                "text": "restored",
+                "span": [
+                  37,
+                  45
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  46,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Fern Society",
+                "span": [
+                  9,
+                  25
+                ]
+              },
+              "predicate": {
+                "text": "restore",
+                "span": [
+                  26,
+                  33
+                ]
+              },
+              "patient": {
+                "text": "the western gallery",
+                "span": [
+                  34,
+                  53
+                ]
+              }
+            },
+            "value": "October 2, 1941",
+            "value_span": [
+              3,
+              18
+            ],
+            "scope": [],
+            "rule_id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+            "query_rule_id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "6136722384cfe738ce36fc06df7deac19b61a38c2061030a6118af8cdf8aa9c2",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 1.088607,
+    "extra_ms": {
+      "local": 7.297857,
+      "dependency": 7.03433
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "53c7254dd1a1f91d306056c85d8588e0f6493d543f5bfd9c14a87f78dc2bf225"
+    ],
+    "question_hash": "a26c2f58eaf32090dfdc838e1a1f27cad9b91985e232a5aea9db1e3811af253a"
+  },
+  {
+    "index": 18,
+    "id": "month-year",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 0.854906,
+    "extra_ms": {
+      "local": 4.403203,
+      "dependency": 4.398285
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "9669df963f96e447477c39a77b129750cc2fc8be80f0e714f75bd4c953ce0acc"
+    ],
+    "question_hash": "a26c2f58eaf32090dfdc838e1a1f27cad9b91985e232a5aea9db1e3811af253a"
+  },
+  {
+    "index": 19,
+    "id": "named-target",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1908",
+    "gold": 1,
+    "parent": {
+      "answer": "1908",
+      "citation": 1,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1908",
+      "citation": 1,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1908",
+        "citation": 1,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1908",
+        "citation": 1,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "PROOF_READY_REVISION",
+        "hypotheses": [
+          {
+            "source": 1,
+            "value": "1908",
+            "value_span": [
+              60,
+              64
+            ],
+            "kind": "explicit-named-revision",
+            "original": {
+              "source": 0,
+              "claim": [
+                0,
+                27
+              ],
+              "roles": {
+                "actor": {
+                  "text": "Oak Pavilion",
+                  "span": [
+                    0,
+                    12
+                  ]
+                },
+                "predicate": {
+                  "text": "opened",
+                  "span": [
+                    13,
+                    19
+                  ]
+                },
+                "time": {
+                  "text": "1907",
+                  "span": [
+                    23,
+                    27
+                  ]
+                }
+              },
+              "query_roles": {
+                "actor": {
+                  "text": "Oak Pavilion",
+                  "span": [
+                    9,
+                    21
+                  ]
+                },
+                "predicate": {
+                  "text": "open",
+                  "span": [
+                    22,
+                    26
+                  ]
+                }
+              },
+              "value": "1907",
+              "value_span": [
+                23,
+                27
+              ],
+              "scope": [],
+              "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+              "query_rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+              "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+              "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+              "dependencies": [
+                0
+              ],
+              "match_span": [
+                0,
+                27
+              ],
+              "supporting_witnesses": [
+                {
+                  "source": 0,
+                  "value_span": [
+                    23,
+                    27
+                  ],
+                  "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f"
+                }
+              ]
+            },
+            "replaces_source": 0,
+            "replaces_value": "1907",
+            "dependencies": [
+              0,
+              1
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "kind": "replaces",
+            "source": 1,
+            "target_source": 0
+          }
+        ],
+        "ambiguities": [],
+        "native_trace": [
+          {
+            "support": [
+              0
+            ],
+            "values": [
+              "1907"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "8ddcbb98fd07a62db4935e99f3e31947579e74c929671840301772878ea5e52c"
+            ],
+            "parent_roots": [
+              "8ddcbb98fd07a62db4935e99f3e31947579e74c929671840301772878ea5e52c"
+            ],
+            "archives": 1
+          },
+          {
+            "support": [
+              1
+            ],
+            "values": [
+              "1908"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "07a14592ee80531b6d7a7e36e383383c671dd4b0057ac93f2e9f65b7c516f190"
+            ],
+            "parent_roots": [
+              "07a14592ee80531b6d7a7e36e383383c671dd4b0057ac93f2e9f65b7c516f190"
+            ],
+            "archives": 3
+          }
+        ],
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "archives": 3
+      }
+    },
+    "base_ms": 21.767069,
+    "extra_ms": {
+      "local": 0.648085,
+      "dependency": 4.738577
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "4495183f2116f4da2c2deadacdf6b11540b4f6a57c34419d40e55a3852088643",
+      "a0c3bfc84168cc82de7c14049f08246452cf8b0ce2f30da3f7742cb78f9a322b"
+    ],
+    "question_hash": "d057ac18d048c4c8a8085132e6d4a843c60ef27135f94db7dcd445979dc27ed1"
+  },
+  {
+    "index": 20,
+    "id": "named-other",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1907",
+    "gold": 0,
+    "parent": {
+      "answer": "1907",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": "1907",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1907",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              27
+            ],
+            "node": 0,
+            "roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  0,
+                  12
+                ]
+              },
+              "predicate": {
+                "text": "opened",
+                "span": [
+                  13,
+                  19
+                ]
+              },
+              "time": {
+                "text": "1907",
+                "span": [
+                  23,
+                  27
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  9,
+                  21
+                ]
+              },
+              "predicate": {
+                "text": "open",
+                "span": [
+                  22,
+                  26
+                ]
+              }
+            },
+            "value": "1907",
+            "value_span": [
+              23,
+              27
+            ],
+            "scope": [],
+            "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "query_rule_id": "2002920d99b22b9d03ca9fa238af58df6b169679f88c1fda7b817303bb2a0514",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "ambiguities": [],
+        "edges": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              64
+            ],
+            "kind": "different-explicit-owner",
+            "claim": [
+              0,
+              27
+            ],
+            "target_source": 0
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              27
+            ],
+            "node": 0,
+            "roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  0,
+                  12
+                ]
+              },
+              "predicate": {
+                "text": "opened",
+                "span": [
+                  13,
+                  19
+                ]
+              },
+              "time": {
+                "text": "1907",
+                "span": [
+                  23,
+                  27
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  9,
+                  21
+                ]
+              },
+              "predicate": {
+                "text": "open",
+                "span": [
+                  22,
+                  26
+                ]
+              }
+            },
+            "value": "1907",
+            "value_span": [
+              23,
+              27
+            ],
+            "scope": [],
+            "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "query_rule_id": "2002920d99b22b9d03ca9fa238af58df6b169679f88c1fda7b817303bb2a0514",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "ambiguities": [],
+        "edges": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              64
+            ],
+            "kind": "different-explicit-owner",
+            "claim": [
+              0,
+              27
+            ],
+            "target_source": 0
+          }
+        ]
+      }
+    },
+    "base_ms": 10.259281,
+    "extra_ms": {
+      "local": 2.317606,
+      "dependency": 2.886982
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "4495183f2116f4da2c2deadacdf6b11540b4f6a57c34419d40e55a3852088643",
+      "a67fb670353b9d10e256e5ae29a2b502da583c5358263ac2f6b47f8896ae515c"
+    ],
+    "question_hash": "d057ac18d048c4c8a8085132e6d4a843c60ef27135f94db7dcd445979dc27ed1"
+  },
+  {
+    "index": 21,
+    "id": "named-old-mismatch",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      },
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 5.689928,
+    "extra_ms": {
+      "local": 0.005739,
+      "dependency": 0.79838
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "4495183f2116f4da2c2deadacdf6b11540b4f6a57c34419d40e55a3852088643",
+      "b76f5a9480d141f97f259d3fdcfd47e25441541f7ff3d259386e951a8a6bf011"
+    ],
+    "question_hash": "d057ac18d048c4c8a8085132e6d4a843c60ef27135f94db7dcd445979dc27ed1"
+  },
+  {
+    "index": 22,
+    "id": "named-predicate-mismatch",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1907",
+    "gold": 0,
+    "parent": {
+      "answer": "1907",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": "1907",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1907",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              27
+            ],
+            "node": 0,
+            "roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  0,
+                  12
+                ]
+              },
+              "predicate": {
+                "text": "opened",
+                "span": [
+                  13,
+                  19
+                ]
+              },
+              "time": {
+                "text": "1907",
+                "span": [
+                  23,
+                  27
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  9,
+                  21
+                ]
+              },
+              "predicate": {
+                "text": "open",
+                "span": [
+                  22,
+                  26
+                ]
+              }
+            },
+            "value": "1907",
+            "value_span": [
+              23,
+              27
+            ],
+            "scope": [],
+            "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "query_rule_id": "2002920d99b22b9d03ca9fa238af58df6b169679f88c1fda7b817303bb2a0514",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "ambiguities": [],
+        "edges": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              64
+            ],
+            "kind": "different-explicit-predicate",
+            "claim": [
+              0,
+              27
+            ],
+            "target_source": 0
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              27
+            ],
+            "node": 0,
+            "roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  0,
+                  12
+                ]
+              },
+              "predicate": {
+                "text": "opened",
+                "span": [
+                  13,
+                  19
+                ]
+              },
+              "time": {
+                "text": "1907",
+                "span": [
+                  23,
+                  27
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  9,
+                  21
+                ]
+              },
+              "predicate": {
+                "text": "open",
+                "span": [
+                  22,
+                  26
+                ]
+              }
+            },
+            "value": "1907",
+            "value_span": [
+              23,
+              27
+            ],
+            "scope": [],
+            "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "query_rule_id": "2002920d99b22b9d03ca9fa238af58df6b169679f88c1fda7b817303bb2a0514",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "ambiguities": [],
+        "edges": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              64
+            ],
+            "kind": "different-explicit-predicate",
+            "claim": [
+              0,
+              27
+            ],
+            "target_source": 0
+          }
+        ]
+      }
+    },
+    "base_ms": 6.058332,
+    "extra_ms": {
+      "local": 2.331547,
+      "dependency": 3.008775
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "4495183f2116f4da2c2deadacdf6b11540b4f6a57c34419d40e55a3852088643",
+      "84e807e32567b4e1bcd6a0600eba141fbf3a244711b06eb80238d01cd0465fc6"
+    ],
+    "question_hash": "d057ac18d048c4c8a8085132e6d4a843c60ef27135f94db7dcd445979dc27ed1"
+  },
+  {
+    "index": 23,
+    "id": "named-qualifier",
+    "family": "dependency-stress",
+    "positive": true,
+    "expected": "1907",
+    "gold": 0,
+    "parent": {
+      "answer": "1907",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": "1907",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1907",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              27
+            ],
+            "node": 0,
+            "roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  0,
+                  12
+                ]
+              },
+              "predicate": {
+                "text": "opened",
+                "span": [
+                  13,
+                  19
+                ]
+              },
+              "time": {
+                "text": "1907",
+                "span": [
+                  23,
+                  27
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  9,
+                  21
+                ]
+              },
+              "predicate": {
+                "text": "open",
+                "span": [
+                  22,
+                  26
+                ]
+              }
+            },
+            "value": "1907",
+            "value_span": [
+              23,
+              27
+            ],
+            "scope": [],
+            "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "query_rule_id": "2002920d99b22b9d03ca9fa238af58df6b169679f88c1fda7b817303bb2a0514",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "ambiguities": [],
+        "edges": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              85
+            ],
+            "kind": "nonactual-correction-envelope",
+            "claim": [
+              0,
+              27
+            ],
+            "target_source": 0
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              27
+            ],
+            "node": 0,
+            "roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  0,
+                  12
+                ]
+              },
+              "predicate": {
+                "text": "opened",
+                "span": [
+                  13,
+                  19
+                ]
+              },
+              "time": {
+                "text": "1907",
+                "span": [
+                  23,
+                  27
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  9,
+                  21
+                ]
+              },
+              "predicate": {
+                "text": "open",
+                "span": [
+                  22,
+                  26
+                ]
+              }
+            },
+            "value": "1907",
+            "value_span": [
+              23,
+              27
+            ],
+            "scope": [],
+            "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "query_rule_id": "2002920d99b22b9d03ca9fa238af58df6b169679f88c1fda7b817303bb2a0514",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+            "dependencies": [
+              0
+            ]
+          }
+        ],
+        "ambiguities": [],
+        "edges": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              85
+            ],
+            "kind": "nonactual-correction-envelope",
+            "claim": [
+              0,
+              27
+            ],
+            "target_source": 0
+          }
+        ]
+      }
+    },
+    "base_ms": 6.36271,
+    "extra_ms": {
+      "local": 2.236915,
+      "dependency": 2.306549
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "4495183f2116f4da2c2deadacdf6b11540b4f6a57c34419d40e55a3852088643",
+      "d6dd7cbcc2c937b839b2845a49a0c7aa4a8b982f4675152a4925f38822d2ab0b"
+    ],
+    "question_hash": "d057ac18d048c4c8a8085132e6d4a843c60ef27135f94db7dcd445979dc27ed1"
+  },
+  {
+    "index": 24,
+    "id": "named-ambiguity",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1907",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              27
+            ],
+            "roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  0,
+                  12
+                ]
+              },
+              "predicate": {
+                "text": "opened",
+                "span": [
+                  13,
+                  19
+                ]
+              },
+              "time": {
+                "text": "1907",
+                "span": [
+                  23,
+                  27
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  9,
+                  21
+                ]
+              },
+              "predicate": {
+                "text": "open",
+                "span": [
+                  22,
+                  26
+                ]
+              }
+            },
+            "value": "1907",
+            "value_span": [
+              23,
+              27
+            ],
+            "scope": [],
+            "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "query_rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              27
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 2,
+            "span": [
+              0,
+              17
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 2,
+            "span": [
+              0,
+              17
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              27
+            ],
+            "roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  0,
+                  12
+                ]
+              },
+              "predicate": {
+                "text": "opened",
+                "span": [
+                  13,
+                  19
+                ]
+              },
+              "time": {
+                "text": "1907",
+                "span": [
+                  23,
+                  27
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "Oak Pavilion",
+                "span": [
+                  9,
+                  21
+                ]
+              },
+              "predicate": {
+                "text": "open",
+                "span": [
+                  22,
+                  26
+                ]
+              }
+            },
+            "value": "1907",
+            "value_span": [
+              23,
+              27
+            ],
+            "scope": [],
+            "rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "query_rule_id": "678b15ac38100c0e2ff17f20d2f520e973ea051fb0bbf480d2bdf5453faaec4f",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "ea6e8b1f62d2abfa8f805f88761bda3c8486b0412ef1f3bffa9f2fcc9633f7ee",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              27
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 2,
+            "span": [
+              0,
+              17
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 2,
+            "span": [
+              0,
+              17
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 5.946925,
+    "extra_ms": {
+      "local": 2.693481,
+      "dependency": 2.648804
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "4495183f2116f4da2c2deadacdf6b11540b4f6a57c34419d40e55a3852088643",
+      "87978e4d0d936c7d2133e1fd06ae962c8964b0a961ef2be98ae3bf8982eaa47e",
+      "d14ceac116f1dc39088d0d410e3e5745e420ad3838cacf2f245fc2869ac819d0"
+    ],
+    "question_hash": "d057ac18d048c4c8a8085132e6d4a843c60ef27135f94db7dcd445979dc27ed1"
+  },
+  {
+    "index": 25,
+    "id": "compound-source-revoke",
+    "family": "dependency-stress",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": "1941",
+      "citation": 0,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "GLOBAL_WITHDRAWAL",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              45
+            ]
+          }
+        ]
+      },
+      "dependency": {
+        "state": "GLOBAL_WITHDRAWAL",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              45
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 19.594271,
+    "extra_ms": {
+      "local": 3.626644,
+      "dependency": 4.744115
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "3f8459b4c509fe156dfab584cd07f2b7e251a8e945e81213ae22aa77d51ec2e1",
+      "9f0c75a9fc04d0117e3c834ff096c0d583bb8996b2c9c4cc11df3789d018c74a"
+    ],
+    "question_hash": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "mode": "qualified",
+  "decision": "Retain compound delimiter + joint nominal + explicit apposition + typed output and scoped unresolved-correction veto. Hard-block gained two designed controls but introduced one unsupported answer on implicit negation before targeted veto; because full interpretation of arbitrary opaque siblings is not available, do not admit them. Typed-route supplied no new correct outputs; reject. No tuning on fresh-v56.",
+  "hashes": {
+    "atomic_event_formation.py": "64d55738b214376375ef991c3ed893d08767d1921ea548b11158c44191741c65",
+    "audit_v56.py": "3ff89668befd7193414904ef6da860abba5dcbfb4a0e110aecf905a9c154d58c",
+    "capture_cases.py": "b434c845fbe64915c19651181dd7a3f7fd0b14d51f75f8eb52eb2c8e37d350ea",
+    "respond_v56.py": "dfe43eb2624c6938156786e872ebb48c4c45f2dced7ae8bbb0a13aa1740a9262",
+    "fixtures_v56.py": "a5963306ad0ec5819e2534adcd77bc5790fb8d157a1ead5947100b7463d91570",
+    "adversarial_v56.py": "6713e36c1318320ff30ce81eea325a45ae754acfea091d56f75d27de1c672b4b",
+    "seed_v56.json": "a4ff5d02a28ca3ef68d2ae27b9519dce8f4adf75157f42964993cc74e19a9cd1",
+    "controls_v56.json": "cc00cab2db2723a0b869d3df7e22d613d080abaaff27b755ba4af028a369c288",
+    "adversarial_v56.json": "7f708869b2f5f2afe99574b7abc007e00204ac96f62802cfefc1afd057893586",
+    "variant_rulebooks_v56.json": "adbb96e8840d9ea2a7b20d059757032028f75bea8a6c39d289b29176aac16f64",
+    "variant_comparison_v56.json": "9eae1304a3ccd78333cc35c10d9792a8a269edcfcdfa697c007a954d30964087",
+    "output_trace_v56.json": "de98b807da654ce9efb1551978bc62594ac0e2962f0c735938cfc7cf9d1067ed",
+    "fresh_v56.json": "6def4dc87e50dbf3059029cd10275351014510247bc7884403b9bd1a68faccfe",
+    "fresh_manifest_v56.json": "491ac76510552ee42510024a2df5bb364e2c29d6f8d47a5b15c74862438ed88c",
+    "freeze_v56.py": "369c94f66f7ff9a3b9c948cfd157ae0685cbf2ee326e78780969137a77087d5b"
+  },
+  "parent_sha256": "e35078f3d0a0bd651140805f89dca392400d362f16746e053158db33ac9a6fd3",
+  "gate": {
+    "inherited_loss_max": 0,
+    "unsupported_max": 0,
+    "fresh_min_cited": 2,
+    "fresh_net_gain_min": 1
+  }
+}

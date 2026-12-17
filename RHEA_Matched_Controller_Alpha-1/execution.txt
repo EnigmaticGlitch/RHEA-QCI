@@ -1,0 +1,7 @@
+Non-bijective controller {'delta_outputs': [0.2, 0.2], 'live_delta': 1.2, 'restart_delta': 1.2, 'live_trust': 0.57, 'restart_trust': 0.57} legacy checkpoint passed
+binary 8 states verified
+Text round trips passed binary {'entropy': 0.5800000000000001, 'trust': 0.8}
+ternary 45 states verified
+Text round trips passed ternary {'entropy': 1.0, 'trust': 0.8}
+pentary 125 states verified
+Text round trips passed pentary {'entropy': 1.0, 'trust': 0.8}

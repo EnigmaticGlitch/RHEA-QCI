@@ -1,0 +1,545 @@
+{
+  "all": {
+    "total": 3954,
+    "correct": 3049,
+    "answerable": 1927,
+    "correct_cited": 1022,
+    "incorrect_answerable": 2,
+    "unanswerable": 2027,
+    "unsupported": 0,
+    "new_proofs": 33,
+    "typed_projection": 2,
+    "new_revocations": 19,
+    "mean_ms": 12.0419,
+    "p95_ms": 40.8329
+  },
+  "prior": {
+    "total": 3716,
+    "correct": 2834,
+    "answerable": 1844,
+    "correct_cited": 962,
+    "incorrect_answerable": 2,
+    "unanswerable": 1872,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 12.2274,
+    "p95_ms": 43.7312
+  },
+  "inherited": {
+    "total": 3716,
+    "correct": 2834,
+    "answerable": 1844,
+    "correct_cited": 962,
+    "incorrect_answerable": 2,
+    "unanswerable": 1872,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 12.0049,
+    "p95_ms": 40.6793
+  },
+  "controls": {
+    "total": 192,
+    "correct": 192,
+    "answerable": 60,
+    "correct_cited": 60,
+    "incorrect_answerable": 0,
+    "unanswerable": 132,
+    "unsupported": 0,
+    "new_proofs": 33,
+    "typed_projection": 2,
+    "new_revocations": 19,
+    "mean_ms": 8.826,
+    "p95_ms": 18.41,
+    "parent_comparator": {
+      "total": 192,
+      "correct": 159,
+      "correct_cited": 27,
+      "unsupported": 0,
+      "wrong_positive": 2
+    }
+  },
+  "opec": {
+    "total": 2,
+    "correct": 2,
+    "answerable": 1,
+    "correct_cited": 1,
+    "incorrect_answerable": 0,
+    "unanswerable": 1,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 8.5757,
+    "p95_ms": 8.9676
+  },
+  "role_swaps": {
+    "total": 192,
+    "correct": 192,
+    "answerable": 96,
+    "correct_cited": 96,
+    "incorrect_answerable": 0,
+    "unanswerable": 96,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 11.875,
+    "p95_ms": 20.6433
+  },
+  "v53_development": {
+    "total": 119,
+    "correct": 59,
+    "answerable": 60,
+    "correct_cited": 0,
+    "incorrect_answerable": 0,
+    "unanswerable": 59,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 9.6741,
+    "p95_ms": 37.7376
+  },
+  "fresh": {
+    "total": 46,
+    "correct": 23,
+    "answerable": 23,
+    "correct_cited": 0,
+    "incorrect_answerable": 0,
+    "unanswerable": 23,
+    "unsupported": 0,
+    "new_proofs": 0,
+    "typed_projection": 0,
+    "new_revocations": 0,
+    "mean_ms": 28.4596,
+    "p95_ms": 56.6392,
+    "parent_comparator": {
+      "total": 46,
+      "correct": 23,
+      "correct_cited": 0,
+      "unsupported": 0,
+      "wrong_positive": 0
+    }
+  },
+  "inherited_lost": [],
+  "inherited_gained": [],
+  "fresh_stage": {
+    "53": {
+      "total": 60,
+      "literal_visible": 60,
+      "prior_plan": 21,
+      "alignment_planned": 7,
+      "alignment_framed": 4,
+      "union_planned": 21,
+      "raw_matches": 0,
+      "raw_gold": 0,
+      "admitted_matches": 0,
+      "admitted_gold": 0,
+      "proofs": 0
+    },
+    "54": {
+      "total": 23,
+      "literal_visible": 23,
+      "prior_plan": 16,
+      "alignment_planned": 15,
+      "alignment_framed": 1,
+      "union_planned": 16,
+      "raw_matches": 0,
+      "raw_gold": 0,
+      "admitted_matches": 0,
+      "admitted_gold": 0,
+      "proofs": 0
+    }
+  },
+  "invariants": {
+    "total": 208,
+    "passed": 208,
+    "failed": []
+  },
+  "learning": {
+    "examples": 4304,
+    "planned": 318,
+    "framed": 115,
+    "aligned": 90,
+    "keys_proposed": 19,
+    "keys_counterexample": 0,
+    "admitted": 19,
+    "rejected": 0
+  },
+  "rulebook": [
+    {
+      "key": [
+        "active",
+        "active",
+        "front",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "57273e50dd62a815002e9a04",
+        "0-active-active-front",
+        "1-active-active-front",
+        "2-active-active-front",
+        "3-active-active-front"
+      ],
+      "human_support": 1,
+      "distinct_predicates": 5,
+      "id": "a74c835a115036a1573f7b014f484e28353f7c6cb81981f76474e93b88f841fe"
+    },
+    {
+      "key": [
+        "active",
+        "active",
+        "post-predicate",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-active-active-post-predicate",
+        "1-active-active-post-predicate",
+        "2-active-active-post-predicate",
+        "3-active-active-post-predicate"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "c8dc90bfc84a7b112e777883a8cff61666051b98dfefbbfe6eb62701e919b3ca"
+    },
+    {
+      "key": [
+        "active",
+        "active",
+        "pre-predicate",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-active-active-pre-predicate",
+        "1-active-active-pre-predicate",
+        "2-active-active-pre-predicate",
+        "3-active-active-pre-predicate"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "666a11984ce020ee2b44f2421c30d10a86f144a213c8bd462638b957d51abe91"
+    },
+    {
+      "key": [
+        "active",
+        "active",
+        "tail",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-active-active-tail",
+        "1-active-active-tail",
+        "2-active-active-tail",
+        "3-active-active-tail"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "281fe58236d1a728584f44d1ee2ccec0965b4e8e74049231f84dc1af95af9d27"
+    },
+    {
+      "key": [
+        "active",
+        "passive",
+        "front",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-active-passive-front",
+        "1-active-passive-front",
+        "2-active-passive-front",
+        "3-active-passive-front"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "2432c0b770a5ed8b77ff49354d5592e44070cda6c95910be6165431d28c9e536"
+    },
+    {
+      "key": [
+        "active",
+        "passive",
+        "post-predicate",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-active-passive-post-predicate",
+        "1-active-passive-post-predicate",
+        "2-active-passive-post-predicate",
+        "3-active-passive-post-predicate"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "b6e9a832fbb04c08028982585be2fcfc7209b1ab9c542cad13967a260381ab9d"
+    },
+    {
+      "key": [
+        "active",
+        "passive",
+        "pre-predicate",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-active-passive-pre-predicate",
+        "1-active-passive-pre-predicate",
+        "2-active-passive-pre-predicate",
+        "3-active-passive-pre-predicate"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "b9d42a438bcbdcf7b9be77552da733a7ee7440a6c19c39ae254ec38f3110b3fa"
+    },
+    {
+      "key": [
+        "active",
+        "passive",
+        "tail",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-active-passive-tail",
+        "1-active-passive-tail",
+        "2-active-passive-tail",
+        "3-active-passive-tail"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "31f3790617290632b8b4b5d1aab4dec52e7da4051536d83ab0f8c8c06b78f246"
+    },
+    {
+      "key": [
+        "passive",
+        "active",
+        "front",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "57293e983f37b3190047818b",
+        "0-passive-active-front",
+        "1-passive-active-front",
+        "2-passive-active-front",
+        "3-passive-active-front"
+      ],
+      "human_support": 1,
+      "distinct_predicates": 5,
+      "id": "19b11fd358dabbe537cb774ff7f86da6f28a915738614886890cee3b3870770b"
+    },
+    {
+      "key": [
+        "passive",
+        "active",
+        "post-predicate",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-passive-active-post-predicate",
+        "1-passive-active-post-predicate",
+        "2-passive-active-post-predicate",
+        "3-passive-active-post-predicate"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "eb323a01e9ec25708a8516c2cd571f41f5b5c1826ae51accf7d4b2429589d49c"
+    },
+    {
+      "key": [
+        "passive",
+        "active",
+        "pre-predicate",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-passive-active-pre-predicate",
+        "1-passive-active-pre-predicate",
+        "2-passive-active-pre-predicate",
+        "3-passive-active-pre-predicate"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "e19b954aa96d4771b1bbdcf0bc709d4fef7d9493012066f95e6a68466318dace"
+    },
+    {
+      "key": [
+        "passive",
+        "active",
+        "tail",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-passive-active-tail",
+        "1-passive-active-tail",
+        "2-passive-active-tail",
+        "3-passive-active-tail"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "b7dc69841ff8d183fc77c9d8a3db1ccc167620e59b81cdd21c0de863a6fb7d38"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "child",
+        "child",
+        "plain"
+      ],
+      "supports": [
+        "child-0",
+        "child-1",
+        "child-2",
+        "child-3"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "54218f6f7c19ca550a9acbb9efba6626e06c20860207bf9cbe068fa33cf248f7"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "front",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-passive-passive-front",
+        "1-passive-passive-front",
+        "2-passive-passive-front",
+        "3-passive-passive-front",
+        "patientonly-0-front",
+        "patientonly-1-front",
+        "patientonly-2-front",
+        "patientonly-3-front"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 6,
+      "id": "a62917b08d5821bf9183af57d33f1240c53e5be979adf16a6800b606d9d5be13"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "post-predicate",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-passive-passive-post-predicate",
+        "1-passive-passive-post-predicate",
+        "2-passive-passive-post-predicate",
+        "3-passive-passive-post-predicate"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "685ce60d5e0b88403556b4727701a87052bb5607ad00c5e56cde6d13ce993385"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "post-predicate",
+        "relative",
+        "plain"
+      ],
+      "supports": [
+        "relative-0",
+        "relative-1",
+        "relative-2",
+        "relative-3"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "538ac8ab4d28babae1a0637f5103a78c52ed4e610bcce07d66f8665b3806d3eb"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "post-qualifier",
+        "direct",
+        "spatial"
+      ],
+      "supports": [
+        "spatial-0",
+        "spatial-1",
+        "spatial-2",
+        "spatial-3"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 4,
+      "id": "6cc9bf78cf34ab54d84274443723b645ebb245e89c9cd05ecaea1887a51a14ed"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "pre-predicate",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-passive-passive-pre-predicate",
+        "1-passive-passive-pre-predicate",
+        "2-passive-passive-pre-predicate",
+        "3-passive-passive-pre-predicate",
+        "patientonly-0-pre-predicate",
+        "patientonly-1-pre-predicate",
+        "patientonly-2-pre-predicate",
+        "patientonly-3-pre-predicate"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 6,
+      "id": "c44e1985ff77f5570501bb3168594bd94a1b0d5165db0b3c703257ef9d6c9bf8"
+    },
+    {
+      "key": [
+        "passive",
+        "passive",
+        "tail",
+        "direct",
+        "plain"
+      ],
+      "supports": [
+        "0-passive-passive-tail",
+        "1-passive-passive-tail",
+        "2-passive-passive-tail",
+        "3-passive-passive-tail",
+        "patientonly-0-tail",
+        "patientonly-1-tail",
+        "patientonly-2-tail",
+        "patientonly-3-tail"
+      ],
+      "human_support": 0,
+      "distinct_predicates": 6,
+      "id": "1b4df3e990ade47f558bad1a39fdffb5ecbde6f9002a641656727fb6224cd6bc"
+    }
+  ],
+  "rejected": [],
+  "runtime": {
+    "peak_rss_kib": 830448
+  },
+  "fresh_positive_answers": [],
+  "gate": {
+    "literal_recall": true,
+    "correct_cited": false,
+    "net_improvement": false,
+    "zero_unsupported": true,
+    "zero_inherited_losses": true,
+    "controls": true,
+    "invariants": true
+  }
+}

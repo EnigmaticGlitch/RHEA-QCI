@@ -1,0 +1,171 @@
+{
+  "mode": "regression",
+  "start": 3400,
+  "stop": 4518,
+  "code_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 1118,
+  "families": {
+    "adversarial": {
+      "total": 42,
+      "correct_parent": 42,
+      "correct_v58": 42,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.332,
+      "p95_ms": 10.514
+    },
+    "external-v47-frozen-prose": {
+      "total": 33,
+      "correct_parent": 14,
+      "correct_v58": 14,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 35.743,
+      "p95_ms": 41.706
+    },
+    "external-v48-frozen-prose": {
+      "total": 120,
+      "correct_parent": 61,
+      "correct_v58": 61,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.124,
+      "p95_ms": 53.681
+    },
+    "external-v49-frozen-prose": {
+      "total": 120,
+      "correct_parent": 61,
+      "correct_v58": 61,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.736,
+      "p95_ms": 34.357
+    },
+    "external-v50-frozen-prose": {
+      "total": 120,
+      "correct_parent": 64,
+      "correct_v58": 64,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.036,
+      "p95_ms": 76.496
+    },
+    "external-v51-frozen-prose": {
+      "total": 128,
+      "correct_parent": 67,
+      "correct_v58": 67,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.893,
+      "p95_ms": 53.27
+    },
+    "external-v52-frozen-prose": {
+      "total": 120,
+      "correct_parent": 61,
+      "correct_v58": 61,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.366,
+      "p95_ms": 41.518
+    },
+    "external-v53-frozen-prose": {
+      "total": 119,
+      "correct_parent": 59,
+      "correct_v58": 59,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.492,
+      "p95_ms": 39.804
+    },
+    "external-v54-frozen-prose": {
+      "total": 46,
+      "correct_parent": 23,
+      "correct_v58": 23,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 29.641,
+      "p95_ms": 62.329
+    },
+    "external-v55-frozen-prose": {
+      "total": 30,
+      "correct_parent": 0,
+      "correct_v58": 0,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 37.638,
+      "p95_ms": 73.993
+    },
+    "fresh-human": {
+      "total": 40,
+      "correct_parent": 1,
+      "correct_v58": 1,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 35.938,
+      "p95_ms": 82.306
+    },
+    "natural-development": {
+      "total": 22,
+      "correct_parent": 9,
+      "correct_v58": 10,
+      "changes": 1,
+      "gained": 1,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 25.051,
+      "p95_ms": 41.764
+    },
+    "new-controls": {
+      "total": 155,
+      "correct_parent": 153,
+      "correct_v58": 155,
+      "changes": 2,
+      "gained": 2,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.629,
+      "p95_ms": 25.123
+    },
+    "recovered-negatives": {
+      "total": 23,
+      "correct_parent": 23,
+      "correct_v58": 23,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 38.965,
+      "p95_ms": 88.657
+    }
+  },
+  "correct_before": 638,
+  "correct_after": 641,
+  "gained": 3,
+  "lost": 0,
+  "changed": 3,
+  "new_false_positives": [],
+  "new_wrong_answers": [],
+  "peak_rss_kib": 1088028
+}

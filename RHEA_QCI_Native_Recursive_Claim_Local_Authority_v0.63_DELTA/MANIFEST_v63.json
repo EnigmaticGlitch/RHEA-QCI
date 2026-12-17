@@ -1,0 +1,59 @@
+{
+  "version": "0.63",
+  "parent_archives": [
+    {
+      "filename": "RHEA_Native_Atomic_Event_Formation_v0.56(4).zip",
+      "sha256": "c7ad9415b64d2c7d730d4b7dc95750f91a9dd8891c6888a6883eca429611e227"
+    },
+    {
+      "filename": "RHEA_Native_Authority_State_Differentiation_v0.57_DELTA.zip",
+      "sha256": "bd3fcb582ca61bb97f32cdbdac3106fdd9625a5c4f849d14333df1e28566ed1e"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Meaning_Construction_v0.59_DELTA.zip",
+      "sha256": "46dda83d8da737fdcb8f8d3063350fd36eda9c5510c7cf2fa3fa2984734825a4"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Proposition_Referent_Identity_v0.60_DELTA.zip",
+      "sha256": "75c6ab737baf260cef5a7aa43e83241175a03217dd93e5c8aa4debd125847c03"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Referential_Hypotheses_Level0_v0.61_DELTA.zip",
+      "sha256": "48994371ff6ab4da9a7e7d42520ac6d1c48c696d6ca90f606c9ad7d71a269bfb"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Semantic_Structure_Induction_v0.62_DELTA.zip",
+      "sha256": "9b7c38701005ee71a9188c032caf8de79d5835b7bbf146622f3ca999b86fd118"
+    }
+  ],
+  "selected_base": "v0.61; authenticated v0.62 layout model and comparator",
+  "freeze": {
+    "version": "0.63",
+    "selected_method": "dependency",
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "model_sha256": "8acaf48784a341271e89f8796247542b43fee546edc12d0fd85e2cc2195e4545",
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "prospective_sha256": "f854b9e8acb6ce9bc2549418c3e65521c68f21cd78c87d210e27ed89ba3e3f3f",
+    "prospective_label": "developer-visible, questions assistant-authored, frozen before implementation; no tuning after scores"
+  },
+  "verification_sha256": "5f351344d585870ab7e85d80a002e6c2524a2b24b5b9e07df07f6a93092e9646",
+  "backend": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "nvidia_smi": false,
+    "torch": {
+      "installed": false,
+      "cuda": false
+    },
+    "numpy": {
+      "version": "2.3.5",
+      "AVX2": true
+    },
+    "executed_path": "scalar CPU Python and original native RHEA PMR; AVX2 availability is not proof of vectorization"
+  },
+  "status": "preferred bounded decision-integrity research candidate; not general release"
+}

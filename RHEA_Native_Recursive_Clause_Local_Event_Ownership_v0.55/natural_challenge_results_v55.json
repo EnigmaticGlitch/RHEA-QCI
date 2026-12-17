@@ -1,0 +1,451 @@
+[
+  {
+    "id": "natural-7-0",
+    "question": "When did Edison receive one of 38 possible bids?",
+    "accepted": [
+      [
+        "1915",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.094379,
+    "source_compounds": 0,
+    "plans": 0,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-7-1",
+    "question": "When did Tesla receive one of 38 possible bids?",
+    "accepted": [
+      [
+        "1937",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.037949,
+    "source_compounds": 0,
+    "plans": 0,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-7-2",
+    "question": "When did Edison win the prize?",
+    "accepted": [],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true,
+    "answer": null,
+    "citation": null,
+    "correct": true,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.258064,
+    "source_compounds": 0,
+    "plans": 2,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-10-0",
+    "question": "When did the Metropolitan Police Authority file an objection to the trade mark claim?",
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 2.072967,
+    "source_compounds": 0,
+    "plans": 6,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-10-1",
+    "question": "When did the Patent Office rule in favour of the BBC?",
+    "accepted": [
+      [
+        "2002",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 1.359241,
+    "source_compounds": 0,
+    "plans": 4,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-10-2",
+    "question": "When did the Patent Office file an objection to the trade mark claim?",
+    "accepted": [],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true,
+    "answer": null,
+    "citation": null,
+    "correct": true,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.907612,
+    "source_compounds": 0,
+    "plans": 5,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-12-0",
+    "question": "When did ABC premiere the Aaron Sorkin-created sitcom Sports Night?",
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.721901,
+    "source_compounds": 0,
+    "plans": 6,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-12-1",
+    "question": "When was the series cancelled?",
+    "accepted": [
+      [
+        "2000",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.475842,
+    "source_compounds": 0,
+    "plans": 1,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-12-2",
+    "question": "When did the staff of a sports news program premiere Sports Night?",
+    "accepted": [],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true,
+    "answer": null,
+    "citation": null,
+    "correct": true,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.842667,
+    "source_compounds": 0,
+    "plans": 6,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-13-0",
+    "question": "When did Arledge create the newsmagazine 20/20?",
+    "accepted": [
+      [
+        "June 1978",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "unsupported grammar",
+    "incremental_ms": 0.469581,
+    "source_compounds": 0,
+    "plans": 2,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-13-1",
+    "question": "When did the program become a year-round program?",
+    "accepted": [
+      [
+        "1979",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.654211,
+    "source_compounds": 0,
+    "plans": 3,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-13-2",
+    "question": "When did Barbara Walters create the newsmagazine 20/20?",
+    "accepted": [],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true,
+    "answer": null,
+    "citation": null,
+    "correct": true,
+    "reason": "unsupported grammar",
+    "incremental_ms": 0.643429,
+    "source_compounds": 0,
+    "plans": 3,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-15-0",
+    "question": "When was a complaint filed by the Department of Justice?",
+    "accepted": [
+      [
+        "July 1967",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "unsupported grammar",
+    "incremental_ms": 0.361883,
+    "source_compounds": 0,
+    "plans": 1,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-15-1",
+    "question": "When did ITT go to trial?",
+    "accepted": [
+      [
+        "October 1967",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.252128,
+    "source_compounds": 0,
+    "plans": 1,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-15-2",
+    "question": "When did the Department of Justice go to trial?",
+    "accepted": [],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true,
+    "answer": null,
+    "citation": null,
+    "correct": true,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.382393,
+    "source_compounds": 0,
+    "plans": 2,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-18-0",
+    "question": "When did delegates to the World Methodist Council vote to adopt the Joint Declaration on the Doctrine of Justification?",
+    "accepted": [
+      [
+        "July 18, 2006",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 1.116627,
+    "source_compounds": 0,
+    "plans": 8,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-18-1",
+    "question": "When was the Joint Declaration on the Doctrine of Justification approved by the Vatican and the Lutheran World Federation?",
+    "accepted": [
+      [
+        "1999",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "conflict or no support",
+    "incremental_ms": 0.00935,
+    "source_compounds": 0,
+    "plans": 0,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-18-2",
+    "question": "When did the Lutheran World Federation vote to adopt the declaration at the World Methodist Council?",
+    "accepted": [],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true,
+    "answer": null,
+    "citation": null,
+    "correct": true,
+    "reason": "discovery no proof",
+    "incremental_ms": 1.083529,
+    "source_compounds": 0,
+    "plans": 7,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-25-0",
+    "question": "When was the congregation founded?",
+    "accepted": [
+      [
+        "1767",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.906667,
+    "source_compounds": 0,
+    "plans": 1,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-25-1",
+    "question": "When did the congregation purchase the shell of a building?",
+    "accepted": [
+      [
+        "1769",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.793337,
+    "source_compounds": 0,
+    "plans": 3,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-25-2",
+    "question": "When was the building erected by a German Reformed congregation?",
+    "accepted": [
+      [
+        "1763",
+        0
+      ]
+    ],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false,
+    "answer": null,
+    "citation": null,
+    "correct": false,
+    "reason": "unsupported grammar",
+    "incremental_ms": 0.726891,
+    "source_compounds": 0,
+    "plans": 1,
+    "aligned": 0,
+    "gold_aligned": false
+  },
+  {
+    "id": "natural-25-3",
+    "question": "When did the German Reformed congregation purchase the shell of a building?",
+    "accepted": [],
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true,
+    "answer": null,
+    "citation": null,
+    "correct": true,
+    "reason": "discovery no proof",
+    "incremental_ms": 0.797056,
+    "source_compounds": 0,
+    "plans": 5,
+    "aligned": 0,
+    "gold_aligned": false
+  }
+]

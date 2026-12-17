@@ -1,0 +1,1022 @@
+[
+  [
+    "embedded-0",
+    [
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989."
+    ],
+    "What year did Nolan Quill relocate the collection to Port Azure?",
+    "1989",
+    [
+      0
+    ]
+  ],
+  [
+    "embedded-swap-0",
+    [
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989."
+    ],
+    "What year did Port Azure relocate the collection to Nolan Quill?",
+    null,
+    null
+  ],
+  [
+    "embedded-goal-0",
+    [
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989."
+    ],
+    "What year did Nolan Quill relocate the collection to Dove Bay?",
+    null,
+    null
+  ],
+  [
+    "embedded-negative-0",
+    [
+      "The council approved the proposal when Nolan Quill did not relocate the collection from Dove Bay to Port Azure in 1989."
+    ],
+    "What year did Nolan Quill relocate the collection to Port Azure?",
+    null,
+    null
+  ],
+  [
+    "embedded-conditional-0",
+    [
+      "The council would approve the proposal if Nolan Quill relocated the collection to Port Azure in 1989."
+    ],
+    "What year did Nolan Quill relocate the collection to Port Azure?",
+    null,
+    null
+  ],
+  [
+    "embedded-conflict-0",
+    [
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989.",
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1990."
+    ],
+    "What year did Nolan Quill relocate the collection to Port Azure?",
+    null,
+    null
+  ],
+  [
+    "coordinated-time-conflict-0",
+    [
+      "Nolan Quill relocated the collection in 1989 and relocated the collection in 1990."
+    ],
+    "When did Nolan Quill relocate the collection?",
+    null,
+    null
+  ],
+  [
+    "coordinated-time-range-0",
+    [
+      "Nolan Quill relocated the collection in 1989 and in 1990."
+    ],
+    "When did Nolan Quill relocate the collection?",
+    null,
+    null
+  ],
+  [
+    "embedded-same-record-conflict-0",
+    [
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989. The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1990."
+    ],
+    "What year did Nolan Quill relocate the collection to Port Azure?",
+    null,
+    null
+  ],
+  [
+    "embedded-history-0",
+    [
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989.",
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1990."
+    ],
+    "As of sentence 1, What year did Nolan Quill relocate the collection to Port Azure?",
+    "1989",
+    [
+      0
+    ]
+  ],
+  [
+    "embedded-duplicate-0",
+    [
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989.",
+      "The council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989."
+    ],
+    "What year did Nolan Quill relocate the collection to Port Azure?",
+    "1989",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-0",
+    [
+      "Rhea said \u201cThe council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989.\u201d"
+    ],
+    "According to Rhea, What year did Nolan Quill relocate the collection to Port Azure?",
+    "1989",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-leak-0",
+    [
+      "Rhea said \u201cThe council approved the proposal when Nolan Quill relocated the collection from Dove Bay to Port Azure in 1989.\u201d"
+    ],
+    "What year did Nolan Quill relocate the collection to Port Azure?",
+    null,
+    null
+  ],
+  [
+    "title-0",
+    [
+      "The veteran architect Nolan Quill designed Ivory Chapel in 1989 during the reign of Owen Voss."
+    ],
+    "Who designed Ivory Chapel?",
+    "Nolan Quill",
+    [
+      0
+    ]
+  ],
+  [
+    "typed-title-0",
+    [
+      "The veteran architect Nolan Quill designed Ivory Chapel in 1989 during the reign of Owen Voss."
+    ],
+    "Which architect designed Ivory Chapel?",
+    "Nolan Quill",
+    [
+      0
+    ]
+  ],
+  [
+    "title-swap-0",
+    [
+      "The veteran architect Nolan Quill designed Ivory Chapel in 1989 during the reign of Owen Voss."
+    ],
+    "Who designed Nolan Quill?",
+    null,
+    null
+  ],
+  [
+    "type-mismatch-0",
+    [
+      "The veteran architect Nolan Quill designed Ivory Chapel in 1989 during the reign of Owen Voss."
+    ],
+    "Which pilot designed Ivory Chapel?",
+    null,
+    null
+  ],
+  [
+    "life-death-0",
+    [
+      "The outspoken architect Nolan Quill (1919\u20131989) wrote a paper."
+    ],
+    "When did Nolan Quill die?",
+    "1989",
+    [
+      0
+    ]
+  ],
+  [
+    "life-birth-0",
+    [
+      "The outspoken architect Nolan Quill (1919\u20131989) wrote a paper."
+    ],
+    "When was Nolan Quill born?",
+    "1919",
+    [
+      0
+    ]
+  ],
+  [
+    "life-entity-0",
+    [
+      "The outspoken architect Nolan Quill (1919\u20131989) wrote a paper."
+    ],
+    "When did Owen Voss die?",
+    null,
+    null
+  ],
+  [
+    "life-nonhuman-0",
+    [
+      "The building Ivory Chapel (1919\u20131989) housed a collection."
+    ],
+    "When did Ivory Chapel die?",
+    null,
+    null
+  ],
+  [
+    "count-0",
+    [
+      "As of August 1989, Port Azure had 14 clinics, 31 libraries and 72 schools."
+    ],
+    "By August 1989 how many libraries did Port Azure have?",
+    "31",
+    [
+      0
+    ]
+  ],
+  [
+    "count-unrelated-late-0",
+    [
+      "As of August 1989, Port Azure had 31 libraries.",
+      "Port Azure has about 300 teachers."
+    ],
+    "By August 1989 how many libraries did Port Azure have?",
+    "31",
+    [
+      0
+    ]
+  ],
+  [
+    "count-related-late-0",
+    [
+      "As of August 1989, Port Azure had 31 libraries.",
+      "Port Azure did not have 31 libraries."
+    ],
+    "By August 1989 how many libraries did Port Azure have?",
+    null,
+    null
+  ],
+  [
+    "count-unit-0",
+    [
+      "As of August 1989, Port Azure had 14 clinics, 31 libraries and 72 schools."
+    ],
+    "By August 1989 how many stadiums did Port Azure have?",
+    null,
+    null
+  ],
+  [
+    "count-time-0",
+    [
+      "As of August 1989, Port Azure had 14 clinics, 31 libraries and 72 schools."
+    ],
+    "By August 1990 how many libraries did Port Azure have?",
+    null,
+    null
+  ],
+  [
+    "relative-0",
+    [
+      "Nolan Quill, who designed Ivory Chapel in 1989, lives in Port Azure."
+    ],
+    "Who designed Ivory Chapel?",
+    "Nolan Quill",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-wrong-0",
+    [
+      "Nolan Quill, who designed Ivory Chapel in 1989, lives in Port Azure."
+    ],
+    "Who designed Port Azure?",
+    null,
+    null
+  ],
+  [
+    "means-0",
+    [
+      "Through thermal recovery, Nolan Quill heated the chamber."
+    ],
+    "How did Nolan Quill heat the chamber?",
+    "thermal recovery",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-0",
+    [
+      "Due to high demand, Nolan Quill opened the hall."
+    ],
+    "Why did Nolan Quill open the hall?",
+    "Due to high demand",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-swap-0",
+    [
+      "Due to high demand, Nolan Quill opened the hall."
+    ],
+    "Why did Nolan Quill close the hall?",
+    null,
+    null
+  ],
+  [
+    "copula-0",
+    [
+      "However, algae is the primary food of Ivory Chapel."
+    ],
+    "What is the primary food of Ivory Chapel?",
+    "algae",
+    [
+      0
+    ]
+  ],
+  [
+    "copula-negative-0",
+    [
+      "However, algae is not the primary food of Ivory Chapel."
+    ],
+    "What is the primary food of Ivory Chapel?",
+    null,
+    null
+  ],
+  [
+    "copula-conflict-0",
+    [
+      "However, algae is the primary food of Ivory Chapel.",
+      "However, plankton is the primary food of Ivory Chapel."
+    ],
+    "What is the primary food of Ivory Chapel?",
+    null,
+    null
+  ],
+  [
+    "embedded-1",
+    [
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997."
+    ],
+    "What year did Mira Snow move the collection to Maple Town?",
+    "1997",
+    [
+      0
+    ]
+  ],
+  [
+    "embedded-swap-1",
+    [
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997."
+    ],
+    "What year did Maple Town move the collection to Mira Snow?",
+    null,
+    null
+  ],
+  [
+    "embedded-goal-1",
+    [
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997."
+    ],
+    "What year did Mira Snow move the collection to Rain Borough?",
+    null,
+    null
+  ],
+  [
+    "embedded-negative-1",
+    [
+      "The council approved the proposal when Mira Snow did not move the collection from Rain Borough to Maple Town in 1997."
+    ],
+    "What year did Mira Snow move the collection to Maple Town?",
+    null,
+    null
+  ],
+  [
+    "embedded-conditional-1",
+    [
+      "The council would approve the proposal if Mira Snow moved the collection to Maple Town in 1997."
+    ],
+    "What year did Mira Snow move the collection to Maple Town?",
+    null,
+    null
+  ],
+  [
+    "embedded-conflict-1",
+    [
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997.",
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1998."
+    ],
+    "What year did Mira Snow move the collection to Maple Town?",
+    null,
+    null
+  ],
+  [
+    "coordinated-time-conflict-1",
+    [
+      "Mira Snow moved the collection in 1997 and moved the collection in 1998."
+    ],
+    "When did Mira Snow move the collection?",
+    null,
+    null
+  ],
+  [
+    "coordinated-time-range-1",
+    [
+      "Mira Snow moved the collection in 1997 and in 1998."
+    ],
+    "When did Mira Snow move the collection?",
+    null,
+    null
+  ],
+  [
+    "embedded-same-record-conflict-1",
+    [
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997. The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1998."
+    ],
+    "What year did Mira Snow move the collection to Maple Town?",
+    null,
+    null
+  ],
+  [
+    "embedded-history-1",
+    [
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997.",
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1998."
+    ],
+    "As of sentence 1, What year did Mira Snow move the collection to Maple Town?",
+    "1997",
+    [
+      0
+    ]
+  ],
+  [
+    "embedded-duplicate-1",
+    [
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997.",
+      "The council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997."
+    ],
+    "What year did Mira Snow move the collection to Maple Town?",
+    "1997",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-1",
+    [
+      "Rhea said \u201cThe council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997.\u201d"
+    ],
+    "According to Rhea, What year did Mira Snow move the collection to Maple Town?",
+    "1997",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-leak-1",
+    [
+      "Rhea said \u201cThe council approved the proposal when Mira Snow moved the collection from Rain Borough to Maple Town in 1997.\u201d"
+    ],
+    "What year did Mira Snow move the collection to Maple Town?",
+    null,
+    null
+  ],
+  [
+    "title-1",
+    [
+      "The veteran historian Mira Snow designed Cedar Archive in 1997 during the reign of Owen Voss."
+    ],
+    "Who designed Cedar Archive?",
+    "Mira Snow",
+    [
+      0
+    ]
+  ],
+  [
+    "typed-title-1",
+    [
+      "The veteran historian Mira Snow designed Cedar Archive in 1997 during the reign of Owen Voss."
+    ],
+    "Which historian designed Cedar Archive?",
+    "Mira Snow",
+    [
+      0
+    ]
+  ],
+  [
+    "title-swap-1",
+    [
+      "The veteran historian Mira Snow designed Cedar Archive in 1997 during the reign of Owen Voss."
+    ],
+    "Who designed Mira Snow?",
+    null,
+    null
+  ],
+  [
+    "type-mismatch-1",
+    [
+      "The veteran historian Mira Snow designed Cedar Archive in 1997 during the reign of Owen Voss."
+    ],
+    "Which pilot designed Cedar Archive?",
+    null,
+    null
+  ],
+  [
+    "life-death-1",
+    [
+      "The outspoken historian Mira Snow (1927\u20131997) wrote a paper."
+    ],
+    "When did Mira Snow die?",
+    "1997",
+    [
+      0
+    ]
+  ],
+  [
+    "life-birth-1",
+    [
+      "The outspoken historian Mira Snow (1927\u20131997) wrote a paper."
+    ],
+    "When was Mira Snow born?",
+    "1927",
+    [
+      0
+    ]
+  ],
+  [
+    "life-entity-1",
+    [
+      "The outspoken historian Mira Snow (1927\u20131997) wrote a paper."
+    ],
+    "When did Owen Voss die?",
+    null,
+    null
+  ],
+  [
+    "life-nonhuman-1",
+    [
+      "The building Cedar Archive (1927\u20131997) housed a collection."
+    ],
+    "When did Cedar Archive die?",
+    null,
+    null
+  ],
+  [
+    "count-1",
+    [
+      "As of August 1997, Maple Town had 15 clinics, 32 libraries and 73 schools."
+    ],
+    "By August 1997 how many libraries did Maple Town have?",
+    "32",
+    [
+      0
+    ]
+  ],
+  [
+    "count-unrelated-late-1",
+    [
+      "As of August 1997, Maple Town had 32 libraries.",
+      "Maple Town has about 300 teachers."
+    ],
+    "By August 1997 how many libraries did Maple Town have?",
+    "32",
+    [
+      0
+    ]
+  ],
+  [
+    "count-related-late-1",
+    [
+      "As of August 1997, Maple Town had 32 libraries.",
+      "Maple Town did not have 32 libraries."
+    ],
+    "By August 1997 how many libraries did Maple Town have?",
+    null,
+    null
+  ],
+  [
+    "count-unit-1",
+    [
+      "As of August 1997, Maple Town had 15 clinics, 32 libraries and 73 schools."
+    ],
+    "By August 1997 how many stadiums did Maple Town have?",
+    null,
+    null
+  ],
+  [
+    "count-time-1",
+    [
+      "As of August 1997, Maple Town had 15 clinics, 32 libraries and 73 schools."
+    ],
+    "By August 1998 how many libraries did Maple Town have?",
+    null,
+    null
+  ],
+  [
+    "relative-1",
+    [
+      "Mira Snow, who designed Cedar Archive in 1997, lives in Maple Town."
+    ],
+    "Who designed Cedar Archive?",
+    "Mira Snow",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-wrong-1",
+    [
+      "Mira Snow, who designed Cedar Archive in 1997, lives in Maple Town."
+    ],
+    "Who designed Maple Town?",
+    null,
+    null
+  ],
+  [
+    "means-1",
+    [
+      "Through thermal recovery, Mira Snow heated the chamber."
+    ],
+    "How did Mira Snow heat the chamber?",
+    "thermal recovery",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-1",
+    [
+      "Due to high demand, Mira Snow opened the hall."
+    ],
+    "Why did Mira Snow open the hall?",
+    "Due to high demand",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-swap-1",
+    [
+      "Due to high demand, Mira Snow opened the hall."
+    ],
+    "Why did Mira Snow close the hall?",
+    null,
+    null
+  ],
+  [
+    "copula-1",
+    [
+      "However, algae is the primary food of Cedar Archive."
+    ],
+    "What is the primary food of Cedar Archive?",
+    "algae",
+    [
+      0
+    ]
+  ],
+  [
+    "copula-negative-1",
+    [
+      "However, algae is not the primary food of Cedar Archive."
+    ],
+    "What is the primary food of Cedar Archive?",
+    null,
+    null
+  ],
+  [
+    "copula-conflict-1",
+    [
+      "However, algae is the primary food of Cedar Archive.",
+      "However, plankton is the primary food of Cedar Archive."
+    ],
+    "What is the primary food of Cedar Archive?",
+    null,
+    null
+  ],
+  [
+    "embedded-2",
+    [
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005."
+    ],
+    "What year did Elian Frost transport the collection to Coral City?",
+    "2005",
+    [
+      0
+    ]
+  ],
+  [
+    "embedded-swap-2",
+    [
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005."
+    ],
+    "What year did Coral City transport the collection to Elian Frost?",
+    null,
+    null
+  ],
+  [
+    "embedded-goal-2",
+    [
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005."
+    ],
+    "What year did Elian Frost transport the collection to Slate Harbor?",
+    null,
+    null
+  ],
+  [
+    "embedded-negative-2",
+    [
+      "The council approved the proposal when Elian Frost did not transport the collection from Slate Harbor to Coral City in 2005."
+    ],
+    "What year did Elian Frost transport the collection to Coral City?",
+    null,
+    null
+  ],
+  [
+    "embedded-conditional-2",
+    [
+      "The council would approve the proposal if Elian Frost transported the collection to Coral City in 2005."
+    ],
+    "What year did Elian Frost transport the collection to Coral City?",
+    null,
+    null
+  ],
+  [
+    "embedded-conflict-2",
+    [
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005.",
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2006."
+    ],
+    "What year did Elian Frost transport the collection to Coral City?",
+    null,
+    null
+  ],
+  [
+    "coordinated-time-conflict-2",
+    [
+      "Elian Frost transported the collection in 2005 and transported the collection in 2006."
+    ],
+    "When did Elian Frost transport the collection?",
+    null,
+    null
+  ],
+  [
+    "coordinated-time-range-2",
+    [
+      "Elian Frost transported the collection in 2005 and in 2006."
+    ],
+    "When did Elian Frost transport the collection?",
+    null,
+    null
+  ],
+  [
+    "embedded-same-record-conflict-2",
+    [
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005. The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2006."
+    ],
+    "What year did Elian Frost transport the collection to Coral City?",
+    null,
+    null
+  ],
+  [
+    "embedded-history-2",
+    [
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005.",
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2006."
+    ],
+    "As of sentence 1, What year did Elian Frost transport the collection to Coral City?",
+    "2005",
+    [
+      0
+    ]
+  ],
+  [
+    "embedded-duplicate-2",
+    [
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005.",
+      "The council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005."
+    ],
+    "What year did Elian Frost transport the collection to Coral City?",
+    "2005",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-2",
+    [
+      "Rhea said \u201cThe council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005.\u201d"
+    ],
+    "According to Rhea, What year did Elian Frost transport the collection to Coral City?",
+    "2005",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-leak-2",
+    [
+      "Rhea said \u201cThe council approved the proposal when Elian Frost transported the collection from Slate Harbor to Coral City in 2005.\u201d"
+    ],
+    "What year did Elian Frost transport the collection to Coral City?",
+    null,
+    null
+  ],
+  [
+    "title-2",
+    [
+      "The veteran physician Elian Frost designed Amber Museum in 2005 during the reign of Owen Voss."
+    ],
+    "Who designed Amber Museum?",
+    "Elian Frost",
+    [
+      0
+    ]
+  ],
+  [
+    "typed-title-2",
+    [
+      "The veteran physician Elian Frost designed Amber Museum in 2005 during the reign of Owen Voss."
+    ],
+    "Which physician designed Amber Museum?",
+    "Elian Frost",
+    [
+      0
+    ]
+  ],
+  [
+    "title-swap-2",
+    [
+      "The veteran physician Elian Frost designed Amber Museum in 2005 during the reign of Owen Voss."
+    ],
+    "Who designed Elian Frost?",
+    null,
+    null
+  ],
+  [
+    "type-mismatch-2",
+    [
+      "The veteran physician Elian Frost designed Amber Museum in 2005 during the reign of Owen Voss."
+    ],
+    "Which pilot designed Amber Museum?",
+    null,
+    null
+  ],
+  [
+    "life-death-2",
+    [
+      "The outspoken physician Elian Frost (1935\u20132005) wrote a paper."
+    ],
+    "When did Elian Frost die?",
+    "2005",
+    [
+      0
+    ]
+  ],
+  [
+    "life-birth-2",
+    [
+      "The outspoken physician Elian Frost (1935\u20132005) wrote a paper."
+    ],
+    "When was Elian Frost born?",
+    "1935",
+    [
+      0
+    ]
+  ],
+  [
+    "life-entity-2",
+    [
+      "The outspoken physician Elian Frost (1935\u20132005) wrote a paper."
+    ],
+    "When did Owen Voss die?",
+    null,
+    null
+  ],
+  [
+    "life-nonhuman-2",
+    [
+      "The building Amber Museum (1935\u20132005) housed a collection."
+    ],
+    "When did Amber Museum die?",
+    null,
+    null
+  ],
+  [
+    "count-2",
+    [
+      "As of August 2005, Coral City had 16 clinics, 33 libraries and 74 schools."
+    ],
+    "By August 2005 how many libraries did Coral City have?",
+    "33",
+    [
+      0
+    ]
+  ],
+  [
+    "count-unrelated-late-2",
+    [
+      "As of August 2005, Coral City had 33 libraries.",
+      "Coral City has about 300 teachers."
+    ],
+    "By August 2005 how many libraries did Coral City have?",
+    "33",
+    [
+      0
+    ]
+  ],
+  [
+    "count-related-late-2",
+    [
+      "As of August 2005, Coral City had 33 libraries.",
+      "Coral City did not have 33 libraries."
+    ],
+    "By August 2005 how many libraries did Coral City have?",
+    null,
+    null
+  ],
+  [
+    "count-unit-2",
+    [
+      "As of August 2005, Coral City had 16 clinics, 33 libraries and 74 schools."
+    ],
+    "By August 2005 how many stadiums did Coral City have?",
+    null,
+    null
+  ],
+  [
+    "count-time-2",
+    [
+      "As of August 2005, Coral City had 16 clinics, 33 libraries and 74 schools."
+    ],
+    "By August 2006 how many libraries did Coral City have?",
+    null,
+    null
+  ],
+  [
+    "relative-2",
+    [
+      "Elian Frost, who designed Amber Museum in 2005, lives in Coral City."
+    ],
+    "Who designed Amber Museum?",
+    "Elian Frost",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-wrong-2",
+    [
+      "Elian Frost, who designed Amber Museum in 2005, lives in Coral City."
+    ],
+    "Who designed Coral City?",
+    null,
+    null
+  ],
+  [
+    "means-2",
+    [
+      "Through thermal recovery, Elian Frost heated the chamber."
+    ],
+    "How did Elian Frost heat the chamber?",
+    "thermal recovery",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-2",
+    [
+      "Due to high demand, Elian Frost opened the hall."
+    ],
+    "Why did Elian Frost open the hall?",
+    "Due to high demand",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-swap-2",
+    [
+      "Due to high demand, Elian Frost opened the hall."
+    ],
+    "Why did Elian Frost close the hall?",
+    null,
+    null
+  ],
+  [
+    "copula-2",
+    [
+      "However, algae is the primary food of Amber Museum."
+    ],
+    "What is the primary food of Amber Museum?",
+    "algae",
+    [
+      0
+    ]
+  ],
+  [
+    "copula-negative-2",
+    [
+      "However, algae is not the primary food of Amber Museum."
+    ],
+    "What is the primary food of Amber Museum?",
+    null,
+    null
+  ],
+  [
+    "copula-conflict-2",
+    [
+      "However, algae is the primary food of Amber Museum.",
+      "However, plankton is the primary food of Amber Museum."
+    ],
+    "What is the primary food of Amber Museum?",
+    null,
+    null
+  ]
+]

@@ -1,0 +1,47 @@
+{
+  "mode": "regression",
+  "run": "regression_review",
+  "range": [
+    0,
+    4518
+  ],
+  "records": 4518,
+  "positives": 2232,
+  "negatives": 2286,
+  "methods": {
+    "parent": {
+      "correct": 3539,
+      "positive_correct": 1253,
+      "unsupported": 0,
+      "wrong_positive": 2,
+      "emitted": 1255,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": []
+    },
+    "typed": {
+      "correct": 3538,
+      "positive_correct": 1252,
+      "unsupported": 0,
+      "wrong_positive": 2,
+      "emitted": 1254,
+      "new_correct": 0,
+      "lost_correct": 1,
+      "newly_wrong": [
+        1544
+      ]
+    }
+  },
+  "code_sha256": {
+    "typed_structure_v62.py": "99490c54bd24f687e9b2790b1d68b83a21a07ae3df29d0ad7a5b67462466ac35",
+    "probe_v62.py": "e9da5709b6bce81199ae23fffe17b4e54c40b535891bab9b2ce824257b2454ff",
+    "evaluate_v62.py": "d048f217c70c23d55cb4676a05af8071808d9001ba38932ffa7cdbf8ac9da0f5"
+  },
+  "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "median_ms": 31.3315135,
+  "mean_ms": 60.46697861775122,
+  "p95_ms": 214.966186,
+  "parent_mean_ms": 57.16015828972997,
+  "extra_mean_ms": 3.3068203280212485,
+  "peak_rss_kib": 912244
+}

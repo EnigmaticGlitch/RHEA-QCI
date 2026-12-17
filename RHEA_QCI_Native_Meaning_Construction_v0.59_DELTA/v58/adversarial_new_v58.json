@@ -1,0 +1,281 @@
+[
+  {
+    "id": "a01",
+    "sentences": [
+      "The Aster Guild opened the library in 1931.",
+      "The library was not opened by the Aster Guild in 1931."
+    ],
+    "question": "When did the Aster Guild open the library?",
+    "accepted": []
+  },
+  {
+    "id": "a02",
+    "sentences": [
+      "The Aster Guild opened the library in 1931.",
+      "The library was not opened by the Kiva Trust in 1931."
+    ],
+    "question": "When did the Aster Guild open the library?",
+    "accepted": [
+      [
+        "1931",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a03",
+    "sentences": [
+      "The Aster Guild opened the library in 1931.",
+      "The Aster Guild did not open the library in 1940."
+    ],
+    "question": "When did the Aster Guild open the library?",
+    "accepted": [
+      [
+        "1931",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a04",
+    "sentences": [
+      "The Aster Guild opened the library in 1931.",
+      "The Aster Guild did not open the library in 1931."
+    ],
+    "question": "When did the Aster Guild open the library?",
+    "accepted": []
+  },
+  {
+    "id": "a05",
+    "sentences": [
+      "A journalist said \"The Aster Guild did not open the library in 1931\".",
+      "The Aster Guild opened the library in 1931."
+    ],
+    "question": "When did the Aster Guild open the library?",
+    "accepted": [
+      [
+        "1931",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "a06",
+    "sentences": [
+      "The Aster Guild opened the library in 1931.",
+      "The Kiva Trust opened the library in 1940."
+    ],
+    "question": "When did the Aster Guild open the library?",
+    "accepted": [
+      [
+        "1931",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a07",
+    "sentences": [
+      "The Aster Guild opened the library in 1931.",
+      "The Aster Guild opened the library in 1940."
+    ],
+    "question": "When did the Aster Guild open the library?",
+    "accepted": []
+  },
+  {
+    "id": "a08",
+    "sentences": [
+      "If the Cairn Cooperative (CC) opened the archive in 1940, the board would celebrate.",
+      "CC opened the archive in 1962."
+    ],
+    "question": "When did the Cairn Cooperative open the archive?",
+    "accepted": []
+  },
+  {
+    "id": "a09",
+    "sentences": [
+      "The Cairn Cooperative (CC) opened the archive in 1940.",
+      "CC opened the archive in 1940."
+    ],
+    "question": "When did the Cairn Cooperative open the archive?",
+    "accepted": [
+      [
+        "1940",
+        0
+      ],
+      [
+        "1940",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "a10",
+    "sentences": [
+      "The Cairn Cooperative (CC) opened the archive in 1940.",
+      "The Kiva Trust (CC) opened the archive in 1950."
+    ],
+    "question": "When did CC open the archive?",
+    "accepted": []
+  },
+  {
+    "id": "a11",
+    "sentences": [
+      "The engineer opened the lab in 1969.",
+      "The director wrote: \"That date was wrong.\""
+    ],
+    "question": "When did the engineer open the lab?",
+    "accepted": [
+      [
+        "1969",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a12",
+    "sentences": [
+      "The engineer opened the lab in 1969.",
+      "That date was wrong."
+    ],
+    "question": "When did the engineer open the lab?",
+    "accepted": []
+  },
+  {
+    "id": "a13",
+    "sentences": [
+      "The engineer opened the lab in 1969.",
+      "The director said the engineer did not open the lab in 1969."
+    ],
+    "question": "When did the engineer open the lab?",
+    "accepted": [
+      [
+        "1969",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a14",
+    "sentences": [
+      "The engineer opened the lab in 1969.",
+      "It is possible that the engineer opened the lab in 1970."
+    ],
+    "question": "When did the engineer open the lab?",
+    "accepted": [
+      [
+        "1969",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a15",
+    "sentences": [
+      "The engineer opened the lab in 1969.",
+      "The engineer announced that the lab opened in 1970."
+    ],
+    "question": "When did the engineer open the lab?",
+    "accepted": [
+      [
+        "1969",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a16",
+    "sentences": [
+      "The professor uncovered a relic in 1950.",
+      "The journal reported \"The professor uncovered a relic in 1940\"."
+    ],
+    "question": "When did the professor uncover a relic?",
+    "accepted": [
+      [
+        "1950",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a17",
+    "sentences": [
+      "The station reopened in 1984.",
+      "The station reopened three years after the depot opened in 1980."
+    ],
+    "question": "When did the station reopen?",
+    "accepted": []
+  },
+  {
+    "id": "a18",
+    "sentences": [
+      "Mara Vale catalogued the specimens in 1981. An alternative account gives 1982 instead."
+    ],
+    "question": "When did Mara Vale catalogue the specimens?",
+    "accepted": []
+  },
+  {
+    "id": "a19",
+    "sentences": [
+      "The mayor attended a ceremony in 1999. An alternative account gives 2001 instead."
+    ],
+    "question": "When did the mayor attend a ceremony?",
+    "accepted": []
+  },
+  {
+    "id": "a20",
+    "sentences": [
+      "The Aster Guild opened the library in 1931.",
+      "The Kiva Trust repaired the archive three years later."
+    ],
+    "question": "When did the Aster Guild open the library?",
+    "accepted": [
+      [
+        "1931",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a21",
+    "sentences": [
+      "Nolan Quill relocated the collection in 1989 and relocated the collection in 1990."
+    ],
+    "question": "When did Nolan Quill relocate the collection?",
+    "accepted": []
+  },
+  {
+    "id": "a22",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944; it was not repaired by Lena Voss."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": []
+  },
+  {
+    "id": "a23",
+    "sentences": [
+      "Lena Voss repaired the archive in 1944; it was not repaired by Kara West."
+    ],
+    "question": "When did Lena Voss repair the archive?",
+    "accepted": [
+      [
+        "1944",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "a24",
+    "sentences": [
+      "Nolan Quill relocated the collection in 1989 and relocated the artifacts in 1990."
+    ],
+    "question": "When did Nolan Quill relocate the collection?",
+    "accepted": [
+      [
+        "1989",
+        0
+      ]
+    ]
+  }
+]

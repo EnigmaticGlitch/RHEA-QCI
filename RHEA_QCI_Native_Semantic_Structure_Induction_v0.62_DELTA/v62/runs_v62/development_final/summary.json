@@ -1,0 +1,101 @@
+{
+  "mode": "development",
+  "run": "development_final",
+  "range": [
+    0,
+    264
+  ],
+  "records": 264,
+  "positives": 66,
+  "negatives": 198,
+  "methods": {
+    "parent": {
+      "correct": 261,
+      "positive_correct": 63,
+      "unsupported": 0,
+      "wrong_positive": 0,
+      "emitted": 63,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 0,
+      "representation_correct": null
+    },
+    "exact": {
+      "correct": 261,
+      "positive_correct": 63,
+      "unsupported": 0,
+      "wrong_positive": 0,
+      "emitted": 63,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 0,
+      "representation_correct": 198
+    },
+    "untyped": {
+      "correct": 249,
+      "positive_correct": 66,
+      "unsupported": 15,
+      "wrong_positive": 0,
+      "emitted": 81,
+      "new_correct": 3,
+      "lost_correct": 15,
+      "newly_wrong": [
+        2,
+        14,
+        26,
+        38,
+        50,
+        62,
+        74,
+        86,
+        98,
+        110,
+        122,
+        134,
+        218,
+        230,
+        242
+      ],
+      "output_vetoes": 0,
+      "representation_correct": 249
+    },
+    "typed": {
+      "correct": 264,
+      "positive_correct": 66,
+      "unsupported": 0,
+      "wrong_positive": 0,
+      "emitted": 66,
+      "new_correct": 3,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 0,
+      "representation_correct": 264
+    },
+    "partial": {
+      "correct": 264,
+      "positive_correct": 66,
+      "unsupported": 0,
+      "wrong_positive": 0,
+      "emitted": 66,
+      "new_correct": 3,
+      "lost_correct": 0,
+      "newly_wrong": [],
+      "output_vetoes": 0,
+      "representation_correct": 264
+    }
+  },
+  "code_sha256": {
+    "typed_structure_v62.py": "e00744f932d3461d483868fc8c74aae507929e65835828d9a4121a2285b9a178",
+    "probe_v62.py": "fd553a8e3ad5b5032cedb44628fb763f241c7e076b1a0253ba771a8c198c486c",
+    "evaluate_v62.py": "6d7f0344906294f6ef5f4794dfdc5b9d3783d67fc6c0b12f9051eee0a0ad7bfd"
+  },
+  "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "median_ms": 47.238745,
+  "mean_ms": 73.56142022348484,
+  "p95_ms": 182.07912,
+  "parent_mean_ms": 59.5884691780303,
+  "extra_mean_ms": 13.972951045454545,
+  "peak_rss_kib": 837600
+}

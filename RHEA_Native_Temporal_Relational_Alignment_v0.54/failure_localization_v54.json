@@ -1,0 +1,865 @@
+{
+  "stats": {
+    "obstruction: not exactly one explicit date adjunct": 11,
+    "obstruction: not exactly one bare year": 4,
+    "obstruction: coordination/embedding/temporal or assertion barrier": 15,
+    "no decomposed frame in annotated record": 8,
+    "total": 23,
+    "correct": 0,
+    "query_plan": 15,
+    "explicit_date": 11,
+    "annotated_frame": 1,
+    "annotated_alignment": 0,
+    "gold_raw": 0,
+    "gold_rule": 0,
+    "no explicit date adjunct in annotated record": 6,
+    "no query plan": 8,
+    "obstruction: no plain owned claim": 4,
+    "obstruction: negation/modality or other inherited guard": 3,
+    "no aligned frame in annotated record": 1,
+    "obstruction: no unique-supported role segmentation": 1
+  },
+  "rows": [
+    {
+      "id": "572968cf1d046914007793ce",
+      "question": "When was the first plastome sequenced?",
+      "accepted": [
+        [
+          "1986",
+          2
+        ]
+      ],
+      "annotated_sources": [
+        "Its existence was first proved in 1962, and first sequenced in 1986\u2014when two Japanese research teams sequenced the chloroplast DNA of liverwort and tobacco."
+      ],
+      "stage": "no decomposed frame in annotated record",
+      "plans": 1,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 2,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "not exactly one bare year",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and",
+            "when"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "5729293d3f37b319004780a1",
+      "question": "When did Kenya reach the semi-finals?",
+      "accepted": [
+        [
+          "2003",
+          3
+        ]
+      ],
+      "annotated_sources": [
+        "They upset some of the World's best teams and reached semi-finals of the 2003 tournament."
+      ],
+      "stage": "no explicit date adjunct in annotated record",
+      "plans": 2,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 3,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "57268341f1498d1400e8e23d",
+      "question": "When does the largest traveling fair in Europe take place?",
+      "accepted": [
+        [
+          "every June",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "The Hoppings, reputedly the largest travelling fair in Europe, takes place on Newcastle Town Moor every June."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "explicit_date": false,
+      "source_guard_detected": false,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "not exactly one bare year"
+          ],
+          "barrier_terms": []
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "572836732ca10214002da0dd",
+      "question": "When were the earliest Doctor Who books available?",
+      "accepted": [
+        [
+          "the mid-sixties",
+          0
+        ],
+        [
+          "1965",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "Doctor Who books have been published from the mid-sixties through to the present day.",
+        "From 1965 to 1991 the books published were primarily novelised adaptations of broadcast episodes; beginning in 1991 an extensive line of original fiction was launched, the Virgin New Adventures and Virgin Missing Adventures."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "not exactly one bare year",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "who"
+          ]
+        },
+        {
+          "source": 1,
+          "flags": [
+            "not exactly one bare year",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "572835854b864d1900164731",
+      "question": "What year were the first Doctor Who stories available on CD?",
+      "accepted": [
+        [
+          "1999",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Since 1999, Big Finish Productions has released several different series of Doctor Who audios on CD."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "since",
+            "who"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56f8c7029e9bad19000a04a2",
+      "question": "When did Luther travel to Mansfeld twice?",
+      "accepted": [
+        [
+          "late 1545",
+          3
+        ],
+        [
+          "1545",
+          3
+        ]
+      ],
+      "annotated_sources": [
+        "Luther journeyed to Mansfeld twice in late 1545 to participate in the negotiations for a settlement, and a third visit was needed in early 1546 for their completion."
+      ],
+      "stage": "no explicit date adjunct in annotated record",
+      "plans": 2,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 3,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "not exactly one bare year",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56beb3083aeaaa14008c923d",
+      "question": "In what year did the NFL switch to a 16-game regular season?",
+      "accepted": [
+        [
+          "1978",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Despite waiving longtime running back DeAngelo Williams and losing top wide receiver Kelvin Benjamin to a torn ACL in the preseason, the Carolina Panthers had their best regular season in franchise history, becoming the seventh team to win at least 15 regular season games since the league expanded to a 16-game schedule in 1978."
+      ],
+      "stage": "no decomposed frame in annotated record",
+      "plans": 2,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and",
+            "since"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56f884cba6d7ea1400e1770a",
+      "question": "When did Gerhard Lessing reach his conclusions about Luther?",
+      "accepted": [
+        [
+          "1755",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "Lessing (1755) had earlier reached the same conclusion in his analysis of Lutheran orthodoxy on this issue."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 1,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "earlier"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56beafca3aeaaa14008c9208",
+      "question": "When did he make the quoted remarks about Super Bowl 50?",
+      "accepted": [
+        [
+          "early 2012",
+          0
+        ],
+        [
+          "In early 2012",
+          0
+        ],
+        [
+          "2012",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In early 2012, NFL Commissioner Roger Goodell stated that the league planned to make the 50th Super Bowl \"spectacular\" and that it would be \"an important game for us as a league\"."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "no plain owned claim"
+          ],
+          "barrier_terms": []
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56e0fc3f7aa994140058e87a",
+      "question": "When were Tesla's patents restored?",
+      "accepted": [
+        [
+          "1943",
+          2
+        ]
+      ],
+      "annotated_sources": [
+        "In 1943, a Supreme Court of the United States decision restored the prior patents of Tesla, Oliver Lodge, and John Stone."
+      ],
+      "stage": "no decomposed frame in annotated record",
+      "plans": 1,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 2,
+          "flags": [
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56e0dc667aa994140058e784",
+      "question": "When did the deal between Peck, Brown and Westinghouse take place?",
+      "accepted": [
+        [
+          "1888",
+          0
+        ],
+        [
+          "In July 1888,",
+          0
+        ],
+        [
+          "July 1888",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In July 1888, Brown and Peck negotiated a licensing deal with George Westinghouse for Tesla's polyphase induction motor and transformer designs for $60,000 in cash and stock and a royalty of $2.50 per AC horsepower produced by each motor."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "5725c948ec44d21400f3d57a",
+      "question": "In what year was the Lunar Module (LM) dropped because it wasn't seen as useful?",
+      "accepted": [
+        [
+          "1964",
+          2
+        ]
+      ],
+      "annotated_sources": [
+        "A 1964 MSC study concluded, \"The LM [as lifeboat] ... was finally dropped, because no single reasonable CSM failure could be identified that would prohibit use of the SPS.\" Ironically, just such a failure happened on Apollo 13 when an oxygen tank explosion left the command ship without electrical power."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 2,
+          "flags": [
+            "no plain owned claim"
+          ],
+          "barrier_terms": []
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56e0f5a6231d4119001ac4d4",
+      "question": "When did Tesla start deliberately experimenting with X-ray imaging?",
+      "accepted": [
+        [
+          "1896",
+          0
+        ],
+        [
+          "In March 1896",
+          0
+        ],
+        [
+          "March 1896",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In March 1896, after hearing of Wilhelm R\u00f6ntgen's discovery of X-ray and X-ray imaging (radiography), Tesla proceeded to do his own experiments in X-ray imaging, developing a high energy single terminal vacuum tube of his own design that had no target electrode and that worked from the output of the Tesla Coil (the modern term for the phenomenon produced by this device is bremsstrahlung or braking radiation)."
+      ],
+      "stage": "no decomposed frame in annotated record",
+      "plans": 5,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "negation/modality or other inherited guard",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "after",
+            "and",
+            "no",
+            "or",
+            "that"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56f827caa6d7ea1400e1743a",
+      "question": "When was the Edict of Worms presented?",
+      "accepted": [
+        [
+          "25 May 1521",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "The Emperor presented the final draft of the Edict of Worms on 25 May 1521, declaring Luther an outlaw, banning his literature, and requiring his arrest: \"We want him to be apprehended and punished as a notorious heretic.\" It also made it a crime for anyone in Germany to give Luther food or shelter."
+      ],
+      "stage": "no decomposed frame in annotated record",
+      "plans": 1,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 1,
+          "flags": [
+            "no plain owned claim"
+          ],
+          "barrier_terms": []
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56e10043e3433e1400422a88",
+      "question": "When did Marconi transmit similar signals to those Tesla received?",
+      "accepted": [
+        [
+          "July 1899",
+          6
+        ]
+      ],
+      "annotated_sources": [
+        "It has been hypothesized that he may have intercepted Marconi's European experiments in July 1899\u2014Marconi may have transmitted the letter S (dot/dot/dot) in a naval demonstration, the same three impulses that Tesla hinted at hearing in Colorado\u2014or signals from another experimenter in wireless transmission."
+      ],
+      "stage": "no decomposed frame in annotated record",
+      "plans": 4,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 6,
+          "flags": [
+            "negation/modality or other inherited guard",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "may",
+            "or",
+            "that"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56e7721500c9c71400d77142",
+      "question": "When was the Teaching Council Act passed?",
+      "accepted": [
+        [
+          "2001",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Teachers are required to be registered with the Teaching Council; under Section 30 of the Teaching Council Act 2001, a person employed in any capacity in a recognised teaching post - who is not registered with the Teaching Council - may not be paid from Oireachtas funds."
+      ],
+      "stage": "no explicit date adjunct in annotated record",
+      "plans": 1,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "negation/modality or other inherited guard",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "may",
+            "not",
+            "who"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56f88c37aef2371900626176",
+      "question": "When did Philip I convene an assembly to set doctrine in the Protestant states?",
+      "accepted": [
+        [
+          "October 1529",
+          0
+        ],
+        [
+          "1529",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "In October 1529, Philip I, Landgrave of Hesse, convoked an assembly of German and Swiss theologians at the Marburg Colloquy, to establish doctrinal unity in the emerging Protestant states."
+      ],
+      "stage": "no decomposed frame in annotated record",
+      "plans": 5,
+      "explicit_date": true,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56e0bab7231d4119001ac35c",
+      "question": "When did he first mention wireless communication?",
+      "accepted": [
+        [
+          "1893",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Tesla went on to pursue his ideas of wireless lighting and electricity distribution in his high-voltage, high-frequency power experiments in New York and Colorado Springs, and made early (1893) pronouncements on the possibility of wireless communication with his devices."
+      ],
+      "stage": "no explicit date adjunct in annotated record",
+      "plans": 3,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "56e12477e3433e1400422c60",
+      "question": "When was the article published?",
+      "accepted": [
+        [
+          "20 December 1914",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Tesla made predictions about the relevant issues of a post-World War I environment in a printed article, \"Science and Discovery are the great Forces which will lead to the Consummation of the War\" (20 December 1914)."
+      ],
+      "stage": "no explicit date adjunct in annotated record",
+      "plans": 1,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "no plain owned claim"
+          ],
+          "barrier_terms": []
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "5726c4b5dd62a815002e8fd9",
+      "question": "In which year did the gallery of Japanese art open?",
+      "accepted": [
+        [
+          "1986",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "The Toshiba gallery of Japanese art opened in December 1986."
+      ],
+      "stage": "no aligned frame in annotated record",
+      "plans": 3,
+      "explicit_date": true,
+      "source_guard_detected": false,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [],
+          "barrier_terms": []
+        }
+      ],
+      "annotated_frames": 1,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "572768d9708984140094dd15",
+      "question": "When did Hulu begin offering ABC's programs for streaming?",
+      "accepted": [
+        [
+          "July 6, 2009",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "The Walt Disney Company is also a part-owner of Hulu (as part of a consortium that includes, among other parties, the respective parent companies of NBC and Fox, NBCUniversal and 21st Century Fox), and has offered full-length episodes of most of ABC's programming through the streaming service since July 6, 2009 (which are available for viewing on Hulu's website and mobile app), as part of an agreement reached in April that year that also allowed Disney to acquire a 27% ownership stake in Hulu."
+      ],
+      "stage": "no explicit date adjunct in annotated record",
+      "plans": 4,
+      "explicit_date": false,
+      "source_guard_detected": true,
+      "source_obstructions": [
+        {
+          "source": 1,
+          "flags": [
+            "not exactly one explicit date adjunct",
+            "coordination/embedding/temporal or assertion barrier"
+          ],
+          "barrier_terms": [
+            "and",
+            "since",
+            "that",
+            "which"
+          ]
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "572699b55951b619008f7790",
+      "question": "What year was St. Nicholas' lantern tower made?",
+      "accepted": [
+        [
+          "1474",
+          1
+        ]
+      ],
+      "annotated_sources": [
+        "Nicholas, with its elegant lantern tower of 1474, the Roman Catholic St."
+      ],
+      "stage": "no query plan",
+      "plans": 0,
+      "explicit_date": false,
+      "source_guard_detected": false,
+      "source_obstructions": [
+        {
+          "source": 1,
+          "flags": [
+            "not exactly one explicit date adjunct"
+          ],
+          "barrier_terms": []
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    },
+    {
+      "id": "57269120708984140094ca59",
+      "question": "What year did Newcastle first develop its cycling strategy?",
+      "accepted": [
+        [
+          "1998",
+          0
+        ]
+      ],
+      "annotated_sources": [
+        "Following guidelines set in the National Cycling strategy, Newcastle first developed its cycling strategy in 1998."
+      ],
+      "stage": "no decomposed frame in annotated record",
+      "plans": 3,
+      "explicit_date": true,
+      "source_guard_detected": false,
+      "source_obstructions": [
+        {
+          "source": 0,
+          "flags": [
+            "no unique-supported role segmentation"
+          ],
+          "barrier_terms": []
+        }
+      ],
+      "annotated_frames": 0,
+      "annotated_alignments": 0,
+      "raw_gold": false,
+      "admitted_gold": false,
+      "actual": null,
+      "correct": false
+    }
+  ]
+}

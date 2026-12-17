@@ -1,0 +1,3050 @@
+[
+  {
+    "id": "seed50-0",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart designed Alder Gallery."
+    ],
+    "question": "Who designed Alder Gallery?",
+    "accepted": [
+      [
+        "Maya Hart",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-1",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart designed Alder Gallery."
+    ],
+    "question": "Who designed Maya Hart?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-2",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery was designed by Maya Hart."
+    ],
+    "question": "Who designed Alder Gallery?",
+    "accepted": [
+      [
+        "Maya Hart",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-3",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery was designed by Maya Hart."
+    ],
+    "question": "Who designed Maya Hart?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-4",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery, designed by Maya Hart, attracted visitors."
+    ],
+    "question": "Who designed Alder Gallery?",
+    "accepted": [
+      [
+        "Maya Hart",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-5",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery, designed by Maya Hart, attracted visitors."
+    ],
+    "question": "Who designed Maya Hart?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-6",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart designed Alder Gallery in 1971."
+    ],
+    "question": "Who designed Alder Gallery?",
+    "accepted": [
+      [
+        "Maya Hart",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-7",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart designed Alder Gallery in 1971."
+    ],
+    "question": "Who designed Maya Hart?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-8",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart designed Alder Gallery."
+    ],
+    "question": "What did Maya Hart design?",
+    "accepted": [
+      [
+        "Alder Gallery",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-9",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery was designed by Maya Hart."
+    ],
+    "question": "What did Maya Hart design?",
+    "accepted": [
+      [
+        "Alder Gallery",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-10",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart designed Alder Gallery in 1971."
+    ],
+    "question": "What did Maya Hart design?",
+    "accepted": [
+      [
+        "Alder Gallery",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-11",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1971, Maya Hart designed Alder Gallery."
+    ],
+    "question": "What did Maya Hart design?",
+    "accepted": [
+      [
+        "Alder Gallery",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-12",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery was designed in 1971."
+    ],
+    "question": "When was Alder Gallery designed?",
+    "accepted": [
+      [
+        "1971",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-13",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1971, Alder Gallery was designed."
+    ],
+    "question": "When was Alder Gallery designed?",
+    "accepted": [
+      [
+        "1971",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-14",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart designed Alder Gallery in 1971."
+    ],
+    "question": "When was Alder Gallery designed?",
+    "accepted": [
+      [
+        "1971",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-15",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1971, Maya Hart designed Alder Gallery."
+    ],
+    "question": "When was Alder Gallery designed?",
+    "accepted": [
+      [
+        "1971",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-16",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart designed Alder Gallery in 1971."
+    ],
+    "question": "When did Maya Hart design Alder Gallery?",
+    "accepted": [
+      [
+        "1971",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-17",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1971, Maya Hart designed Alder Gallery."
+    ],
+    "question": "When did Maya Hart design Alder Gallery?",
+    "accepted": [
+      [
+        "1971",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-18",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart planned to design Alder Gallery."
+    ],
+    "question": "What did Maya Hart design?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-19",
+    "title": "synthetic-r50",
+    "sentences": [
+      "There are 3 clinics in Province 0."
+    ],
+    "question": "How many clinics are in Province 0?",
+    "accepted": [
+      [
+        "3",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-20",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In Province 0, there are 3 clinics."
+    ],
+    "question": "How many clinics are in Province 0?",
+    "accepted": [
+      [
+        "3",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-21",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery, the oldest theatre in Province 0, attracts visitors."
+    ],
+    "question": "What is the oldest theatre in Province 0?",
+    "accepted": [
+      [
+        "Alder Gallery",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-22",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery is the oldest theatre in Province 0."
+    ],
+    "question": "What is the oldest theatre in Province 0?",
+    "accepted": [
+      [
+        "Alder Gallery",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-23",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The oldest theatre in Province 0 is Alder Gallery."
+    ],
+    "question": "What is the oldest theatre in Province 0?",
+    "accepted": [
+      [
+        "Alder Gallery",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-24",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery, also known as Site 0, attracts visitors."
+    ],
+    "question": "What is Alder Gallery known as?",
+    "accepted": [
+      [
+        "Site 0",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-25",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery is known as Site 0."
+    ],
+    "question": "What is Alder Gallery known as?",
+    "accepted": [
+      [
+        "Site 0",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-26",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Maya Hart wrote a document 0."
+    ],
+    "question": "What document did Maya Hart write?",
+    "accepted": [
+      [
+        "a document 0",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-27",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn painted Juniper Tower."
+    ],
+    "question": "Who painted Juniper Tower?",
+    "accepted": [
+      [
+        "Nora Venn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-28",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn painted Juniper Tower."
+    ],
+    "question": "Who painted Nora Venn?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-29",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower was painted by Nora Venn."
+    ],
+    "question": "Who painted Juniper Tower?",
+    "accepted": [
+      [
+        "Nora Venn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-30",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower was painted by Nora Venn."
+    ],
+    "question": "Who painted Nora Venn?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-31",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower, painted by Nora Venn, attracted visitors."
+    ],
+    "question": "Who painted Juniper Tower?",
+    "accepted": [
+      [
+        "Nora Venn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-32",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower, painted by Nora Venn, attracted visitors."
+    ],
+    "question": "Who painted Nora Venn?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-33",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn painted Juniper Tower in 1972."
+    ],
+    "question": "Who painted Juniper Tower?",
+    "accepted": [
+      [
+        "Nora Venn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-34",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn painted Juniper Tower in 1972."
+    ],
+    "question": "Who painted Nora Venn?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-35",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn painted Juniper Tower."
+    ],
+    "question": "What did Nora Venn paint?",
+    "accepted": [
+      [
+        "Juniper Tower",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-36",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower was painted by Nora Venn."
+    ],
+    "question": "What did Nora Venn paint?",
+    "accepted": [
+      [
+        "Juniper Tower",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-37",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn painted Juniper Tower in 1972."
+    ],
+    "question": "What did Nora Venn paint?",
+    "accepted": [
+      [
+        "Juniper Tower",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-38",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1972, Nora Venn painted Juniper Tower."
+    ],
+    "question": "What did Nora Venn paint?",
+    "accepted": [
+      [
+        "Juniper Tower",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-39",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower was painted in 1972."
+    ],
+    "question": "When was Juniper Tower painted?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-40",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1972, Juniper Tower was painted."
+    ],
+    "question": "When was Juniper Tower painted?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-41",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn painted Juniper Tower in 1972."
+    ],
+    "question": "When was Juniper Tower painted?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-42",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1972, Nora Venn painted Juniper Tower."
+    ],
+    "question": "When was Juniper Tower painted?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-43",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn painted Juniper Tower in 1972."
+    ],
+    "question": "When did Nora Venn paint Juniper Tower?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-44",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1972, Nora Venn painted Juniper Tower."
+    ],
+    "question": "When did Nora Venn paint Juniper Tower?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-45",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn planned to paint Juniper Tower."
+    ],
+    "question": "What did Nora Venn paint?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-46",
+    "title": "synthetic-r50",
+    "sentences": [
+      "There are 4 clinics in Province 1."
+    ],
+    "question": "How many clinics are in Province 1?",
+    "accepted": [
+      [
+        "4",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-47",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In Province 1, there are 4 clinics."
+    ],
+    "question": "How many clinics are in Province 1?",
+    "accepted": [
+      [
+        "4",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-48",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower, the oldest theatre in Province 1, attracts visitors."
+    ],
+    "question": "What is the oldest theatre in Province 1?",
+    "accepted": [
+      [
+        "Juniper Tower",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-49",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower is the oldest theatre in Province 1."
+    ],
+    "question": "What is the oldest theatre in Province 1?",
+    "accepted": [
+      [
+        "Juniper Tower",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-50",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The oldest theatre in Province 1 is Juniper Tower."
+    ],
+    "question": "What is the oldest theatre in Province 1?",
+    "accepted": [
+      [
+        "Juniper Tower",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-51",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower, also known as Site 1, attracts visitors."
+    ],
+    "question": "What is Juniper Tower known as?",
+    "accepted": [
+      [
+        "Site 1",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-52",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower is known as Site 1."
+    ],
+    "question": "What is Juniper Tower known as?",
+    "accepted": [
+      [
+        "Site 1",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-53",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Nora Venn wrote a document 1."
+    ],
+    "question": "What document did Nora Venn write?",
+    "accepted": [
+      [
+        "a document 1",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-54",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah invented Copper Vessel."
+    ],
+    "question": "Who invented Copper Vessel?",
+    "accepted": [
+      [
+        "Ravi Shah",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-55",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah invented Copper Vessel."
+    ],
+    "question": "Who invented Ravi Shah?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-56",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel was invented by Ravi Shah."
+    ],
+    "question": "Who invented Copper Vessel?",
+    "accepted": [
+      [
+        "Ravi Shah",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-57",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel was invented by Ravi Shah."
+    ],
+    "question": "Who invented Ravi Shah?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-58",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel, invented by Ravi Shah, attracted visitors."
+    ],
+    "question": "Who invented Copper Vessel?",
+    "accepted": [
+      [
+        "Ravi Shah",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-59",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel, invented by Ravi Shah, attracted visitors."
+    ],
+    "question": "Who invented Ravi Shah?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-60",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah invented Copper Vessel in 1973."
+    ],
+    "question": "Who invented Copper Vessel?",
+    "accepted": [
+      [
+        "Ravi Shah",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-61",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah invented Copper Vessel in 1973."
+    ],
+    "question": "Who invented Ravi Shah?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-62",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah invented Copper Vessel."
+    ],
+    "question": "What did Ravi Shah invent?",
+    "accepted": [
+      [
+        "Copper Vessel",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-63",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel was invented by Ravi Shah."
+    ],
+    "question": "What did Ravi Shah invent?",
+    "accepted": [
+      [
+        "Copper Vessel",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-64",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah invented Copper Vessel in 1973."
+    ],
+    "question": "What did Ravi Shah invent?",
+    "accepted": [
+      [
+        "Copper Vessel",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-65",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1973, Ravi Shah invented Copper Vessel."
+    ],
+    "question": "What did Ravi Shah invent?",
+    "accepted": [
+      [
+        "Copper Vessel",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-66",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel was invented in 1973."
+    ],
+    "question": "When was Copper Vessel invented?",
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-67",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1973, Copper Vessel was invented."
+    ],
+    "question": "When was Copper Vessel invented?",
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-68",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah invented Copper Vessel in 1973."
+    ],
+    "question": "When was Copper Vessel invented?",
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-69",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1973, Ravi Shah invented Copper Vessel."
+    ],
+    "question": "When was Copper Vessel invented?",
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-70",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah invented Copper Vessel in 1973."
+    ],
+    "question": "When did Ravi Shah invent Copper Vessel?",
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-71",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1973, Ravi Shah invented Copper Vessel."
+    ],
+    "question": "When did Ravi Shah invent Copper Vessel?",
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-72",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah planned to invent Copper Vessel."
+    ],
+    "question": "What did Ravi Shah invent?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-73",
+    "title": "synthetic-r50",
+    "sentences": [
+      "There are 5 clinics in Province 2."
+    ],
+    "question": "How many clinics are in Province 2?",
+    "accepted": [
+      [
+        "5",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-74",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In Province 2, there are 5 clinics."
+    ],
+    "question": "How many clinics are in Province 2?",
+    "accepted": [
+      [
+        "5",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-75",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel, the oldest theatre in Province 2, attracts visitors."
+    ],
+    "question": "What is the oldest theatre in Province 2?",
+    "accepted": [
+      [
+        "Copper Vessel",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-76",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel is the oldest theatre in Province 2."
+    ],
+    "question": "What is the oldest theatre in Province 2?",
+    "accepted": [
+      [
+        "Copper Vessel",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-77",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The oldest theatre in Province 2 is Copper Vessel."
+    ],
+    "question": "What is the oldest theatre in Province 2?",
+    "accepted": [
+      [
+        "Copper Vessel",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-78",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel, also known as Site 2, attracts visitors."
+    ],
+    "question": "What is Copper Vessel known as?",
+    "accepted": [
+      [
+        "Site 2",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-79",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel is known as Site 2."
+    ],
+    "question": "What is Copper Vessel known as?",
+    "accepted": [
+      [
+        "Site 2",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-80",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ravi Shah wrote a document 2."
+    ],
+    "question": "What document did Ravi Shah write?",
+    "accepted": [
+      [
+        "a document 2",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-81",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell built Azure Pavilion."
+    ],
+    "question": "Who built Azure Pavilion?",
+    "accepted": [
+      [
+        "Lucia Bell",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-82",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell built Azure Pavilion."
+    ],
+    "question": "Who built Lucia Bell?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-83",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion was built by Lucia Bell."
+    ],
+    "question": "Who built Azure Pavilion?",
+    "accepted": [
+      [
+        "Lucia Bell",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-84",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion was built by Lucia Bell."
+    ],
+    "question": "Who built Lucia Bell?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-85",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion, built by Lucia Bell, attracted visitors."
+    ],
+    "question": "Who built Azure Pavilion?",
+    "accepted": [
+      [
+        "Lucia Bell",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-86",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion, built by Lucia Bell, attracted visitors."
+    ],
+    "question": "Who built Lucia Bell?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-87",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell built Azure Pavilion in 1974."
+    ],
+    "question": "Who built Azure Pavilion?",
+    "accepted": [
+      [
+        "Lucia Bell",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-88",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell built Azure Pavilion in 1974."
+    ],
+    "question": "Who built Lucia Bell?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-89",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell built Azure Pavilion."
+    ],
+    "question": "What did Lucia Bell build?",
+    "accepted": [
+      [
+        "Azure Pavilion",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-90",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion was built by Lucia Bell."
+    ],
+    "question": "What did Lucia Bell build?",
+    "accepted": [
+      [
+        "Azure Pavilion",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-91",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell built Azure Pavilion in 1974."
+    ],
+    "question": "What did Lucia Bell build?",
+    "accepted": [
+      [
+        "Azure Pavilion",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-92",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1974, Lucia Bell built Azure Pavilion."
+    ],
+    "question": "What did Lucia Bell build?",
+    "accepted": [
+      [
+        "Azure Pavilion",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-93",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion was built in 1974."
+    ],
+    "question": "When was Azure Pavilion built?",
+    "accepted": [
+      [
+        "1974",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-94",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1974, Azure Pavilion was built."
+    ],
+    "question": "When was Azure Pavilion built?",
+    "accepted": [
+      [
+        "1974",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-95",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell built Azure Pavilion in 1974."
+    ],
+    "question": "When was Azure Pavilion built?",
+    "accepted": [
+      [
+        "1974",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-96",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1974, Lucia Bell built Azure Pavilion."
+    ],
+    "question": "When was Azure Pavilion built?",
+    "accepted": [
+      [
+        "1974",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-97",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell built Azure Pavilion in 1974."
+    ],
+    "question": "When did Lucia Bell build Azure Pavilion?",
+    "accepted": [
+      [
+        "1974",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-98",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1974, Lucia Bell built Azure Pavilion."
+    ],
+    "question": "When did Lucia Bell build Azure Pavilion?",
+    "accepted": [
+      [
+        "1974",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-99",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell planned to build Azure Pavilion."
+    ],
+    "question": "What did Lucia Bell build?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-100",
+    "title": "synthetic-r50",
+    "sentences": [
+      "There are 6 clinics in Province 3."
+    ],
+    "question": "How many clinics are in Province 3?",
+    "accepted": [
+      [
+        "6",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-101",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In Province 3, there are 6 clinics."
+    ],
+    "question": "How many clinics are in Province 3?",
+    "accepted": [
+      [
+        "6",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-102",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion, the oldest theatre in Province 3, attracts visitors."
+    ],
+    "question": "What is the oldest theatre in Province 3?",
+    "accepted": [
+      [
+        "Azure Pavilion",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-103",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion is the oldest theatre in Province 3."
+    ],
+    "question": "What is the oldest theatre in Province 3?",
+    "accepted": [
+      [
+        "Azure Pavilion",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-104",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The oldest theatre in Province 3 is Azure Pavilion."
+    ],
+    "question": "What is the oldest theatre in Province 3?",
+    "accepted": [
+      [
+        "Azure Pavilion",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-105",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion, also known as Site 3, attracts visitors."
+    ],
+    "question": "What is Azure Pavilion known as?",
+    "accepted": [
+      [
+        "Site 3",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-106",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion is known as Site 3."
+    ],
+    "question": "What is Azure Pavilion known as?",
+    "accepted": [
+      [
+        "Site 3",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-107",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lucia Bell wrote a document 3."
+    ],
+    "question": "What document did Lucia Bell write?",
+    "accepted": [
+      [
+        "a document 3",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-108",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss decorated Pearl Hall."
+    ],
+    "question": "Who decorated Pearl Hall?",
+    "accepted": [
+      [
+        "Ilya Moss",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-109",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss decorated Pearl Hall."
+    ],
+    "question": "Who decorated Ilya Moss?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-110",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall was decorated by Ilya Moss."
+    ],
+    "question": "Who decorated Pearl Hall?",
+    "accepted": [
+      [
+        "Ilya Moss",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-111",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall was decorated by Ilya Moss."
+    ],
+    "question": "Who decorated Ilya Moss?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-112",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall, decorated by Ilya Moss, attracted visitors."
+    ],
+    "question": "Who decorated Pearl Hall?",
+    "accepted": [
+      [
+        "Ilya Moss",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-113",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall, decorated by Ilya Moss, attracted visitors."
+    ],
+    "question": "Who decorated Ilya Moss?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-114",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss decorated Pearl Hall in 1975."
+    ],
+    "question": "Who decorated Pearl Hall?",
+    "accepted": [
+      [
+        "Ilya Moss",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-115",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss decorated Pearl Hall in 1975."
+    ],
+    "question": "Who decorated Ilya Moss?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-116",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss decorated Pearl Hall."
+    ],
+    "question": "What did Ilya Moss decorate?",
+    "accepted": [
+      [
+        "Pearl Hall",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-117",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall was decorated by Ilya Moss."
+    ],
+    "question": "What did Ilya Moss decorate?",
+    "accepted": [
+      [
+        "Pearl Hall",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-118",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss decorated Pearl Hall in 1975."
+    ],
+    "question": "What did Ilya Moss decorate?",
+    "accepted": [
+      [
+        "Pearl Hall",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-119",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1975, Ilya Moss decorated Pearl Hall."
+    ],
+    "question": "What did Ilya Moss decorate?",
+    "accepted": [
+      [
+        "Pearl Hall",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-120",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall was decorated in 1975."
+    ],
+    "question": "When was Pearl Hall decorated?",
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-121",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1975, Pearl Hall was decorated."
+    ],
+    "question": "When was Pearl Hall decorated?",
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-122",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss decorated Pearl Hall in 1975."
+    ],
+    "question": "When was Pearl Hall decorated?",
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-123",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1975, Ilya Moss decorated Pearl Hall."
+    ],
+    "question": "When was Pearl Hall decorated?",
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-124",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss decorated Pearl Hall in 1975."
+    ],
+    "question": "When did Ilya Moss decorate Pearl Hall?",
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-125",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1975, Ilya Moss decorated Pearl Hall."
+    ],
+    "question": "When did Ilya Moss decorate Pearl Hall?",
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-126",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss planned to decorate Pearl Hall."
+    ],
+    "question": "What did Ilya Moss decorate?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-127",
+    "title": "synthetic-r50",
+    "sentences": [
+      "There are 7 clinics in Province 4."
+    ],
+    "question": "How many clinics are in Province 4?",
+    "accepted": [
+      [
+        "7",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-128",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In Province 4, there are 7 clinics."
+    ],
+    "question": "How many clinics are in Province 4?",
+    "accepted": [
+      [
+        "7",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-129",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall, the oldest theatre in Province 4, attracts visitors."
+    ],
+    "question": "What is the oldest theatre in Province 4?",
+    "accepted": [
+      [
+        "Pearl Hall",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-130",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall is the oldest theatre in Province 4."
+    ],
+    "question": "What is the oldest theatre in Province 4?",
+    "accepted": [
+      [
+        "Pearl Hall",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-131",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The oldest theatre in Province 4 is Pearl Hall."
+    ],
+    "question": "What is the oldest theatre in Province 4?",
+    "accepted": [
+      [
+        "Pearl Hall",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-132",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall, also known as Site 4, attracts visitors."
+    ],
+    "question": "What is Pearl Hall known as?",
+    "accepted": [
+      [
+        "Site 4",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-133",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall is known as Site 4."
+    ],
+    "question": "What is Pearl Hall known as?",
+    "accepted": [
+      [
+        "Site 4",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-134",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Ilya Moss wrote a document 4."
+    ],
+    "question": "What document did Ilya Moss write?",
+    "accepted": [
+      [
+        "a document 4",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-135",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn restored Lime Theatre."
+    ],
+    "question": "Who restored Lime Theatre?",
+    "accepted": [
+      [
+        "Tara Finn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-136",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn restored Lime Theatre."
+    ],
+    "question": "Who restored Tara Finn?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-137",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre was restored by Tara Finn."
+    ],
+    "question": "Who restored Lime Theatre?",
+    "accepted": [
+      [
+        "Tara Finn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-138",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre was restored by Tara Finn."
+    ],
+    "question": "Who restored Tara Finn?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-139",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre, restored by Tara Finn, attracted visitors."
+    ],
+    "question": "Who restored Lime Theatre?",
+    "accepted": [
+      [
+        "Tara Finn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-140",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre, restored by Tara Finn, attracted visitors."
+    ],
+    "question": "Who restored Tara Finn?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-141",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn restored Lime Theatre in 1976."
+    ],
+    "question": "Who restored Lime Theatre?",
+    "accepted": [
+      [
+        "Tara Finn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-142",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn restored Lime Theatre in 1976."
+    ],
+    "question": "Who restored Tara Finn?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-143",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn restored Lime Theatre."
+    ],
+    "question": "What did Tara Finn restore?",
+    "accepted": [
+      [
+        "Lime Theatre",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-144",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre was restored by Tara Finn."
+    ],
+    "question": "What did Tara Finn restore?",
+    "accepted": [
+      [
+        "Lime Theatre",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-145",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn restored Lime Theatre in 1976."
+    ],
+    "question": "What did Tara Finn restore?",
+    "accepted": [
+      [
+        "Lime Theatre",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-146",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1976, Tara Finn restored Lime Theatre."
+    ],
+    "question": "What did Tara Finn restore?",
+    "accepted": [
+      [
+        "Lime Theatre",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-147",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre was restored in 1976."
+    ],
+    "question": "When was Lime Theatre restored?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-148",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1976, Lime Theatre was restored."
+    ],
+    "question": "When was Lime Theatre restored?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-149",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn restored Lime Theatre in 1976."
+    ],
+    "question": "When was Lime Theatre restored?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-150",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1976, Tara Finn restored Lime Theatre."
+    ],
+    "question": "When was Lime Theatre restored?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-151",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn restored Lime Theatre in 1976."
+    ],
+    "question": "When did Tara Finn restore Lime Theatre?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-152",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In 1976, Tara Finn restored Lime Theatre."
+    ],
+    "question": "When did Tara Finn restore Lime Theatre?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-153",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn planned to restore Lime Theatre."
+    ],
+    "question": "What did Tara Finn restore?",
+    "accepted": []
+  },
+  {
+    "id": "seed50-154",
+    "title": "synthetic-r50",
+    "sentences": [
+      "There are 8 clinics in Province 5."
+    ],
+    "question": "How many clinics are in Province 5?",
+    "accepted": [
+      [
+        "8",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-155",
+    "title": "synthetic-r50",
+    "sentences": [
+      "In Province 5, there are 8 clinics."
+    ],
+    "question": "How many clinics are in Province 5?",
+    "accepted": [
+      [
+        "8",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-156",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre, the oldest theatre in Province 5, attracts visitors."
+    ],
+    "question": "What is the oldest theatre in Province 5?",
+    "accepted": [
+      [
+        "Lime Theatre",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-157",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre is the oldest theatre in Province 5."
+    ],
+    "question": "What is the oldest theatre in Province 5?",
+    "accepted": [
+      [
+        "Lime Theatre",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-158",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The oldest theatre in Province 5 is Lime Theatre."
+    ],
+    "question": "What is the oldest theatre in Province 5?",
+    "accepted": [
+      [
+        "Lime Theatre",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-159",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre, also known as Site 5, attracts visitors."
+    ],
+    "question": "What is Lime Theatre known as?",
+    "accepted": [
+      [
+        "Site 5",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-160",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre is known as Site 5."
+    ],
+    "question": "What is Lime Theatre known as?",
+    "accepted": [
+      [
+        "Site 5",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-161",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Tara Finn wrote a document 5."
+    ],
+    "question": "What document did Tara Finn write?",
+    "accepted": [
+      [
+        "a document 5",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-162",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery was designed by Maya Hart in 1971."
+    ],
+    "question": "When was Alder Gallery designed?",
+    "accepted": [
+      [
+        "1971",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-163",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery was designed by Maya Hart in 1971."
+    ],
+    "question": "Who designed Alder Gallery?",
+    "accepted": [
+      [
+        "Maya Hart",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-164",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery, designed in 1971, attracts visitors."
+    ],
+    "question": "When was Alder Gallery designed?",
+    "accepted": [
+      [
+        "1971",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-165",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery is situated in Moon Harbor."
+    ],
+    "question": "Where is Alder Gallery?",
+    "accepted": [
+      [
+        "Moon Harbor",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-166",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery is in Moon Harbor."
+    ],
+    "question": "Where is Alder Gallery?",
+    "accepted": [
+      [
+        "Moon Harbor",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-167",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery is situated in Moon Harbor."
+    ],
+    "question": "Where is Alder Gallery situated?",
+    "accepted": [
+      [
+        "Moon Harbor",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-168",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery is a civic centre of Province 0."
+    ],
+    "question": "What is Alder Gallery?",
+    "accepted": [
+      [
+        "a civic centre of Province 0",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-169",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery's capacity is 10."
+    ],
+    "question": "What is the capacity of Alder Gallery?",
+    "accepted": [
+      [
+        "10",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-170",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The capacity of Alder Gallery is 10."
+    ],
+    "question": "What is the capacity of Alder Gallery?",
+    "accepted": [
+      [
+        "10",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-171",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Alder Gallery has a capacity of 10."
+    ],
+    "question": "What is the capacity of Alder Gallery?",
+    "accepted": [
+      [
+        "10",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-172",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower was painted by Nora Venn in 1972."
+    ],
+    "question": "When was Juniper Tower painted?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-173",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower was painted by Nora Venn in 1972."
+    ],
+    "question": "Who painted Juniper Tower?",
+    "accepted": [
+      [
+        "Nora Venn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-174",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower, painted in 1972, attracts visitors."
+    ],
+    "question": "When was Juniper Tower painted?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-175",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower is situated in Lake Haven."
+    ],
+    "question": "Where is Juniper Tower?",
+    "accepted": [
+      [
+        "Lake Haven",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-176",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower is in Lake Haven."
+    ],
+    "question": "Where is Juniper Tower?",
+    "accepted": [
+      [
+        "Lake Haven",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-177",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower is situated in Lake Haven."
+    ],
+    "question": "Where is Juniper Tower situated?",
+    "accepted": [
+      [
+        "Lake Haven",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-178",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower is a civic centre of Province 1."
+    ],
+    "question": "What is Juniper Tower?",
+    "accepted": [
+      [
+        "a civic centre of Province 1",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-179",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower's capacity is 11."
+    ],
+    "question": "What is the capacity of Juniper Tower?",
+    "accepted": [
+      [
+        "11",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-180",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The capacity of Juniper Tower is 11."
+    ],
+    "question": "What is the capacity of Juniper Tower?",
+    "accepted": [
+      [
+        "11",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-181",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Juniper Tower has a capacity of 11."
+    ],
+    "question": "What is the capacity of Juniper Tower?",
+    "accepted": [
+      [
+        "11",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-182",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel was invented by Ravi Shah in 1973."
+    ],
+    "question": "When was Copper Vessel invented?",
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-183",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel was invented by Ravi Shah in 1973."
+    ],
+    "question": "Who invented Copper Vessel?",
+    "accepted": [
+      [
+        "Ravi Shah",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-184",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel, invented in 1973, attracts visitors."
+    ],
+    "question": "When was Copper Vessel invented?",
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-185",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel is situated in Blue City."
+    ],
+    "question": "Where is Copper Vessel?",
+    "accepted": [
+      [
+        "Blue City",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-186",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel is in Blue City."
+    ],
+    "question": "Where is Copper Vessel?",
+    "accepted": [
+      [
+        "Blue City",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-187",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel is situated in Blue City."
+    ],
+    "question": "Where is Copper Vessel situated?",
+    "accepted": [
+      [
+        "Blue City",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-188",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel is a civic centre of Province 2."
+    ],
+    "question": "What is Copper Vessel?",
+    "accepted": [
+      [
+        "a civic centre of Province 2",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-189",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel's capacity is 12."
+    ],
+    "question": "What is the capacity of Copper Vessel?",
+    "accepted": [
+      [
+        "12",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-190",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The capacity of Copper Vessel is 12."
+    ],
+    "question": "What is the capacity of Copper Vessel?",
+    "accepted": [
+      [
+        "12",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-191",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Copper Vessel has a capacity of 12."
+    ],
+    "question": "What is the capacity of Copper Vessel?",
+    "accepted": [
+      [
+        "12",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-192",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion was built by Lucia Bell in 1974."
+    ],
+    "question": "When was Azure Pavilion built?",
+    "accepted": [
+      [
+        "1974",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-193",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion was built by Lucia Bell in 1974."
+    ],
+    "question": "Who built Azure Pavilion?",
+    "accepted": [
+      [
+        "Lucia Bell",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-194",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion, built in 1974, attracts visitors."
+    ],
+    "question": "When was Azure Pavilion built?",
+    "accepted": [
+      [
+        "1974",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-195",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion is situated in Cedar Town."
+    ],
+    "question": "Where is Azure Pavilion?",
+    "accepted": [
+      [
+        "Cedar Town",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-196",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion is in Cedar Town."
+    ],
+    "question": "Where is Azure Pavilion?",
+    "accepted": [
+      [
+        "Cedar Town",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-197",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion is situated in Cedar Town."
+    ],
+    "question": "Where is Azure Pavilion situated?",
+    "accepted": [
+      [
+        "Cedar Town",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-198",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion is a civic centre of Province 3."
+    ],
+    "question": "What is Azure Pavilion?",
+    "accepted": [
+      [
+        "a civic centre of Province 3",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-199",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion's capacity is 13."
+    ],
+    "question": "What is the capacity of Azure Pavilion?",
+    "accepted": [
+      [
+        "13",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-200",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The capacity of Azure Pavilion is 13."
+    ],
+    "question": "What is the capacity of Azure Pavilion?",
+    "accepted": [
+      [
+        "13",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-201",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Azure Pavilion has a capacity of 13."
+    ],
+    "question": "What is the capacity of Azure Pavilion?",
+    "accepted": [
+      [
+        "13",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-202",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall was decorated by Ilya Moss in 1975."
+    ],
+    "question": "When was Pearl Hall decorated?",
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-203",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall was decorated by Ilya Moss in 1975."
+    ],
+    "question": "Who decorated Pearl Hall?",
+    "accepted": [
+      [
+        "Ilya Moss",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-204",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall, decorated in 1975, attracts visitors."
+    ],
+    "question": "When was Pearl Hall decorated?",
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-205",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall is situated in Pine Ridge."
+    ],
+    "question": "Where is Pearl Hall?",
+    "accepted": [
+      [
+        "Pine Ridge",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-206",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall is in Pine Ridge."
+    ],
+    "question": "Where is Pearl Hall?",
+    "accepted": [
+      [
+        "Pine Ridge",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-207",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall is situated in Pine Ridge."
+    ],
+    "question": "Where is Pearl Hall situated?",
+    "accepted": [
+      [
+        "Pine Ridge",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-208",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall is a civic centre of Province 4."
+    ],
+    "question": "What is Pearl Hall?",
+    "accepted": [
+      [
+        "a civic centre of Province 4",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-209",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall's capacity is 14."
+    ],
+    "question": "What is the capacity of Pearl Hall?",
+    "accepted": [
+      [
+        "14",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-210",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The capacity of Pearl Hall is 14."
+    ],
+    "question": "What is the capacity of Pearl Hall?",
+    "accepted": [
+      [
+        "14",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-211",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Pearl Hall has a capacity of 14."
+    ],
+    "question": "What is the capacity of Pearl Hall?",
+    "accepted": [
+      [
+        "14",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-212",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre was restored by Tara Finn in 1976."
+    ],
+    "question": "When was Lime Theatre restored?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-213",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre was restored by Tara Finn in 1976."
+    ],
+    "question": "Who restored Lime Theatre?",
+    "accepted": [
+      [
+        "Tara Finn",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-214",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre, restored in 1976, attracts visitors."
+    ],
+    "question": "When was Lime Theatre restored?",
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-215",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre is situated in Moss Valley."
+    ],
+    "question": "Where is Lime Theatre?",
+    "accepted": [
+      [
+        "Moss Valley",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-216",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre is in Moss Valley."
+    ],
+    "question": "Where is Lime Theatre?",
+    "accepted": [
+      [
+        "Moss Valley",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-217",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre is situated in Moss Valley."
+    ],
+    "question": "Where is Lime Theatre situated?",
+    "accepted": [
+      [
+        "Moss Valley",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-218",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre is a civic centre of Province 5."
+    ],
+    "question": "What is Lime Theatre?",
+    "accepted": [
+      [
+        "a civic centre of Province 5",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-219",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre's capacity is 15."
+    ],
+    "question": "What is the capacity of Lime Theatre?",
+    "accepted": [
+      [
+        "15",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-220",
+    "title": "synthetic-r50",
+    "sentences": [
+      "The capacity of Lime Theatre is 15."
+    ],
+    "question": "What is the capacity of Lime Theatre?",
+    "accepted": [
+      [
+        "15",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-221",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Lime Theatre has a capacity of 15."
+    ],
+    "question": "What is the capacity of Lime Theatre?",
+    "accepted": [
+      [
+        "15",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "seed50-222",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Silver Museum opened in 1920.",
+      "Silver Museum, designed by Timo Shaw, attracted visitors."
+    ],
+    "question": "Who designed the museum that opened in 1920?",
+    "accepted": [
+      [
+        "Timo Shaw",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "seed50-223",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Poppy Museum opened in 1921.",
+      "Poppy Museum, restored by Lara Noor, attracted visitors."
+    ],
+    "question": "Who restored the museum that opened in 1921?",
+    "accepted": [
+      [
+        "Lara Noor",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "seed50-224",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Red Museum opened in 1922.",
+      "Red Museum, painted by Vera Song, attracted visitors."
+    ],
+    "question": "Who painted the museum that opened in 1922?",
+    "accepted": [
+      [
+        "Vera Song",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "seed50-225",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Blue Museum opened in 1923.",
+      "Blue Museum, built by Eli Mori, attracted visitors."
+    ],
+    "question": "Who built the museum that opened in 1923?",
+    "accepted": [
+      [
+        "Eli Mori",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "seed50-226",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Rose Museum opened in 1924.",
+      "Rose Museum, invented by Mira Ko, attracted visitors."
+    ],
+    "question": "Who invented the museum that opened in 1924?",
+    "accepted": [
+      [
+        "Mira Ko",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "seed50-227",
+    "title": "synthetic-r50",
+    "sentences": [
+      "Gold Museum opened in 1925.",
+      "Gold Museum, decorated by Felix Lin, attracted visitors."
+    ],
+    "question": "Who decorated the museum that opened in 1925?",
+    "accepted": [
+      [
+        "Felix Lin",
+        1
+      ]
+    ]
+  }
+]

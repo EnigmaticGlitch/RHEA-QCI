@@ -1,0 +1,18 @@
+{
+  "controls": true,
+  "proofs": true,
+  "restore": true,
+  "role_date_span": true,
+  "tamper_date": true,
+  "tamper_owner": true,
+  "tamper_borrow": true,
+  "role_swaps": true,
+  "ownership": true,
+  "local_guards": true,
+  "contradiction": true,
+  "historical": true,
+  "duplicates": true,
+  "depth": true,
+  "diversity": true,
+  "budget": true
+}

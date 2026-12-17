@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "5733f062d058e614000b6635",
+    "title": "French_and_Indian_War",
+    "question": "How did Saint-Pierre respond to Washington?",
+    "sentences": [
+      "Jacques Legardeur de Saint-Pierre, who succeeded Marin as commander of the French forces after the latter died on October 29, invited Washington to dine with him.",
+      "Over dinner, Washington presented Saint-Pierre with the letter from Dinwiddie demanding an immediate French withdrawal from the Ohio Country.",
+      "Saint-Pierre said, \"As to the Summons you send me to retire, I do not think myself obliged to obey it.\" He told Washington that France's claim to the region was superior to that of the British, since René-Robert Cavelier, Sieur de La Salle had explored the Ohio Country nearly a century earlier."
+    ],
+    "accepted": [
+      [
+        "As to the Summons you send me to retire, I do not think myself obliged to obey it.",
+        2
+      ],
+      [
+        "said, \"As to the Summons you send me to retire, I do not think myself obliged to obey it.\"",
+        2
+      ],
+      [
+        "\"As to the Summons you send me to retire, I do not think myself obliged to obey it.\"",
+        2
+      ],
+      [
+        "I do not think myself obliged to obey",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572647935951b619008f6ecb",
+    "title": "Black_Death",
+    "question": "Where do scientists think all of the plagues originated from?",
+    "sentences": [
+      "The plague disease, caused by Yersinia pestis, is enzootic (commonly present) in populations of fleas carried by ground rodents, including marmots, in various areas including Central Asia, Kurdistan, Western Asia, Northern India and Uganda.",
+      "Nestorian graves dating to 1338–39 near Lake Issyk Kul in Kyrgyzstan have inscriptions referring to plague and are thought by many epidemiologists to mark the outbreak of the epidemic, from which it could easily have spread to China and India.",
+      "In October 2010, medical geneticists suggested that all three of the great waves of the plague originated in China.",
+      "In China, the 13th century Mongol conquest caused a decline in farming and trading.",
+      "However, economic recovery had been observed at the beginning of the 14th century.",
+      "In the 1330s a large number of natural disasters and plagues led to widespread famine, starting in 1331, with a deadly plague arriving soon after.",
+      "Epidemics that may have included plague killed an estimated 25 million Chinese and other Asians during the 15 years before it reached Constantinople in 1347."
+    ],
+    "accepted": [
+      [
+        "China",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "56e1b8f3e3433e14004230e7",
+    "title": "Computational_complexity_theory",
+    "question": "Case complexity likelihoods provide variable probabilities of what general measure? ",
+    "sentences": [
+      "The best, worst and average case complexity refer to three different ways of measuring the time complexity (or any other complexity measure) of different inputs of the same size.",
+      "Since some inputs of size n may be faster to solve than others, we define the following complexities:"
+    ],
+    "accepted": [
+      [
+        "complexity measure",
+        0
+      ],
+      [
+        "complexity",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57267d52708984140094c7d9",
+    "title": "Geology",
+    "question": "What type of geologists give information about strain within the crystalline structure of the rocks?",
+    "sentences": [
+      "Structural geologists use microscopic analysis of oriented thin sections of geologic samples to observe the fabric within the rocks which gives information about strain within the crystalline structure of the rocks.",
+      "They also plot and combine measurements of geological structures in order to better understand the orientations of faults and folds in order to reconstruct the history of rock deformation in the area.",
+      "In addition, they perform analog and numerical experiments of rock deformation in large and small settings."
+    ],
+    "accepted": [
+      [
+        "Structural geologists",
+        0
+      ],
+      [
+        "Structural",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "570d2d68fed7b91900d45cbe",
+    "title": "Victoria_(Australia)",
+    "question": "How much does Victoria produce in Australian pears?",
+    "sentences": [
+      "More than 26,000 square kilometres (10,000 sq mi) of Victorian farmland are sown for grain, mostly in the state's west.",
+      "More than 50% of this area is sown for wheat, 33% for barley and 7% for oats.",
+      "A further 6,000 square kilometres (2,300 sq mi) is sown for hay.",
+      "In 2003–04, Victorian farmers produced more than 3 million tonnes of wheat and 2 million tonnes of barley.",
+      "Victorian farms produce nearly 90% of Australian pears and third of apples.",
+      "It is also a leader in stone fruit production.",
+      "The main vegetable crops include asparagus, broccoli, carrots, potatoes and tomatoes.",
+      "Last year, 121,200 tonnes of pears and 270,000 tonnes of tomatoes were produced."
+    ],
+    "accepted": [
+      [
+        "90%",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5728661e2ca10214002da2ea",
+    "title": "Yuan_dynasty",
+    "question": "What kind of interethnic marriage became common in the Jin dynasty?",
+    "sentences": [
+      "Shi Tianze was a Han Chinese who lived in the Jin dynasty.",
+      "Interethnic marriage between Han and Jurchen became common at this time.",
+      "His father was Shi Bingzhi (史秉直, Shih Ping-chih).",
+      "Shi Bingzhi was married to a Jurchen woman (surname Na-ho) and a Han Chinese woman (surname Chang); it is unknown which of them was Shi Tianze's mother.",
+      "Shi Tianze was married to two Jurchen women, a Han Chinese woman, and a Korean woman, and his son Shi Gang was born to one of his Jurchen wives.",
+      "The surnames of his Jurchen wives were Mo-nien and Na-ho; the surname of his Korean wife was Li; and the surname of his Han Chinese wife was Shi.",
+      "Shi Tianze defected to Mongol forces upon their invasion of the Jin dynasty.",
+      "His son Shi Gang married a Kerait woman; the Kerait were Mongolified Turkic people and were considered part of the \"Mongol nation\".",
+      "Shi Tianze (Shih T'ien-tse), Zhang Rou (Chang Jou, 張柔), and Yan Shi (Yen Shih, 嚴實) and other high ranking Chinese who served in the Jin dynasty and defected to the Mongols helped build the structure for the administration of the new state.",
+      "Chagaan (Tsagaan) and Zhang Rou jointly launched an attack on the Song dynasty ordered by Töregene Khatun."
+    ],
+    "accepted": [
+      [
+        "between Han and Jurchen",
+        1
+      ],
+      [
+        "marriage between Han and Jurchen",
+        1
+      ],
+      [
+        "Han and Jurchen",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57287ddf3acd2414000dfa41",
+    "title": "Yuan_dynasty",
+    "question": "Who were exempt from the Ministry of Justice?",
+    "sentences": [
+      "While the existence of these central government departments and the Six Ministries (which had been introduced since the Sui and Tang dynasties) gave a Sinicized image in the Yuan administration, the actual functions of these ministries also reflected how Mongolian priorities and policies reshaped and redirected those institutions.",
+      "For example, the authority of the Yuan legal system, the Ministry of Justice, did not extend to legal cases involving Mongols and Semuren, who had separate courts of justice.",
+      "Cases involving members of more than one ethnic group were decided by a mixed board consisting of Chinese and Mongols.",
+      "Another example was the insignificance of the Ministry of War compared with native Chinese dynasties, as the real military authority in Yuan times resided in the Privy Council."
+    ],
+    "accepted": [
+      [
+        "Mongols and Semuren",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "56e1febfe3433e1400423236",
+    "title": "Computational_complexity_theory",
+    "question": "What eponymous variation of arithmetic presents a decision problem not evidenced in P?",
+    "sentences": [
+      "What intractability means in practice is open to debate.",
+      "Saying that a problem is not in P does not imply that all large cases of the problem are hard or even that most of them are.",
+      "For example, the decision problem in Presburger arithmetic has been shown not to be in P, yet algorithms have been written that solve the problem in reasonable times in most cases.",
+      "Similarly, algorithms can solve the NP-complete knapsack problem over a wide range of sizes in less than quadratic time and SAT solvers routinely handle large instances of the NP-complete Boolean satisfiability problem."
+    ],
+    "accepted": [
+      [
+        "Presburger arithmetic",
+        2
+      ],
+      [
+        "Presburger",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57332e48d058e614000b5766",
+    "title": "Warsaw",
+    "question": "What is the estimated death toll for Polish civilians? ",
+    "sentences": [
+      "By July 1944, the Red Army was deep into Polish territory and pursuing the Germans toward Warsaw.",
+      "Knowing that Stalin was hostile to the idea of an independent Poland, the Polish government-in-exile in London gave orders to the underground Home Army (AK) to try to seize control of Warsaw from the Germans before the Red Army arrived.",
+      "Thus, on 1 August 1944, as the Red Army was nearing the city, the Warsaw Uprising began.",
+      "The armed struggle, planned to last 48 hours, was partially successful, however it went on for 63 days.",
+      "Eventually the Home Army fighters and civilians assisting them were forced to capitulate.",
+      "They were transported to PoW camps in Germany, while the entire civilian population was expelled.",
+      "Polish civilian deaths are estimated at between 150,000 and 200,000."
+    ],
+    "accepted": [
+      [
+        "between 150,000 and 200,000",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "572671a5f1498d1400e8dfe5",
+    "title": "Geology",
+    "question": "Stretched rocks that pinch into lenses are known by what word? ",
+    "sentences": [
+      "Extension causes the rock units as a whole to become longer and thinner.",
+      "This is primarily accomplished through normal faulting and through the ductile stretching and thinning.",
+      "Normal faults drop rock units that are higher below those that are lower.",
+      "This typically results in younger units being placed below older units.",
+      "Stretching of units can result in their thinning; in fact, there is a location within the Maria Fold and Thrust Belt in which the entire sedimentary sequence of the Grand Canyon can be seen over a length of less than a meter.",
+      "Rocks at the depth to be ductilely stretched are often also metamorphosed.",
+      "These stretched rocks can also pinch into lenses, known as boudins, after the French word for \"sausage\", because of their visual similarity."
+    ],
+    "accepted": [
+      [
+        "boudins",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "570d2d68fed7b91900d45cbd",
+    "title": "Victoria_(Australia)",
+    "question": "How much of Victoria's farmland grows hay?",
+    "sentences": [
+      "More than 26,000 square kilometres (10,000 sq mi) of Victorian farmland are sown for grain, mostly in the state's west.",
+      "More than 50% of this area is sown for wheat, 33% for barley and 7% for oats.",
+      "A further 6,000 square kilometres (2,300 sq mi) is sown for hay.",
+      "In 2003–04, Victorian farmers produced more than 3 million tonnes of wheat and 2 million tonnes of barley.",
+      "Victorian farms produce nearly 90% of Australian pears and third of apples.",
+      "It is also a leader in stone fruit production.",
+      "The main vegetable crops include asparagus, broccoli, carrots, potatoes and tomatoes.",
+      "Last year, 121,200 tonnes of pears and 270,000 tonnes of tomatoes were produced."
+    ],
+    "accepted": [
+      [
+        "6,000 square kilometres",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "56e1febfe3433e1400423237",
+    "title": "Computational_complexity_theory",
+    "question": "Despite the Presburger problem, and in view of intractability, what has been done to establish solutions in reasonable periods of time?",
+    "sentences": [
+      "What intractability means in practice is open to debate.",
+      "Saying that a problem is not in P does not imply that all large cases of the problem are hard or even that most of them are.",
+      "For example, the decision problem in Presburger arithmetic has been shown not to be in P, yet algorithms have been written that solve the problem in reasonable times in most cases.",
+      "Similarly, algorithms can solve the NP-complete knapsack problem over a wide range of sizes in less than quadratic time and SAT solvers routinely handle large instances of the NP-complete Boolean satisfiability problem."
+    ],
+    "accepted": [
+      [
+        "algorithms have been written",
+        2
+      ],
+      [
+        "algorithms have been written that solve the problem in reasonable times in most cases",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572647935951b619008f6ecd",
+    "title": "Black_Death",
+    "question": "How many did this epidemic in China kill?",
+    "sentences": [
+      "The plague disease, caused by Yersinia pestis, is enzootic (commonly present) in populations of fleas carried by ground rodents, including marmots, in various areas including Central Asia, Kurdistan, Western Asia, Northern India and Uganda.",
+      "Nestorian graves dating to 1338–39 near Lake Issyk Kul in Kyrgyzstan have inscriptions referring to plague and are thought by many epidemiologists to mark the outbreak of the epidemic, from which it could easily have spread to China and India.",
+      "In October 2010, medical geneticists suggested that all three of the great waves of the plague originated in China.",
+      "In China, the 13th century Mongol conquest caused a decline in farming and trading.",
+      "However, economic recovery had been observed at the beginning of the 14th century.",
+      "In the 1330s a large number of natural disasters and plagues led to widespread famine, starting in 1331, with a deadly plague arriving soon after.",
+      "Epidemics that may have included plague killed an estimated 25 million Chinese and other Asians during the 15 years before it reached Constantinople in 1347."
+    ],
+    "accepted": [
+      [
+        "an estimated 25 million",
+        6
+      ],
+      [
+        "25 million",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "57264d58f1498d1400e8db7d",
+    "title": "Black_Death",
+    "question": "What is the mortality rate of pneumonic plague?",
+    "sentences": [
+      "Other forms of plague have been implicated by modern scientists.",
+      "The modern bubonic plague has a mortality rate of 30–75% and symptoms including fever of 38–41 °C (100–106 °F), headaches, painful aching joints, nausea and vomiting, and a general feeling of malaise.",
+      "Left untreated, of those that contract the bubonic plague, 80 percent die within eight days.",
+      "Pneumonic plague has a mortality rate of 90 to 95 percent.",
+      "Symptoms include fever, cough, and blood-tinged sputum.",
+      "As the disease progresses, sputum becomes free flowing and bright red.",
+      "Septicemic plague is the least common of the three forms, with a mortality rate near 100%.",
+      "Symptoms are high fevers and purple skin patches (purpura due to disseminated intravascular coagulation).",
+      "In cases of pneumonic and particularly septicemic plague, the progress of the disease is so rapid that there would often be no time for the development of the enlarged lymph nodes that were noted as buboes."
+    ],
+    "accepted": [
+      [
+        "90 to 95 percent",
+        3
+      ],
+      [
+        "90 to 95",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572671a5f1498d1400e8dfe4",
+    "title": "Geology",
+    "question": "This causes the rock unit as a whole to become longer and thinner. ",
+    "sentences": [
+      "Extension causes the rock units as a whole to become longer and thinner.",
+      "This is primarily accomplished through normal faulting and through the ductile stretching and thinning.",
+      "Normal faults drop rock units that are higher below those that are lower.",
+      "This typically results in younger units being placed below older units.",
+      "Stretching of units can result in their thinning; in fact, there is a location within the Maria Fold and Thrust Belt in which the entire sedimentary sequence of the Grand Canyon can be seen over a length of less than a meter.",
+      "Rocks at the depth to be ductilely stretched are often also metamorphosed.",
+      "These stretched rocks can also pinch into lenses, known as boudins, after the French word for \"sausage\", because of their visual similarity."
+    ],
+    "accepted": [
+      [
+        "Extension",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57264d58f1498d1400e8db7e",
+    "title": "Black_Death",
+    "question": "What skin-related symptom appears from the pneumonic plague?",
+    "sentences": [
+      "Other forms of plague have been implicated by modern scientists.",
+      "The modern bubonic plague has a mortality rate of 30–75% and symptoms including fever of 38–41 °C (100–106 °F), headaches, painful aching joints, nausea and vomiting, and a general feeling of malaise.",
+      "Left untreated, of those that contract the bubonic plague, 80 percent die within eight days.",
+      "Pneumonic plague has a mortality rate of 90 to 95 percent.",
+      "Symptoms include fever, cough, and blood-tinged sputum.",
+      "As the disease progresses, sputum becomes free flowing and bright red.",
+      "Septicemic plague is the least common of the three forms, with a mortality rate near 100%.",
+      "Symptoms are high fevers and purple skin patches (purpura due to disseminated intravascular coagulation).",
+      "In cases of pneumonic and particularly septicemic plague, the progress of the disease is so rapid that there would often be no time for the development of the enlarged lymph nodes that were noted as buboes."
+    ],
+    "accepted": [
+      [
+        "purple skin patches",
+        7
+      ]
+    ]
+  },
+  {
+    "id": "57264a74708984140094c18b",
+    "title": "Black_Death",
+    "question": "Who claimed that the name Black Death first appeared in 1631?",
+    "sentences": [
+      "Gasquet (1908) claimed that the Latin name atra mors (Black Death) for the 14th-century epidemic first appeared in modern times in 1631 in a book on Danish history by J.I.",
+      "Pontanus: \"Vulgo & ab effectu atram mortem vocatibant.",
+      "(\"Commonly and from its effects, they called it the black death\").",
+      "The name spread through Scandinavia and then Germany, gradually becoming attached to the mid 14th-century epidemic as a proper name.",
+      "In England, it was not until 1823 that the medieval epidemic was first called the Black Death."
+    ],
+    "accepted": [
+      [
+        "Gasquet",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57274f49f1498d1400e8f622",
+    "title": "Private_school",
+    "question": "What group operates St Dominic's College in Wanganui?",
+    "sentences": [
+      "Private schools are often Anglican, such as King's College and Diocesan School for Girls in Auckland, St Paul's Collegiate School in Hamilton, St Peter's School in Cambridge, Samuel Marsden Collegiate School in Wellington, and Christ's College and St Margaret's College in Christchurch; or Presbyterian, such as Saint Kentigern College and St Cuthbert's College in Auckland, Scots College and Queen Margaret College in Wellington, and St Andrew's College and Rangi Ruru Girls' School in Christchurch.",
+      "Academic Colleges Group is a recent group of private schools run as a business, with schools throughout Auckland, including ACG Senior College in Auckland’s CBD, ACG Parnell College in Parnell, and international school ACG New Zealand International College.",
+      "There are three private schools (including the secondary school, St Dominic's College) operated by the Catholic schismatic group, the Society of St Pius X in Wanganui."
+    ],
+    "accepted": [
+      [
+        "Society of St Pius X",
+        2
+      ],
+      [
+        "the Society of St Pius X",
+        2
+      ],
+      [
+        "Catholic schismatic",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57265aaf5951b619008f706d",
+    "title": "Ctenophora",
+    "question": "How many auricles do most species have?",
+    "sentences": [
+      "The Lobata have a pair of lobes, which are muscular, cuplike extensions of the body that project beyond the mouth.",
+      "Their inconspicuous tentacles originate from the corners of the mouth, running in convoluted grooves and spreading out over the inner surface of the lobes (rather than trailing far behind, as in the Cydippida).",
+      "Between the lobes on either side of the mouth, many species of lobates have four auricles, gelatinous projections edged with cilia that produce water currents that help direct microscopic prey toward the mouth.",
+      "This combination of structures enables lobates to feed continuously on suspended planktonic prey."
+    ],
+    "accepted": [
+      [
+        "four",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572671a5f1498d1400e8dfe7",
+    "title": "Geology",
+    "question": "Rocks that are a depth where they are ductilely stretched are also often what?",
+    "sentences": [
+      "Extension causes the rock units as a whole to become longer and thinner.",
+      "This is primarily accomplished through normal faulting and through the ductile stretching and thinning.",
+      "Normal faults drop rock units that are higher below those that are lower.",
+      "This typically results in younger units being placed below older units.",
+      "Stretching of units can result in their thinning; in fact, there is a location within the Maria Fold and Thrust Belt in which the entire sedimentary sequence of the Grand Canyon can be seen over a length of less than a meter.",
+      "Rocks at the depth to be ductilely stretched are often also metamorphosed.",
+      "These stretched rocks can also pinch into lenses, known as boudins, after the French word for \"sausage\", because of their visual similarity."
+    ],
+    "accepted": [
+      [
+        "metamorphosed",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "572f609ca23a5019007fc5af",
+    "title": "Rhine",
+    "question": "After the Rhine emerges from Lake Constance, what direction does it flow?",
+    "sentences": [
+      "The Rhine emerges from Lake Constance, flows generally westward, as the Hochrhein, passes the Rhine Falls, and is joined by its major tributary, the river Aare.",
+      "The Aare more than doubles the Rhine's water discharge, to an average of nearly 1,000 m3/s (35,000 cu ft/s), and provides more than a fifth of the discharge at the Dutch border.",
+      "The Aare also contains the waters from the 4,274 m (14,022 ft) summit of Finsteraarhorn, the highest point of the Rhine basin.",
+      "The Rhine roughly forms the German-Swiss border from Lake Constance with the exceptions of the canton of Schaffhausen and parts of the cantons of Zürich and Basel-Stadt, until it turns north at the so-called Rhine knee at Basel, leaving Switzerland."
+    ],
+    "accepted": [
+      [
+        "westward",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57264a74708984140094c18c",
+    "title": "Black_Death",
+    "question": "What is the Latin name for Black Death?",
+    "sentences": [
+      "Gasquet (1908) claimed that the Latin name atra mors (Black Death) for the 14th-century epidemic first appeared in modern times in 1631 in a book on Danish history by J.I.",
+      "Pontanus: \"Vulgo & ab effectu atram mortem vocatibant.",
+      "(\"Commonly and from its effects, they called it the black death\").",
+      "The name spread through Scandinavia and then Germany, gradually becoming attached to the mid 14th-century epidemic as a proper name.",
+      "In England, it was not until 1823 that the medieval epidemic was first called the Black Death."
+    ],
+    "accepted": [
+      [
+        "atra mors",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57265aaf5951b619008f706e",
+    "title": "Ctenophora",
+    "question": "What do the auricles do?",
+    "sentences": [
+      "The Lobata have a pair of lobes, which are muscular, cuplike extensions of the body that project beyond the mouth.",
+      "Their inconspicuous tentacles originate from the corners of the mouth, running in convoluted grooves and spreading out over the inner surface of the lobes (rather than trailing far behind, as in the Cydippida).",
+      "Between the lobes on either side of the mouth, many species of lobates have four auricles, gelatinous projections edged with cilia that produce water currents that help direct microscopic prey toward the mouth.",
+      "This combination of structures enables lobates to feed continuously on suspended planktonic prey."
+    ],
+    "accepted": [
+      [
+        "help direct microscopic prey toward the mouth",
+        2
+      ],
+      [
+        "produce water currents that help direct microscopic prey toward the mouth",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572671a5f1498d1400e8dfe6",
+    "title": "Geology",
+    "question": "Where can the entire sedimentary sequence of the Grand Canyon be seen in less than the length of a meter?",
+    "sentences": [
+      "Extension causes the rock units as a whole to become longer and thinner.",
+      "This is primarily accomplished through normal faulting and through the ductile stretching and thinning.",
+      "Normal faults drop rock units that are higher below those that are lower.",
+      "This typically results in younger units being placed below older units.",
+      "Stretching of units can result in their thinning; in fact, there is a location within the Maria Fold and Thrust Belt in which the entire sedimentary sequence of the Grand Canyon can be seen over a length of less than a meter.",
+      "Rocks at the depth to be ductilely stretched are often also metamorphosed.",
+      "These stretched rocks can also pinch into lenses, known as boudins, after the French word for \"sausage\", because of their visual similarity."
+    ],
+    "accepted": [
+      [
+        "within the Maria Fold and Thrust Belt",
+        4
+      ],
+      [
+        "Maria Fold and Thrust Belt",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "572684365951b619008f753f",
+    "title": "Ctenophora",
+    "question": "Juvenile and adult  beroe lack what?",
+    "sentences": [
+      "Development of the fertilized eggs is direct, in other words there is no distinctive larval form, and juveniles of all groups generally resemble miniature cydippid adults.",
+      "In the genus Beroe the juveniles, like the adults, lack tentacles and tentacle sheaths.",
+      "In most species the juveniles gradually develop the body forms of their parents.",
+      "In some groups, such as the flat, bottom-dwelling platyctenids, the juveniles behave more like true larvae, as they live among the plankton and thus occupy a different ecological niche from their parents and attain the adult form by a more radical metamorphosis, after dropping to the sea-floor."
+    ],
+    "accepted": [
+      [
+        "tentacles and tentacle sheaths",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57274f49f1498d1400e8f620",
+    "title": "Private_school",
+    "question": "What denomination is associated with Saint Kentigern College?",
+    "sentences": [
+      "Private schools are often Anglican, such as King's College and Diocesan School for Girls in Auckland, St Paul's Collegiate School in Hamilton, St Peter's School in Cambridge, Samuel Marsden Collegiate School in Wellington, and Christ's College and St Margaret's College in Christchurch; or Presbyterian, such as Saint Kentigern College and St Cuthbert's College in Auckland, Scots College and Queen Margaret College in Wellington, and St Andrew's College and Rangi Ruru Girls' School in Christchurch.",
+      "Academic Colleges Group is a recent group of private schools run as a business, with schools throughout Auckland, including ACG Senior College in Auckland’s CBD, ACG Parnell College in Parnell, and international school ACG New Zealand International College.",
+      "There are three private schools (including the secondary school, St Dominic's College) operated by the Catholic schismatic group, the Society of St Pius X in Wanganui."
+    ],
+    "accepted": [
+      [
+        "Presbyterian",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57265aaf5951b619008f706f",
+    "title": "Ctenophora",
+    "question": "What do lobates feed on?",
+    "sentences": [
+      "The Lobata have a pair of lobes, which are muscular, cuplike extensions of the body that project beyond the mouth.",
+      "Their inconspicuous tentacles originate from the corners of the mouth, running in convoluted grooves and spreading out over the inner surface of the lobes (rather than trailing far behind, as in the Cydippida).",
+      "Between the lobes on either side of the mouth, many species of lobates have four auricles, gelatinous projections edged with cilia that produce water currents that help direct microscopic prey toward the mouth.",
+      "This combination of structures enables lobates to feed continuously on suspended planktonic prey."
+    ],
+    "accepted": [
+      [
+        "suspended planktonic prey",
+        3
+      ],
+      [
+        "planktonic prey",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5725c337271a42140099d163",
+    "title": "Ctenophora",
+    "question": "How many species of Ctenophora have been validated?",
+    "sentences": [
+      "Almost all ctenophores are predators, taking prey ranging from microscopic larvae and rotifers to the adults of small crustaceans; the exceptions are juveniles of two species, which live as parasites on the salps on which adults of their species feed.",
+      "In favorable circumstances, ctenophores can eat ten times their own weight in a day.",
+      "Only 100–150 species have been validated, and possibly another 25 have not been fully described and named.",
+      "The textbook examples are cydippids with egg-shaped bodies and a pair of retractable tentacles fringed with tentilla (\"little tentacles\") that are covered with colloblasts, sticky cells that capture prey.",
+      "The phylum has a wide range of body forms, including the flattened, deep-sea platyctenids, in which the adults of most species lack combs, and the coastal beroids, which lack tentacles and prey on other ctenophores by using huge mouths armed with groups of large, stiffened cilia that act as teeth.",
+      "These variations enable different species to build huge populations in the same area, because they specialize in different types of prey, which they capture by as wide a range of methods as spiders use."
+    ],
+    "accepted": [
+      [
+        "100–150 species",
+        2
+      ],
+      [
+        "100–150",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572655e5f1498d1400e8dc62",
+    "title": "Ctenophora",
+    "question": "What is a statocyst?",
+    "sentences": [
+      "The largest single sensory feature is the aboral organ (at the opposite end from the mouth).",
+      "Its main component is a statocyst, a balance sensor consisting of a statolith, a solid particle supported on four bundles of cilia, called \"balancers\", that sense its orientation.",
+      "The statocyst is protected by a transparent dome made of long, immobile cilia.",
+      "A ctenophore does not automatically try to keep the statolith resting equally on all the balancers.",
+      "Instead its response is determined by the animal's \"mood\", in other words the overall state of the nervous system.",
+      "For example, if a ctenophore with trailing tentacles captures prey, it will often put some comb rows into reverse, spinning the mouth towards the prey."
+    ],
+    "accepted": [
+      [
+        "a balance sensor",
+        1
+      ],
+      [
+        "a balance sensor consisting of a statolith",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572759dbdd62a815002e9b95",
+    "title": "Private_school",
+    "question": "What would a parent have to pay to send their child to a boarding school in 2012?",
+    "sentences": [
+      "As of 2012, quality private schools in the United States charged substantial tuition, close to $40,000 annually for day schools in New York City, and nearly $50,000 for boarding schools.",
+      "However, tuition did not cover operating expenses, particularly at boarding schools.",
+      "The leading schools such as the Groton School had substantial endowments running to hundreds of millions of dollars supplemented by fundraising drives.",
+      "Boarding schools with a reputation for quality in the United States have a student body drawn from throughout the country, indeed the globe, and a list of applicants which far exceeds their capacity."
+    ],
+    "accepted": [
+      [
+        "$50,000",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5728e5f43acd2414000e0174",
+    "title": "Civil_disobedience",
+    "question": "What is one way of digital civil disobedience that can have far reaching consequences?",
+    "sentences": [
+      "In cases where the criminalized behavior is pure speech, civil disobedience can consist simply of engaging in the forbidden speech.",
+      "An example would be WBAI's broadcasting the track \"Filthy Words\" from a George Carlin comedy album, which eventually led to the 1978 Supreme Court case of FCC v.",
+      "Pacifica Foundation.",
+      "Threatening government officials is another classic way of expressing defiance toward the government and unwillingness to stand for its policies.",
+      "For example, Joseph Haas was arrested for allegedly sending an email to the Lebanon, New Hampshire city councilors stating, \"Wise up or die.\""
+    ],
+    "accepted": [
+      [
+        "sending an email",
+        4
+      ],
+      [
+        "email",
+        4
+      ],
+      [
+        "Supreme Court case",
+        1
+      ],
+      [
+        "broadcasting",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57274f49f1498d1400e8f621",
+    "title": "Private_school",
+    "question": "In what city is Rangi Ruru Girls' School?",
+    "sentences": [
+      "Private schools are often Anglican, such as King's College and Diocesan School for Girls in Auckland, St Paul's Collegiate School in Hamilton, St Peter's School in Cambridge, Samuel Marsden Collegiate School in Wellington, and Christ's College and St Margaret's College in Christchurch; or Presbyterian, such as Saint Kentigern College and St Cuthbert's College in Auckland, Scots College and Queen Margaret College in Wellington, and St Andrew's College and Rangi Ruru Girls' School in Christchurch.",
+      "Academic Colleges Group is a recent group of private schools run as a business, with schools throughout Auckland, including ACG Senior College in Auckland’s CBD, ACG Parnell College in Parnell, and international school ACG New Zealand International College.",
+      "There are three private schools (including the secondary school, St Dominic's College) operated by the Catholic schismatic group, the Society of St Pius X in Wanganui."
+    ],
+    "accepted": [
+      [
+        "Christchurch",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5727d6154b864d1900163e38",
+    "title": "Harvard_University",
+    "question": "What percentage of total financial aid for undergraduates from Harvard was in the form of grants?",
+    "sentences": [
+      "For the 2012–13 school year annual tuition was $38,000, with a total cost of attendance of $57,000.",
+      "Beginning 2007, families with incomes below $60,000 pay nothing for their children to attend, including room and board.",
+      "Families with incomes between $60,000 to $80,000 pay only a few thousand dollars per year, and families earning between $120,000 and $180,000 pay no more than 10% of their annual incomes.",
+      "In 2009, Harvard offered grants totaling $414 million across all eleven divisions;[further explanation needed] $340 million came from institutional funds, $35 million from federal support, and $39 million from other outside support.",
+      "Grants total 88% of Harvard's aid for undergraduate students, with aid also provided by loans (8%) and work-study (4%)."
+    ],
+    "accepted": [
+      [
+        "88%",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "572759dbdd62a815002e9b94",
+    "title": "Private_school",
+    "question": "About how much did a New York City day school cost annually in 2012?",
+    "sentences": [
+      "As of 2012, quality private schools in the United States charged substantial tuition, close to $40,000 annually for day schools in New York City, and nearly $50,000 for boarding schools.",
+      "However, tuition did not cover operating expenses, particularly at boarding schools.",
+      "The leading schools such as the Groton School had substantial endowments running to hundreds of millions of dollars supplemented by fundraising drives.",
+      "Boarding schools with a reputation for quality in the United States have a student body drawn from throughout the country, indeed the globe, and a list of applicants which far exceeds their capacity."
+    ],
+    "accepted": [
+      [
+        "$40,000",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5728e5f43acd2414000e0173",
+    "title": "Civil_disobedience",
+    "question": "How can you protest against the government in an individual way?",
+    "sentences": [
+      "In cases where the criminalized behavior is pure speech, civil disobedience can consist simply of engaging in the forbidden speech.",
+      "An example would be WBAI's broadcasting the track \"Filthy Words\" from a George Carlin comedy album, which eventually led to the 1978 Supreme Court case of FCC v.",
+      "Pacifica Foundation.",
+      "Threatening government officials is another classic way of expressing defiance toward the government and unwillingness to stand for its policies.",
+      "For example, Joseph Haas was arrested for allegedly sending an email to the Lebanon, New Hampshire city councilors stating, \"Wise up or die.\""
+    ],
+    "accepted": [
+      [
+        "Threatening government officials",
+        3
+      ],
+      [
+        "forbidden speech",
+        0
+      ],
+      [
+        "engaging in the forbidden speech",
+        0
+      ],
+      [
+        "speech",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57335fcad058e614000b5973",
+    "title": "Warsaw",
+    "question": "What building from the 19th century was destroyed between the 1950s and 1960s?",
+    "sentences": [
+      "Warsaw's mixture of architectural styles reflects the turbulent history of the city and country.",
+      "During the Second World War, Warsaw was razed to the ground by bombing raids and planned destruction.",
+      "After liberation, rebuilding began as in other cities of the communist-ruled PRL.",
+      "Most of the historical buildings were thoroughly reconstructed.",
+      "However, some of the buildings from the 19th century that had been preserved in reasonably reconstructible form were nonetheless eradicated in the 1950s and 1960s (e.g.",
+      "Leopold Kronenberg Palace).",
+      "Mass residential blocks were erected, with basic design typical of Eastern bloc countries."
+    ],
+    "accepted": [
+      [
+        "Leopold Kronenberg Palace",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "5727d6154b864d1900163e37",
+    "title": "Harvard_University",
+    "question": "In 2009 what was the total of Grants awarded from Harvard?",
+    "sentences": [
+      "For the 2012–13 school year annual tuition was $38,000, with a total cost of attendance of $57,000.",
+      "Beginning 2007, families with incomes below $60,000 pay nothing for their children to attend, including room and board.",
+      "Families with incomes between $60,000 to $80,000 pay only a few thousand dollars per year, and families earning between $120,000 and $180,000 pay no more than 10% of their annual incomes.",
+      "In 2009, Harvard offered grants totaling $414 million across all eleven divisions;[further explanation needed] $340 million came from institutional funds, $35 million from federal support, and $39 million from other outside support.",
+      "Grants total 88% of Harvard's aid for undergraduate students, with aid also provided by loans (8%) and work-study (4%)."
+    ],
+    "accepted": [
+      [
+        "$414 million",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572759dbdd62a815002e9b97",
+    "title": "Private_school",
+    "question": "In addition to endowments and tuition, how do boarding schools cover their operating costs?",
+    "sentences": [
+      "As of 2012, quality private schools in the United States charged substantial tuition, close to $40,000 annually for day schools in New York City, and nearly $50,000 for boarding schools.",
+      "However, tuition did not cover operating expenses, particularly at boarding schools.",
+      "The leading schools such as the Groton School had substantial endowments running to hundreds of millions of dollars supplemented by fundraising drives.",
+      "Boarding schools with a reputation for quality in the United States have a student body drawn from throughout the country, indeed the globe, and a list of applicants which far exceeds their capacity."
+    ],
+    "accepted": [
+      [
+        "fundraising",
+        2
+      ],
+      [
+        "fundraising drives",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5728e5f43acd2414000e0172",
+    "title": "Civil_disobedience",
+    "question": "What is one way to use pure speech to reach as much people as possible to protest?",
+    "sentences": [
+      "In cases where the criminalized behavior is pure speech, civil disobedience can consist simply of engaging in the forbidden speech.",
+      "An example would be WBAI's broadcasting the track \"Filthy Words\" from a George Carlin comedy album, which eventually led to the 1978 Supreme Court case of FCC v.",
+      "Pacifica Foundation.",
+      "Threatening government officials is another classic way of expressing defiance toward the government and unwillingness to stand for its policies.",
+      "For example, Joseph Haas was arrested for allegedly sending an email to the Lebanon, New Hampshire city councilors stating, \"Wise up or die.\""
+    ],
+    "accepted": [
+      [
+        "broadcasting",
+        1
+      ],
+      [
+        "engaging in the forbidden speech",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57335fcad058e614000b5972",
+    "title": "Warsaw",
+    "question": "When did Warsaw start to rebuild?",
+    "sentences": [
+      "Warsaw's mixture of architectural styles reflects the turbulent history of the city and country.",
+      "During the Second World War, Warsaw was razed to the ground by bombing raids and planned destruction.",
+      "After liberation, rebuilding began as in other cities of the communist-ruled PRL.",
+      "Most of the historical buildings were thoroughly reconstructed.",
+      "However, some of the buildings from the 19th century that had been preserved in reasonably reconstructible form were nonetheless eradicated in the 1950s and 1960s (e.g.",
+      "Leopold Kronenberg Palace).",
+      "Mass residential blocks were erected, with basic design typical of Eastern bloc countries."
+    ],
+    "accepted": [
+      [
+        "After liberation",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5727d6154b864d1900163e36",
+    "title": "Harvard_University",
+    "question": "After 2007 how much do student from families earning less than $60,000 pay for school?",
+    "sentences": [
+      "For the 2012–13 school year annual tuition was $38,000, with a total cost of attendance of $57,000.",
+      "Beginning 2007, families with incomes below $60,000 pay nothing for their children to attend, including room and board.",
+      "Families with incomes between $60,000 to $80,000 pay only a few thousand dollars per year, and families earning between $120,000 and $180,000 pay no more than 10% of their annual incomes.",
+      "In 2009, Harvard offered grants totaling $414 million across all eleven divisions;[further explanation needed] $340 million came from institutional funds, $35 million from federal support, and $39 million from other outside support.",
+      "Grants total 88% of Harvard's aid for undergraduate students, with aid also provided by loans (8%) and work-study (4%)."
+    ],
+    "accepted": [
+      [
+        "nothing for their children to attend, including room and board",
+        1
+      ],
+      [
+        "nothing",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5728e5f43acd2414000e0171",
+    "title": "Civil_disobedience",
+    "question": "What is one criminal behavior that is hard to stop by authorities?",
+    "sentences": [
+      "In cases where the criminalized behavior is pure speech, civil disobedience can consist simply of engaging in the forbidden speech.",
+      "An example would be WBAI's broadcasting the track \"Filthy Words\" from a George Carlin comedy album, which eventually led to the 1978 Supreme Court case of FCC v.",
+      "Pacifica Foundation.",
+      "Threatening government officials is another classic way of expressing defiance toward the government and unwillingness to stand for its policies.",
+      "For example, Joseph Haas was arrested for allegedly sending an email to the Lebanon, New Hampshire city councilors stating, \"Wise up or die.\""
+    ],
+    "accepted": [
+      [
+        "pure speech",
+        0
+      ],
+      [
+        "forbidden speech",
+        0
+      ],
+      [
+        "engaging in the forbidden speech",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572f59b4a23a5019007fc58b",
+    "title": "Rhine",
+    "question": "How much of the lake connecting with the Rhine can you see from the German islands?",
+    "sentences": [
+      "The flow of cold, gray mountain water continues for some distance into the lake.",
+      "The cold water flows near the surface and at first doesn't mix with the warmer, green waters of Upper Lake.",
+      "But then, at the so-called Rheinbrech, the Rhine water abruptly falls into the depths because of the greater density of cold water.",
+      "The flow reappears on the surface at the northern (German) shore of the lake, off the island of Lindau.",
+      "The water then follows the northern shore until Hagnau am Bodensee.",
+      "A small fraction of the flow is diverted off the island of Mainau into Lake Überlingen.",
+      "Most of the water flows via the Constance hopper into the Rheinrinne (\"Rhine Gutter\") and Seerhein.",
+      "Depending on the water level, this flow of the Rhine water is clearly visible along the entire length of the lake."
+    ],
+    "accepted": [
+      [
+        "entire length",
+        7
+      ],
+      [
+        "the entire length of the lake",
+        7
+      ],
+      [
+        "entire length of the lake",
+        7
+      ]
+    ]
+  },
+  {
+    "id": "573368044776f41900660a2c",
+    "title": "Warsaw",
+    "question": "What park is close to John Lennon street?",
+    "sentences": [
+      "Other green spaces in the city include the Botanic Garden and the University Library garden.",
+      "They have extensive botanical collection of rare domestic and foreign plants, while a palm house in the New Orangery displays plants of subtropics from all over the world.",
+      "Besides, within the city borders, there are also: Pole Mokotowskie (a big park in the northern Mokotów, where was the first horse racetrack and then the airport), Park Ujazdowski (close to the Sejm and John Lennon street), Park of Culture and Rest in Powsin, by the southern city border, Park Skaryszewski by the right Vistula bank, in Praga.",
+      "The oldest park in Praga, the Praga Park, was established in 1865–1871 and designed by Jan Dobrowolski.",
+      "In 1927 a zoological garden (Ogród Zoologiczny) was established on the park grounds, and in 1952 a bear run, still open today."
+    ],
+    "accepted": [
+      [
+        "Park Ujazdowski",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57335fcad058e614000b5971",
+    "title": "Warsaw",
+    "question": "When was Warsaw completely razed to the ground by bombing raids?",
+    "sentences": [
+      "Warsaw's mixture of architectural styles reflects the turbulent history of the city and country.",
+      "During the Second World War, Warsaw was razed to the ground by bombing raids and planned destruction.",
+      "After liberation, rebuilding began as in other cities of the communist-ruled PRL.",
+      "Most of the historical buildings were thoroughly reconstructed.",
+      "However, some of the buildings from the 19th century that had been preserved in reasonably reconstructible form were nonetheless eradicated in the 1950s and 1960s (e.g.",
+      "Leopold Kronenberg Palace).",
+      "Mass residential blocks were erected, with basic design typical of Eastern bloc countries."
+    ],
+    "accepted": [
+      [
+        "During the Second World War",
+        1
+      ],
+      [
+        "Second World War",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5727d6154b864d1900163e35",
+    "title": "Harvard_University",
+    "question": "What is the total cost of attendance in 2012-13?",
+    "sentences": [
+      "For the 2012–13 school year annual tuition was $38,000, with a total cost of attendance of $57,000.",
+      "Beginning 2007, families with incomes below $60,000 pay nothing for their children to attend, including room and board.",
+      "Families with incomes between $60,000 to $80,000 pay only a few thousand dollars per year, and families earning between $120,000 and $180,000 pay no more than 10% of their annual incomes.",
+      "In 2009, Harvard offered grants totaling $414 million across all eleven divisions;[further explanation needed] $340 million came from institutional funds, $35 million from federal support, and $39 million from other outside support.",
+      "Grants total 88% of Harvard's aid for undergraduate students, with aid also provided by loans (8%) and work-study (4%)."
+    ],
+    "accepted": [
+      [
+        "$57,000",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "570d47b8b3d812140066d62f",
+    "title": "Victoria_(Australia)",
+    "question": "What gauge of rail lines do two tourist lines use?",
+    "sentences": [
+      "There are also several smaller freight operators and numerous tourist railways operating over lines which were once parts of a state-owned system.",
+      "Victorian lines mainly use the 1,600 mm (5 ft 3 in) broad gauge.",
+      "However, the interstate trunk routes, as well as a number of branch lines in the west of the state have been converted to 1,435 mm (4 ft 8 1⁄2 in) standard gauge.",
+      "Two tourist railways operate over 760 mm (2 ft 6 in) narrow gauge lines, which are the remnants of five formerly government-owned lines which were built in mountainous areas."
+    ],
+    "accepted": [
+      [
+        "760 mm",
+        3
+      ],
+      [
+        "760 mm (2 ft 6 in) narrow gauge lines",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572f59b4a23a5019007fc58a",
+    "title": "Rhine",
+    "question": "What Lake in a German island Mainau receives a fraction of the Rhine's flow?",
+    "sentences": [
+      "The flow of cold, gray mountain water continues for some distance into the lake.",
+      "The cold water flows near the surface and at first doesn't mix with the warmer, green waters of Upper Lake.",
+      "But then, at the so-called Rheinbrech, the Rhine water abruptly falls into the depths because of the greater density of cold water.",
+      "The flow reappears on the surface at the northern (German) shore of the lake, off the island of Lindau.",
+      "The water then follows the northern shore until Hagnau am Bodensee.",
+      "A small fraction of the flow is diverted off the island of Mainau into Lake Überlingen.",
+      "Most of the water flows via the Constance hopper into the Rheinrinne (\"Rhine Gutter\") and Seerhein.",
+      "Depending on the water level, this flow of the Rhine water is clearly visible along the entire length of the lake."
+    ],
+    "accepted": [
+      [
+        "Lake Überlingen",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "57287fec4b864d1900164a3f",
+    "title": "Yuan_dynasty",
+    "question": "What government agency supervised Buddhist monks?",
+    "sentences": [
+      "There were many religions practiced during the Yuan dynasty, such as Buddhism, Islam, and Christianity.",
+      "The establishment of the Yuan dynasty had dramatically increased the number of Muslims in China.",
+      "However, unlike the western khanates, the Yuan dynasty never converted to Islam.",
+      "Instead, Kublai Khan, the founder of the Yuan dynasty, favored Buddhism, especially the Tibetan variants.",
+      "As a result, Tibetan Buddhism was established as the de facto state religion.",
+      "The top-level department and government agency known as the Bureau of Buddhist and Tibetan Affairs (Xuanzheng Yuan) was set up in Khanbaliq (modern Beijing) to supervise Buddhist monks throughout the empire.",
+      "Since Kublai Khan only esteemed the Sakya sect of Tibetan Buddhism, other religions became less important.",
+      "He and his successors kept a Sakya Imperial Preceptor (Dishi) at court.",
+      "Before the end of the Yuan dynasty, 14 leaders of the Sakya sect had held the post of Imperial Preceptor, thereby enjoying special power.",
+      "Furthermore, Mongol patronage of Buddhism resulted in a number of monuments of Buddhist art.",
+      "Mongolian Buddhist translations, almost all from Tibetan originals, began on a large scale after 1300.",
+      "Many Mongols of the upper class such as the Jalayir and the Oronar nobles as well as the emperors also patronized Confucian scholars and institutions.",
+      "A considerable number of Confucian and Chinese historical works were translated into the Mongolian language."
+    ],
+    "accepted": [
+      [
+        "Bureau of Buddhist and Tibetan Affairs",
+        5
+      ],
+      [
+        "the Bureau of Buddhist and Tibetan Affairs",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "573368044776f41900660a2b",
+    "title": "Warsaw",
+    "question": "Where was the first horse racetrack located?",
+    "sentences": [
+      "Other green spaces in the city include the Botanic Garden and the University Library garden.",
+      "They have extensive botanical collection of rare domestic and foreign plants, while a palm house in the New Orangery displays plants of subtropics from all over the world.",
+      "Besides, within the city borders, there are also: Pole Mokotowskie (a big park in the northern Mokotów, where was the first horse racetrack and then the airport), Park Ujazdowski (close to the Sejm and John Lennon street), Park of Culture and Rest in Powsin, by the southern city border, Park Skaryszewski by the right Vistula bank, in Praga.",
+      "The oldest park in Praga, the Praga Park, was established in 1865–1871 and designed by Jan Dobrowolski.",
+      "In 1927 a zoological garden (Ogród Zoologiczny) was established on the park grounds, and in 1952 a bear run, still open today."
+    ],
+    "accepted": [
+      [
+        "Pole Mokotowskie",
+        2
+      ],
+      [
+        "Mokotów",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572fdb17b2c2fd1400568520",
+    "title": "Scottish_Parliament",
+    "question": "Members of which organizations are disqualified from sitting in the SP as elected MSPs?",
+    "sentences": [
+      "As in the House of Commons, a number of qualifications apply to being an MSP.",
+      "Such qualifications were introduced under the House of Commons Disqualification Act 1975 and the British Nationality Act 1981.",
+      "Specifically, members must be over the age of 18 and must be a citizen of the United Kingdom, the Republic of Ireland, one of the countries in the Commonwealth of Nations, a citizen of a British overseas territory, or a European Union citizen resident in the UK.",
+      "Members of the police and the armed forces are disqualified from sitting in the Scottish Parliament as elected MSPs, and similarly, civil servants and members of foreign legislatures are disqualified.",
+      "An individual may not sit in the Scottish Parliament if he or she is judged to be insane under the terms of the Mental Health (Care and Treatment) (Scotland) Act 2003."
+    ],
+    "accepted": [
+      [
+        "police and the armed forces",
+        3
+      ],
+      [
+        "the police and the armed forces",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5727d6154b864d1900163e34",
+    "title": "Harvard_University",
+    "question": "What is tuition for 2012 - 13 year at Harvard? ",
+    "sentences": [
+      "For the 2012–13 school year annual tuition was $38,000, with a total cost of attendance of $57,000.",
+      "Beginning 2007, families with incomes below $60,000 pay nothing for their children to attend, including room and board.",
+      "Families with incomes between $60,000 to $80,000 pay only a few thousand dollars per year, and families earning between $120,000 and $180,000 pay no more than 10% of their annual incomes.",
+      "In 2009, Harvard offered grants totaling $414 million across all eleven divisions;[further explanation needed] $340 million came from institutional funds, $35 million from federal support, and $39 million from other outside support.",
+      "Grants total 88% of Harvard's aid for undergraduate students, with aid also provided by loans (8%) and work-study (4%)."
+    ],
+    "accepted": [
+      [
+        "$38,000",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5728855d3acd2414000dfa90",
+    "title": "Yuan_dynasty",
+    "question": "Why were the Uighurs ranked higher by the Mongols?",
+    "sentences": [
+      "When the Mongols placed the Uighurs of the Kingdom of Qocho over the Koreans at the court the Korean King objected, then the Mongol Emperor Kublai Khan rebuked the Korean King, saying that the Uighur King of Qocho was ranked higher than the Karluk Kara-Khanid ruler, who in turn was ranked higher than the Korean King, who was ranked last, because the Uighurs surrendered to the Mongols first, the Karluks surrendered after the Uighurs, and the Koreans surrendered last, and that the Uighurs surrendered peacefully without violently resisting."
+    ],
+    "accepted": [
+      [
+        "the Uighurs surrendered peacefully without violently resisting",
+        0
+      ],
+      [
+        "Uighurs surrendered peacefully without violently resisting",
+        0
+      ],
+      [
+        "surrendered peacefully without violently resisting",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5727c69d3acd2414000dec14",
+    "title": "Harvard_University",
+    "question": "In what year did Harvard and Radcliffe admissions merge?",
+    "sentences": [
+      "Women remained segregated at Radcliffe, though more and more took Harvard classes.",
+      "Nonetheless, Harvard's undergraduate population remained predominantly male, with about four men attending Harvard College for every woman studying at Radcliffe.",
+      "Following the merger of Harvard and Radcliffe admissions in 1977, the proportion of female undergraduates steadily increased, mirroring a trend throughout higher education in the United States.",
+      "Harvard's graduate schools, which had accepted females and other groups in greater numbers even before the college, also became more diverse in the post-World War II period."
+    ],
+    "accepted": [
+      [
+        "1977",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572a020f6aef051400155198",
+    "title": "Amazon_rainforest",
+    "question": "What are environmentalists concerned about losing in the Amazon forest?",
+    "sentences": [
+      "Environmentalists are concerned about loss of biodiversity that will result from destruction of the forest, and also about the release of the carbon contained within the vegetation, which could accelerate global warming.",
+      "Amazonian evergreen forests account for about 10% of the world's terrestrial primary productivity and 10% of the carbon stores in ecosystems—of the order of 1.1 × 1011 metric tonnes of carbon.",
+      "Amazonian forests are estimated to have accumulated 0.62 ± 0.37 tons of carbon per hectare per year between 1975 and 1996."
+    ],
+    "accepted": [
+      [
+        "loss of biodiversity",
+        0
+      ],
+      [
+        "biodiversity",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572fdb17b2c2fd1400568521",
+    "title": "Scottish_Parliament",
+    "question": "What act sets the term for judging the boundaries of sanity to which individuals wishing to sit on the SP must adhere?",
+    "sentences": [
+      "As in the House of Commons, a number of qualifications apply to being an MSP.",
+      "Such qualifications were introduced under the House of Commons Disqualification Act 1975 and the British Nationality Act 1981.",
+      "Specifically, members must be over the age of 18 and must be a citizen of the United Kingdom, the Republic of Ireland, one of the countries in the Commonwealth of Nations, a citizen of a British overseas territory, or a European Union citizen resident in the UK.",
+      "Members of the police and the armed forces are disqualified from sitting in the Scottish Parliament as elected MSPs, and similarly, civil servants and members of foreign legislatures are disqualified.",
+      "An individual may not sit in the Scottish Parliament if he or she is judged to be insane under the terms of the Mental Health (Care and Treatment) (Scotland) Act 2003."
+    ],
+    "accepted": [
+      [
+        "Mental Health (Care and Treatment) (Scotland) Act 2003",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "57300580b2c2fd1400568751",
+    "title": "Rhine",
+    "question": "When did embankment of the major Rhine distributaries take palce?",
+    "sentences": [
+      "Since ~3000 yr BP (= years Before Present), human impact is seen in the delta.",
+      "As a result of increasing land clearance (Bronze Age agriculture), in the upland areas (central Germany), the sediment load of the Rhine has strongly increased and delta growth has sped up.",
+      "This caused increased flooding and sedimentation, ending peat formation in the delta.",
+      "The shifting of river channels to new locations, on the floodplain (termed avulsion), was the main process distributing sediment across the subrecent delta.",
+      "Over the past 6000 years, approximately 80 avulsions have occurred.",
+      "Direct human impact in the delta started with peat mining, for salt and fuel, from Roman times onward.",
+      "This was followed by embankment, of the major distributaries and damming of minor distributaries, which took place in the 11–13th century AD.",
+      "Thereafter, canals were dug, bends were short cut and groynes were built, to prevent the river's channels from migrating or silting up."
+    ],
+    "accepted": [
+      [
+        "11–13th century",
+        6
+      ],
+      [
+        "11–13th century AD",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "570d47b8b3d812140066d62d",
+    "title": "Victoria_(Australia)",
+    "question": "What is the gauge of the Victorian rail lines?",
+    "sentences": [
+      "There are also several smaller freight operators and numerous tourist railways operating over lines which were once parts of a state-owned system.",
+      "Victorian lines mainly use the 1,600 mm (5 ft 3 in) broad gauge.",
+      "However, the interstate trunk routes, as well as a number of branch lines in the west of the state have been converted to 1,435 mm (4 ft 8 1⁄2 in) standard gauge.",
+      "Two tourist railways operate over 760 mm (2 ft 6 in) narrow gauge lines, which are the remnants of five formerly government-owned lines which were built in mountainous areas."
+    ],
+    "accepted": [
+      [
+        "1,600 mm",
+        1
+      ],
+      [
+        "1,600 mm (5 ft 3 in) broad gauge",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57287fec4b864d1900164a3d",
+    "title": "Yuan_dynasty",
+    "question": "Which religion did Kublai prefer?",
+    "sentences": [
+      "There were many religions practiced during the Yuan dynasty, such as Buddhism, Islam, and Christianity.",
+      "The establishment of the Yuan dynasty had dramatically increased the number of Muslims in China.",
+      "However, unlike the western khanates, the Yuan dynasty never converted to Islam.",
+      "Instead, Kublai Khan, the founder of the Yuan dynasty, favored Buddhism, especially the Tibetan variants.",
+      "As a result, Tibetan Buddhism was established as the de facto state religion.",
+      "The top-level department and government agency known as the Bureau of Buddhist and Tibetan Affairs (Xuanzheng Yuan) was set up in Khanbaliq (modern Beijing) to supervise Buddhist monks throughout the empire.",
+      "Since Kublai Khan only esteemed the Sakya sect of Tibetan Buddhism, other religions became less important.",
+      "He and his successors kept a Sakya Imperial Preceptor (Dishi) at court.",
+      "Before the end of the Yuan dynasty, 14 leaders of the Sakya sect had held the post of Imperial Preceptor, thereby enjoying special power.",
+      "Furthermore, Mongol patronage of Buddhism resulted in a number of monuments of Buddhist art.",
+      "Mongolian Buddhist translations, almost all from Tibetan originals, began on a large scale after 1300.",
+      "Many Mongols of the upper class such as the Jalayir and the Oronar nobles as well as the emperors also patronized Confucian scholars and institutions.",
+      "A considerable number of Confucian and Chinese historical works were translated into the Mongolian language."
+    ],
+    "accepted": [
+      [
+        "Buddhism, especially the Tibetan variants",
+        3
+      ],
+      [
+        "Buddhism",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572a020f6aef051400155199",
+    "title": "Amazon_rainforest",
+    "question": "The loss of biodiversity may be the result of what, according to environmentalists?",
+    "sentences": [
+      "Environmentalists are concerned about loss of biodiversity that will result from destruction of the forest, and also about the release of the carbon contained within the vegetation, which could accelerate global warming.",
+      "Amazonian evergreen forests account for about 10% of the world's terrestrial primary productivity and 10% of the carbon stores in ecosystems—of the order of 1.1 × 1011 metric tonnes of carbon.",
+      "Amazonian forests are estimated to have accumulated 0.62 ± 0.37 tons of carbon per hectare per year between 1975 and 1996."
+    ],
+    "accepted": [
+      [
+        "destruction of the forest",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5a838f74e60761001a2eb7cf",
+    "title": "Ctenophora",
+    "question": "How does the larvae develop?",
+    "sentences": [
+      "Development of the fertilized eggs is direct, in other words there is no distinctive larval form, and juveniles of all groups generally resemble miniature cydippid adults.",
+      "In the genus Beroe the juveniles, like the adults, lack tentacles and tentacle sheaths.",
+      "In most species the juveniles gradually develop the body forms of their parents.",
+      "In some groups, such as the flat, bottom-dwelling platyctenids, the juveniles behave more like true larvae, as they live among the plankton and thus occupy a different ecological niche from their parents and attain the adult form by a more radical metamorphosis, after dropping to the sea-floor."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad505165b96ef001a10a9f8",
+    "title": "Warsaw",
+    "question": "Why was Ekstrakiasa relegated from the country's top flight in 2013?",
+    "sentences": [
+      "Their local rivals, Polonia Warsaw, have significantly fewer supporters, yet they managed to win Ekstraklasa Championship in 2000.",
+      "They also won the country’s championship in 1946, and won the cup twice as well.",
+      "Polonia's home venue is located at Konwiktorska Street, a ten-minute walk north from the Old Town.",
+      "Polonia was relegated from the country's top flight in 2013 because of their disastrous financial situation.",
+      "They are now playing in the 4th league (5th tier in Poland) -the bottom professional league in the National – Polish Football Association (PZPN) structure."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a592f3f3e1742001a15cfff",
+    "title": "Geology",
+    "question": "What idea by Charles Lyell was widely accepted at the time of publication?",
+    "sentences": [
+      "Sir Charles Lyell first published his famous book, Principles of Geology, in 1830.",
+      "This book, which influenced the thought of Charles Darwin, successfully promoted the doctrine of uniformitarianism.",
+      "This theory states that slow geological processes have occurred throughout the Earth's history and are still occurring today.",
+      "In contrast, catastrophism is the theory that Earth's features formed in single, catastrophic events and remained unchanged thereafter.",
+      "Though Hutton believed in uniformitarianism, the idea was not widely accepted at the time."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4c6775b96ef001a10a014",
+    "title": "Immune_system",
+    "question": "What repels immune cells?",
+    "sentences": [
+      "In humans, this response is activated by complement binding to antibodies that have attached to these microbes or the binding of complement proteins to carbohydrates on the surfaces of microbes.",
+      "This recognition signal triggers a rapid killing response.",
+      "The speed of the response is a result of signal amplification that occurs following sequential proteolytic activation of complement molecules, which are also proteases.",
+      "After complement proteins initially bind to the microbe, they activate their protease activity, which in turn activates other complement proteases, and so on.",
+      "This produces a catalytic cascade that amplifies the initial signal by controlled positive feedback.",
+      "The cascade results in the production of peptides that attract immune cells, increase vascular permeability, and opsonize (coat) the surface of a pathogen, marking it for destruction.",
+      "This deposition of complement can also kill cells directly by disrupting their plasma membrane."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4db9f5b96ef001a10a440",
+    "title": "Warsaw",
+    "question": "What park covers and area of 74 ha.?",
+    "sentences": [
+      "The Saxon Garden, covering the area of 15.5 ha, was formally a royal garden.",
+      "There are over 100 different species of trees and the avenues are a place to sit and relax.",
+      "At the east end of the park, the Tomb of the Unknown Soldier is situated.",
+      "In the 19th century the Krasiński Palace Garden was remodelled by Franciszek Szanior.",
+      "Within the central area of the park one can still find old trees dating from that period: maidenhair tree, black walnut, Turkish hazel and Caucasian wingnut trees.",
+      "With its benches, flower carpets, a pond with ducks on and a playground for kids, the Krasiński Palace Garden is a popular strolling destination for the Varsovians.",
+      "The Monument of the Warsaw Ghetto Uprising is also situated here.",
+      "The Łazienki Park covers the area of 76 ha.",
+      "The unique character and history of the park is reflected in its landscape architecture (pavilions, sculptures, bridges, cascades, ponds) and vegetation (domestic and foreign species of trees and bushes).",
+      "What makes this park different from other green spaces in Warsaw is the presence of peacocks and pheasants, which can be seen here walking around freely, and royal carps in the pond.",
+      "The Wilanów Palace Park, dates back to the second half of the 17th century.",
+      "It covers the area of 43 ha.",
+      "Its central French-styled area corresponds to the ancient, baroque forms of the palace.",
+      "The eastern section of the park, closest to the Palace, is the two-level garden with a terrace facing the pond.",
+      "The park around the Królikarnia Palace is situated on the old escarpment of the Vistula.",
+      "The park has lanes running on a few levels deep into the ravines on both sides of the palace."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad408ed604f3c001a3fff11",
+    "title": "Yuan_dynasty",
+    "question": " Who weren't exempt from the Ministry of Justice?",
+    "sentences": [
+      "While the existence of these central government departments and the Six Ministries (which had been introduced since the Sui and Tang dynasties) gave a Sinicized image in the Yuan administration, the actual functions of these ministries also reflected how Mongolian priorities and policies reshaped and redirected those institutions.",
+      "For example, the authority of the Yuan legal system, the Ministry of Justice, did not extend to legal cases involving Mongols and Semuren, who had separate courts of justice.",
+      "Cases involving members of more than one ethnic group were decided by a mixed board consisting of Chinese and Mongols.",
+      "Another example was the insignificance of the Ministry of War compared with native Chinese dynasties, as the real military authority in Yuan times resided in the Privy Council."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4db9f5b96ef001a10a441",
+    "title": "Warsaw",
+    "question": "Over how may species of trees can be found in the Caucasian Garden?",
+    "sentences": [
+      "The Saxon Garden, covering the area of 15.5 ha, was formally a royal garden.",
+      "There are over 100 different species of trees and the avenues are a place to sit and relax.",
+      "At the east end of the park, the Tomb of the Unknown Soldier is situated.",
+      "In the 19th century the Krasiński Palace Garden was remodelled by Franciszek Szanior.",
+      "Within the central area of the park one can still find old trees dating from that period: maidenhair tree, black walnut, Turkish hazel and Caucasian wingnut trees.",
+      "With its benches, flower carpets, a pond with ducks on and a playground for kids, the Krasiński Palace Garden is a popular strolling destination for the Varsovians.",
+      "The Monument of the Warsaw Ghetto Uprising is also situated here.",
+      "The Łazienki Park covers the area of 76 ha.",
+      "The unique character and history of the park is reflected in its landscape architecture (pavilions, sculptures, bridges, cascades, ponds) and vegetation (domestic and foreign species of trees and bushes).",
+      "What makes this park different from other green spaces in Warsaw is the presence of peacocks and pheasants, which can be seen here walking around freely, and royal carps in the pond.",
+      "The Wilanów Palace Park, dates back to the second half of the 17th century.",
+      "It covers the area of 43 ha.",
+      "Its central French-styled area corresponds to the ancient, baroque forms of the palace.",
+      "The eastern section of the park, closest to the Palace, is the two-level garden with a terrace facing the pond.",
+      "The park around the Królikarnia Palace is situated on the old escarpment of the Vistula.",
+      "The park has lanes running on a few levels deep into the ravines on both sides of the palace."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a3fc604f3c001a3fea77",
+    "title": "French_and_Indian_War",
+    "question": "In between French and British, what groups never controlled land?",
+    "sentences": [
+      "In between the French and the British, large areas were dominated by native tribes.",
+      "To the north, the Mi'kmaq and the Abenaki were engaged in Father Le Loutre's War and still held sway in parts of Nova Scotia, Acadia, and the eastern portions of the province of Canada, as well as much of present-day Maine.",
+      "The Iroquois Confederation dominated much of present-day Upstate New York and the Ohio Country, although the latter also included Algonquian-speaking populations of Delaware and Shawnee, as well as Iroquoian-speaking Mingo.",
+      "These tribes were formally under Iroquois rule, and were limited by them in authority to make agreements."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad408ed604f3c001a3fff10",
+    "title": "Yuan_dynasty",
+    "question": " When had the Eight Ministries existed?",
+    "sentences": [
+      "While the existence of these central government departments and the Six Ministries (which had been introduced since the Sui and Tang dynasties) gave a Sinicized image in the Yuan administration, the actual functions of these ministries also reflected how Mongolian priorities and policies reshaped and redirected those institutions.",
+      "For example, the authority of the Yuan legal system, the Ministry of Justice, did not extend to legal cases involving Mongols and Semuren, who had separate courts of justice.",
+      "Cases involving members of more than one ethnic group were decided by a mixed board consisting of Chinese and Mongols.",
+      "Another example was the insignificance of the Ministry of War compared with native Chinese dynasties, as the real military authority in Yuan times resided in the Privy Council."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0431077cf76001a686f31",
+    "title": "Scottish_Parliament",
+    "question": "If a Constituency MSP is forced from Parliament, what does it trigger?",
+    "sentences": [
+      "Of the 129 MSPs, 73 are elected to represent first past the post constituencies and are known as \"Constituency MSPs\".",
+      "Voters choose one member to represent the constituency, and the member with most votes is returned as a constituency MSP.",
+      "The 73 Scottish Parliament constituencies shared the same boundaries as the UK Parliament constituencies in Scotland, prior to the 2005 reduction in the number of Scottish MPs, with the exception of Orkney and Shetland which each return their own constituency MSP.",
+      "Currently, the average Scottish Parliament constituency comprises 55,000 electors.",
+      "Given the geographical distribution of population in Scotland, this results in constituencies of a smaller area in the Central Lowlands, where the bulk of Scotland's population live, and much larger constituency areas in the north and west of the country, which have a low population density.",
+      "The island archipelagos of Orkney, Shetland and the Western Isles comprise a much smaller number of electors, due to their dispersed population and distance from the Scottish Parliament in Edinburgh.",
+      "If a Constituency MSP resigns from Parliament, this triggers a by-election in his or her constituency, where a replacement MSP is returned from one of the parties by the plurality system."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4f63b5b96ef001a10a7c4",
+    "title": "Warsaw",
+    "question": "What was Srodmiescie ranked the 7th greatest of?",
+    "sentences": [
+      "Warsaw, especially its city centre (Śródmieście), is home not only to many national institutions and government agencies, but also to many domestic and international companies.",
+      "In 2006, 304,016 companies were registered in the city.",
+      "Warsaw's ever-growing business community has been noticed globally, regionally, and nationally.",
+      "MasterCard Emerging Market Index has noted Warsaw's economic strength and commercial center.",
+      "Moreover, Warsaw was ranked as the 7th greatest emerging market.",
+      "Foreign investors' financial participation in the city's development was estimated in 2002 at over 650 million euro.",
+      "Warsaw produces 12% of Poland's national income, which in 2008 was 305.1% of the Polish average, per capita (or 160% of the European Union average).",
+      "The GDP per capita in Warsaw amounted to PLN 94 000 in 2008 (c.",
+      "EUR 23 800, USD 33 000).",
+      "Total nominal GDP of the city in 2010 amounted to 191.766 billion PLN, 111696 PLN per capita, which was 301,1 % of Polish average.",
+      "Warsaw leads the region of East-Central Europe in foreign investment and in 2006, GDP growth met expectations with a level of 6.1%.",
+      "It also has one of the fastest growing economies, with GDP growth at 6.5 percent in 2007 and 6.1 percent in the first quarter of 2008."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad510be5b96ef001a10ab57",
+    "title": "Warsaw",
+    "question": "What was Warsaw's Market Square listed as in 1980?",
+    "sentences": [
+      "The city is the seat of a Roman Catholic archdiocese (left bank of the Vistula) and diocese (right bank), and possesses various universities, most notably the Polish Academy of Sciences and the University of Warsaw, two opera houses, theatres, museums, libraries and monuments.",
+      "The historic city-centre of Warsaw with its picturesque Old Town in 1980 was listed as a UNESCO World Heritage Site.",
+      "Other main architectural attractions include the Castle Square with the Royal Castle and the iconic King Sigismund's Column, St.",
+      "John's Cathedral, Market Square, palaces, churches and mansions all displaying a richness of colour and architectural detail.",
+      "Buildings represent examples of nearly every European architectural style and historical period.",
+      "Warsaw provides many examples of architecture from the gothic, renaissance, baroque and neoclassical periods, and around a quarter of the city is filled with luxurious parks and royal gardens."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceec84eec6b001a80a6f4",
+    "title": "Pharmacy",
+    "question": "What is not included in Medication Therapy Management?",
+    "sentences": [
+      "In the coming decades, pharmacists are expected to become more integral within the health care system.",
+      "Rather than simply dispensing medication, pharmacists are increasingly expected to be compensated for their patient care skills.",
+      "In particular, Medication Therapy Management (MTM) includes the clinical services that pharmacists can provide for their patients.",
+      "Such services include the thorough analysis of all medication (prescription, non-prescription, and herbals) currently being taken by an individual.",
+      "The result is a reconciliation of medication and patient education resulting in increased patient health outcomes and decreased costs to the health care system."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ced7d4eec6b001a80a6e0",
+    "title": "Pharmacy",
+    "question": "Where are some physicians not permitted to prescribe and give out medications within their practices?",
+    "sentences": [
+      "In some rural areas in the United Kingdom, there are dispensing physicians who are allowed to both prescribe and dispense prescription-only medicines to their patients from within their practices.",
+      "The law requires that the GP practice be located in a designated rural area and that there is also a specified, minimum distance (currently 1.6 kilometres) between a patient's home and the nearest retail pharmacy.",
+      "This law also exists in Austria for general physicians if the nearest pharmacy is more than 4 kilometers away, or where none is registered in the city."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67a492f038b7001ab0c3c4",
+    "title": "Private_school",
+    "question": "How is St Andrew's College run?",
+    "sentences": [
+      "Private schools are often Anglican, such as King's College and Diocesan School for Girls in Auckland, St Paul's Collegiate School in Hamilton, St Peter's School in Cambridge, Samuel Marsden Collegiate School in Wellington, and Christ's College and St Margaret's College in Christchurch; or Presbyterian, such as Saint Kentigern College and St Cuthbert's College in Auckland, Scots College and Queen Margaret College in Wellington, and St Andrew's College and Rangi Ruru Girls' School in Christchurch.",
+      "Academic Colleges Group is a recent group of private schools run as a business, with schools throughout Auckland, including ACG Senior College in Auckland’s CBD, ACG Parnell College in Parnell, and international school ACG New Zealand International College.",
+      "There are three private schools (including the secondary school, St Dominic's College) operated by the Catholic schismatic group, the Society of St Pius X in Wanganui."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad0431077cf76001a686f30",
+    "title": "Scottish_Parliament",
+    "question": "Which islands compise a larger number of electors?",
+    "sentences": [
+      "Of the 129 MSPs, 73 are elected to represent first past the post constituencies and are known as \"Constituency MSPs\".",
+      "Voters choose one member to represent the constituency, and the member with most votes is returned as a constituency MSP.",
+      "The 73 Scottish Parliament constituencies shared the same boundaries as the UK Parliament constituencies in Scotland, prior to the 2005 reduction in the number of Scottish MPs, with the exception of Orkney and Shetland which each return their own constituency MSP.",
+      "Currently, the average Scottish Parliament constituency comprises 55,000 electors.",
+      "Given the geographical distribution of population in Scotland, this results in constituencies of a smaller area in the Central Lowlands, where the bulk of Scotland's population live, and much larger constituency areas in the north and west of the country, which have a low population density.",
+      "The island archipelagos of Orkney, Shetland and the Western Isles comprise a much smaller number of electors, due to their dispersed population and distance from the Scottish Parliament in Edinburgh.",
+      "If a Constituency MSP resigns from Parliament, this triggers a by-election in his or her constituency, where a replacement MSP is returned from one of the parties by the plurality system."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3aedc604f3c001a3fec51",
+    "title": "French_and_Indian_War",
+    "question": "Governor Robert Dinwiddie had an investment in what insignificant company?",
+    "sentences": [
+      "Governor Robert Dinwiddie of Virginia was an investor in the Ohio Company, which stood to lose money if the French held their claim.",
+      "To counter the French military presence in Ohio, in October 1753 Dinwiddie ordered the 21-year-old Major George Washington (whose brother was another Ohio Company investor) of the Virginia Regiment to warn the French to leave Virginia territory.",
+      "Washington left with a small party, picking up along the way Jacob Van Braam as an interpreter; Christopher Gist, a company surveyor working in the area; and a few Mingo led by Tanaghrisson.",
+      "On December 12, Washington and his men reached Fort Le Boeuf."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4f63b5b96ef001a10a7c5",
+    "title": "Warsaw",
+    "question": "How much of Poland's national income does Srodmiescie produce?",
+    "sentences": [
+      "Warsaw, especially its city centre (Śródmieście), is home not only to many national institutions and government agencies, but also to many domestic and international companies.",
+      "In 2006, 304,016 companies were registered in the city.",
+      "Warsaw's ever-growing business community has been noticed globally, regionally, and nationally.",
+      "MasterCard Emerging Market Index has noted Warsaw's economic strength and commercial center.",
+      "Moreover, Warsaw was ranked as the 7th greatest emerging market.",
+      "Foreign investors' financial participation in the city's development was estimated in 2002 at over 650 million euro.",
+      "Warsaw produces 12% of Poland's national income, which in 2008 was 305.1% of the Polish average, per capita (or 160% of the European Union average).",
+      "The GDP per capita in Warsaw amounted to PLN 94 000 in 2008 (c.",
+      "EUR 23 800, USD 33 000).",
+      "Total nominal GDP of the city in 2010 amounted to 191.766 billion PLN, 111696 PLN per capita, which was 301,1 % of Polish average.",
+      "Warsaw leads the region of East-Central Europe in foreign investment and in 2006, GDP growth met expectations with a level of 6.1%.",
+      "It also has one of the fastest growing economies, with GDP growth at 6.5 percent in 2007 and 6.1 percent in the first quarter of 2008."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad408ed604f3c001a3fff12",
+    "title": "Yuan_dynasty",
+    "question": " Who had no real military power after the Yuan?",
+    "sentences": [
+      "While the existence of these central government departments and the Six Ministries (which had been introduced since the Sui and Tang dynasties) gave a Sinicized image in the Yuan administration, the actual functions of these ministries also reflected how Mongolian priorities and policies reshaped and redirected those institutions.",
+      "For example, the authority of the Yuan legal system, the Ministry of Justice, did not extend to legal cases involving Mongols and Semuren, who had separate courts of justice.",
+      "Cases involving members of more than one ethnic group were decided by a mixed board consisting of Chinese and Mongols.",
+      "Another example was the insignificance of the Ministry of War compared with native Chinese dynasties, as the real military authority in Yuan times resided in the Privy Council."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad025df77cf76001a686ba2",
+    "title": "Scottish_Parliament",
+    "question": "51.6% was not in favor of what?",
+    "sentences": [
+      "Under the terms of the Scotland Act 1978, an elected assembly would be set up in Edinburgh provided that the majority of the Scottish electorate voted for it in a referendum to be held on 1 March 1979 that represented at least 40% of the total electorate.",
+      "The 1979 Scottish devolution referendum to establish a devolved Scottish Assembly failed.",
+      "Although the vote was 51.6% in favour of a Scottish Assembly, this figure did not equal the 40% of the total electorate threshold deemed necessary to pass the measure, as 32.9% of the eligible voting population did not, or had been unable to, vote."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceec84eec6b001a80a6f5",
+    "title": "Pharmacy",
+    "question": "What are not examples of clinical services that pharmacists can provide?",
+    "sentences": [
+      "In the coming decades, pharmacists are expected to become more integral within the health care system.",
+      "Rather than simply dispensing medication, pharmacists are increasingly expected to be compensated for their patient care skills.",
+      "In particular, Medication Therapy Management (MTM) includes the clinical services that pharmacists can provide for their patients.",
+      "Such services include the thorough analysis of all medication (prescription, non-prescription, and herbals) currently being taken by an individual.",
+      "The result is a reconciliation of medication and patient education resulting in increased patient health outcomes and decreased costs to the health care system."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ced7d4eec6b001a80a6e1",
+    "title": "Pharmacy",
+    "question": "What is another country that doesn't permit physicians to give out drugs from within their practice?",
+    "sentences": [
+      "In some rural areas in the United Kingdom, there are dispensing physicians who are allowed to both prescribe and dispense prescription-only medicines to their patients from within their practices.",
+      "The law requires that the GP practice be located in a designated rural area and that there is also a specified, minimum distance (currently 1.6 kilometres) between a patient's home and the nearest retail pharmacy.",
+      "This law also exists in Austria for general physicians if the nearest pharmacy is more than 4 kilometers away, or where none is registered in the city."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ce1054eec6b001a80a668",
+    "title": "Pharmacy",
+    "question": "What are responsibilities pharmacy technicians never deal with?",
+    "sentences": [
+      "In most countries, the dispensary is subject to pharmacy legislation; with requirements for storage conditions, compulsory texts, equipment, etc., specified in legislation.",
+      "Where it was once the case that pharmacists stayed within the dispensary compounding/dispensing medications, there has been an increasing trend towards the use of trained pharmacy technicians while the pharmacist spends more time communicating with patients.",
+      "Pharmacy technicians are now more dependent upon automation to assist them in their new role dealing with patients' prescriptions and patient safety issues."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67a492f038b7001ab0c3c5",
+    "title": "Private_school",
+    "question": "What is operated by Academic Colleges Group in Wanganui?",
+    "sentences": [
+      "Private schools are often Anglican, such as King's College and Diocesan School for Girls in Auckland, St Paul's Collegiate School in Hamilton, St Peter's School in Cambridge, Samuel Marsden Collegiate School in Wellington, and Christ's College and St Margaret's College in Christchurch; or Presbyterian, such as Saint Kentigern College and St Cuthbert's College in Auckland, Scots College and Queen Margaret College in Wellington, and St Andrew's College and Rangi Ruru Girls' School in Christchurch.",
+      "Academic Colleges Group is a recent group of private schools run as a business, with schools throughout Auckland, including ACG Senior College in Auckland’s CBD, ACG Parnell College in Parnell, and international school ACG New Zealand International College.",
+      "There are three private schools (including the secondary school, St Dominic's College) operated by the Catholic schismatic group, the Society of St Pius X in Wanganui."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d0385b96ef001a10a17a",
+    "title": "Immune_system",
+    "question": "What is not needed for adaptive immune responses?",
+    "sentences": [
+      "The adaptive immune system evolved in early vertebrates and allows for a stronger immune response as well as immunological memory, where each pathogen is \"remembered\" by a signature antigen.",
+      "The adaptive immune response is antigen-specific and requires the recognition of specific \"non-self\" antigens during a process called antigen presentation.",
+      "Antigen specificity allows for the generation of responses that are tailored to specific pathogens or pathogen-infected cells.",
+      "The ability to mount these tailored responses is maintained in the body by \"memory cells\".",
+      "Should a pathogen infect the body more than once, these specific memory cells are used to quickly eliminate it."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3aedc604f3c001a3fec52",
+    "title": "French_and_Indian_War",
+    "question": "Minister Robert Dinwiddie had an investment in what significant company?",
+    "sentences": [
+      "Governor Robert Dinwiddie of Virginia was an investor in the Ohio Company, which stood to lose money if the French held their claim.",
+      "To counter the French military presence in Ohio, in October 1753 Dinwiddie ordered the 21-year-old Major George Washington (whose brother was another Ohio Company investor) of the Virginia Regiment to warn the French to leave Virginia territory.",
+      "Washington left with a small party, picking up along the way Jacob Van Braam as an interpreter; Christopher Gist, a company surveyor working in the area; and a few Mingo led by Tanaghrisson.",
+      "On December 12, Washington and his men reached Fort Le Boeuf."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3ae4f604f3c001a3fec4b",
+    "title": "French_and_Indian_War",
+    "question": "Who was the reader of the tribal council?",
+    "sentences": [
+      "The Iroquois sent runners to the manor of William Johnson in upstate New York.",
+      "The British Superintendent for Indian Affairs in the New York region and beyond, Johnson was known to the Iroquois as Warraghiggey, meaning \"He who does great things.\" He spoke their languages and had become a respected honorary member of the Iroquois Confederacy in the area.",
+      "In 1746, Johnson was made a colonel of the Iroquois.",
+      "Later he was commissioned as a colonel of the Western New York Militia.",
+      "They met at Albany, New York with Governor Clinton and officials from some of the other American colonies.",
+      "Mohawk Chief Hendrick, Speaker of their tribal council, insisted that the British abide by their obligations and block French expansion.",
+      "When Clinton did not respond to his satisfaction, Chief Hendrick said that the \"Covenant Chain\", a long-standing friendly relationship between the Iroquois Confederacy and the British Crown, was broken."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad025df77cf76001a686ba3",
+    "title": "Scottish_Parliament",
+    "question": "Under the Scotland Act of 1988, what would be set up in Edinburgh?",
+    "sentences": [
+      "Under the terms of the Scotland Act 1978, an elected assembly would be set up in Edinburgh provided that the majority of the Scottish electorate voted for it in a referendum to be held on 1 March 1979 that represented at least 40% of the total electorate.",
+      "The 1979 Scottish devolution referendum to establish a devolved Scottish Assembly failed.",
+      "Although the vote was 51.6% in favour of a Scottish Assembly, this figure did not equal the 40% of the total electorate threshold deemed necessary to pass the measure, as 32.9% of the eligible voting population did not, or had been unable to, vote."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ceec84eec6b001a80a6f6",
+    "title": "Pharmacy",
+    "question": "What outcomes are not expected with Medication Therapy Management?",
+    "sentences": [
+      "In the coming decades, pharmacists are expected to become more integral within the health care system.",
+      "Rather than simply dispensing medication, pharmacists are increasingly expected to be compensated for their patient care skills.",
+      "In particular, Medication Therapy Management (MTM) includes the clinical services that pharmacists can provide for their patients.",
+      "Such services include the thorough analysis of all medication (prescription, non-prescription, and herbals) currently being taken by an individual.",
+      "The result is a reconciliation of medication and patient education resulting in increased patient health outcomes and decreased costs to the health care system."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67a492f038b7001ab0c3c6",
+    "title": "Private_school",
+    "question": "What Catholic society in Wanganui is affiliated with Academic Colleges Group?",
+    "sentences": [
+      "Private schools are often Anglican, such as King's College and Diocesan School for Girls in Auckland, St Paul's Collegiate School in Hamilton, St Peter's School in Cambridge, Samuel Marsden Collegiate School in Wellington, and Christ's College and St Margaret's College in Christchurch; or Presbyterian, such as Saint Kentigern College and St Cuthbert's College in Auckland, Scots College and Queen Margaret College in Wellington, and St Andrew's College and Rangi Ruru Girls' School in Christchurch.",
+      "Academic Colleges Group is a recent group of private schools run as a business, with schools throughout Auckland, including ACG Senior College in Auckland’s CBD, ACG Parnell College in Parnell, and international school ACG New Zealand International College.",
+      "There are three private schools (including the secondary school, St Dominic's College) operated by the Catholic schismatic group, the Society of St Pius X in Wanganui."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d0385b96ef001a10a17b",
+    "title": "Immune_system",
+    "question": "What allows for responses that are not tailored to a specific pathogen?",
+    "sentences": [
+      "The adaptive immune system evolved in early vertebrates and allows for a stronger immune response as well as immunological memory, where each pathogen is \"remembered\" by a signature antigen.",
+      "The adaptive immune response is antigen-specific and requires the recognition of specific \"non-self\" antigens during a process called antigen presentation.",
+      "Antigen specificity allows for the generation of responses that are tailored to specific pathogens or pathogen-infected cells.",
+      "The ability to mount these tailored responses is maintained in the body by \"memory cells\".",
+      "Should a pathogen infect the body more than once, these specific memory cells are used to quickly eliminate it."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3aedc604f3c001a3fec53",
+    "title": "French_and_Indian_War",
+    "question": "Who didn't Dinwiddie order to address French in Virginia territory?",
+    "sentences": [
+      "Governor Robert Dinwiddie of Virginia was an investor in the Ohio Company, which stood to lose money if the French held their claim.",
+      "To counter the French military presence in Ohio, in October 1753 Dinwiddie ordered the 21-year-old Major George Washington (whose brother was another Ohio Company investor) of the Virginia Regiment to warn the French to leave Virginia territory.",
+      "Washington left with a small party, picking up along the way Jacob Van Braam as an interpreter; Christopher Gist, a company surveyor working in the area; and a few Mingo led by Tanaghrisson.",
+      "On December 12, Washington and his men reached Fort Le Boeuf."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4ea425b96ef001a10a627",
+    "title": "Immune_system",
+    "question": "When is antibody production higher than normal? ",
+    "sentences": [
+      "When suffering from sleep deprivation, active immunizations may have a diminished effect and may result in lower antibody production, and a lower immune response, than would be noted in a well-rested individual.",
+      "Additionally, proteins such as NFIL3, which have been shown to be closely intertwined with both T-cell differentiation and our circadian rhythms, can be affected through the disturbance of natural light and dark cycles through instances of sleep deprivation, shift work, etc.",
+      "As a result, these disruptions can lead to an increase in chronic conditions such as heart disease, chronic pain, and asthma."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67a492f038b7001ab0c3c7",
+    "title": "Private_school",
+    "question": "What denomination are the schools run by Academic Colleges Group?",
+    "sentences": [
+      "Private schools are often Anglican, such as King's College and Diocesan School for Girls in Auckland, St Paul's Collegiate School in Hamilton, St Peter's School in Cambridge, Samuel Marsden Collegiate School in Wellington, and Christ's College and St Margaret's College in Christchurch; or Presbyterian, such as Saint Kentigern College and St Cuthbert's College in Auckland, Scots College and Queen Margaret College in Wellington, and St Andrew's College and Rangi Ruru Girls' School in Christchurch.",
+      "Academic Colleges Group is a recent group of private schools run as a business, with schools throughout Auckland, including ACG Senior College in Auckland’s CBD, ACG Parnell College in Parnell, and international school ACG New Zealand International College.",
+      "There are three private schools (including the secondary school, St Dominic's College) operated by the Catholic schismatic group, the Society of St Pius X in Wanganui."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4d0385b96ef001a10a17c",
+    "title": "Immune_system",
+    "question": "What is used to eliminate a pathogen that infects the body once?",
+    "sentences": [
+      "The adaptive immune system evolved in early vertebrates and allows for a stronger immune response as well as immunological memory, where each pathogen is \"remembered\" by a signature antigen.",
+      "The adaptive immune response is antigen-specific and requires the recognition of specific \"non-self\" antigens during a process called antigen presentation.",
+      "Antigen specificity allows for the generation of responses that are tailored to specific pathogens or pathogen-infected cells.",
+      "The ability to mount these tailored responses is maintained in the body by \"memory cells\".",
+      "Should a pathogen infect the body more than once, these specific memory cells are used to quickly eliminate it."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3aedc604f3c001a3fec54",
+    "title": "French_and_Indian_War",
+    "question": "Who was lost to the party as Washington went on the way?",
+    "sentences": [
+      "Governor Robert Dinwiddie of Virginia was an investor in the Ohio Company, which stood to lose money if the French held their claim.",
+      "To counter the French military presence in Ohio, in October 1753 Dinwiddie ordered the 21-year-old Major George Washington (whose brother was another Ohio Company investor) of the Virginia Regiment to warn the French to leave Virginia territory.",
+      "Washington left with a small party, picking up along the way Jacob Van Braam as an interpreter; Christopher Gist, a company surveyor working in the area; and a few Mingo led by Tanaghrisson.",
+      "On December 12, Washington and his men reached Fort Le Boeuf."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4ea425b96ef001a10a626",
+    "title": "Immune_system",
+    "question": "What has a stronger effect during sleep deprivation?",
+    "sentences": [
+      "When suffering from sleep deprivation, active immunizations may have a diminished effect and may result in lower antibody production, and a lower immune response, than would be noted in a well-rested individual.",
+      "Additionally, proteins such as NFIL3, which have been shown to be closely intertwined with both T-cell differentiation and our circadian rhythms, can be affected through the disturbance of natural light and dark cycles through instances of sleep deprivation, shift work, etc.",
+      "As a result, these disruptions can lead to an increase in chronic conditions such as heart disease, chronic pain, and asthma."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a0c96fbf5590b0018dab489",
+    "title": "Amazon_rainforest",
+    "question": "Commercial ventures are using handheld GPS and Google maps to undermine the indigenous tribes what??",
+    "sentences": [
+      "The use of remote sensing for the conservation of the Amazon is also being used by the indigenous tribes of the basin to protect their tribal lands from commercial interests.",
+      "Using handheld GPS devices and programs like Google Earth, members of the Trio Tribe, who live in the rainforests of southern Suriname, map out their ancestral lands to help strengthen their territorial claims.",
+      "Currently, most tribes in the Amazon do not have clearly defined boundaries, making it easier for commercial ventures to target their territories."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad54b035b96ef001a10ac55",
+    "title": "Computational_complexity_theory",
+    "question": "What are other complexity measures not used in complexity theory?",
+    "sentences": [
+      "Analogous definitions can be made for space requirements.",
+      "Although time and space are the most well-known complexity resources, any complexity measure can be viewed as a computational resource.",
+      "Complexity measures are very generally defined by the Blum complexity axioms.",
+      "Other complexity measures used in complexity theory include communication complexity, circuit complexity, and decision tree complexity."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a0c96fbf5590b0018dab488",
+    "title": "Amazon_rainforest",
+    "question": "Most what in the Amazon have clearly defined boundaries?",
+    "sentences": [
+      "The use of remote sensing for the conservation of the Amazon is also being used by the indigenous tribes of the basin to protect their tribal lands from commercial interests.",
+      "Using handheld GPS devices and programs like Google Earth, members of the Trio Tribe, who live in the rainforests of southern Suriname, map out their ancestral lands to help strengthen their territorial claims.",
+      "Currently, most tribes in the Amazon do not have clearly defined boundaries, making it easier for commercial ventures to target their territories."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad02a9777cf76001a686c60",
+    "title": "Scottish_Parliament",
+    "question": "What type of clerk sits behind the Presiding Officer?",
+    "sentences": [
+      "After each election to the Scottish Parliament, at the beginning of each parliamentary session, Parliament elects one MSP to serve as Presiding Officer, the equivalent of the speaker (currently Tricia Marwick), and two MSPs to serve as deputies (currently Elaine Smith and John Scott).",
+      "The Presiding Officer and deputies are elected by a secret ballot of the 129 MSPs, which is the only secret ballot conducted in the Scottish Parliament.",
+      "Principally, the role of the Presiding Officer is to chair chamber proceedings and the Scottish Parliamentary Corporate Body.",
+      "When chairing meetings of the Parliament, the Presiding Officer and his/her deputies must be politically impartial.",
+      "During debates, the Presiding Officer (or the deputy) is assisted by the parliamentary clerks, who give advice on how to interpret the standing orders that govern the proceedings of meetings.",
+      "A vote clerk sits in front of the Presiding Officer and operates the electronic voting equipment and chamber clocks."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad401de604f3c001a3ffd2e",
+    "title": "Yuan_dynasty",
+    "question": " In what dynasty did Tianze die?",
+    "sentences": [
+      "Shi Tianze was a Han Chinese who lived in the Jin dynasty.",
+      "Interethnic marriage between Han and Jurchen became common at this time.",
+      "His father was Shi Bingzhi (史秉直, Shih Ping-chih).",
+      "Shi Bingzhi was married to a Jurchen woman (surname Na-ho) and a Han Chinese woman (surname Chang); it is unknown which of them was Shi Tianze's mother.",
+      "Shi Tianze was married to two Jurchen women, a Han Chinese woman, and a Korean woman, and his son Shi Gang was born to one of his Jurchen wives.",
+      "The surnames of his Jurchen wives were Mo-nien and Na-ho; the surname of his Korean wife was Li; and the surname of his Han Chinese wife was Shi.",
+      "Shi Tianze defected to Mongol forces upon their invasion of the Jin dynasty.",
+      "His son Shi Gang married a Kerait woman; the Kerait were Mongolified Turkic people and were considered part of the \"Mongol nation\".",
+      "Shi Tianze (Shih T'ien-tse), Zhang Rou (Chang Jou, 張柔), and Yan Shi (Yen Shih, 嚴實) and other high ranking Chinese who served in the Jin dynasty and defected to the Mongols helped build the structure for the administration of the new state.",
+      "Chagaan (Tsagaan) and Zhang Rou jointly launched an attack on the Song dynasty ordered by Töregene Khatun."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67b94bf038b7001ab0c448",
+    "title": "Private_school",
+    "question": "How many school vouchers were issued by Sweden in 2008?",
+    "sentences": [
+      "In Sweden, pupils are free to choose a private school and the private school gets paid the same amount as municipal schools.",
+      "Over 10% of Swedish pupils were enrolled in private schools in 2008.",
+      "Sweden is internationally known for this innovative school voucher model that provides Swedish pupils with the opportunity to choose the school they prefer.",
+      "For instance, the biggest school chain, Kunskapsskolan (“The Knowledge School”), offers 30 schools and a web-based environment, has 700 employees and teaches nearly 10,000 pupils.",
+      "The Swedish system has been recommended to Barack Obama."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a838553e60761001a2eb759",
+    "title": "Ctenophora",
+    "question": "How many rows of statocysts are there?",
+    "sentences": [
+      "There are eight rows of combs that run from near the mouth to the opposite end, and are spaced evenly round the body.",
+      "The \"combs\" beat in a metachronal rhythm rather like that of a Mexican wave.",
+      "From each balancer in the statocyst a ciliary groove runs out under the dome and then splits to connect with two adjacent comb rows, and in some species runs all the way along the comb rows.",
+      "This forms a mechanical system for transmitting the beat rhythm from the combs to the balancers, via water disturbances created by the cilia."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad54b035b96ef001a10ac54",
+    "title": "Computational_complexity_theory",
+    "question": "How are complexity measures generally not defined?",
+    "sentences": [
+      "Analogous definitions can be made for space requirements.",
+      "Although time and space are the most well-known complexity resources, any complexity measure can be viewed as a computational resource.",
+      "Complexity measures are very generally defined by the Blum complexity axioms.",
+      "Other complexity measures used in complexity theory include communication complexity, circuit complexity, and decision tree complexity."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6395e668151a001a9223a4",
+    "title": "Victoria_(Australia)",
+    "question": "When was the heatwave in which Wimmera recorded its highest temperature?",
+    "sentences": [
+      "The Mallee and upper Wimmera are Victoria's warmest regions with hot winds blowing from nearby semi-deserts.",
+      "Average temperatures exceed 32 °C (90 °F) during summer and 15 °C (59 °F) in winter.",
+      "Except at cool mountain elevations, the inland monthly temperatures are 2–7 °C (4–13 °F) warmer than around Melbourne (see chart).",
+      "Victoria's highest maximum temperature since World War II, of 48.8 °C (119.8 °F) was recorded in Hopetoun on 7 February 2009, during the 2009 southeastern Australia heat wave."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad40d50604f3c001a4000ca",
+    "title": "Yuan_dynasty",
+    "question": " Who was the Uighur King of Qocho ranked below?",
+    "sentences": [
+      "When the Mongols placed the Uighurs of the Kingdom of Qocho over the Koreans at the court the Korean King objected, then the Mongol Emperor Kublai Khan rebuked the Korean King, saying that the Uighur King of Qocho was ranked higher than the Karluk Kara-Khanid ruler, who in turn was ranked higher than the Korean King, who was ranked last, because the Uighurs surrendered to the Mongols first, the Karluks surrendered after the Uighurs, and the Koreans surrendered last, and that the Uighurs surrendered peacefully without violently resisting."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a2ec98aa83784001a7d247a",
+    "title": "Black_Death",
+    "question": "How fast does septicemic kill most people left untreated?",
+    "sentences": [
+      "Other forms of plague have been implicated by modern scientists.",
+      "The modern bubonic plague has a mortality rate of 30–75% and symptoms including fever of 38–41 °C (100–106 °F), headaches, painful aching joints, nausea and vomiting, and a general feeling of malaise.",
+      "Left untreated, of those that contract the bubonic plague, 80 percent die within eight days.",
+      "Pneumonic plague has a mortality rate of 90 to 95 percent.",
+      "Symptoms include fever, cough, and blood-tinged sputum.",
+      "As the disease progresses, sputum becomes free flowing and bright red.",
+      "Septicemic plague is the least common of the three forms, with a mortality rate near 100%.",
+      "Symptoms are high fevers and purple skin patches (purpura due to disseminated intravascular coagulation).",
+      "In cases of pneumonic and particularly septicemic plague, the progress of the disease is so rapid that there would often be no time for the development of the enlarged lymph nodes that were noted as buboes."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a63835a68151a001a922330",
+    "title": "Victoria_(Australia)",
+    "question": "What document formed the Parliament of \"entrenched\" provisions?",
+    "sentences": [
+      "Victoria has a written constitution enacted in 1975, but based on the 1855 colonial constitution, passed by the United Kingdom Parliament as the Victoria Constitution Act 1855, which establishes the Parliament as the state's law-making body for matters coming under state responsibility.",
+      "The Victorian Constitution can be amended by the Parliament of Victoria, except for certain \"entrenched\" provisions that require either an absolute majority in both houses, a three-fifths majority in both houses, or the approval of the Victorian people in a referendum, depending on the provision."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad02a9777cf76001a686c61",
+    "title": "Scottish_Parliament",
+    "question": "The former speaker of Parliament is whom?",
+    "sentences": [
+      "After each election to the Scottish Parliament, at the beginning of each parliamentary session, Parliament elects one MSP to serve as Presiding Officer, the equivalent of the speaker (currently Tricia Marwick), and two MSPs to serve as deputies (currently Elaine Smith and John Scott).",
+      "The Presiding Officer and deputies are elected by a secret ballot of the 129 MSPs, which is the only secret ballot conducted in the Scottish Parliament.",
+      "Principally, the role of the Presiding Officer is to chair chamber proceedings and the Scottish Parliamentary Corporate Body.",
+      "When chairing meetings of the Parliament, the Presiding Officer and his/her deputies must be politically impartial.",
+      "During debates, the Presiding Officer (or the deputy) is assisted by the parliamentary clerks, who give advice on how to interpret the standing orders that govern the proceedings of meetings.",
+      "A vote clerk sits in front of the Presiding Officer and operates the electronic voting equipment and chamber clocks."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a820ebf31013a001a33516b",
+    "title": "Harvard_University",
+    "question": "What is the name of the bridge over the Longwood Medical and Academic area?",
+    "sentences": [
+      "The Harvard Business School and many of the university's athletics facilities, including Harvard Stadium, are located on a 358-acre (145 ha) campus opposite the Cambridge campus in Allston.",
+      "The John W.",
+      "Weeks Bridge is a pedestrian bridge over the Charles River connecting both campuses.",
+      "The Harvard Medical School, Harvard School of Dental Medicine, and the Harvard School of Public Health are located on a 21-acre (8.5 ha) campus in the Longwood Medical and Academic Area approximately 3.3 miles (5.3 km) southwest of downtown Boston and 3.3 miles (5.3 km) south of the Cambridge campus."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad401de604f3c001a3ffd2d",
+    "title": "Yuan_dynasty",
+    "question": "What religion was Shi Tianze?",
+    "sentences": [
+      "Shi Tianze was a Han Chinese who lived in the Jin dynasty.",
+      "Interethnic marriage between Han and Jurchen became common at this time.",
+      "His father was Shi Bingzhi (史秉直, Shih Ping-chih).",
+      "Shi Bingzhi was married to a Jurchen woman (surname Na-ho) and a Han Chinese woman (surname Chang); it is unknown which of them was Shi Tianze's mother.",
+      "Shi Tianze was married to two Jurchen women, a Han Chinese woman, and a Korean woman, and his son Shi Gang was born to one of his Jurchen wives.",
+      "The surnames of his Jurchen wives were Mo-nien and Na-ho; the surname of his Korean wife was Li; and the surname of his Han Chinese wife was Shi.",
+      "Shi Tianze defected to Mongol forces upon their invasion of the Jin dynasty.",
+      "His son Shi Gang married a Kerait woman; the Kerait were Mongolified Turkic people and were considered part of the \"Mongol nation\".",
+      "Shi Tianze (Shih T'ien-tse), Zhang Rou (Chang Jou, 張柔), and Yan Shi (Yen Shih, 嚴實) and other high ranking Chinese who served in the Jin dynasty and defected to the Mongols helped build the structure for the administration of the new state.",
+      "Chagaan (Tsagaan) and Zhang Rou jointly launched an attack on the Song dynasty ordered by Töregene Khatun."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67e5278476ee001a58a762",
+    "title": "Private_school",
+    "question": "How many applicants does the Groton School have each year?",
+    "sentences": [
+      "As of 2012, quality private schools in the United States charged substantial tuition, close to $40,000 annually for day schools in New York City, and nearly $50,000 for boarding schools.",
+      "However, tuition did not cover operating expenses, particularly at boarding schools.",
+      "The leading schools such as the Groton School had substantial endowments running to hundreds of millions of dollars supplemented by fundraising drives.",
+      "Boarding schools with a reputation for quality in the United States have a student body drawn from throughout the country, indeed the globe, and a list of applicants which far exceeds their capacity."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6395e668151a001a9223a3",
+    "title": "Victoria_(Australia)",
+    "question": "What is temperature does Hopetoun average in Feburary?",
+    "sentences": [
+      "The Mallee and upper Wimmera are Victoria's warmest regions with hot winds blowing from nearby semi-deserts.",
+      "Average temperatures exceed 32 °C (90 °F) during summer and 15 °C (59 °F) in winter.",
+      "Except at cool mountain elevations, the inland monthly temperatures are 2–7 °C (4–13 °F) warmer than around Melbourne (see chart).",
+      "Victoria's highest maximum temperature since World War II, of 48.8 °C (119.8 °F) was recorded in Hopetoun on 7 February 2009, during the 2009 southeastern Australia heat wave."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a820ebf31013a001a33516c",
+    "title": "Harvard_University",
+    "question": "How wide of an area does the Charles River run through?",
+    "sentences": [
+      "The Harvard Business School and many of the university's athletics facilities, including Harvard Stadium, are located on a 358-acre (145 ha) campus opposite the Cambridge campus in Allston.",
+      "The John W.",
+      "Weeks Bridge is a pedestrian bridge over the Charles River connecting both campuses.",
+      "The Harvard Medical School, Harvard School of Dental Medicine, and the Harvard School of Public Health are located on a 21-acre (8.5 ha) campus in the Longwood Medical and Academic Area approximately 3.3 miles (5.3 km) southwest of downtown Boston and 3.3 miles (5.3 km) south of the Cambridge campus."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad54b035b96ef001a10ac56",
+    "title": "Computational_complexity_theory",
+    "question": "What type of measure is communication complexity not an example of?",
+    "sentences": [
+      "Analogous definitions can be made for space requirements.",
+      "Although time and space are the most well-known complexity resources, any complexity measure can be viewed as a computational resource.",
+      "Complexity measures are very generally defined by the Blum complexity axioms.",
+      "Other complexity measures used in complexity theory include communication complexity, circuit complexity, and decision tree complexity."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6395e668151a001a9223a2",
+    "title": "Victoria_(Australia)",
+    "question": "What is the median temperature in the summer?",
+    "sentences": [
+      "The Mallee and upper Wimmera are Victoria's warmest regions with hot winds blowing from nearby semi-deserts.",
+      "Average temperatures exceed 32 °C (90 °F) during summer and 15 °C (59 °F) in winter.",
+      "Except at cool mountain elevations, the inland monthly temperatures are 2–7 °C (4–13 °F) warmer than around Melbourne (see chart).",
+      "Victoria's highest maximum temperature since World War II, of 48.8 °C (119.8 °F) was recorded in Hopetoun on 7 February 2009, during the 2009 southeastern Australia heat wave."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a820ebf31013a001a33516d",
+    "title": "Harvard_University",
+    "question": "How many miles will a person walk when they cross the John W. Weeks Bridge?",
+    "sentences": [
+      "The Harvard Business School and many of the university's athletics facilities, including Harvard Stadium, are located on a 358-acre (145 ha) campus opposite the Cambridge campus in Allston.",
+      "The John W.",
+      "Weeks Bridge is a pedestrian bridge over the Charles River connecting both campuses.",
+      "The Harvard Medical School, Harvard School of Dental Medicine, and the Harvard School of Public Health are located on a 21-acre (8.5 ha) campus in the Longwood Medical and Academic Area approximately 3.3 miles (5.3 km) southwest of downtown Boston and 3.3 miles (5.3 km) south of the Cambridge campus."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6395e668151a001a9223a1",
+    "title": "Victoria_(Australia)",
+    "question": "What is the median temperature in the winter?",
+    "sentences": [
+      "The Mallee and upper Wimmera are Victoria's warmest regions with hot winds blowing from nearby semi-deserts.",
+      "Average temperatures exceed 32 °C (90 °F) during summer and 15 °C (59 °F) in winter.",
+      "Except at cool mountain elevations, the inland monthly temperatures are 2–7 °C (4–13 °F) warmer than around Melbourne (see chart).",
+      "Victoria's highest maximum temperature since World War II, of 48.8 °C (119.8 °F) was recorded in Hopetoun on 7 February 2009, during the 2009 southeastern Australia heat wave."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a2ec98aa83784001a7d247b",
+    "title": "Black_Death",
+    "question": "How fast does pneumonic plague usually kill most people when left untreated?",
+    "sentences": [
+      "Other forms of plague have been implicated by modern scientists.",
+      "The modern bubonic plague has a mortality rate of 30–75% and symptoms including fever of 38–41 °C (100–106 °F), headaches, painful aching joints, nausea and vomiting, and a general feeling of malaise.",
+      "Left untreated, of those that contract the bubonic plague, 80 percent die within eight days.",
+      "Pneumonic plague has a mortality rate of 90 to 95 percent.",
+      "Symptoms include fever, cough, and blood-tinged sputum.",
+      "As the disease progresses, sputum becomes free flowing and bright red.",
+      "Septicemic plague is the least common of the three forms, with a mortality rate near 100%.",
+      "Symptoms are high fevers and purple skin patches (purpura due to disseminated intravascular coagulation).",
+      "In cases of pneumonic and particularly septicemic plague, the progress of the disease is so rapid that there would often be no time for the development of the enlarged lymph nodes that were noted as buboes."
+    ],
+    "accepted": []
+  }
+]

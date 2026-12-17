@@ -1,0 +1,24 @@
+{
+  "python": "3.12.16",
+  "cuda_available": false,
+  "torch_available": false,
+  "numpy_avx2_available": true,
+  "files": {
+    "v34/semantic_context.py": "3a1657f5f8c255f1b1852799baf265edeaeae60510901a82cc437fe4b70de648",
+    "v44/semantic_induction.py": "d174db9620ddb82f299b7dbf92011663e513d58ac1336dc494a8e8c5a7404c6a",
+    "v50/relational_induction.py": "a850c202881fedb98ccdd5e78a0d3148e735af4bd3d72e7291bc6bb7c22e1f59",
+    "v23/native_pmr.py": "c64cc08a462fbae9ab7a5c9ae8ddc53054871e326cb2f54fc6d33c833edd1af4",
+    "v25/persistent_pmr.py": "63728498801f5fc4143e7e3dac7070c074438247999af96ce13085a93590b999",
+    "v26/reconcile_pmr.py": "058ec930efad2cf60c22b41449a646f2d948a64409345b15d0e944e74ec81279",
+    "v14/rhea_ucm/language/grammar.py": "69f9e0680a98daeb50bd748c4bfecd907460c8396a87da1d1d1c6465ed571aa1",
+    "v14/rhea_ucm/utils/core/system_relativity.py": "398714435da71032cf28b545e03c85c88376d04638b8dad6b980f224b1f5acfb"
+  },
+  "audit_scope": "read-only original archived source; no parent modifications; no benchmark rerun",
+  "canonical_math_backend": "scalar Python math",
+  "source_data_observation": {
+    "value": 1.0,
+    "sigma": 0.05,
+    "interpretation": "structural diagnostic encoding, not linguistic confidence"
+  },
+  "admission_threshold": 0.5
+}

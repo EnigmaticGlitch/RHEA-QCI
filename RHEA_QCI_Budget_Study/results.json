@@ -1,0 +1,2594 @@
+[
+  {
+    "n": 8,
+    "seed": 0,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 108
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 108
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 108
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 108
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 89
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 89
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 89
+  },
+  {
+    "n": 8,
+    "seed": 0,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 89
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 123
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 123
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 123
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 123
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 107
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 107
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 107
+  },
+  {
+    "n": 8,
+    "seed": 1,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 107
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 92
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 92
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 92
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 92
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 88
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 88
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 88
+  },
+  {
+    "n": 8,
+    "seed": 2,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 88
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 150
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 150
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 150
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 150
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 137
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 137
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 137
+  },
+  {
+    "n": 8,
+    "seed": 3,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 137
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 129
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 129
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 129
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 129
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 128
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 128
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 128
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 128
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 115
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 115
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 115
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 115
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 112
+  },
+  {
+    "n": 8,
+    "seed": 7,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 105
+  },
+  {
+    "n": 8,
+    "seed": 7,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 105
+  },
+  {
+    "n": 8,
+    "seed": 7,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 105
+  },
+  {
+    "n": 8,
+    "seed": 7,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 105
+  },
+  {
+    "n": 8,
+    "seed": 7,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 104
+  },
+  {
+    "n": 8,
+    "seed": 7,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 104
+  },
+  {
+    "n": 8,
+    "seed": 7,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 104
+  },
+  {
+    "n": 8,
+    "seed": 7,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 104
+  },
+  {
+    "n": 8,
+    "seed": 8,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 128
+  },
+  {
+    "n": 8,
+    "seed": 8,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 128
+  },
+  {
+    "n": 8,
+    "seed": 8,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 128
+  },
+  {
+    "n": 8,
+    "seed": 8,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 128
+  },
+  {
+    "n": 8,
+    "seed": 8,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 98
+  },
+  {
+    "n": 8,
+    "seed": 8,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 98
+  },
+  {
+    "n": 8,
+    "seed": 8,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 98
+  },
+  {
+    "n": 8,
+    "seed": 8,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 98
+  },
+  {
+    "n": 8,
+    "seed": 9,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 65
+  },
+  {
+    "n": 8,
+    "seed": 9,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 65
+  },
+  {
+    "n": 8,
+    "seed": 9,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 65
+  },
+  {
+    "n": 8,
+    "seed": 9,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 65
+  },
+  {
+    "n": 8,
+    "seed": 9,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 64
+  },
+  {
+    "n": 8,
+    "seed": 9,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 64
+  },
+  {
+    "n": 8,
+    "seed": 9,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 64
+  },
+  {
+    "n": 8,
+    "seed": 9,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 64
+  },
+  {
+    "n": 8,
+    "seed": 10,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 77
+  },
+  {
+    "n": 8,
+    "seed": 10,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 77
+  },
+  {
+    "n": 8,
+    "seed": 10,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 77
+  },
+  {
+    "n": 8,
+    "seed": 10,
+    "optimal": 4,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 77
+  },
+  {
+    "n": 8,
+    "seed": 10,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 72
+  },
+  {
+    "n": 8,
+    "seed": 10,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 72
+  },
+  {
+    "n": 8,
+    "seed": 10,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 72
+  },
+  {
+    "n": 8,
+    "seed": 10,
+    "optimal": 4,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 72
+  },
+  {
+    "n": 8,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 144
+  },
+  {
+    "n": 8,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 144
+  },
+  {
+    "n": 8,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 144
+  },
+  {
+    "n": 8,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 144
+  },
+  {
+    "n": 8,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 136
+  },
+  {
+    "n": 8,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 136
+  },
+  {
+    "n": 8,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 136
+  },
+  {
+    "n": 8,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 136
+  },
+  {
+    "n": 10,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 155
+  },
+  {
+    "n": 10,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 155
+  },
+  {
+    "n": 10,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 155
+  },
+  {
+    "n": 10,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 155
+  },
+  {
+    "n": 10,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 150
+  },
+  {
+    "n": 10,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 150
+  },
+  {
+    "n": 10,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 150
+  },
+  {
+    "n": 10,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 150
+  },
+  {
+    "n": 10,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 244
+  },
+  {
+    "n": 10,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 244
+  },
+  {
+    "n": 10,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 244
+  },
+  {
+    "n": 10,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 244
+  },
+  {
+    "n": 10,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 210
+  },
+  {
+    "n": 10,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 210
+  },
+  {
+    "n": 10,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 210
+  },
+  {
+    "n": 10,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 210
+  },
+  {
+    "n": 10,
+    "seed": 2,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 210
+  },
+  {
+    "n": 10,
+    "seed": 2,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 210
+  },
+  {
+    "n": 10,
+    "seed": 2,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 210
+  },
+  {
+    "n": 10,
+    "seed": 2,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 210
+  },
+  {
+    "n": 10,
+    "seed": 2,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 201
+  },
+  {
+    "n": 10,
+    "seed": 2,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 201
+  },
+  {
+    "n": 10,
+    "seed": 2,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 201
+  },
+  {
+    "n": 10,
+    "seed": 2,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 201
+  },
+  {
+    "n": 10,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 242
+  },
+  {
+    "n": 10,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 242
+  },
+  {
+    "n": 10,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 242
+  },
+  {
+    "n": 10,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 242
+  },
+  {
+    "n": 10,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 232
+  },
+  {
+    "n": 10,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 232
+  },
+  {
+    "n": 10,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 232
+  },
+  {
+    "n": 10,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 232
+  },
+  {
+    "n": 10,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 195
+  },
+  {
+    "n": 10,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 195
+  },
+  {
+    "n": 10,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 195
+  },
+  {
+    "n": 10,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 195
+  },
+  {
+    "n": 10,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 192
+  },
+  {
+    "n": 10,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 192
+  },
+  {
+    "n": 10,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 192
+  },
+  {
+    "n": 10,
+    "seed": 4,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 192
+  },
+  {
+    "n": 10,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 223
+  },
+  {
+    "n": 10,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 223
+  },
+  {
+    "n": 10,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 223
+  },
+  {
+    "n": 10,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 223
+  },
+  {
+    "n": 10,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 190
+  },
+  {
+    "n": 10,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 190
+  },
+  {
+    "n": 10,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 190
+  },
+  {
+    "n": 10,
+    "seed": 5,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 190
+  },
+  {
+    "n": 10,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 213
+  },
+  {
+    "n": 10,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 213
+  },
+  {
+    "n": 10,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 213
+  },
+  {
+    "n": 10,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 213
+  },
+  {
+    "n": 10,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 201
+  },
+  {
+    "n": 10,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 201
+  },
+  {
+    "n": 10,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 201
+  },
+  {
+    "n": 10,
+    "seed": 6,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 201
+  },
+  {
+    "n": 10,
+    "seed": 7,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 243
+  },
+  {
+    "n": 10,
+    "seed": 7,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 243
+  },
+  {
+    "n": 10,
+    "seed": 7,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 243
+  },
+  {
+    "n": 10,
+    "seed": 7,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 243
+  },
+  {
+    "n": 10,
+    "seed": 7,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 193
+  },
+  {
+    "n": 10,
+    "seed": 7,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 193
+  },
+  {
+    "n": 10,
+    "seed": 7,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 193
+  },
+  {
+    "n": 10,
+    "seed": 7,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 193
+  },
+  {
+    "n": 10,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 242
+  },
+  {
+    "n": 10,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 242
+  },
+  {
+    "n": 10,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 242
+  },
+  {
+    "n": 10,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 242
+  },
+  {
+    "n": 10,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 211
+  },
+  {
+    "n": 10,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 211
+  },
+  {
+    "n": 10,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 211
+  },
+  {
+    "n": 10,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 211
+  },
+  {
+    "n": 10,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 225
+  },
+  {
+    "n": 10,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 225
+  },
+  {
+    "n": 10,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 225
+  },
+  {
+    "n": 10,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 225
+  },
+  {
+    "n": 10,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 191
+  },
+  {
+    "n": 10,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 191
+  },
+  {
+    "n": 10,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 191
+  },
+  {
+    "n": 10,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 191
+  },
+  {
+    "n": 10,
+    "seed": 10,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 299
+  },
+  {
+    "n": 10,
+    "seed": 10,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 299
+  },
+  {
+    "n": 10,
+    "seed": 10,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 299
+  },
+  {
+    "n": 10,
+    "seed": 10,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 299
+  },
+  {
+    "n": 10,
+    "seed": 10,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 251
+  },
+  {
+    "n": 10,
+    "seed": 10,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 251
+  },
+  {
+    "n": 10,
+    "seed": 10,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 251
+  },
+  {
+    "n": 10,
+    "seed": 10,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 251
+  },
+  {
+    "n": 10,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 304
+  },
+  {
+    "n": 10,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 304
+  },
+  {
+    "n": 10,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 304
+  },
+  {
+    "n": 10,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 304
+  },
+  {
+    "n": 10,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 261
+  },
+  {
+    "n": 10,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 261
+  },
+  {
+    "n": 10,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 261
+  },
+  {
+    "n": 10,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 261
+  },
+  {
+    "n": 12,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "budget_exhausted",
+    "cost": 324
+  },
+  {
+    "n": 12,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 611
+  },
+  {
+    "n": 12,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 611
+  },
+  {
+    "n": 12,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 611
+  },
+  {
+    "n": 12,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 367
+  },
+  {
+    "n": 12,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 367
+  },
+  {
+    "n": 12,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 367
+  },
+  {
+    "n": 12,
+    "seed": 0,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 367
+  },
+  {
+    "n": 12,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "budget_exhausted",
+    "cost": 488
+  },
+  {
+    "n": 12,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 598
+  },
+  {
+    "n": 12,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 598
+  },
+  {
+    "n": 12,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 598
+  },
+  {
+    "n": 12,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 346
+  },
+  {
+    "n": 12,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 346
+  },
+  {
+    "n": 12,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 346
+  },
+  {
+    "n": 12,
+    "seed": 1,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 346
+  },
+  {
+    "n": 12,
+    "seed": 2,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 457
+  },
+  {
+    "n": 12,
+    "seed": 2,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 457
+  },
+  {
+    "n": 12,
+    "seed": 2,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 457
+  },
+  {
+    "n": 12,
+    "seed": 2,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 457
+  },
+  {
+    "n": 12,
+    "seed": 2,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 384
+  },
+  {
+    "n": 12,
+    "seed": 2,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 384
+  },
+  {
+    "n": 12,
+    "seed": 2,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 384
+  },
+  {
+    "n": 12,
+    "seed": 2,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 384
+  },
+  {
+    "n": 12,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "budget_exhausted",
+    "cost": 370
+  },
+  {
+    "n": 12,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 469
+  },
+  {
+    "n": 12,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 469
+  },
+  {
+    "n": 12,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 469
+  },
+  {
+    "n": 12,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 323
+  },
+  {
+    "n": 12,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 323
+  },
+  {
+    "n": 12,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 323
+  },
+  {
+    "n": 12,
+    "seed": 3,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 323
+  },
+  {
+    "n": 12,
+    "seed": 4,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 403
+  },
+  {
+    "n": 12,
+    "seed": 4,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 403
+  },
+  {
+    "n": 12,
+    "seed": 4,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 403
+  },
+  {
+    "n": 12,
+    "seed": 4,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 403
+  },
+  {
+    "n": 12,
+    "seed": 4,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 373
+  },
+  {
+    "n": 12,
+    "seed": 4,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 373
+  },
+  {
+    "n": 12,
+    "seed": 4,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 373
+  },
+  {
+    "n": 12,
+    "seed": 4,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 373
+  },
+  {
+    "n": 12,
+    "seed": 5,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 336
+  },
+  {
+    "n": 12,
+    "seed": 5,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 336
+  },
+  {
+    "n": 12,
+    "seed": 5,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 336
+  },
+  {
+    "n": 12,
+    "seed": 5,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 336
+  },
+  {
+    "n": 12,
+    "seed": 5,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 314
+  },
+  {
+    "n": 12,
+    "seed": 5,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 314
+  },
+  {
+    "n": 12,
+    "seed": 5,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 314
+  },
+  {
+    "n": 12,
+    "seed": 5,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 314
+  },
+  {
+    "n": 12,
+    "seed": 6,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "budget_exhausted",
+    "cost": 533
+  },
+  {
+    "n": 12,
+    "seed": 6,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 549
+  },
+  {
+    "n": 12,
+    "seed": 6,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 549
+  },
+  {
+    "n": 12,
+    "seed": 6,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 549
+  },
+  {
+    "n": 12,
+    "seed": 6,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 398
+  },
+  {
+    "n": 12,
+    "seed": 6,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 398
+  },
+  {
+    "n": 12,
+    "seed": 6,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 398
+  },
+  {
+    "n": 12,
+    "seed": 6,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 398
+  },
+  {
+    "n": 12,
+    "seed": 7,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 359
+  },
+  {
+    "n": 12,
+    "seed": 7,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 359
+  },
+  {
+    "n": 12,
+    "seed": 7,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 359
+  },
+  {
+    "n": 12,
+    "seed": 7,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 359
+  },
+  {
+    "n": 12,
+    "seed": 7,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 352
+  },
+  {
+    "n": 12,
+    "seed": 7,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 352
+  },
+  {
+    "n": 12,
+    "seed": 7,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 352
+  },
+  {
+    "n": 12,
+    "seed": 7,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 352
+  },
+  {
+    "n": 12,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 329
+  },
+  {
+    "n": 12,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 329
+  },
+  {
+    "n": 12,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 329
+  },
+  {
+    "n": 12,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 329
+  },
+  {
+    "n": 12,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 310
+  },
+  {
+    "n": 12,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 310
+  },
+  {
+    "n": 12,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 310
+  },
+  {
+    "n": 12,
+    "seed": 8,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 310
+  },
+  {
+    "n": 12,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 338
+  },
+  {
+    "n": 12,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 338
+  },
+  {
+    "n": 12,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 338
+  },
+  {
+    "n": 12,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 338
+  },
+  {
+    "n": 12,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 292
+  },
+  {
+    "n": 12,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 292
+  },
+  {
+    "n": 12,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 292
+  },
+  {
+    "n": 12,
+    "seed": 9,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 292
+  },
+  {
+    "n": 12,
+    "seed": 10,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 386
+  },
+  {
+    "n": 12,
+    "seed": 10,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 386
+  },
+  {
+    "n": 12,
+    "seed": 10,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 386
+  },
+  {
+    "n": 12,
+    "seed": 10,
+    "optimal": 16,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 386
+  },
+  {
+    "n": 12,
+    "seed": 10,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 373
+  },
+  {
+    "n": 12,
+    "seed": 10,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 373
+  },
+  {
+    "n": 12,
+    "seed": 10,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 373
+  },
+  {
+    "n": 12,
+    "seed": 10,
+    "optimal": 16,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 373
+  },
+  {
+    "n": 12,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 64,
+    "status": "budget_exhausted",
+    "cost": 382
+  },
+  {
+    "n": 12,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 413
+  },
+  {
+    "n": 12,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 413
+  },
+  {
+    "n": 12,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 1,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 413
+  },
+  {
+    "n": 12,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 64,
+    "status": "feasible",
+    "cost": 332
+  },
+  {
+    "n": 12,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 256,
+    "status": "feasible",
+    "cost": 332
+  },
+  {
+    "n": 12,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 1024,
+    "status": "feasible",
+    "cost": 332
+  },
+  {
+    "n": 12,
+    "seed": 11,
+    "optimal": 8,
+    "multiplier": 2,
+    "limit": 4096,
+    "status": "feasible",
+    "cost": 332
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "archive": "RHEA_Native_Recursive_Relational_Induction_v0.50.zip",
+    "member": "relational_induction.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v50/relational_induction.py",
+    "sha256": "a850c202881fedb98ccdd5e78a0d3148e735af4bd3d72e7291bc6bb7c22e1f59"
+  },
+  {
+    "archive": "RHEA_Native_Contextual_Evidence_Differentiation_v0.49.zip",
+    "member": "contextual_evidence.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v49/contextual_evidence.py",
+    "sha256": "791366c613403d77894a863a16962caad2888da2f70f1d860e4e7ad7d5161577"
+  },
+  {
+    "archive": "RHEA_Native_Semantic_Investigation_v0.46.zip",
+    "member": "semantic_investigation.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v46/semantic_investigation.py",
+    "sha256": "9c9668b0b05f7278fd3b98c0c7cc1e3c4084dc647dfb6839338543880dd8197e"
+  },
+  {
+    "archive": "RHEA_Native_Recursive_Semantic_Induction_v0.44.zip",
+    "member": "semantic_induction.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v44/semantic_induction.py",
+    "sha256": "d174db9620ddb82f299b7dbf92011663e513d58ac1336dc494a8e8c5a7404c6a"
+  },
+  {
+    "archive": "RHEA_Native_Recursive_Semantic_Abstraction_v0.43.zip",
+    "member": "semantic_abstraction.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v43/semantic_abstraction.py",
+    "sha256": "ff537f1eac74c3570c07bd2ed3a8f7ef2bd4e7a5a3236eb19cd0804cd9ac36d0"
+  },
+  {
+    "archive": "RHEA_Native_Semantic_Dependency_v0.41.zip",
+    "member": "semantic_dependency.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v41/semantic_dependency.py",
+    "sha256": "131d2b7beb9db5c1aa659e54295ecc580260178a4cf903fb9af1bf59e11b8962"
+  },
+  {
+    "archive": "RHEA_Native_Semantic_Contextual_Differentiation_v0.34.zip",
+    "member": "semantic_context.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v34/semantic_context.py",
+    "sha256": "3a1657f5f8c255f1b1852799baf265edeaeae60510901a82cc437fe4b70de648"
+  },
+  {
+    "archive": "RHEA_Native_Transactional_Substrate_v0.28.zip",
+    "member": "segmented_substrate.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v28/segmented_substrate.py",
+    "sha256": "96bbbe0682c99727e74aad431ce40369ee595bccaf21896ee5472ac8a24f13c2"
+  },
+  {
+    "archive": "RHEA_Native_Context_Reconciliation_v0.26.zip",
+    "member": "reconcile_pmr.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v26/reconcile_pmr.py",
+    "sha256": "058ec930efad2cf60c22b41449a646f2d948a64409345b15d0e944e74ec81279"
+  },
+  {
+    "archive": "RHEA_Native_Persistent_PMR_v0.25.zip",
+    "member": "persistent_pmr.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v25/persistent_pmr.py",
+    "sha256": "63728498801f5fc4143e7e3dac7070c074438247999af96ce13085a93590b999"
+  },
+  {
+    "archive": "RHEA_Native_Hierarchical_PMR_v0.23.zip",
+    "member": "native_pmr.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v23/native_pmr.py",
+    "sha256": "c64cc08a462fbae9ab7a5c9ae8ddc53054871e326cb2f54fc6d33c833edd1af4"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/self_reflection.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/self_reflection.py",
+    "sha256": "2b4d5b299a522cbb489506d6d141415a51fac898ec4f4dd1ca4bfb7f38ca6586"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/trust_logic.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/trust_logic.py",
+    "sha256": "4120ad3432f1affcf7127ac4baf24a93997cc678f2a1212ec8a6bf863dc83f27"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/lorenz_sealer.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/lorenz_sealer.py",
+    "sha256": "cdb202aed8e5c15efd258dd98047469d73d845329a824f049888d38ce61631ac"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/core/recursive_memory.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/core/recursive_memory.py",
+    "sha256": "25a0d78f677c569e44c489e37df1aacc7b1c62c0f5661f486e03ca25ee41edaa"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/core/system_relativity.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/core/system_relativity.py",
+    "sha256": "398714435da71032cf28b545e03c85c88376d04638b8dad6b980f224b1f5acfb"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/core/quantum_memory_fabric.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/core/quantum_memory_fabric.py",
+    "sha256": "5eef56cf0d79502f82e92f26c8dd7c7b665640eb451bc5b423bb912ff212cad9"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/core/trust_propagation.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/core/trust_propagation.py",
+    "sha256": "6ff09f0dc27f07eabf39f24b6622d70bf376c5e63fa703028e8bd256a1b7163d"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/core/rhea_crypto_method.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/core/rhea_crypto_method.py",
+    "sha256": "50e197118af556e32bf8aca07851a0dda787a0847571e08f6635acc67eb89a4f"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/core/moniker_signatures.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/core/moniker_signatures.py",
+    "sha256": "8db35840963688e69f4faa8dc9fbbb0ffda461a39c19590eb071402baba5ffda"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/logging_setup.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/logging_setup.py",
+    "sha256": "e2bf3e30405ad07a6ae0b7cb3302377b0cd35757ef9b580cc0ee1a1b2ba9d1a8"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/adaptive_behavior_engine.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/adaptive_behavior_engine.py",
+    "sha256": "c509e74a5a5aeb419605e79e8a6186213ee9b2a598cdcda63fdcbefe59fb2b4f"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/memory_manager.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/memory_manager.py",
+    "sha256": "2b2fcbc542fcdacd73f81450b9d10fb661e7a66b7c55b4418c8f4cb38778b8f6"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/symbolic_memory_cache.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/symbolic_memory_cache.py",
+    "sha256": "4ae8e8b489b0c0db0936cbb6252e0f9b483d9543c5a547e23bf09c7927b5f2c4"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/utils/entropy_analysis.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/utils/entropy_analysis.py",
+    "sha256": "6a888dc9c06ceaf1a521a95fc54ca3f79929f71e0edf3a766bf2d7369e41a0bf"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/language/rum_grammar.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/language/rum_grammar.py",
+    "sha256": "729056719327f3db98dd72d8dfe631adabf5328d406982bb276a0df8b493d0a3"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/language/grammar.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/language/grammar.py",
+    "sha256": "69f9e0680a98daeb50bd748c4bfecd907460c8396a87da1d1d1c6465ed571aa1"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/language/rhea_interpreter.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/language/rhea_interpreter.py",
+    "sha256": "7e744629544814adf87a02f8cbb122d2838a6e08bc2f578d03844d5b43d2a8c2"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "rhea_ucm/interpreter.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/rhea_ucm/interpreter.py",
+    "sha256": "1548488c8069cccd3b94fa99ac399eeb0fd4266da998a54c066fd04bc7ec7ff2"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "audit_native.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/audit_native.py",
+    "sha256": "c48b20a31b7defd7b5115c34c02a87060c05a495cb426096bfbb0f5da9a35253"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "test_context.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/test_context.py",
+    "sha256": "04be65c959e7d5c450e994b886b853a4353f29911f6d9c0b2d173beee20d582c"
+  },
+  {
+    "archive": "RHEA_Native_Closure_v0.14.zip",
+    "member": "test_integration.py",
+    "path": "/workspace/scratch/14ee1a3a1953/audit_inspection/v14/test_integration.py",
+    "sha256": "9409e3f2ae33652f3aed8b6dbbc1088cb09a7fb0c98e7eaae73b53ff0e6c08b5"
+  }
+]

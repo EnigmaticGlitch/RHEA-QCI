@@ -1,0 +1,3356 @@
+[
+  {
+    "id": "v60-000",
+    "group": "possessive-event",
+    "expected": [
+      [
+        "1946",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1946",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 962.9792
+  },
+  {
+    "id": "v60-001",
+    "group": "fronted-time",
+    "expected": [
+      [
+        "1946",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1946",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 17.999
+  },
+  {
+    "id": "v60-002",
+    "group": "by-actor",
+    "expected": [
+      [
+        "1946",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1946",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 16.8732
+  },
+  {
+    "id": "v60-003",
+    "group": "passive-query",
+    "expected": [
+      [
+        "1946",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1946",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 12.368
+  },
+  {
+    "id": "v60-004",
+    "group": "parenthetical-alias",
+    "expected": [
+      [
+        "1946",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1946",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 18.7204
+  },
+  {
+    "id": "v60-005",
+    "group": "named-alias",
+    "expected": [
+      [
+        "1946",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1946",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 18.7618
+  },
+  {
+    "id": "v60-006",
+    "group": "wrong-actor",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 25.0316
+  },
+  {
+    "id": "v60-007",
+    "group": "wrong-patient",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 28.7693
+  },
+  {
+    "id": "v60-008",
+    "group": "no-alias",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.6822
+  },
+  {
+    "id": "v60-009",
+    "group": "negative",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.0141
+  },
+  {
+    "id": "v60-010",
+    "group": "planned",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.2649
+  },
+  {
+    "id": "v60-011",
+    "group": "ambiguous-date",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.3863
+  },
+  {
+    "id": "v60-012",
+    "group": "misdated-sibling",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AMBIGUOUS",
+    "n_propositions": 2,
+    "n_aliases": 0,
+    "ms": 16.3454
+  },
+  {
+    "id": "v60-013",
+    "group": "quoted",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 6.8938
+  },
+  {
+    "id": "v60-014",
+    "group": "hypothetical",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 7.7293
+  },
+  {
+    "id": "v60-015",
+    "group": "proposed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 8.9065
+  },
+  {
+    "id": "v60-016",
+    "group": "cancelled-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 11.8471
+  },
+  {
+    "id": "v60-017",
+    "group": "announced-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.7199
+  },
+  {
+    "id": "v60-018",
+    "group": "discussed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.63
+  },
+  {
+    "id": "v60-019",
+    "group": "funded-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.2598
+  },
+  {
+    "id": "v60-020",
+    "group": "started-not-completed",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 11.0577
+  },
+  {
+    "id": "v60-021",
+    "group": "alias-conflict",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 2,
+    "ms": 16.7484
+  },
+  {
+    "id": "v60-022",
+    "group": "date-correction",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AUTHORITY_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 15.0022
+  },
+  {
+    "id": "v60-023",
+    "group": "negation-across-clauses",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NEGATION_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 6.5231
+  },
+  {
+    "id": "v60-024",
+    "group": "presupposition",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 7.6258
+  },
+  {
+    "id": "v60-025",
+    "group": "possessive-event",
+    "expected": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1951",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 52.5044
+  },
+  {
+    "id": "v60-026",
+    "group": "fronted-time",
+    "expected": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1951",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 18.9034
+  },
+  {
+    "id": "v60-027",
+    "group": "by-actor",
+    "expected": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1951",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 19.5699
+  },
+  {
+    "id": "v60-028",
+    "group": "passive-query",
+    "expected": [
+      [
+        "1951",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1951",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 19.1847
+  },
+  {
+    "id": "v60-029",
+    "group": "parenthetical-alias",
+    "expected": [
+      [
+        "1951",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1951",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 21.3455
+  },
+  {
+    "id": "v60-030",
+    "group": "named-alias",
+    "expected": [
+      [
+        "1951",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1951",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 23.0859
+  },
+  {
+    "id": "v60-031",
+    "group": "wrong-actor",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 29.1592
+  },
+  {
+    "id": "v60-032",
+    "group": "wrong-patient",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 33.3125
+  },
+  {
+    "id": "v60-033",
+    "group": "no-alias",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 17.0828
+  },
+  {
+    "id": "v60-034",
+    "group": "negative",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.408
+  },
+  {
+    "id": "v60-035",
+    "group": "planned",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 15.1619
+  },
+  {
+    "id": "v60-036",
+    "group": "ambiguous-date",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 15.0815
+  },
+  {
+    "id": "v60-037",
+    "group": "misdated-sibling",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AMBIGUOUS",
+    "n_propositions": 2,
+    "n_aliases": 0,
+    "ms": 18.1377
+  },
+  {
+    "id": "v60-038",
+    "group": "quoted",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.4672
+  },
+  {
+    "id": "v60-039",
+    "group": "hypothetical",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 11.2793
+  },
+  {
+    "id": "v60-040",
+    "group": "proposed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 11.6734
+  },
+  {
+    "id": "v60-041",
+    "group": "cancelled-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 17.1873
+  },
+  {
+    "id": "v60-042",
+    "group": "announced-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 17.3162
+  },
+  {
+    "id": "v60-043",
+    "group": "discussed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 15.9801
+  },
+  {
+    "id": "v60-044",
+    "group": "funded-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 14.266
+  },
+  {
+    "id": "v60-045",
+    "group": "started-not-completed",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.4701
+  },
+  {
+    "id": "v60-046",
+    "group": "alias-conflict",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 2,
+    "ms": 19.2983
+  },
+  {
+    "id": "v60-047",
+    "group": "date-correction",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AUTHORITY_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 15.9558
+  },
+  {
+    "id": "v60-048",
+    "group": "negation-across-clauses",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NEGATION_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 10.3892
+  },
+  {
+    "id": "v60-049",
+    "group": "presupposition",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.0074
+  },
+  {
+    "id": "v60-050",
+    "group": "possessive-event",
+    "expected": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1932",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 40.2122
+  },
+  {
+    "id": "v60-051",
+    "group": "fronted-time",
+    "expected": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1932",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 20.2095
+  },
+  {
+    "id": "v60-052",
+    "group": "by-actor",
+    "expected": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1932",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 18.81
+  },
+  {
+    "id": "v60-053",
+    "group": "passive-query",
+    "expected": [
+      [
+        "1932",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1932",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 18.1548
+  },
+  {
+    "id": "v60-054",
+    "group": "parenthetical-alias",
+    "expected": [
+      [
+        "1932",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1932",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 23.2125
+  },
+  {
+    "id": "v60-055",
+    "group": "named-alias",
+    "expected": [
+      [
+        "1932",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1932",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 21.9835
+  },
+  {
+    "id": "v60-056",
+    "group": "wrong-actor",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 28.3459
+  },
+  {
+    "id": "v60-057",
+    "group": "wrong-patient",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 33.2466
+  },
+  {
+    "id": "v60-058",
+    "group": "no-alias",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 15.9715
+  },
+  {
+    "id": "v60-059",
+    "group": "negative",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 11.8284
+  },
+  {
+    "id": "v60-060",
+    "group": "planned",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.9649
+  },
+  {
+    "id": "v60-061",
+    "group": "ambiguous-date",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.8987
+  },
+  {
+    "id": "v60-062",
+    "group": "misdated-sibling",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AMBIGUOUS",
+    "n_propositions": 2,
+    "n_aliases": 0,
+    "ms": 18.2825
+  },
+  {
+    "id": "v60-063",
+    "group": "quoted",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.3983
+  },
+  {
+    "id": "v60-064",
+    "group": "hypothetical",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.2029
+  },
+  {
+    "id": "v60-065",
+    "group": "proposed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.8107
+  },
+  {
+    "id": "v60-066",
+    "group": "cancelled-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 14.8976
+  },
+  {
+    "id": "v60-067",
+    "group": "announced-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.1254
+  },
+  {
+    "id": "v60-068",
+    "group": "discussed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.5544
+  },
+  {
+    "id": "v60-069",
+    "group": "funded-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.9986
+  },
+  {
+    "id": "v60-070",
+    "group": "started-not-completed",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.8408
+  },
+  {
+    "id": "v60-071",
+    "group": "alias-conflict",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 2,
+    "ms": 20.1523
+  },
+  {
+    "id": "v60-072",
+    "group": "date-correction",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AUTHORITY_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 16.4417
+  },
+  {
+    "id": "v60-073",
+    "group": "negation-across-clauses",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NEGATION_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 10.4822
+  },
+  {
+    "id": "v60-074",
+    "group": "presupposition",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.5376
+  },
+  {
+    "id": "v60-075",
+    "group": "possessive-event",
+    "expected": [
+      [
+        "1980",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1980",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 34.6217
+  },
+  {
+    "id": "v60-076",
+    "group": "fronted-time",
+    "expected": [
+      [
+        "1980",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1980",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 18.9662
+  },
+  {
+    "id": "v60-077",
+    "group": "by-actor",
+    "expected": [
+      [
+        "1980",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1980",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 19.1954
+  },
+  {
+    "id": "v60-078",
+    "group": "passive-query",
+    "expected": [
+      [
+        "1980",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1980",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 17.0267
+  },
+  {
+    "id": "v60-079",
+    "group": "parenthetical-alias",
+    "expected": [
+      [
+        "1980",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1980",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 21.6931
+  },
+  {
+    "id": "v60-080",
+    "group": "named-alias",
+    "expected": [
+      [
+        "1980",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1980",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 22.7241
+  },
+  {
+    "id": "v60-081",
+    "group": "wrong-actor",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 27.9597
+  },
+  {
+    "id": "v60-082",
+    "group": "wrong-patient",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 31.7197
+  },
+  {
+    "id": "v60-083",
+    "group": "no-alias",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 16.0234
+  },
+  {
+    "id": "v60-084",
+    "group": "negative",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.4809
+  },
+  {
+    "id": "v60-085",
+    "group": "planned",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.8134
+  },
+  {
+    "id": "v60-086",
+    "group": "ambiguous-date",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.2668
+  },
+  {
+    "id": "v60-087",
+    "group": "misdated-sibling",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AMBIGUOUS",
+    "n_propositions": 2,
+    "n_aliases": 0,
+    "ms": 18.5742
+  },
+  {
+    "id": "v60-088",
+    "group": "quoted",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.1014
+  },
+  {
+    "id": "v60-089",
+    "group": "hypothetical",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 10.2262
+  },
+  {
+    "id": "v60-090",
+    "group": "proposed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.751
+  },
+  {
+    "id": "v60-091",
+    "group": "cancelled-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 15.6876
+  },
+  {
+    "id": "v60-092",
+    "group": "announced-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 141.0702
+  },
+  {
+    "id": "v60-093",
+    "group": "discussed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.3786
+  },
+  {
+    "id": "v60-094",
+    "group": "funded-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.5938
+  },
+  {
+    "id": "v60-095",
+    "group": "started-not-completed",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.687
+  },
+  {
+    "id": "v60-096",
+    "group": "alias-conflict",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 2,
+    "ms": 18.366
+  },
+  {
+    "id": "v60-097",
+    "group": "date-correction",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AUTHORITY_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 15.511
+  },
+  {
+    "id": "v60-098",
+    "group": "negation-across-clauses",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NEGATION_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 9.6211
+  },
+  {
+    "id": "v60-099",
+    "group": "presupposition",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.7456
+  },
+  {
+    "id": "v60-100",
+    "group": "possessive-event",
+    "expected": [
+      [
+        "2007",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "2007",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 33.1407
+  },
+  {
+    "id": "v60-101",
+    "group": "fronted-time",
+    "expected": [
+      [
+        "2007",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "2007",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 18.3207
+  },
+  {
+    "id": "v60-102",
+    "group": "by-actor",
+    "expected": [
+      [
+        "2007",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "2007",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 17.6221
+  },
+  {
+    "id": "v60-103",
+    "group": "passive-query",
+    "expected": [
+      [
+        "2007",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "2007",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 15.2092
+  },
+  {
+    "id": "v60-104",
+    "group": "parenthetical-alias",
+    "expected": [
+      [
+        "2007",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "2007",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 20.2739
+  },
+  {
+    "id": "v60-105",
+    "group": "named-alias",
+    "expected": [
+      [
+        "2007",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "2007",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 21.5762
+  },
+  {
+    "id": "v60-106",
+    "group": "wrong-actor",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 36.4937
+  },
+  {
+    "id": "v60-107",
+    "group": "wrong-patient",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 31.5027
+  },
+  {
+    "id": "v60-108",
+    "group": "no-alias",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 15.8119
+  },
+  {
+    "id": "v60-109",
+    "group": "negative",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.1728
+  },
+  {
+    "id": "v60-110",
+    "group": "planned",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.0726
+  },
+  {
+    "id": "v60-111",
+    "group": "ambiguous-date",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.4832
+  },
+  {
+    "id": "v60-112",
+    "group": "misdated-sibling",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AMBIGUOUS",
+    "n_propositions": 2,
+    "n_aliases": 0,
+    "ms": 18.3515
+  },
+  {
+    "id": "v60-113",
+    "group": "quoted",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.1099
+  },
+  {
+    "id": "v60-114",
+    "group": "hypothetical",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.6556
+  },
+  {
+    "id": "v60-115",
+    "group": "proposed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 11.5972
+  },
+  {
+    "id": "v60-116",
+    "group": "cancelled-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.7873
+  },
+  {
+    "id": "v60-117",
+    "group": "announced-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.9509
+  },
+  {
+    "id": "v60-118",
+    "group": "discussed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.3429
+  },
+  {
+    "id": "v60-119",
+    "group": "funded-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.6257
+  },
+  {
+    "id": "v60-120",
+    "group": "started-not-completed",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.2165
+  },
+  {
+    "id": "v60-121",
+    "group": "alias-conflict",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 2,
+    "ms": 18.8842
+  },
+  {
+    "id": "v60-122",
+    "group": "date-correction",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AUTHORITY_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 15.1762
+  },
+  {
+    "id": "v60-123",
+    "group": "negation-across-clauses",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NEGATION_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 10.4019
+  },
+  {
+    "id": "v60-124",
+    "group": "presupposition",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.9198
+  },
+  {
+    "id": "v60-125",
+    "group": "possessive-event",
+    "expected": [
+      [
+        "1883",
+        0
+      ]
+    ],
+    "parent": [
+      "1883",
+      0
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 35.8916
+  },
+  {
+    "id": "v60-126",
+    "group": "fronted-time",
+    "expected": [
+      [
+        "1883",
+        0
+      ]
+    ],
+    "parent": [
+      "1883",
+      0
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 17.8841
+  },
+  {
+    "id": "v60-127",
+    "group": "by-actor",
+    "expected": [
+      [
+        "1883",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 18.0734
+  },
+  {
+    "id": "v60-128",
+    "group": "passive-query",
+    "expected": [
+      [
+        "1883",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 14.9771
+  },
+  {
+    "id": "v60-129",
+    "group": "parenthetical-alias",
+    "expected": [
+      [
+        "1883",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1883",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 21.6718
+  },
+  {
+    "id": "v60-130",
+    "group": "named-alias",
+    "expected": [
+      [
+        "1883",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1883",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 1,
+    "ms": 21.3558
+  },
+  {
+    "id": "v60-131",
+    "group": "wrong-actor",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 27.0322
+  },
+  {
+    "id": "v60-132",
+    "group": "wrong-patient",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 31.3926
+  },
+  {
+    "id": "v60-133",
+    "group": "no-alias",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 16.6957
+  },
+  {
+    "id": "v60-134",
+    "group": "negative",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 12.2624
+  },
+  {
+    "id": "v60-135",
+    "group": "planned",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.3251
+  },
+  {
+    "id": "v60-136",
+    "group": "ambiguous-date",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 13.0717
+  },
+  {
+    "id": "v60-137",
+    "group": "misdated-sibling",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 17.8945
+  },
+  {
+    "id": "v60-138",
+    "group": "quoted",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.1367
+  },
+  {
+    "id": "v60-139",
+    "group": "hypothetical",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.7624
+  },
+  {
+    "id": "v60-140",
+    "group": "proposed-not-actual",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 11.4225
+  },
+  {
+    "id": "v60-141",
+    "group": "cancelled-not-actual",
+    "expected": [],
+    "parent": [
+      "1883",
+      0
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": false,
+    "ok": false,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 20.6955
+  },
+  {
+    "id": "v60-142",
+    "group": "announced-not-actual",
+    "expected": [],
+    "parent": [
+      "1883",
+      0
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": false,
+    "ok": false,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 18.3106
+  },
+  {
+    "id": "v60-143",
+    "group": "discussed-not-actual",
+    "expected": [],
+    "parent": [
+      "1883",
+      0
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": false,
+    "ok": false,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 19.1445
+  },
+  {
+    "id": "v60-144",
+    "group": "funded-not-actual",
+    "expected": [],
+    "parent": [
+      "1883",
+      0
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": false,
+    "ok": false,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 17.9962
+  },
+  {
+    "id": "v60-145",
+    "group": "started-not-completed",
+    "expected": [],
+    "parent": [
+      "1883",
+      0
+    ],
+    "out": [
+      "1883",
+      0
+    ],
+    "parent_ok": false,
+    "ok": false,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 17.67
+  },
+  {
+    "id": "v60-146",
+    "group": "alias-conflict",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 2,
+    "ms": 19.0306
+  },
+  {
+    "id": "v60-147",
+    "group": "date-correction",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 14.6018
+  },
+  {
+    "id": "v60-148",
+    "group": "negation-across-clauses",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "INHERITED_OR_PROTECTED",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.8383
+  },
+  {
+    "id": "v60-149",
+    "group": "presupposition",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.4721
+  },
+  {
+    "id": "v60-150",
+    "group": "cross-entity-negative",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 1,
+    "ms": 30.3311
+  },
+  {
+    "id": "v60-151",
+    "group": "context-quote",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 1,
+    "ms": 24.2499
+  },
+  {
+    "id": "v60-152",
+    "group": "relative-explicit",
+    "expected": [
+      [
+        "1946",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1946",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 16.5902
+  },
+  {
+    "id": "v60-153",
+    "group": "relative-time",
+    "expected": [
+      [
+        "July 1962",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "July 1962",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 18.6546
+  },
+  {
+    "id": "v60-154",
+    "group": "relative-intro",
+    "expected": [
+      [
+        "1946",
+        1
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "1946",
+      1
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 14.6711
+  },
+  {
+    "id": "v60-155",
+    "group": "relative-preposition",
+    "expected": [
+      [
+        "March 2007",
+        0
+      ]
+    ],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      "March 2007",
+      0
+    ],
+    "parent_ok": false,
+    "ok": true,
+    "state": "PROOF_CANDIDATE",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 15.7448
+  },
+  {
+    "id": "v60-156",
+    "group": "relative-swapped-patient",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 9.5081
+  },
+  {
+    "id": "v60-157",
+    "group": "relative-swapped-predicate",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 6.7316
+  },
+  {
+    "id": "v60-158",
+    "group": "relative-two-dates",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 6.3829
+  },
+  {
+    "id": "v60-159",
+    "group": "relative-noncompositional",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 6.1955
+  },
+  {
+    "id": "v60-160",
+    "group": "relative-ambiguous-antecedent",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 6.4861
+  },
+  {
+    "id": "v60-161",
+    "group": "relative-conditional",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 4.8818
+  },
+  {
+    "id": "v60-162",
+    "group": "relative-quoted",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 4.4068
+  },
+  {
+    "id": "v60-163",
+    "group": "relative-negative",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 4.6625
+  },
+  {
+    "id": "v60-164",
+    "group": "relative-other-date-in-sentence",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "NO_MATCH",
+    "n_propositions": 0,
+    "n_aliases": 0,
+    "ms": 6.1781
+  },
+  {
+    "id": "v60-165",
+    "group": "relative-correction",
+    "expected": [],
+    "parent": [
+      null,
+      null
+    ],
+    "out": [
+      null,
+      null
+    ],
+    "parent_ok": true,
+    "ok": true,
+    "state": "AUTHORITY_UNRESOLVED",
+    "n_propositions": 1,
+    "n_aliases": 0,
+    "ms": 6.4547
+  }
+]

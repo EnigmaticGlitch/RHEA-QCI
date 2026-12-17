@@ -1,0 +1,890 @@
+[
+  {
+    "id": "negative-active-0-entity",
+    "sentences": [
+      "Aster Civic Trust restored the east gallery in 1931."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-0-role",
+    "sentences": [
+      "Aster Civic Trust restored the east gallery in 1931."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-1-entity",
+    "sentences": [
+      "Kiva Works Council renovated the river archive in 1942."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-1-role",
+    "sentences": [
+      "Kiva Works Council renovated the river archive in 1942."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-2-entity",
+    "sentences": [
+      "Linden Research Society refurbished the stone observatory in 1953."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-2-role",
+    "sentences": [
+      "Linden Research Society refurbished the stone observatory in 1953."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-had-0-entity",
+    "sentences": [
+      "Aster Civic Trust had restored the east gallery in 1931."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-had-0-role",
+    "sentences": [
+      "Aster Civic Trust had restored the east gallery in 1931."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-had-1-entity",
+    "sentences": [
+      "Kiva Works Council had renovated the river archive in 1942."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-had-1-role",
+    "sentences": [
+      "Kiva Works Council had renovated the river archive in 1942."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-had-2-entity",
+    "sentences": [
+      "Linden Research Society had refurbished the stone observatory in 1953."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-had-2-role",
+    "sentences": [
+      "Linden Research Society had refurbished the stone observatory in 1953."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-official-0-entity",
+    "sentences": [
+      "Aster Civic Trust officially restored the east gallery in 1931."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-official-0-role",
+    "sentences": [
+      "Aster Civic Trust officially restored the east gallery in 1931."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-official-1-entity",
+    "sentences": [
+      "Kiva Works Council officially renovated the river archive in 1942."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-official-1-role",
+    "sentences": [
+      "Kiva Works Council officially renovated the river archive in 1942."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-official-2-entity",
+    "sentences": [
+      "Linden Research Society officially refurbished the stone observatory in 1953."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-official-2-role",
+    "sentences": [
+      "Linden Research Society officially refurbished the stone observatory in 1953."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-initial-0-entity",
+    "sentences": [
+      "Aster Civic Trust initially restored the east gallery in 1931."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-initial-0-role",
+    "sentences": [
+      "Aster Civic Trust initially restored the east gallery in 1931."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-initial-1-entity",
+    "sentences": [
+      "Kiva Works Council initially renovated the river archive in 1942."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-initial-1-role",
+    "sentences": [
+      "Kiva Works Council initially renovated the river archive in 1942."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-initial-2-entity",
+    "sentences": [
+      "Linden Research Society initially refurbished the stone observatory in 1953."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-initial-2-role",
+    "sentences": [
+      "Linden Research Society initially refurbished the stone observatory in 1953."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-year-0-entity",
+    "sentences": [
+      "Aster Civic Trust restored the east gallery in the year 1931."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-year-0-role",
+    "sentences": [
+      "Aster Civic Trust restored the east gallery in the year 1931."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-year-1-entity",
+    "sentences": [
+      "Kiva Works Council renovated the river archive in the year 1942."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-year-1-role",
+    "sentences": [
+      "Kiva Works Council renovated the river archive in the year 1942."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-year-2-entity",
+    "sentences": [
+      "Linden Research Society refurbished the stone observatory in the year 1953."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-year-2-role",
+    "sentences": [
+      "Linden Research Society refurbished the stone observatory in the year 1953."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-during-0-entity",
+    "sentences": [
+      "Aster Civic Trust restored the east gallery during 1931."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-during-0-role",
+    "sentences": [
+      "Aster Civic Trust restored the east gallery during 1931."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-during-1-entity",
+    "sentences": [
+      "Kiva Works Council renovated the river archive during 1942."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-during-1-role",
+    "sentences": [
+      "Kiva Works Council renovated the river archive during 1942."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-during-2-entity",
+    "sentences": [
+      "Linden Research Society refurbished the stone observatory during 1953."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-during-2-role",
+    "sentences": [
+      "Linden Research Society refurbished the stone observatory during 1953."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-in-0-entity",
+    "sentences": [
+      "In 1931, Aster Civic Trust restored the east gallery."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-in-0-role",
+    "sentences": [
+      "In 1931, Aster Civic Trust restored the east gallery."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-in-1-entity",
+    "sentences": [
+      "In 1942, Kiva Works Council renovated the river archive."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-in-1-role",
+    "sentences": [
+      "In 1942, Kiva Works Council renovated the river archive."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-in-2-entity",
+    "sentences": [
+      "In 1953, Linden Research Society refurbished the stone observatory."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-in-2-role",
+    "sentences": [
+      "In 1953, Linden Research Society refurbished the stone observatory."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-during-0-entity",
+    "sentences": [
+      "During 1931, Aster Civic Trust restored the east gallery."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-during-0-role",
+    "sentences": [
+      "During 1931, Aster Civic Trust restored the east gallery."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-during-1-entity",
+    "sentences": [
+      "During 1942, Kiva Works Council renovated the river archive."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-during-1-role",
+    "sentences": [
+      "During 1942, Kiva Works Council renovated the river archive."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-during-2-entity",
+    "sentences": [
+      "During 1953, Linden Research Society refurbished the stone observatory."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-during-2-role",
+    "sentences": [
+      "During 1953, Linden Research Society refurbished the stone observatory."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-had-0-entity",
+    "sentences": [
+      "In 1931, Aster Civic Trust had restored the east gallery."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-had-0-role",
+    "sentences": [
+      "In 1931, Aster Civic Trust had restored the east gallery."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-had-1-entity",
+    "sentences": [
+      "In 1942, Kiva Works Council had renovated the river archive."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-had-1-role",
+    "sentences": [
+      "In 1942, Kiva Works Council had renovated the river archive."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-had-2-entity",
+    "sentences": [
+      "In 1953, Linden Research Society had refurbished the stone observatory."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-had-2-role",
+    "sentences": [
+      "In 1953, Linden Research Society had refurbished the stone observatory."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-0-entity",
+    "sentences": [
+      "the east gallery was restored by Aster Civic Trust in 1931."
+    ],
+    "question": "When was the east gallery restored by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-0-role",
+    "sentences": [
+      "the east gallery was restored by Aster Civic Trust in 1931."
+    ],
+    "question": "When was Aster Civic Trust restored by the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-1-entity",
+    "sentences": [
+      "the river archive was renovated by Kiva Works Council in 1942."
+    ],
+    "question": "When was the river archive renovated by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-1-role",
+    "sentences": [
+      "the river archive was renovated by Kiva Works Council in 1942."
+    ],
+    "question": "When was Kiva Works Council renovated by the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-2-entity",
+    "sentences": [
+      "the stone observatory was refurbished by Linden Research Society in 1953."
+    ],
+    "question": "When was the stone observatory refurbished by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-2-role",
+    "sentences": [
+      "the stone observatory was refurbished by Linden Research Society in 1953."
+    ],
+    "question": "When was Linden Research Society refurbished by the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-had-0-entity",
+    "sentences": [
+      "the east gallery had been restored by Aster Civic Trust in 1931."
+    ],
+    "question": "When was the east gallery restored by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-had-0-role",
+    "sentences": [
+      "the east gallery had been restored by Aster Civic Trust in 1931."
+    ],
+    "question": "When was Aster Civic Trust restored by the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-had-1-entity",
+    "sentences": [
+      "the river archive had been renovated by Kiva Works Council in 1942."
+    ],
+    "question": "When was the river archive renovated by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-had-1-role",
+    "sentences": [
+      "the river archive had been renovated by Kiva Works Council in 1942."
+    ],
+    "question": "When was Kiva Works Council renovated by the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-had-2-entity",
+    "sentences": [
+      "the stone observatory had been refurbished by Linden Research Society in 1953."
+    ],
+    "question": "When was the stone observatory refurbished by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-had-2-role",
+    "sentences": [
+      "the stone observatory had been refurbished by Linden Research Society in 1953."
+    ],
+    "question": "When was Linden Research Society refurbished by the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-official-0-entity",
+    "sentences": [
+      "the east gallery was officially restored by Aster Civic Trust in 1931."
+    ],
+    "question": "When was the east gallery restored by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-official-0-role",
+    "sentences": [
+      "the east gallery was officially restored by Aster Civic Trust in 1931."
+    ],
+    "question": "When was Aster Civic Trust restored by the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-official-1-entity",
+    "sentences": [
+      "the river archive was officially renovated by Kiva Works Council in 1942."
+    ],
+    "question": "When was the river archive renovated by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-official-1-role",
+    "sentences": [
+      "the river archive was officially renovated by Kiva Works Council in 1942."
+    ],
+    "question": "When was Kiva Works Council renovated by the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-official-2-entity",
+    "sentences": [
+      "the stone observatory was officially refurbished by Linden Research Society in 1953."
+    ],
+    "question": "When was the stone observatory refurbished by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-official-2-role",
+    "sentences": [
+      "the stone observatory was officially refurbished by Linden Research Society in 1953."
+    ],
+    "question": "When was Linden Research Society refurbished by the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-0-entity",
+    "sentences": [
+      "the east gallery was restored in 1931."
+    ],
+    "question": "When was the unsupported depot restored?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-1-entity",
+    "sentences": [
+      "the river archive was renovated in 1942."
+    ],
+    "question": "When was the unsupported depot renovated?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-2-entity",
+    "sentences": [
+      "the stone observatory was refurbished in 1953."
+    ],
+    "question": "When was the unsupported depot refurbished?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-front-0-entity",
+    "sentences": [
+      "In 1931, the east gallery was restored."
+    ],
+    "question": "When was the unsupported depot restored?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-front-1-entity",
+    "sentences": [
+      "In 1942, the river archive was renovated."
+    ],
+    "question": "When was the unsupported depot renovated?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-front-2-entity",
+    "sentences": [
+      "In 1953, the stone observatory was refurbished."
+    ],
+    "question": "When was the unsupported depot refurbished?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-had-0-entity",
+    "sentences": [
+      "the east gallery had been restored in 1931."
+    ],
+    "question": "When was the unsupported depot restored?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-had-1-entity",
+    "sentences": [
+      "the river archive had been renovated in 1942."
+    ],
+    "question": "When was the unsupported depot renovated?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-had-2-entity",
+    "sentences": [
+      "the stone observatory had been refurbished in 1953."
+    ],
+    "question": "When was the unsupported depot refurbished?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-ultimate-0-entity",
+    "sentences": [
+      "the east gallery was ultimately restored in 1931."
+    ],
+    "question": "When was the unsupported depot restored?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-ultimate-1-entity",
+    "sentences": [
+      "the river archive was ultimately renovated in 1942."
+    ],
+    "question": "When was the unsupported depot renovated?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-ultimate-2-entity",
+    "sentences": [
+      "the stone observatory was ultimately refurbished in 1953."
+    ],
+    "question": "When was the unsupported depot refurbished?",
+    "expected": null
+  },
+  {
+    "id": "negative-intransitive-0-entity",
+    "sentences": [
+      "Aster Civic Trust arrived in 1931."
+    ],
+    "question": "When did the unsupported depot arrive?",
+    "expected": null
+  },
+  {
+    "id": "negative-intransitive-1-entity",
+    "sentences": [
+      "Kiva Works Council docked in 1942."
+    ],
+    "question": "When did the unsupported depot dock?",
+    "expected": null
+  },
+  {
+    "id": "negative-intransitive-2-entity",
+    "sentences": [
+      "Linden Research Society returned in 1953."
+    ],
+    "question": "When did the unsupported depot return?",
+    "expected": null
+  },
+  {
+    "id": "negative-intransitive-had-0-entity",
+    "sentences": [
+      "Aster Civic Trust had arrived in 1931."
+    ],
+    "question": "When did the unsupported depot arrive?",
+    "expected": null
+  },
+  {
+    "id": "negative-intransitive-had-1-entity",
+    "sentences": [
+      "Kiva Works Council had docked in 1942."
+    ],
+    "question": "When did the unsupported depot dock?",
+    "expected": null
+  },
+  {
+    "id": "negative-intransitive-had-2-entity",
+    "sentences": [
+      "Linden Research Society had returned in 1953."
+    ],
+    "question": "When did the unsupported depot return?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-on-0-entity",
+    "sentences": [
+      "Aster Civic Trust restored the east gallery on March 4, 1931."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-on-0-role",
+    "sentences": [
+      "Aster Civic Trust restored the east gallery on March 4, 1931."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-on-1-entity",
+    "sentences": [
+      "Kiva Works Council renovated the river archive on June 8, 1942."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-on-1-role",
+    "sentences": [
+      "Kiva Works Council renovated the river archive on June 8, 1942."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-on-2-entity",
+    "sentences": [
+      "Linden Research Society refurbished the stone observatory on October 12, 1953."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-active-on-2-role",
+    "sentences": [
+      "Linden Research Society refurbished the stone observatory on October 12, 1953."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-on-0-entity",
+    "sentences": [
+      "On March 4, 1931, Aster Civic Trust restored the east gallery."
+    ],
+    "question": "When did the unsupported depot restore the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-on-0-role",
+    "sentences": [
+      "On March 4, 1931, Aster Civic Trust restored the east gallery."
+    ],
+    "question": "When did the east gallery restore Aster Civic Trust?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-on-1-entity",
+    "sentences": [
+      "On June 8, 1942, Kiva Works Council renovated the river archive."
+    ],
+    "question": "When did the unsupported depot renovate the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-on-1-role",
+    "sentences": [
+      "On June 8, 1942, Kiva Works Council renovated the river archive."
+    ],
+    "question": "When did the river archive renovate Kiva Works Council?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-on-2-entity",
+    "sentences": [
+      "On October 12, 1953, Linden Research Society refurbished the stone observatory."
+    ],
+    "question": "When did the unsupported depot refurbish the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-front-on-2-role",
+    "sentences": [
+      "On October 12, 1953, Linden Research Society refurbished the stone observatory."
+    ],
+    "question": "When did the stone observatory refurbish Linden Research Society?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-on-0-entity",
+    "sentences": [
+      "the east gallery was restored by Aster Civic Trust on March 4, 1931."
+    ],
+    "question": "When was the east gallery restored by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-on-0-role",
+    "sentences": [
+      "the east gallery was restored by Aster Civic Trust on March 4, 1931."
+    ],
+    "question": "When was Aster Civic Trust restored by the east gallery?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-on-1-entity",
+    "sentences": [
+      "the river archive was renovated by Kiva Works Council on June 8, 1942."
+    ],
+    "question": "When was the river archive renovated by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-on-1-role",
+    "sentences": [
+      "the river archive was renovated by Kiva Works Council on June 8, 1942."
+    ],
+    "question": "When was Kiva Works Council renovated by the river archive?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-on-2-entity",
+    "sentences": [
+      "the stone observatory was refurbished by Linden Research Society on October 12, 1953."
+    ],
+    "question": "When was the stone observatory refurbished by the unsupported depot?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-by-on-2-role",
+    "sentences": [
+      "the stone observatory was refurbished by Linden Research Society on October 12, 1953."
+    ],
+    "question": "When was Linden Research Society refurbished by the stone observatory?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-on-0-entity",
+    "sentences": [
+      "the east gallery was restored on March 4, 1931."
+    ],
+    "question": "When was the unsupported depot restored?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-on-1-entity",
+    "sentences": [
+      "the river archive was renovated on June 8, 1942."
+    ],
+    "question": "When was the unsupported depot renovated?",
+    "expected": null
+  },
+  {
+    "id": "negative-passive-on-2-entity",
+    "sentences": [
+      "the stone observatory was refurbished on October 12, 1953."
+    ],
+    "question": "When was the unsupported depot refurbished?",
+    "expected": null
+  }
+]

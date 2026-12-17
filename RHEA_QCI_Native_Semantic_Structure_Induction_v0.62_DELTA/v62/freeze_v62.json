@@ -1,0 +1,26 @@
+{
+  "version": "0.62",
+  "utc": "2026-12-13T13:55:50.763386+00:00",
+  "selected_method": "typed",
+  "selection_reason": "264/264 constructed-development decisions and42/43 independent development audit; no new wrong emissions, better representation precision than partial/untyped alternatives",
+  "code_sha256": {
+    "typed_structure_v62.py": "e00744f932d3461d483868fc8c74aae507929e65835828d9a4121a2285b9a178",
+    "probe_v62.py": "fd553a8e3ad5b5032cedb44628fb763f241c7e076b1a0253ba771a8c198c486c",
+    "evaluate_v62.py": "ace3baca309a0c46427102ba2502169182700992102f5845b9b05be5f16b8443"
+  },
+  "ancillary_code_sha256": {
+    "cli_v62.py": "9e6f6d14cfeeeceabb3994c90391114e5998b1223429b773add649e0f5b6fcf3",
+    "model_journal_v62.py": "e9402d5c93dab291e9da42ec1c7b7e7c06a427f331f754c29a6e259206c8e26f",
+    "integrity_controller_v62.py": "368aedb7f8c2a6590bf3c12d2bc117d690ae8719cd452ce3f32a5105b768e6c3"
+  },
+  "model_sha256": "8acaf48784a341271e89f8796247542b43fee546edc12d0fd85e2cc2195e4545",
+  "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "prospective_sha256": "d67ced34881bbc2edacdbf39280c4acc704773d15ccc488ea627f6498fbeabae",
+  "training_sha256": "b19b6e5d68b77a3e1ca07bef83c447b695451daab5e38089da3f7e775f176347",
+  "negative_training_sha256": "b74a16d59956b3d1c0499ab9aa3e47f7497e7946e9d0e251f34a089fcc00ff28",
+  "development_sha256": "5ea3735d786da204c56664ca26a8f2d66294c287598dd568582744891fcdae58",
+  "audit_sha256": "5eb95cf6c197502ed9e3b67c1b86f16d1860bafce13de595c512f8cc3bf2f512",
+  "prospective_opened": false,
+  "post_holdout_tuning_permitted": false,
+  "release_gate": "No promotion without inherited regression and prospective results; failures are reported, not tuned away."
+}

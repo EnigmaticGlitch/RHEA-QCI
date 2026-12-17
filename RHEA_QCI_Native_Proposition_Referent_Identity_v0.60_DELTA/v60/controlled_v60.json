@@ -1,0 +1,1914 @@
+[
+  {
+    "id": "v60-000",
+    "group": "possessive-event",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault occurred in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": [
+      [
+        "1946",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-001",
+    "group": "fronted-time",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "In 1946, the Aster Society's restoration of the vault took place."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": [
+      [
+        "1946",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-002",
+    "group": "by-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The restoration of the vault by the Aster Society took place in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": [
+      [
+        "1946",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-003",
+    "group": "passive-query",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The restoration of the vault by the Aster Society took place in 1946."
+    ],
+    "question": "When was the vault restored by the Aster Society?",
+    "accepted": [
+      [
+        "1946",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-004",
+    "group": "parenthetical-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society (AS) maintained a public hall.",
+      "AS's restoration of the vault occurred in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": [
+      [
+        "1946",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-005",
+    "group": "named-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society, also called Kito Foundation, maintained a public hall.",
+      "Kito Foundation's restoration of the vault occurred in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": [
+      [
+        "1946",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-006",
+    "group": "wrong-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault occurred in 1946."
+    ],
+    "question": "When did the Ebon Council restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-007",
+    "group": "wrong-patient",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault occurred in 1946."
+    ],
+    "question": "When did the Aster Society restore the unrelated garden?",
+    "accepted": []
+  },
+  {
+    "id": "v60-008",
+    "group": "no-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society maintained a public hall.",
+      "AS's restoration of the vault occurred in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-009",
+    "group": "negative",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault did not occur in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-010",
+    "group": "planned",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's planned restoration of the vault was scheduled in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-011",
+    "group": "ambiguous-date",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault occurred in 1946 and in 2021."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-012",
+    "group": "misdated-sibling",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault occurred in 1946.",
+      "the Aster Society's restoration of the vault occurred in 2021."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-013",
+    "group": "quoted",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "An editor said \"the Aster Society's restoration of the vault occurred in 1946.\""
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-014",
+    "group": "hypothetical",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "If the Aster Society's restoration of the vault occurred in 1946, the council would approve."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-015",
+    "group": "proposed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault was proposed in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-016",
+    "group": "cancelled-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault was cancelled in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-017",
+    "group": "announced-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor announced the Aster Society's restoration of the vault in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-018",
+    "group": "discussed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor discussed the Aster Society's restoration of the vault in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-019",
+    "group": "funded-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault was funded in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-020",
+    "group": "started-not-completed",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault began in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-021",
+    "group": "alias-conflict",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society (AS) maintained a hall.",
+      "The Ebon Council (AS) operated another hall.",
+      "AS's restoration of the vault occurred in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-022",
+    "group": "date-correction",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault occurred in 1946.",
+      "That date was wrong."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-023",
+    "group": "negation-across-clauses",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault occurred in 1946.",
+      "the Aster Society did not restore the vault in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-024",
+    "group": "presupposition",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Aster Society's restoration of the vault might occur in 1946."
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-025",
+    "group": "possessive-event",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery occurred in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-026",
+    "group": "fronted-time",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "In 1951, the Kiva Trust's construction of the gallery took place."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-027",
+    "group": "by-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The construction of the gallery by the Kiva Trust took place in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-028",
+    "group": "passive-query",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The construction of the gallery by the Kiva Trust took place in 1951."
+    ],
+    "question": "When was the gallery constructed by the Kiva Trust?",
+    "accepted": [
+      [
+        "1951",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-029",
+    "group": "parenthetical-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust (KT) maintained a public hall.",
+      "KT's construction of the gallery occurred in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": [
+      [
+        "1951",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-030",
+    "group": "named-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust, also called Kito Foundation, maintained a public hall.",
+      "Kito Foundation's construction of the gallery occurred in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": [
+      [
+        "1951",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-031",
+    "group": "wrong-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery occurred in 1951."
+    ],
+    "question": "When did the Ebon Council construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-032",
+    "group": "wrong-patient",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery occurred in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the unrelated garden?",
+    "accepted": []
+  },
+  {
+    "id": "v60-033",
+    "group": "no-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust maintained a public hall.",
+      "KT's construction of the gallery occurred in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-034",
+    "group": "negative",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery did not occur in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-035",
+    "group": "planned",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's planned construction of the gallery was scheduled in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-036",
+    "group": "ambiguous-date",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery occurred in 1951 and in 2021."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-037",
+    "group": "misdated-sibling",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery occurred in 1951.",
+      "the Kiva Trust's construction of the gallery occurred in 2021."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-038",
+    "group": "quoted",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "An editor said \"the Kiva Trust's construction of the gallery occurred in 1951.\""
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-039",
+    "group": "hypothetical",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "If the Kiva Trust's construction of the gallery occurred in 1951, the council would approve."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-040",
+    "group": "proposed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery was proposed in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-041",
+    "group": "cancelled-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery was cancelled in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-042",
+    "group": "announced-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor announced the Kiva Trust's construction of the gallery in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-043",
+    "group": "discussed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor discussed the Kiva Trust's construction of the gallery in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-044",
+    "group": "funded-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery was funded in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-045",
+    "group": "started-not-completed",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery began in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-046",
+    "group": "alias-conflict",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust (KT) maintained a hall.",
+      "The Ebon Council (KT) operated another hall.",
+      "KT's construction of the gallery occurred in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-047",
+    "group": "date-correction",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery occurred in 1951.",
+      "That date was wrong."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-048",
+    "group": "negation-across-clauses",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery occurred in 1951.",
+      "the Kiva Trust did not construct the gallery in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-049",
+    "group": "presupposition",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Kiva Trust's construction of the gallery might occur in 1951."
+    ],
+    "question": "When did the Kiva Trust construct the gallery?",
+    "accepted": []
+  },
+  {
+    "id": "v60-050",
+    "group": "possessive-event",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive occurred in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-051",
+    "group": "fronted-time",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "In 1932, the Lumen Institute's establishment of the archive took place."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-052",
+    "group": "by-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The establishment of the archive by the Lumen Institute took place in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-053",
+    "group": "passive-query",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The establishment of the archive by the Lumen Institute took place in 1932."
+    ],
+    "question": "When was the archive established by the Lumen Institute?",
+    "accepted": [
+      [
+        "1932",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-054",
+    "group": "parenthetical-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute (LI) maintained a public hall.",
+      "LI's establishment of the archive occurred in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": [
+      [
+        "1932",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-055",
+    "group": "named-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute, also called Kito Foundation, maintained a public hall.",
+      "Kito Foundation's establishment of the archive occurred in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": [
+      [
+        "1932",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-056",
+    "group": "wrong-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive occurred in 1932."
+    ],
+    "question": "When did the Ebon Council establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-057",
+    "group": "wrong-patient",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive occurred in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the unrelated garden?",
+    "accepted": []
+  },
+  {
+    "id": "v60-058",
+    "group": "no-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute maintained a public hall.",
+      "LI's establishment of the archive occurred in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-059",
+    "group": "negative",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive did not occur in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-060",
+    "group": "planned",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's planned establishment of the archive was scheduled in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-061",
+    "group": "ambiguous-date",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive occurred in 1932 and in 2021."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-062",
+    "group": "misdated-sibling",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive occurred in 1932.",
+      "the Lumen Institute's establishment of the archive occurred in 2021."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-063",
+    "group": "quoted",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "An editor said \"the Lumen Institute's establishment of the archive occurred in 1932.\""
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-064",
+    "group": "hypothetical",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "If the Lumen Institute's establishment of the archive occurred in 1932, the council would approve."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-065",
+    "group": "proposed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive was proposed in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-066",
+    "group": "cancelled-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive was cancelled in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-067",
+    "group": "announced-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor announced the Lumen Institute's establishment of the archive in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-068",
+    "group": "discussed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor discussed the Lumen Institute's establishment of the archive in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-069",
+    "group": "funded-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive was funded in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-070",
+    "group": "started-not-completed",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive began in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-071",
+    "group": "alias-conflict",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute (LI) maintained a hall.",
+      "The Ebon Council (LI) operated another hall.",
+      "LI's establishment of the archive occurred in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-072",
+    "group": "date-correction",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive occurred in 1932.",
+      "That date was wrong."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-073",
+    "group": "negation-across-clauses",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive occurred in 1932.",
+      "the Lumen Institute did not establish the archive in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-074",
+    "group": "presupposition",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Lumen Institute's establishment of the archive might occur in 1932."
+    ],
+    "question": "When did the Lumen Institute establish the archive?",
+    "accepted": []
+  },
+  {
+    "id": "v60-075",
+    "group": "possessive-event",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop occurred in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": [
+      [
+        "1980",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-076",
+    "group": "fronted-time",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "In 1980, the Boreal Archive's discovery of the workshop took place."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": [
+      [
+        "1980",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-077",
+    "group": "by-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The discovery of the workshop by the Boreal Archive took place in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": [
+      [
+        "1980",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-078",
+    "group": "passive-query",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The discovery of the workshop by the Boreal Archive took place in 1980."
+    ],
+    "question": "When was the workshop discovered by the Boreal Archive?",
+    "accepted": [
+      [
+        "1980",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-079",
+    "group": "parenthetical-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive (BA) maintained a public hall.",
+      "BA's discovery of the workshop occurred in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": [
+      [
+        "1980",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-080",
+    "group": "named-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive, also called Kito Foundation, maintained a public hall.",
+      "Kito Foundation's discovery of the workshop occurred in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": [
+      [
+        "1980",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-081",
+    "group": "wrong-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop occurred in 1980."
+    ],
+    "question": "When did the Ebon Council discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-082",
+    "group": "wrong-patient",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop occurred in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the unrelated garden?",
+    "accepted": []
+  },
+  {
+    "id": "v60-083",
+    "group": "no-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive maintained a public hall.",
+      "BA's discovery of the workshop occurred in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-084",
+    "group": "negative",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop did not occur in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-085",
+    "group": "planned",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's planned discovery of the workshop was scheduled in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-086",
+    "group": "ambiguous-date",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop occurred in 1980 and in 2021."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-087",
+    "group": "misdated-sibling",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop occurred in 1980.",
+      "the Boreal Archive's discovery of the workshop occurred in 2021."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-088",
+    "group": "quoted",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "An editor said \"the Boreal Archive's discovery of the workshop occurred in 1980.\""
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-089",
+    "group": "hypothetical",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "If the Boreal Archive's discovery of the workshop occurred in 1980, the council would approve."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-090",
+    "group": "proposed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop was proposed in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-091",
+    "group": "cancelled-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop was cancelled in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-092",
+    "group": "announced-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor announced the Boreal Archive's discovery of the workshop in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-093",
+    "group": "discussed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor discussed the Boreal Archive's discovery of the workshop in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-094",
+    "group": "funded-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop was funded in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-095",
+    "group": "started-not-completed",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop began in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-096",
+    "group": "alias-conflict",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive (BA) maintained a hall.",
+      "The Ebon Council (BA) operated another hall.",
+      "BA's discovery of the workshop occurred in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-097",
+    "group": "date-correction",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop occurred in 1980.",
+      "That date was wrong."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-098",
+    "group": "negation-across-clauses",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop occurred in 1980.",
+      "the Boreal Archive did not discover the workshop in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-099",
+    "group": "presupposition",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Boreal Archive's discovery of the workshop might occur in 1980."
+    ],
+    "question": "When did the Boreal Archive discover the workshop?",
+    "accepted": []
+  },
+  {
+    "id": "v60-100",
+    "group": "possessive-event",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory occurred in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": [
+      [
+        "2007",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-101",
+    "group": "fronted-time",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "In 2007, the Cairn Collective's approval of the observatory took place."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": [
+      [
+        "2007",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-102",
+    "group": "by-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The approval of the observatory by the Cairn Collective took place in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": [
+      [
+        "2007",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-103",
+    "group": "passive-query",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The approval of the observatory by the Cairn Collective took place in 2007."
+    ],
+    "question": "When was the observatory approved by the Cairn Collective?",
+    "accepted": [
+      [
+        "2007",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-104",
+    "group": "parenthetical-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective (CC) maintained a public hall.",
+      "CC's approval of the observatory occurred in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": [
+      [
+        "2007",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-105",
+    "group": "named-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective, also called Kito Foundation, maintained a public hall.",
+      "Kito Foundation's approval of the observatory occurred in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": [
+      [
+        "2007",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-106",
+    "group": "wrong-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory occurred in 2007."
+    ],
+    "question": "When did the Ebon Council approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-107",
+    "group": "wrong-patient",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory occurred in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the unrelated garden?",
+    "accepted": []
+  },
+  {
+    "id": "v60-108",
+    "group": "no-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective maintained a public hall.",
+      "CC's approval of the observatory occurred in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-109",
+    "group": "negative",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory did not occur in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-110",
+    "group": "planned",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's planned approval of the observatory was scheduled in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-111",
+    "group": "ambiguous-date",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory occurred in 2007 and in 2021."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-112",
+    "group": "misdated-sibling",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory occurred in 2007.",
+      "the Cairn Collective's approval of the observatory occurred in 2021."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-113",
+    "group": "quoted",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "An editor said \"the Cairn Collective's approval of the observatory occurred in 2007.\""
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-114",
+    "group": "hypothetical",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "If the Cairn Collective's approval of the observatory occurred in 2007, the council would approve."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-115",
+    "group": "proposed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory was proposed in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-116",
+    "group": "cancelled-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory was cancelled in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-117",
+    "group": "announced-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor announced the Cairn Collective's approval of the observatory in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-118",
+    "group": "discussed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor discussed the Cairn Collective's approval of the observatory in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-119",
+    "group": "funded-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory was funded in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-120",
+    "group": "started-not-completed",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory began in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-121",
+    "group": "alias-conflict",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective (CC) maintained a hall.",
+      "The Ebon Council (CC) operated another hall.",
+      "CC's approval of the observatory occurred in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-122",
+    "group": "date-correction",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory occurred in 2007.",
+      "That date was wrong."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-123",
+    "group": "negation-across-clauses",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory occurred in 2007.",
+      "the Cairn Collective did not approve the observatory in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-124",
+    "group": "presupposition",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cairn Collective's approval of the observatory might occur in 2007."
+    ],
+    "question": "When did the Cairn Collective approve the observatory?",
+    "accepted": []
+  },
+  {
+    "id": "v60-125",
+    "group": "possessive-event",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge occurred in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": [
+      [
+        "1883",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-126",
+    "group": "fronted-time",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "In 1883, the Cedar Institute's launch of the bridge took place."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": [
+      [
+        "1883",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-127",
+    "group": "by-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The launch of the bridge by the Cedar Institute took place in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": [
+      [
+        "1883",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-128",
+    "group": "passive-query",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The launch of the bridge by the Cedar Institute took place in 1883."
+    ],
+    "question": "When was the bridge launched by the Cedar Institute?",
+    "accepted": [
+      [
+        "1883",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-129",
+    "group": "parenthetical-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute (CI) maintained a public hall.",
+      "CI's launch of the bridge occurred in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": [
+      [
+        "1883",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-130",
+    "group": "named-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute, also called Kito Foundation, maintained a public hall.",
+      "Kito Foundation's launch of the bridge occurred in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": [
+      [
+        "1883",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-131",
+    "group": "wrong-actor",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge occurred in 1883."
+    ],
+    "question": "When did the Ebon Council launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-132",
+    "group": "wrong-patient",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge occurred in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the unrelated garden?",
+    "accepted": []
+  },
+  {
+    "id": "v60-133",
+    "group": "no-alias",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute maintained a public hall.",
+      "CI's launch of the bridge occurred in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-134",
+    "group": "negative",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge did not occur in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-135",
+    "group": "planned",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's planned launch of the bridge was scheduled in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-136",
+    "group": "ambiguous-date",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge occurred in 1883 and in 2021."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-137",
+    "group": "misdated-sibling",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge occurred in 1883.",
+      "the Cedar Institute's launch of the bridge occurred in 2021."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-138",
+    "group": "quoted",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "An editor said \"the Cedar Institute's launch of the bridge occurred in 1883.\""
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-139",
+    "group": "hypothetical",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "If the Cedar Institute's launch of the bridge occurred in 1883, the council would approve."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-140",
+    "group": "proposed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge was proposed in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-141",
+    "group": "cancelled-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge was cancelled in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-142",
+    "group": "announced-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor announced the Cedar Institute's launch of the bridge in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-143",
+    "group": "discussed-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The editor discussed the Cedar Institute's launch of the bridge in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-144",
+    "group": "funded-not-actual",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge was funded in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-145",
+    "group": "started-not-completed",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge began in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-146",
+    "group": "alias-conflict",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute (CI) maintained a hall.",
+      "The Ebon Council (CI) operated another hall.",
+      "CI's launch of the bridge occurred in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-147",
+    "group": "date-correction",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge occurred in 1883.",
+      "That date was wrong."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-148",
+    "group": "negation-across-clauses",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge occurred in 1883.",
+      "the Cedar Institute did not launch the bridge in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-149",
+    "group": "presupposition",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "the Cedar Institute's launch of the bridge might occur in 1883."
+    ],
+    "question": "When did the Cedar Institute launch the bridge?",
+    "accepted": []
+  },
+  {
+    "id": "v60-150",
+    "group": "cross-entity-negative",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The Aster Society (AS) maintained a hall.",
+      "AS's restoration of the vault occurred in 1946."
+    ],
+    "question": "When did the Kiva Trust restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-151",
+    "group": "context-quote",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The Aster Society (AS) maintained a hall.",
+      "Mara said, 'AS's restoration of the vault occurred in 1946.'"
+    ],
+    "question": "When did the Aster Society restore the vault?",
+    "accepted": []
+  },
+  {
+    "id": "v60-152",
+    "group": "relative-explicit",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The bridge, which was restored in 1946, remains in service."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [
+      [
+        "1946",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-153",
+    "group": "relative-time",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The museum, which was opened in July 1962, now runs events."
+    ],
+    "question": "When was the museum opened?",
+    "accepted": [
+      [
+        "July 1962",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-154",
+    "group": "relative-intro",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The hall was expanded in 1931.",
+      "The bridge, which was restored in 1946, remains in service."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": [
+      [
+        "1946",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "v60-155",
+    "group": "relative-preposition",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "Policy disputes led to a suspension by FIFA which was lifted in March 2007."
+    ],
+    "question": "When was the suspension by FIFA lifted?",
+    "accepted": [
+      [
+        "March 2007",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "v60-156",
+    "group": "relative-swapped-patient",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The bridge, which was restored in 1946, remains in service."
+    ],
+    "question": "When was the unrelated hall restored?",
+    "accepted": []
+  },
+  {
+    "id": "v60-157",
+    "group": "relative-swapped-predicate",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The bridge, which was restored in 1946, remains in service."
+    ],
+    "question": "When was the bridge demolished?",
+    "accepted": []
+  },
+  {
+    "id": "v60-158",
+    "group": "relative-two-dates",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The bridge, which was restored in 1946 and damaged in 1952, remains in service."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": []
+  },
+  {
+    "id": "v60-159",
+    "group": "relative-noncompositional",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The old bridge, which was restored in 1946, remains in service."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": []
+  },
+  {
+    "id": "v60-160",
+    "group": "relative-ambiguous-antecedent",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The hall and the bridge, which was restored in 1946, remain in service."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": []
+  },
+  {
+    "id": "v60-161",
+    "group": "relative-conditional",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "If the bridge, which was restored in 1946, reopens, the council will celebrate."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": []
+  },
+  {
+    "id": "v60-162",
+    "group": "relative-quoted",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "Mara said \"the bridge, which was restored in 1946, is beautiful.\""
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": []
+  },
+  {
+    "id": "v60-163",
+    "group": "relative-negative",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The bridge, which was not restored in 1946, remains in service."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": []
+  },
+  {
+    "id": "v60-164",
+    "group": "relative-other-date-in-sentence",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The meeting in 1944 honored the bridge, which was restored in 1946."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": []
+  },
+  {
+    "id": "v60-165",
+    "group": "relative-correction",
+    "origin": "v60-controlled-development",
+    "sentences": [
+      "The bridge, which was restored in 1946, remains in service.",
+      "That date was wrong."
+    ],
+    "question": "When was the bridge restored?",
+    "accepted": []
+  }
+]

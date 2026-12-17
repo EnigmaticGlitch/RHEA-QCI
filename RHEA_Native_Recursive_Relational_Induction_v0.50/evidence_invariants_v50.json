@@ -1,0 +1,19 @@
+{
+  "controls": true,
+  "prompt_controls": true,
+  "inherited_correct_retained": true,
+  "inherited_unsupported": true,
+  "recovery": true,
+  "exact": true,
+  "reversible": true,
+  "rejected_owner": true,
+  "rejected_value": true,
+  "quoted_visibility": true,
+  "opaque_visibility": true,
+  "revocation": true,
+  "duplicate": true,
+  "nested": true,
+  "historical": true,
+  "qualifiers": true,
+  "no_errors": true
+}

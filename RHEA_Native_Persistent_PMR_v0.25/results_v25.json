@@ -1,0 +1,218 @@
+{
+  "checks": [
+    {
+      "name": "cycle denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unauthorized edge",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual native scoped components present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native memory operation committed on protected bus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "left authenticated propagation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "repeated propagation no native state change",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "shared roots counted once; new suffix appended",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "persistent interpreter identity retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "right state unchanged by parent propagation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PMR transport leaves native component scoped aggregate and authority unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "multi-level authenticated propagation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "parent exact native replay parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grand exact native replay parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native internal PMR still computes when locked",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "locked PMR export denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unlocked but stale PMR export denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "explicit recalculation after unlock permits export",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native reseal reduces authority",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "low-trust PMR export denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "trust recovery alone does not authorize stale PMR",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native gradual recovery plus recomputation permits export",
+      "passed": true,
+      "detail": {
+        "gain_calls": 8,
+        "trust": 0.5
+      }
+    },
+    {
+      "name": "authority changes do not alter downstream evidence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late root refused without rewriting native history",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late refusal preserved state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new suffix propagated to parent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late hierarchy delivery rejected before transport",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "late hierarchy rejection preserves receiver and bus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unacknowledged conclusion cannot update target",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unacknowledged transport leaves receiver unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "acknowledged retry applies missing suffix",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "shared dependency refused",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cross-quantity root denied",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "overflowing native transition rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "failed native transition rolled back",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "legacy global bus untouched",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "direct conclusion injection denied",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "authenticated_receipts": 36,
+  "bus_commits": 10,
+  "native_conclusion_commits": 9,
+  "parent": {
+    "psi": 0.5596962499991243,
+    "phi": 0.27984812499956213,
+    "delta": 0.5596962499991243,
+    "trust": 0.5,
+    "entropy": 0.5596962499991243,
+    "mu": 0.4333333333333333,
+    "sigma": 0.012909944487358055,
+    "pmr": 0.7020786066386961,
+    "pmr_count": 3,
+    "evidence_count": 14,
+    "mode": "open",
+    "seal": "sealed"
+  },
+  "grand": {
+    "psi": 0.5596962499991243,
+    "phi": 0.6845071407646967,
+    "delta": 0.24962178153114478,
+    "trust": 0.87,
+    "entropy": 0.24962178153114478,
+    "mu": 0.4333333333333333,
+    "sigma": 0.012909944487358055,
+    "pmr": 1.0164643465439624,
+    "pmr_count": 14,
+    "evidence_count": 14,
+    "mode": "open",
+    "seal": "unsealed"
+  }
+}

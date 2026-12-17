@@ -1,0 +1,37 @@
+{
+  "mode": "frozen_holdout",
+  "start": 0,
+  "stop": 37,
+  "code_sha256": "b332f7fc3e1cbee423bacf29cd22bafa160814c022569d9b30a9d95a77c79153",
+  "adapter_sha256": "5ee26f2edf473fba14823210c4f13aa95ee39924f04fea8c97041de6a927a6b6",
+  "parent_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "receipts": 37,
+  "total": 37,
+  "correct_before": 13,
+  "correct_after": 13,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "mean_ms": 45.259,
+  "median_ms": 15.8141,
+  "p95_ms": 59.7718,
+  "peak_rss_kib": 1069508,
+  "families": {
+    "constructed-role-swap-negative-v60": {
+      "total": 12,
+      "correct_before": 12,
+      "correct_after": 12,
+      "gained": 0,
+      "lost": 0
+    },
+    "unseen-squad-temporal-positive-v60": {
+      "total": 25,
+      "correct_before": 1,
+      "correct_after": 1,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}

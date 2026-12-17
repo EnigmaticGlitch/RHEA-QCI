@@ -1,0 +1,17 @@
+{
+  "version": "0.66-experimental",
+  "inherited_rows": 5688,
+  "inherited_correct": 4608,
+  "answer_citation_changes": 0,
+  "lost_correct": 0,
+  "new_wrong_emissions": 0,
+  "authenticated_row_receipts": 5688,
+  "authenticated_segment_journal_entries": 14,
+  "max_observed_worker_rss_mib": 1062.78,
+  "mean_inference_ms": 18.6027,
+  "median_inference_ms": 9.7002,
+  "model_authenticated": true,
+  "model_tamper_rejected": true,
+  "row_tamper_and_wrong_context_rejected": true,
+  "status": "PASS"
+}

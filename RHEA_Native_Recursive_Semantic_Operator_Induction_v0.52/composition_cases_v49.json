@@ -1,0 +1,2554 @@
+[
+  [
+    "paraphrase",
+    "0-paraphrase",
+    [
+      "Mara Venn established Lumen Museum in 1987."
+    ],
+    "When did Mara Venn found Lumen Museum?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "passive",
+    "0-passive",
+    [
+      "Lumen Museum was established by Mara Venn in 1987."
+    ],
+    "Who founded Lumen Museum?",
+    "Mara Venn",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    "0-object",
+    [
+      "Mara Venn constructed Lumen Museum in 1987."
+    ],
+    "What did Mara Venn build?",
+    "Lumen Museum",
+    [
+      0
+    ]
+  ],
+  [
+    "role-swap",
+    "0-role-swap",
+    [
+      "Lumen Museum was established by Mara Venn in 1987."
+    ],
+    "When did Lumen Museum found Mara Venn?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    "0-appositive",
+    [
+      "Mara Venn, a historian, established Lumen Museum in 1987."
+    ],
+    "When did Mara Venn found Lumen Museum?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "relative",
+    "0-relative",
+    [
+      "Mara Venn established Lumen Museum, which is situated in Orin City."
+    ],
+    "Where is Lumen Museum located?",
+    "Orin City",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    "0-join",
+    [
+      "Mara Venn established Lumen Museum.",
+      "Lumen Museum is situated in Orin City."
+    ],
+    "Where is the Museum that Mara Venn founded?",
+    "Orin City",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-actor",
+    "0-join-wrong-actor",
+    [
+      "Mara Venn established Lumen Museum.",
+      "Lumen Museum is situated in Orin City."
+    ],
+    "Where is the Museum that Niko Pell founded?",
+    null,
+    null
+  ],
+  [
+    "join-missing",
+    "0-join-missing",
+    [
+      "Mara Venn established Lumen Museum."
+    ],
+    "Where is the Museum that Mara Venn founded?",
+    null,
+    null
+  ],
+  [
+    "join-contradiction",
+    "0-join-contradiction",
+    [
+      "Mara Venn established Lumen Museum.",
+      "Lumen Museum is situated in Orin City.",
+      "Lumen Museum is located in Niko Pell."
+    ],
+    "Where is the Museum that Mara Venn founded?",
+    null,
+    null
+  ],
+  [
+    "bounded-pronoun",
+    "0-bounded-pronoun",
+    [
+      "Lumen Museum opened in 1987.",
+      "It closed in 1997."
+    ],
+    "When did Lumen Museum close?",
+    "1997",
+    [
+      1
+    ]
+  ],
+  [
+    "ambiguous-pronoun",
+    "0-ambiguous-pronoun",
+    [
+      "Mara Venn opened Lumen Museum in 1987.",
+      "It closed in 1997."
+    ],
+    "When did Lumen Museum close?",
+    null,
+    null
+  ],
+  [
+    "modality",
+    "0-modality",
+    [
+      "Mara Venn planned to found Lumen Museum in 1987."
+    ],
+    "When did Mara Venn found Lumen Museum?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    "0-negative",
+    [
+      "Mara Venn established Lumen Museum in 1987.",
+      "Mara Venn did not found Lumen Museum in 1987."
+    ],
+    "When did Mara Venn found Lumen Museum?",
+    null,
+    null
+  ],
+  [
+    "complementary",
+    "0-complementary",
+    [
+      "Mara Venn established Lumen Museum in 1987.",
+      "Niko Pell visited Lumen Museum in 1988."
+    ],
+    "Who founded Lumen Museum?",
+    "Mara Venn",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-scope",
+    "0-nested-scope",
+    [
+      "Niko Pell said “Mara Venn established Lumen Museum in 1987.”"
+    ],
+    "According to Niko Pell, who founded Lumen Museum?",
+    "Mara Venn",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    "0-scope-leak",
+    [
+      "Niko Pell said “Mara Venn established Lumen Museum in 1987.”"
+    ],
+    "Who founded Lumen Museum?",
+    null,
+    null
+  ],
+  [
+    "fronted-date",
+    "0-fronted-date",
+    [
+      "In 1987, Mara Venn constructed Lumen Museum."
+    ],
+    "When did Mara Venn build Lumen Museum?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-agentless",
+    "0-passive-agentless",
+    [
+      "Lumen Museum was constructed in 1987."
+    ],
+    "When was Lumen Museum built?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "nonunique-year",
+    "0-nonunique-year",
+    [
+      "Lumen Museum was constructed in 1987–1989."
+    ],
+    "In what year was Lumen Museum built?",
+    null,
+    null
+  ],
+  [
+    "first-event",
+    "0-first-event",
+    [
+      "Lumen Museum was first opened in 1987."
+    ],
+    "In what year was Lumen Museum first opened?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "first-not-asserted",
+    "0-first-not-asserted",
+    [
+      "Lumen Museum was opened in 1987."
+    ],
+    "In what year was Lumen Museum first opened?",
+    null,
+    null
+  ],
+  [
+    "quantity",
+    "0-quantity",
+    [
+      "Lumen Museum consists of three rooms: one hall and two offices."
+    ],
+    "How many rooms does Lumen Museum have?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-wrong-unit",
+    "0-quantity-wrong-unit",
+    [
+      "Lumen Museum contains three rooms."
+    ],
+    "How many offices does Lumen Museum have?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    "0-quantity-conflict",
+    [
+      "Lumen Museum contains three rooms.",
+      "Lumen Museum contains four rooms."
+    ],
+    "How many rooms does Lumen Museum have?",
+    null,
+    null
+  ],
+  [
+    "quantity-relative",
+    "0-quantity-relative",
+    [
+      "Lumen Museum consist of three rooms, each surrounded by walls."
+    ],
+    "How many rooms comprise Lumen Museum?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-date-agent-list",
+    "0-passive-date-agent-list",
+    [
+      "Lumen Museum was constructed at the complex in 1987 by Mara Venn and Niko Pell."
+    ],
+    "When was Lumen Museum built?",
+    "1987",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-no-invented-agent",
+    "0-passive-no-invented-agent",
+    [
+      "Lumen Museum was constructed at the complex in 1987 by Mara Venn and Niko Pell."
+    ],
+    "Who built Lumen Museum?",
+    null,
+    null
+  ],
+  [
+    "paraphrase",
+    "1-paraphrase",
+    [
+      "Ivo Renn established Cedar Observatory in 1994."
+    ],
+    "When did Ivo Renn found Cedar Observatory?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "passive",
+    "1-passive",
+    [
+      "Cedar Observatory was established by Ivo Renn in 1994."
+    ],
+    "Who founded Cedar Observatory?",
+    "Ivo Renn",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    "1-object",
+    [
+      "Ivo Renn constructed Cedar Observatory in 1994."
+    ],
+    "What did Ivo Renn build?",
+    "Cedar Observatory",
+    [
+      0
+    ]
+  ],
+  [
+    "role-swap",
+    "1-role-swap",
+    [
+      "Cedar Observatory was established by Ivo Renn in 1994."
+    ],
+    "When did Cedar Observatory found Ivo Renn?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    "1-appositive",
+    [
+      "Ivo Renn, a historian, established Cedar Observatory in 1994."
+    ],
+    "When did Ivo Renn found Cedar Observatory?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "relative",
+    "1-relative",
+    [
+      "Ivo Renn established Cedar Observatory, which is situated in Pavo City."
+    ],
+    "Where is Cedar Observatory located?",
+    "Pavo City",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    "1-join",
+    [
+      "Ivo Renn established Cedar Observatory.",
+      "Cedar Observatory is situated in Pavo City."
+    ],
+    "Where is the Observatory that Ivo Renn founded?",
+    "Pavo City",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-actor",
+    "1-join-wrong-actor",
+    [
+      "Ivo Renn established Cedar Observatory.",
+      "Cedar Observatory is situated in Pavo City."
+    ],
+    "Where is the Observatory that Lina Doss founded?",
+    null,
+    null
+  ],
+  [
+    "join-missing",
+    "1-join-missing",
+    [
+      "Ivo Renn established Cedar Observatory."
+    ],
+    "Where is the Observatory that Ivo Renn founded?",
+    null,
+    null
+  ],
+  [
+    "join-contradiction",
+    "1-join-contradiction",
+    [
+      "Ivo Renn established Cedar Observatory.",
+      "Cedar Observatory is situated in Pavo City.",
+      "Cedar Observatory is located in Lina Doss."
+    ],
+    "Where is the Observatory that Ivo Renn founded?",
+    null,
+    null
+  ],
+  [
+    "bounded-pronoun",
+    "1-bounded-pronoun",
+    [
+      "Cedar Observatory opened in 1994.",
+      "It closed in 2004."
+    ],
+    "When did Cedar Observatory close?",
+    "2004",
+    [
+      1
+    ]
+  ],
+  [
+    "ambiguous-pronoun",
+    "1-ambiguous-pronoun",
+    [
+      "Ivo Renn opened Cedar Observatory in 1994.",
+      "It closed in 2004."
+    ],
+    "When did Cedar Observatory close?",
+    null,
+    null
+  ],
+  [
+    "modality",
+    "1-modality",
+    [
+      "Ivo Renn planned to found Cedar Observatory in 1994."
+    ],
+    "When did Ivo Renn found Cedar Observatory?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    "1-negative",
+    [
+      "Ivo Renn established Cedar Observatory in 1994.",
+      "Ivo Renn did not found Cedar Observatory in 1994."
+    ],
+    "When did Ivo Renn found Cedar Observatory?",
+    null,
+    null
+  ],
+  [
+    "complementary",
+    "1-complementary",
+    [
+      "Ivo Renn established Cedar Observatory in 1994.",
+      "Lina Doss visited Cedar Observatory in 1995."
+    ],
+    "Who founded Cedar Observatory?",
+    "Ivo Renn",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-scope",
+    "1-nested-scope",
+    [
+      "Lina Doss said “Ivo Renn established Cedar Observatory in 1994.”"
+    ],
+    "According to Lina Doss, who founded Cedar Observatory?",
+    "Ivo Renn",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    "1-scope-leak",
+    [
+      "Lina Doss said “Ivo Renn established Cedar Observatory in 1994.”"
+    ],
+    "Who founded Cedar Observatory?",
+    null,
+    null
+  ],
+  [
+    "fronted-date",
+    "1-fronted-date",
+    [
+      "In 1994, Ivo Renn constructed Cedar Observatory."
+    ],
+    "When did Ivo Renn build Cedar Observatory?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-agentless",
+    "1-passive-agentless",
+    [
+      "Cedar Observatory was constructed in 1994."
+    ],
+    "When was Cedar Observatory built?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "nonunique-year",
+    "1-nonunique-year",
+    [
+      "Cedar Observatory was constructed in 1994–1996."
+    ],
+    "In what year was Cedar Observatory built?",
+    null,
+    null
+  ],
+  [
+    "first-event",
+    "1-first-event",
+    [
+      "Cedar Observatory was first opened in 1994."
+    ],
+    "In what year was Cedar Observatory first opened?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "first-not-asserted",
+    "1-first-not-asserted",
+    [
+      "Cedar Observatory was opened in 1994."
+    ],
+    "In what year was Cedar Observatory first opened?",
+    null,
+    null
+  ],
+  [
+    "quantity",
+    "1-quantity",
+    [
+      "Cedar Observatory consists of three rooms: one hall and two offices."
+    ],
+    "How many rooms does Cedar Observatory have?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-wrong-unit",
+    "1-quantity-wrong-unit",
+    [
+      "Cedar Observatory contains three rooms."
+    ],
+    "How many offices does Cedar Observatory have?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    "1-quantity-conflict",
+    [
+      "Cedar Observatory contains three rooms.",
+      "Cedar Observatory contains four rooms."
+    ],
+    "How many rooms does Cedar Observatory have?",
+    null,
+    null
+  ],
+  [
+    "quantity-relative",
+    "1-quantity-relative",
+    [
+      "Cedar Observatory consist of three rooms, each surrounded by walls."
+    ],
+    "How many rooms comprise Cedar Observatory?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-date-agent-list",
+    "1-passive-date-agent-list",
+    [
+      "Cedar Observatory was constructed at the complex in 1994 by Ivo Renn and Lina Doss."
+    ],
+    "When was Cedar Observatory built?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-no-invented-agent",
+    "1-passive-no-invented-agent",
+    [
+      "Cedar Observatory was constructed at the complex in 1994 by Ivo Renn and Lina Doss."
+    ],
+    "Who built Cedar Observatory?",
+    null,
+    null
+  ],
+  [
+    "paraphrase",
+    "2-paraphrase",
+    [
+      "Tala Wen established Amber Archive in 2003."
+    ],
+    "When did Tala Wen found Amber Archive?",
+    "2003",
+    [
+      0
+    ]
+  ],
+  [
+    "passive",
+    "2-passive",
+    [
+      "Amber Archive was established by Tala Wen in 2003."
+    ],
+    "Who founded Amber Archive?",
+    "Tala Wen",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    "2-object",
+    [
+      "Tala Wen constructed Amber Archive in 2003."
+    ],
+    "What did Tala Wen build?",
+    "Amber Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "role-swap",
+    "2-role-swap",
+    [
+      "Amber Archive was established by Tala Wen in 2003."
+    ],
+    "When did Amber Archive found Tala Wen?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    "2-appositive",
+    [
+      "Tala Wen, a historian, established Amber Archive in 2003."
+    ],
+    "When did Tala Wen found Amber Archive?",
+    "2003",
+    [
+      0
+    ]
+  ],
+  [
+    "relative",
+    "2-relative",
+    [
+      "Tala Wen established Amber Archive, which is situated in Neris City."
+    ],
+    "Where is Amber Archive located?",
+    "Neris City",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    "2-join",
+    [
+      "Tala Wen established Amber Archive.",
+      "Amber Archive is situated in Neris City."
+    ],
+    "Where is the Archive that Tala Wen founded?",
+    "Neris City",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-actor",
+    "2-join-wrong-actor",
+    [
+      "Tala Wen established Amber Archive.",
+      "Amber Archive is situated in Neris City."
+    ],
+    "Where is the Archive that Soren Ull founded?",
+    null,
+    null
+  ],
+  [
+    "join-missing",
+    "2-join-missing",
+    [
+      "Tala Wen established Amber Archive."
+    ],
+    "Where is the Archive that Tala Wen founded?",
+    null,
+    null
+  ],
+  [
+    "join-contradiction",
+    "2-join-contradiction",
+    [
+      "Tala Wen established Amber Archive.",
+      "Amber Archive is situated in Neris City.",
+      "Amber Archive is located in Soren Ull."
+    ],
+    "Where is the Archive that Tala Wen founded?",
+    null,
+    null
+  ],
+  [
+    "bounded-pronoun",
+    "2-bounded-pronoun",
+    [
+      "Amber Archive opened in 2003.",
+      "It closed in 2013."
+    ],
+    "When did Amber Archive close?",
+    "2013",
+    [
+      1
+    ]
+  ],
+  [
+    "ambiguous-pronoun",
+    "2-ambiguous-pronoun",
+    [
+      "Tala Wen opened Amber Archive in 2003.",
+      "It closed in 2013."
+    ],
+    "When did Amber Archive close?",
+    null,
+    null
+  ],
+  [
+    "modality",
+    "2-modality",
+    [
+      "Tala Wen planned to found Amber Archive in 2003."
+    ],
+    "When did Tala Wen found Amber Archive?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    "2-negative",
+    [
+      "Tala Wen established Amber Archive in 2003.",
+      "Tala Wen did not found Amber Archive in 2003."
+    ],
+    "When did Tala Wen found Amber Archive?",
+    null,
+    null
+  ],
+  [
+    "complementary",
+    "2-complementary",
+    [
+      "Tala Wen established Amber Archive in 2003.",
+      "Soren Ull visited Amber Archive in 2004."
+    ],
+    "Who founded Amber Archive?",
+    "Tala Wen",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-scope",
+    "2-nested-scope",
+    [
+      "Soren Ull said “Tala Wen established Amber Archive in 2003.”"
+    ],
+    "According to Soren Ull, who founded Amber Archive?",
+    "Tala Wen",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    "2-scope-leak",
+    [
+      "Soren Ull said “Tala Wen established Amber Archive in 2003.”"
+    ],
+    "Who founded Amber Archive?",
+    null,
+    null
+  ],
+  [
+    "fronted-date",
+    "2-fronted-date",
+    [
+      "In 2003, Tala Wen constructed Amber Archive."
+    ],
+    "When did Tala Wen build Amber Archive?",
+    "2003",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-agentless",
+    "2-passive-agentless",
+    [
+      "Amber Archive was constructed in 2003."
+    ],
+    "When was Amber Archive built?",
+    "2003",
+    [
+      0
+    ]
+  ],
+  [
+    "nonunique-year",
+    "2-nonunique-year",
+    [
+      "Amber Archive was constructed in 2003–2005."
+    ],
+    "In what year was Amber Archive built?",
+    null,
+    null
+  ],
+  [
+    "first-event",
+    "2-first-event",
+    [
+      "Amber Archive was first opened in 2003."
+    ],
+    "In what year was Amber Archive first opened?",
+    "2003",
+    [
+      0
+    ]
+  ],
+  [
+    "first-not-asserted",
+    "2-first-not-asserted",
+    [
+      "Amber Archive was opened in 2003."
+    ],
+    "In what year was Amber Archive first opened?",
+    null,
+    null
+  ],
+  [
+    "quantity",
+    "2-quantity",
+    [
+      "Amber Archive consists of three rooms: one hall and two offices."
+    ],
+    "How many rooms does Amber Archive have?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-wrong-unit",
+    "2-quantity-wrong-unit",
+    [
+      "Amber Archive contains three rooms."
+    ],
+    "How many offices does Amber Archive have?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    "2-quantity-conflict",
+    [
+      "Amber Archive contains three rooms.",
+      "Amber Archive contains four rooms."
+    ],
+    "How many rooms does Amber Archive have?",
+    null,
+    null
+  ],
+  [
+    "quantity-relative",
+    "2-quantity-relative",
+    [
+      "Amber Archive consist of three rooms, each surrounded by walls."
+    ],
+    "How many rooms comprise Amber Archive?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-date-agent-list",
+    "2-passive-date-agent-list",
+    [
+      "Amber Archive was constructed at the complex in 2003 by Tala Wen and Soren Ull."
+    ],
+    "When was Amber Archive built?",
+    "2003",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-no-invented-agent",
+    "2-passive-no-invented-agent",
+    [
+      "Amber Archive was constructed at the complex in 2003 by Tala Wen and Soren Ull."
+    ],
+    "Who built Amber Archive?",
+    null,
+    null
+  ],
+  [
+    "paraphrase",
+    "3-paraphrase",
+    [
+      "Oren Vale established Quartz Library in 2011."
+    ],
+    "When did Oren Vale found Quartz Library?",
+    "2011",
+    [
+      0
+    ]
+  ],
+  [
+    "passive",
+    "3-passive",
+    [
+      "Quartz Library was established by Oren Vale in 2011."
+    ],
+    "Who founded Quartz Library?",
+    "Oren Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    "3-object",
+    [
+      "Oren Vale constructed Quartz Library in 2011."
+    ],
+    "What did Oren Vale build?",
+    "Quartz Library",
+    [
+      0
+    ]
+  ],
+  [
+    "role-swap",
+    "3-role-swap",
+    [
+      "Quartz Library was established by Oren Vale in 2011."
+    ],
+    "When did Quartz Library found Oren Vale?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    "3-appositive",
+    [
+      "Oren Vale, a historian, established Quartz Library in 2011."
+    ],
+    "When did Oren Vale found Quartz Library?",
+    "2011",
+    [
+      0
+    ]
+  ],
+  [
+    "relative",
+    "3-relative",
+    [
+      "Oren Vale established Quartz Library, which is situated in Ily City."
+    ],
+    "Where is Quartz Library located?",
+    "Ily City",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    "3-join",
+    [
+      "Oren Vale established Quartz Library.",
+      "Quartz Library is situated in Ily City."
+    ],
+    "Where is the Library that Oren Vale founded?",
+    "Ily City",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-actor",
+    "3-join-wrong-actor",
+    [
+      "Oren Vale established Quartz Library.",
+      "Quartz Library is situated in Ily City."
+    ],
+    "Where is the Library that Kira Fenn founded?",
+    null,
+    null
+  ],
+  [
+    "join-missing",
+    "3-join-missing",
+    [
+      "Oren Vale established Quartz Library."
+    ],
+    "Where is the Library that Oren Vale founded?",
+    null,
+    null
+  ],
+  [
+    "join-contradiction",
+    "3-join-contradiction",
+    [
+      "Oren Vale established Quartz Library.",
+      "Quartz Library is situated in Ily City.",
+      "Quartz Library is located in Kira Fenn."
+    ],
+    "Where is the Library that Oren Vale founded?",
+    null,
+    null
+  ],
+  [
+    "bounded-pronoun",
+    "3-bounded-pronoun",
+    [
+      "Quartz Library opened in 2011.",
+      "It closed in 2021."
+    ],
+    "When did Quartz Library close?",
+    "2021",
+    [
+      1
+    ]
+  ],
+  [
+    "ambiguous-pronoun",
+    "3-ambiguous-pronoun",
+    [
+      "Oren Vale opened Quartz Library in 2011.",
+      "It closed in 2021."
+    ],
+    "When did Quartz Library close?",
+    null,
+    null
+  ],
+  [
+    "modality",
+    "3-modality",
+    [
+      "Oren Vale planned to found Quartz Library in 2011."
+    ],
+    "When did Oren Vale found Quartz Library?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    "3-negative",
+    [
+      "Oren Vale established Quartz Library in 2011.",
+      "Oren Vale did not found Quartz Library in 2011."
+    ],
+    "When did Oren Vale found Quartz Library?",
+    null,
+    null
+  ],
+  [
+    "complementary",
+    "3-complementary",
+    [
+      "Oren Vale established Quartz Library in 2011.",
+      "Kira Fenn visited Quartz Library in 2012."
+    ],
+    "Who founded Quartz Library?",
+    "Oren Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-scope",
+    "3-nested-scope",
+    [
+      "Kira Fenn said “Oren Vale established Quartz Library in 2011.”"
+    ],
+    "According to Kira Fenn, who founded Quartz Library?",
+    "Oren Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    "3-scope-leak",
+    [
+      "Kira Fenn said “Oren Vale established Quartz Library in 2011.”"
+    ],
+    "Who founded Quartz Library?",
+    null,
+    null
+  ],
+  [
+    "fronted-date",
+    "3-fronted-date",
+    [
+      "In 2011, Oren Vale constructed Quartz Library."
+    ],
+    "When did Oren Vale build Quartz Library?",
+    "2011",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-agentless",
+    "3-passive-agentless",
+    [
+      "Quartz Library was constructed in 2011."
+    ],
+    "When was Quartz Library built?",
+    "2011",
+    [
+      0
+    ]
+  ],
+  [
+    "nonunique-year",
+    "3-nonunique-year",
+    [
+      "Quartz Library was constructed in 2011–2013."
+    ],
+    "In what year was Quartz Library built?",
+    null,
+    null
+  ],
+  [
+    "first-event",
+    "3-first-event",
+    [
+      "Quartz Library was first opened in 2011."
+    ],
+    "In what year was Quartz Library first opened?",
+    "2011",
+    [
+      0
+    ]
+  ],
+  [
+    "first-not-asserted",
+    "3-first-not-asserted",
+    [
+      "Quartz Library was opened in 2011."
+    ],
+    "In what year was Quartz Library first opened?",
+    null,
+    null
+  ],
+  [
+    "quantity",
+    "3-quantity",
+    [
+      "Quartz Library consists of three rooms: one hall and two offices."
+    ],
+    "How many rooms does Quartz Library have?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-wrong-unit",
+    "3-quantity-wrong-unit",
+    [
+      "Quartz Library contains three rooms."
+    ],
+    "How many offices does Quartz Library have?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    "3-quantity-conflict",
+    [
+      "Quartz Library contains three rooms.",
+      "Quartz Library contains four rooms."
+    ],
+    "How many rooms does Quartz Library have?",
+    null,
+    null
+  ],
+  [
+    "quantity-relative",
+    "3-quantity-relative",
+    [
+      "Quartz Library consist of three rooms, each surrounded by walls."
+    ],
+    "How many rooms comprise Quartz Library?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-date-agent-list",
+    "3-passive-date-agent-list",
+    [
+      "Quartz Library was constructed at the complex in 2011 by Oren Vale and Kira Fenn."
+    ],
+    "When was Quartz Library built?",
+    "2011",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-no-invented-agent",
+    "3-passive-no-invented-agent",
+    [
+      "Quartz Library was constructed at the complex in 2011 by Oren Vale and Kira Fenn."
+    ],
+    "Who built Quartz Library?",
+    null,
+    null
+  ],
+  [
+    "paraphrase",
+    "4-paraphrase",
+    [
+      "Rina Bell established Maple Gallery in 1982."
+    ],
+    "When did Rina Bell found Maple Gallery?",
+    "1982",
+    [
+      0
+    ]
+  ],
+  [
+    "passive",
+    "4-passive",
+    [
+      "Maple Gallery was established by Rina Bell in 1982."
+    ],
+    "Who founded Maple Gallery?",
+    "Rina Bell",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    "4-object",
+    [
+      "Rina Bell constructed Maple Gallery in 1982."
+    ],
+    "What did Rina Bell build?",
+    "Maple Gallery",
+    [
+      0
+    ]
+  ],
+  [
+    "role-swap",
+    "4-role-swap",
+    [
+      "Maple Gallery was established by Rina Bell in 1982."
+    ],
+    "When did Maple Gallery found Rina Bell?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    "4-appositive",
+    [
+      "Rina Bell, a historian, established Maple Gallery in 1982."
+    ],
+    "When did Rina Bell found Maple Gallery?",
+    "1982",
+    [
+      0
+    ]
+  ],
+  [
+    "relative",
+    "4-relative",
+    [
+      "Rina Bell established Maple Gallery, which is situated in Daro City."
+    ],
+    "Where is Maple Gallery located?",
+    "Daro City",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    "4-join",
+    [
+      "Rina Bell established Maple Gallery.",
+      "Maple Gallery is situated in Daro City."
+    ],
+    "Where is the Gallery that Rina Bell founded?",
+    "Daro City",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-actor",
+    "4-join-wrong-actor",
+    [
+      "Rina Bell established Maple Gallery.",
+      "Maple Gallery is situated in Daro City."
+    ],
+    "Where is the Gallery that Theo Linn founded?",
+    null,
+    null
+  ],
+  [
+    "join-missing",
+    "4-join-missing",
+    [
+      "Rina Bell established Maple Gallery."
+    ],
+    "Where is the Gallery that Rina Bell founded?",
+    null,
+    null
+  ],
+  [
+    "join-contradiction",
+    "4-join-contradiction",
+    [
+      "Rina Bell established Maple Gallery.",
+      "Maple Gallery is situated in Daro City.",
+      "Maple Gallery is located in Theo Linn."
+    ],
+    "Where is the Gallery that Rina Bell founded?",
+    null,
+    null
+  ],
+  [
+    "bounded-pronoun",
+    "4-bounded-pronoun",
+    [
+      "Maple Gallery opened in 1982.",
+      "It closed in 1992."
+    ],
+    "When did Maple Gallery close?",
+    "1992",
+    [
+      1
+    ]
+  ],
+  [
+    "ambiguous-pronoun",
+    "4-ambiguous-pronoun",
+    [
+      "Rina Bell opened Maple Gallery in 1982.",
+      "It closed in 1992."
+    ],
+    "When did Maple Gallery close?",
+    null,
+    null
+  ],
+  [
+    "modality",
+    "4-modality",
+    [
+      "Rina Bell planned to found Maple Gallery in 1982."
+    ],
+    "When did Rina Bell found Maple Gallery?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    "4-negative",
+    [
+      "Rina Bell established Maple Gallery in 1982.",
+      "Rina Bell did not found Maple Gallery in 1982."
+    ],
+    "When did Rina Bell found Maple Gallery?",
+    null,
+    null
+  ],
+  [
+    "complementary",
+    "4-complementary",
+    [
+      "Rina Bell established Maple Gallery in 1982.",
+      "Theo Linn visited Maple Gallery in 1983."
+    ],
+    "Who founded Maple Gallery?",
+    "Rina Bell",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-scope",
+    "4-nested-scope",
+    [
+      "Theo Linn said “Rina Bell established Maple Gallery in 1982.”"
+    ],
+    "According to Theo Linn, who founded Maple Gallery?",
+    "Rina Bell",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    "4-scope-leak",
+    [
+      "Theo Linn said “Rina Bell established Maple Gallery in 1982.”"
+    ],
+    "Who founded Maple Gallery?",
+    null,
+    null
+  ],
+  [
+    "fronted-date",
+    "4-fronted-date",
+    [
+      "In 1982, Rina Bell constructed Maple Gallery."
+    ],
+    "When did Rina Bell build Maple Gallery?",
+    "1982",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-agentless",
+    "4-passive-agentless",
+    [
+      "Maple Gallery was constructed in 1982."
+    ],
+    "When was Maple Gallery built?",
+    "1982",
+    [
+      0
+    ]
+  ],
+  [
+    "nonunique-year",
+    "4-nonunique-year",
+    [
+      "Maple Gallery was constructed in 1982–1984."
+    ],
+    "In what year was Maple Gallery built?",
+    null,
+    null
+  ],
+  [
+    "first-event",
+    "4-first-event",
+    [
+      "Maple Gallery was first opened in 1982."
+    ],
+    "In what year was Maple Gallery first opened?",
+    "1982",
+    [
+      0
+    ]
+  ],
+  [
+    "first-not-asserted",
+    "4-first-not-asserted",
+    [
+      "Maple Gallery was opened in 1982."
+    ],
+    "In what year was Maple Gallery first opened?",
+    null,
+    null
+  ],
+  [
+    "quantity",
+    "4-quantity",
+    [
+      "Maple Gallery consists of three rooms: one hall and two offices."
+    ],
+    "How many rooms does Maple Gallery have?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-wrong-unit",
+    "4-quantity-wrong-unit",
+    [
+      "Maple Gallery contains three rooms."
+    ],
+    "How many offices does Maple Gallery have?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    "4-quantity-conflict",
+    [
+      "Maple Gallery contains three rooms.",
+      "Maple Gallery contains four rooms."
+    ],
+    "How many rooms does Maple Gallery have?",
+    null,
+    null
+  ],
+  [
+    "quantity-relative",
+    "4-quantity-relative",
+    [
+      "Maple Gallery consist of three rooms, each surrounded by walls."
+    ],
+    "How many rooms comprise Maple Gallery?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-date-agent-list",
+    "4-passive-date-agent-list",
+    [
+      "Maple Gallery was constructed at the complex in 1982 by Rina Bell and Theo Linn."
+    ],
+    "When was Maple Gallery built?",
+    "1982",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-no-invented-agent",
+    "4-passive-no-invented-agent",
+    [
+      "Maple Gallery was constructed at the complex in 1982 by Rina Bell and Theo Linn."
+    ],
+    "Who built Maple Gallery?",
+    null,
+    null
+  ],
+  [
+    "paraphrase",
+    "5-paraphrase",
+    [
+      "Juno Moss established Silver Institute in 2018."
+    ],
+    "When did Juno Moss found Silver Institute?",
+    "2018",
+    [
+      0
+    ]
+  ],
+  [
+    "passive",
+    "5-passive",
+    [
+      "Silver Institute was established by Juno Moss in 2018."
+    ],
+    "Who founded Silver Institute?",
+    "Juno Moss",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    "5-object",
+    [
+      "Juno Moss constructed Silver Institute in 2018."
+    ],
+    "What did Juno Moss build?",
+    "Silver Institute",
+    [
+      0
+    ]
+  ],
+  [
+    "role-swap",
+    "5-role-swap",
+    [
+      "Silver Institute was established by Juno Moss in 2018."
+    ],
+    "When did Silver Institute found Juno Moss?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    "5-appositive",
+    [
+      "Juno Moss, a historian, established Silver Institute in 2018."
+    ],
+    "When did Juno Moss found Silver Institute?",
+    "2018",
+    [
+      0
+    ]
+  ],
+  [
+    "relative",
+    "5-relative",
+    [
+      "Juno Moss established Silver Institute, which is situated in Vela City."
+    ],
+    "Where is Silver Institute located?",
+    "Vela City",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    "5-join",
+    [
+      "Juno Moss established Silver Institute.",
+      "Silver Institute is situated in Vela City."
+    ],
+    "Where is the Institute that Juno Moss founded?",
+    "Vela City",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-actor",
+    "5-join-wrong-actor",
+    [
+      "Juno Moss established Silver Institute.",
+      "Silver Institute is situated in Vela City."
+    ],
+    "Where is the Institute that Nadia Firth founded?",
+    null,
+    null
+  ],
+  [
+    "join-missing",
+    "5-join-missing",
+    [
+      "Juno Moss established Silver Institute."
+    ],
+    "Where is the Institute that Juno Moss founded?",
+    null,
+    null
+  ],
+  [
+    "join-contradiction",
+    "5-join-contradiction",
+    [
+      "Juno Moss established Silver Institute.",
+      "Silver Institute is situated in Vela City.",
+      "Silver Institute is located in Nadia Firth."
+    ],
+    "Where is the Institute that Juno Moss founded?",
+    null,
+    null
+  ],
+  [
+    "bounded-pronoun",
+    "5-bounded-pronoun",
+    [
+      "Silver Institute opened in 2018.",
+      "It closed in 2028."
+    ],
+    "When did Silver Institute close?",
+    "2028",
+    [
+      1
+    ]
+  ],
+  [
+    "ambiguous-pronoun",
+    "5-ambiguous-pronoun",
+    [
+      "Juno Moss opened Silver Institute in 2018.",
+      "It closed in 2028."
+    ],
+    "When did Silver Institute close?",
+    null,
+    null
+  ],
+  [
+    "modality",
+    "5-modality",
+    [
+      "Juno Moss planned to found Silver Institute in 2018."
+    ],
+    "When did Juno Moss found Silver Institute?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    "5-negative",
+    [
+      "Juno Moss established Silver Institute in 2018.",
+      "Juno Moss did not found Silver Institute in 2018."
+    ],
+    "When did Juno Moss found Silver Institute?",
+    null,
+    null
+  ],
+  [
+    "complementary",
+    "5-complementary",
+    [
+      "Juno Moss established Silver Institute in 2018.",
+      "Nadia Firth visited Silver Institute in 2019."
+    ],
+    "Who founded Silver Institute?",
+    "Juno Moss",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-scope",
+    "5-nested-scope",
+    [
+      "Nadia Firth said “Juno Moss established Silver Institute in 2018.”"
+    ],
+    "According to Nadia Firth, who founded Silver Institute?",
+    "Juno Moss",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    "5-scope-leak",
+    [
+      "Nadia Firth said “Juno Moss established Silver Institute in 2018.”"
+    ],
+    "Who founded Silver Institute?",
+    null,
+    null
+  ],
+  [
+    "fronted-date",
+    "5-fronted-date",
+    [
+      "In 2018, Juno Moss constructed Silver Institute."
+    ],
+    "When did Juno Moss build Silver Institute?",
+    "2018",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-agentless",
+    "5-passive-agentless",
+    [
+      "Silver Institute was constructed in 2018."
+    ],
+    "When was Silver Institute built?",
+    "2018",
+    [
+      0
+    ]
+  ],
+  [
+    "nonunique-year",
+    "5-nonunique-year",
+    [
+      "Silver Institute was constructed in 2018–2020."
+    ],
+    "In what year was Silver Institute built?",
+    null,
+    null
+  ],
+  [
+    "first-event",
+    "5-first-event",
+    [
+      "Silver Institute was first opened in 2018."
+    ],
+    "In what year was Silver Institute first opened?",
+    "2018",
+    [
+      0
+    ]
+  ],
+  [
+    "first-not-asserted",
+    "5-first-not-asserted",
+    [
+      "Silver Institute was opened in 2018."
+    ],
+    "In what year was Silver Institute first opened?",
+    null,
+    null
+  ],
+  [
+    "quantity",
+    "5-quantity",
+    [
+      "Silver Institute consists of three rooms: one hall and two offices."
+    ],
+    "How many rooms does Silver Institute have?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-wrong-unit",
+    "5-quantity-wrong-unit",
+    [
+      "Silver Institute contains three rooms."
+    ],
+    "How many offices does Silver Institute have?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    "5-quantity-conflict",
+    [
+      "Silver Institute contains three rooms.",
+      "Silver Institute contains four rooms."
+    ],
+    "How many rooms does Silver Institute have?",
+    null,
+    null
+  ],
+  [
+    "quantity-relative",
+    "5-quantity-relative",
+    [
+      "Silver Institute consist of three rooms, each surrounded by walls."
+    ],
+    "How many rooms comprise Silver Institute?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-date-agent-list",
+    "5-passive-date-agent-list",
+    [
+      "Silver Institute was constructed at the complex in 2018 by Juno Moss and Nadia Firth."
+    ],
+    "When was Silver Institute built?",
+    "2018",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-no-invented-agent",
+    "5-passive-no-invented-agent",
+    [
+      "Silver Institute was constructed at the complex in 2018 by Juno Moss and Nadia Firth."
+    ],
+    "Who built Silver Institute?",
+    null,
+    null
+  ],
+  [
+    "paraphrase",
+    "6-paraphrase",
+    [
+      "Pia Knox established Coral Museum in 2009."
+    ],
+    "When did Pia Knox found Coral Museum?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "passive",
+    "6-passive",
+    [
+      "Coral Museum was established by Pia Knox in 2009."
+    ],
+    "Who founded Coral Museum?",
+    "Pia Knox",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    "6-object",
+    [
+      "Pia Knox constructed Coral Museum in 2009."
+    ],
+    "What did Pia Knox build?",
+    "Coral Museum",
+    [
+      0
+    ]
+  ],
+  [
+    "role-swap",
+    "6-role-swap",
+    [
+      "Coral Museum was established by Pia Knox in 2009."
+    ],
+    "When did Coral Museum found Pia Knox?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    "6-appositive",
+    [
+      "Pia Knox, a historian, established Coral Museum in 2009."
+    ],
+    "When did Pia Knox found Coral Museum?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "relative",
+    "6-relative",
+    [
+      "Pia Knox established Coral Museum, which is situated in Leto City."
+    ],
+    "Where is Coral Museum located?",
+    "Leto City",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    "6-join",
+    [
+      "Pia Knox established Coral Museum.",
+      "Coral Museum is situated in Leto City."
+    ],
+    "Where is the Museum that Pia Knox founded?",
+    "Leto City",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-actor",
+    "6-join-wrong-actor",
+    [
+      "Pia Knox established Coral Museum.",
+      "Coral Museum is situated in Leto City."
+    ],
+    "Where is the Museum that Evan Dar founded?",
+    null,
+    null
+  ],
+  [
+    "join-missing",
+    "6-join-missing",
+    [
+      "Pia Knox established Coral Museum."
+    ],
+    "Where is the Museum that Pia Knox founded?",
+    null,
+    null
+  ],
+  [
+    "join-contradiction",
+    "6-join-contradiction",
+    [
+      "Pia Knox established Coral Museum.",
+      "Coral Museum is situated in Leto City.",
+      "Coral Museum is located in Evan Dar."
+    ],
+    "Where is the Museum that Pia Knox founded?",
+    null,
+    null
+  ],
+  [
+    "bounded-pronoun",
+    "6-bounded-pronoun",
+    [
+      "Coral Museum opened in 2009.",
+      "It closed in 2019."
+    ],
+    "When did Coral Museum close?",
+    "2019",
+    [
+      1
+    ]
+  ],
+  [
+    "ambiguous-pronoun",
+    "6-ambiguous-pronoun",
+    [
+      "Pia Knox opened Coral Museum in 2009.",
+      "It closed in 2019."
+    ],
+    "When did Coral Museum close?",
+    null,
+    null
+  ],
+  [
+    "modality",
+    "6-modality",
+    [
+      "Pia Knox planned to found Coral Museum in 2009."
+    ],
+    "When did Pia Knox found Coral Museum?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    "6-negative",
+    [
+      "Pia Knox established Coral Museum in 2009.",
+      "Pia Knox did not found Coral Museum in 2009."
+    ],
+    "When did Pia Knox found Coral Museum?",
+    null,
+    null
+  ],
+  [
+    "complementary",
+    "6-complementary",
+    [
+      "Pia Knox established Coral Museum in 2009.",
+      "Evan Dar visited Coral Museum in 2010."
+    ],
+    "Who founded Coral Museum?",
+    "Pia Knox",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-scope",
+    "6-nested-scope",
+    [
+      "Evan Dar said “Pia Knox established Coral Museum in 2009.”"
+    ],
+    "According to Evan Dar, who founded Coral Museum?",
+    "Pia Knox",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    "6-scope-leak",
+    [
+      "Evan Dar said “Pia Knox established Coral Museum in 2009.”"
+    ],
+    "Who founded Coral Museum?",
+    null,
+    null
+  ],
+  [
+    "fronted-date",
+    "6-fronted-date",
+    [
+      "In 2009, Pia Knox constructed Coral Museum."
+    ],
+    "When did Pia Knox build Coral Museum?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-agentless",
+    "6-passive-agentless",
+    [
+      "Coral Museum was constructed in 2009."
+    ],
+    "When was Coral Museum built?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "nonunique-year",
+    "6-nonunique-year",
+    [
+      "Coral Museum was constructed in 2009–2011."
+    ],
+    "In what year was Coral Museum built?",
+    null,
+    null
+  ],
+  [
+    "first-event",
+    "6-first-event",
+    [
+      "Coral Museum was first opened in 2009."
+    ],
+    "In what year was Coral Museum first opened?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "first-not-asserted",
+    "6-first-not-asserted",
+    [
+      "Coral Museum was opened in 2009."
+    ],
+    "In what year was Coral Museum first opened?",
+    null,
+    null
+  ],
+  [
+    "quantity",
+    "6-quantity",
+    [
+      "Coral Museum consists of three rooms: one hall and two offices."
+    ],
+    "How many rooms does Coral Museum have?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-wrong-unit",
+    "6-quantity-wrong-unit",
+    [
+      "Coral Museum contains three rooms."
+    ],
+    "How many offices does Coral Museum have?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    "6-quantity-conflict",
+    [
+      "Coral Museum contains three rooms.",
+      "Coral Museum contains four rooms."
+    ],
+    "How many rooms does Coral Museum have?",
+    null,
+    null
+  ],
+  [
+    "quantity-relative",
+    "6-quantity-relative",
+    [
+      "Coral Museum consist of three rooms, each surrounded by walls."
+    ],
+    "How many rooms comprise Coral Museum?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-date-agent-list",
+    "6-passive-date-agent-list",
+    [
+      "Coral Museum was constructed at the complex in 2009 by Pia Knox and Evan Dar."
+    ],
+    "When was Coral Museum built?",
+    "2009",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-no-invented-agent",
+    "6-passive-no-invented-agent",
+    [
+      "Coral Museum was constructed at the complex in 2009 by Pia Knox and Evan Dar."
+    ],
+    "Who built Coral Museum?",
+    null,
+    null
+  ],
+  [
+    "paraphrase",
+    "7-paraphrase",
+    [
+      "Cato Roe established Birch Archive in 1999."
+    ],
+    "When did Cato Roe found Birch Archive?",
+    "1999",
+    [
+      0
+    ]
+  ],
+  [
+    "passive",
+    "7-passive",
+    [
+      "Birch Archive was established by Cato Roe in 1999."
+    ],
+    "Who founded Birch Archive?",
+    "Cato Roe",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    "7-object",
+    [
+      "Cato Roe constructed Birch Archive in 1999."
+    ],
+    "What did Cato Roe build?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "role-swap",
+    "7-role-swap",
+    [
+      "Birch Archive was established by Cato Roe in 1999."
+    ],
+    "When did Birch Archive found Cato Roe?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    "7-appositive",
+    [
+      "Cato Roe, a historian, established Birch Archive in 1999."
+    ],
+    "When did Cato Roe found Birch Archive?",
+    "1999",
+    [
+      0
+    ]
+  ],
+  [
+    "relative",
+    "7-relative",
+    [
+      "Cato Roe established Birch Archive, which is situated in Arvo City."
+    ],
+    "Where is Birch Archive located?",
+    "Arvo City",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    "7-join",
+    [
+      "Cato Roe established Birch Archive.",
+      "Birch Archive is situated in Arvo City."
+    ],
+    "Where is the Archive that Cato Roe founded?",
+    "Arvo City",
+    [
+      1
+    ]
+  ],
+  [
+    "join-wrong-actor",
+    "7-join-wrong-actor",
+    [
+      "Cato Roe established Birch Archive.",
+      "Birch Archive is situated in Arvo City."
+    ],
+    "Where is the Archive that Mila Tess founded?",
+    null,
+    null
+  ],
+  [
+    "join-missing",
+    "7-join-missing",
+    [
+      "Cato Roe established Birch Archive."
+    ],
+    "Where is the Archive that Cato Roe founded?",
+    null,
+    null
+  ],
+  [
+    "join-contradiction",
+    "7-join-contradiction",
+    [
+      "Cato Roe established Birch Archive.",
+      "Birch Archive is situated in Arvo City.",
+      "Birch Archive is located in Mila Tess."
+    ],
+    "Where is the Archive that Cato Roe founded?",
+    null,
+    null
+  ],
+  [
+    "bounded-pronoun",
+    "7-bounded-pronoun",
+    [
+      "Birch Archive opened in 1999.",
+      "It closed in 2009."
+    ],
+    "When did Birch Archive close?",
+    "2009",
+    [
+      1
+    ]
+  ],
+  [
+    "ambiguous-pronoun",
+    "7-ambiguous-pronoun",
+    [
+      "Cato Roe opened Birch Archive in 1999.",
+      "It closed in 2009."
+    ],
+    "When did Birch Archive close?",
+    null,
+    null
+  ],
+  [
+    "modality",
+    "7-modality",
+    [
+      "Cato Roe planned to found Birch Archive in 1999."
+    ],
+    "When did Cato Roe found Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    "7-negative",
+    [
+      "Cato Roe established Birch Archive in 1999.",
+      "Cato Roe did not found Birch Archive in 1999."
+    ],
+    "When did Cato Roe found Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "complementary",
+    "7-complementary",
+    [
+      "Cato Roe established Birch Archive in 1999.",
+      "Mila Tess visited Birch Archive in 2000."
+    ],
+    "Who founded Birch Archive?",
+    "Cato Roe",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-scope",
+    "7-nested-scope",
+    [
+      "Mila Tess said “Cato Roe established Birch Archive in 1999.”"
+    ],
+    "According to Mila Tess, who founded Birch Archive?",
+    "Cato Roe",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    "7-scope-leak",
+    [
+      "Mila Tess said “Cato Roe established Birch Archive in 1999.”"
+    ],
+    "Who founded Birch Archive?",
+    null,
+    null
+  ],
+  [
+    "fronted-date",
+    "7-fronted-date",
+    [
+      "In 1999, Cato Roe constructed Birch Archive."
+    ],
+    "When did Cato Roe build Birch Archive?",
+    "1999",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-agentless",
+    "7-passive-agentless",
+    [
+      "Birch Archive was constructed in 1999."
+    ],
+    "When was Birch Archive built?",
+    "1999",
+    [
+      0
+    ]
+  ],
+  [
+    "nonunique-year",
+    "7-nonunique-year",
+    [
+      "Birch Archive was constructed in 1999–2001."
+    ],
+    "In what year was Birch Archive built?",
+    null,
+    null
+  ],
+  [
+    "first-event",
+    "7-first-event",
+    [
+      "Birch Archive was first opened in 1999."
+    ],
+    "In what year was Birch Archive first opened?",
+    "1999",
+    [
+      0
+    ]
+  ],
+  [
+    "first-not-asserted",
+    "7-first-not-asserted",
+    [
+      "Birch Archive was opened in 1999."
+    ],
+    "In what year was Birch Archive first opened?",
+    null,
+    null
+  ],
+  [
+    "quantity",
+    "7-quantity",
+    [
+      "Birch Archive consists of three rooms: one hall and two offices."
+    ],
+    "How many rooms does Birch Archive have?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-wrong-unit",
+    "7-quantity-wrong-unit",
+    [
+      "Birch Archive contains three rooms."
+    ],
+    "How many offices does Birch Archive have?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    "7-quantity-conflict",
+    [
+      "Birch Archive contains three rooms.",
+      "Birch Archive contains four rooms."
+    ],
+    "How many rooms does Birch Archive have?",
+    null,
+    null
+  ],
+  [
+    "quantity-relative",
+    "7-quantity-relative",
+    [
+      "Birch Archive consist of three rooms, each surrounded by walls."
+    ],
+    "How many rooms comprise Birch Archive?",
+    "three",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-date-agent-list",
+    "7-passive-date-agent-list",
+    [
+      "Birch Archive was constructed at the complex in 1999 by Cato Roe and Mila Tess."
+    ],
+    "When was Birch Archive built?",
+    "1999",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-no-invented-agent",
+    "7-passive-no-invented-agent",
+    [
+      "Birch Archive was constructed at the complex in 1999 by Cato Roe and Mila Tess."
+    ],
+    "Who built Birch Archive?",
+    null,
+    null
+  ]
+]

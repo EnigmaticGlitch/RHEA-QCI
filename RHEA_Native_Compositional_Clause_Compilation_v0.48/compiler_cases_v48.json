@@ -1,0 +1,335 @@
+[
+  [
+    "count-projection",
+    [
+      "There are 17 native reserves in the coastal region, among others Granite and Ash."
+    ],
+    "How many native reserves are in the coastal region?",
+    "17",
+    [
+      0
+    ]
+  ],
+  [
+    "count-front",
+    [
+      "In the coastal region, there are 17 native reserves."
+    ],
+    "How many native reserves are in the coastal region?",
+    "17",
+    [
+      0
+    ]
+  ],
+  [
+    "count-denial",
+    [
+      "There are not 17 native reserves in the coastal region, among others Granite and Ash."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-swapped",
+    [
+      "There are 17 native reserves in the interior region, among others Granite and Ash."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-modality",
+    [
+      "There might be 17 native reserves in the coastal region, among others Granite and Ash."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-unit",
+    [
+      "There are 17 protected rivers in the coastal region, among others Granite and Ash."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-conflict",
+    [
+      "There are 17 native reserves in the coastal region, among others Granite and Ash.",
+      "There are 19 native reserves in the coastal region, among others Granite and Ash."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-past",
+    [
+      "There are 17 native reserves in the coastal region, among others Granite and Ash.",
+      "There are 19 native reserves in the coastal region, among others Granite and Ash."
+    ],
+    "As of sentence 1, How many native reserves are in the coastal region?",
+    "17",
+    [
+      0
+    ]
+  ],
+  [
+    "count-repeat",
+    [
+      "There are 17 native reserves in the coastal region, among others Granite and Ash.",
+      "There are 17 native reserves in the coastal region, among others Granite and Ash."
+    ],
+    "How many native reserves are in the coastal region?",
+    "17",
+    [
+      0
+    ]
+  ],
+  [
+    "count-denial-late",
+    [
+      "There are 17 native reserves in the coastal region, among others Granite and Ash.",
+      "There are not 17 native reserves in the coastal region."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-correction",
+    [
+      "There are 17 native reserves in the coastal region, among others Granite and Ash.",
+      "Correction: that count was revised."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-nested",
+    [
+      "Iris said \u201cNora said \u2018There are 17 native reserves in the coastal region, among others Granite and Ash.\u2019\u201d"
+    ],
+    "According to Iris, according to Nora, How many native reserves are in the coastal region?",
+    "17",
+    [
+      0
+    ]
+  ],
+  [
+    "count-leak",
+    [
+      "Iris said \u201cNora said \u2018There are 17 native reserves in the coastal region, among others Granite and Ash.\u2019\u201d"
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-other-scope",
+    [
+      "Iris said \u201cThere are 17 native reserves in the coastal region, among others Granite and Ash.\u201d",
+      "There are 18 native reserves in the coastal region, among others Granite and Ash."
+    ],
+    "How many native reserves are in the coastal region?",
+    "18",
+    [
+      1
+    ]
+  ],
+  [
+    "count-no-proof",
+    [
+      "The 17 native reserves are described in a report about the coastal region."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "count-with-condition",
+    [
+      "If there are 17 native reserves in the coastal region, funding will increase."
+    ],
+    "How many native reserves are in the coastal region?",
+    null,
+    null
+  ],
+  [
+    "label",
+    [
+      "The mineral layer, also called silcrete, forms a hard cap."
+    ],
+    "What is the mineral layer called?",
+    "silcrete",
+    [
+      0
+    ]
+  ],
+  [
+    "label-quote",
+    [
+      "Iris said \u201cThe mineral layer, also called silcrete, forms a hard cap.\u201d"
+    ],
+    "What is the mineral layer called?",
+    null,
+    null
+  ],
+  [
+    "label-presupp",
+    [
+      "The mineral layer, near silcrete, forms a hard cap."
+    ],
+    "What is the mineral layer called?",
+    null,
+    null
+  ],
+  [
+    "definition",
+    [
+      "The director of the regional archive is Mara Doyle."
+    ],
+    "Who is the director of the regional archive?",
+    "Mara Doyle",
+    [
+      0
+    ]
+  ],
+  [
+    "attribute",
+    [
+      "The central purpose of the reserve is habitat protection."
+    ],
+    "What is the central purpose of the reserve?",
+    "habitat protection",
+    [
+      0
+    ]
+  ],
+  [
+    "object",
+    [
+      "Moreover, Mara designs geothermal pumps."
+    ],
+    "What does Mara design?",
+    "geothermal pumps",
+    [
+      0
+    ]
+  ],
+  [
+    "object-actor",
+    [
+      "Moreover, geothermal pumps use Mara sensors."
+    ],
+    "What does Mara design?",
+    null,
+    null
+  ],
+  [
+    "date",
+    [
+      "In 1998, the coastal coalition ratified the maritime agreement."
+    ],
+    "When did the coastal coalition ratify the maritime agreement?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "date-patient",
+    [
+      "In 1998, the coastal coalition ratified the transport agreement."
+    ],
+    "When did the coastal coalition ratify the maritime agreement?",
+    null,
+    null
+  ],
+  [
+    "date-actor",
+    [
+      "In 1998, the maritime agreement ratified the coastal coalition."
+    ],
+    "When did the coastal coalition ratify the maritime agreement?",
+    null,
+    null
+  ],
+  [
+    "agent",
+    [
+      "Moreover, the regional archive was catalogued by Mara Doyle."
+    ],
+    "Who was the regional archive catalogued by?",
+    "Mara Doyle",
+    [
+      0
+    ]
+  ],
+  [
+    "agent-swapped",
+    [
+      "Moreover, Mara Doyle was catalogued by the regional archive."
+    ],
+    "Who was the regional archive catalogued by?",
+    null,
+    null
+  ],
+  [
+    "oblique",
+    [
+      "Moreover, the institute collaborates with Elm University."
+    ],
+    "What does the institute collaborate with?",
+    "Elm University",
+    [
+      0
+    ]
+  ],
+  [
+    "type-modifier",
+    [
+      "Romanesque style is represented in the north gallery but also in the west hall."
+    ],
+    "What type of style is represented in the north gallery?",
+    "Romanesque",
+    [
+      0
+    ]
+  ],
+  [
+    "type-contrast",
+    [
+      "Romanesque style is represented in the north gallery but not in the west hall."
+    ],
+    "What type of style is represented in the west hall?",
+    null,
+    null
+  ],
+  [
+    "historical-measure",
+    [
+      "Until 1977 the generally accepted length of the channel was 12 kilometres (7 miles)."
+    ],
+    "What was the accepted length of the channel prior to 1977?",
+    "12 kilometres (7 miles)",
+    [
+      0
+    ]
+  ],
+  [
+    "historical-shift",
+    [
+      "Until 1977 the generally accepted length of the channel was 12 kilometres (7 miles)."
+    ],
+    "What was the accepted length of the channel prior to 1982?",
+    null,
+    null
+  ]
+]

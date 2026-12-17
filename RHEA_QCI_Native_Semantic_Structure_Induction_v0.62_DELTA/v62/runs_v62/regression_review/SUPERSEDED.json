@@ -1,0 +1,8 @@
+{
+  "status": "superseded-completed-development-run",
+  "reason": "A supersession request was recorded but a complete earlier-code replay exists; excluded from final frozen totals.",
+  "last_observed_progress": 2750,
+  "total_planned": 4518,
+  "terminated_processes": [],
+  "utc": "2026-12-13T13:55:50.257573+00:00"
+}

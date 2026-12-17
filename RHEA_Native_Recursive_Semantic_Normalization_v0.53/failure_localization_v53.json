@@ -1,0 +1,853 @@
+{
+  "stats": {
+    "total": 60,
+    "planned": 15,
+    "anchors": 9,
+    "all_fixed": 5,
+    "blocked": 1,
+    "raw": 0,
+    "raw_gold": 0
+  },
+  "rows": [
+    {
+      "id": "56beb0f43aeaaa14008c921c",
+      "question": "When were the finalists announced?",
+      "annotation": [
+        "October 16, 2012",
+        0
+      ],
+      "source": "The league announced on October 16, 2012, that the two finalists were Sun Life Stadium and Levi's Stadium.",
+      "plans": 1,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": true,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "57273799f1498d1400e8f4c0",
+      "question": "Who was the Bauhaus typeface originally designed by in the 1920s?",
+      "annotation": [
+        "Herbert Bayer",
+        2
+      ],
+      "source": "The letters are strongly reminiscent of the Bauhaus typeface designed by Herbert Bayer in the 1920s, but also share similarities with several other fonts, such as ITC Avant Garde and Horatio, and most closely resembling Chalet.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5725ceb989a1e219009abf0e",
+      "question": "For about how long would the extended LM allow a surface stay on the moon?",
+      "annotation": [
+        "3 days",
+        6
+      ],
+      "source": "An Extended Lunar Module weighed over 36,200 pounds (16,400 kg), and allowed surface stays of over 3 days.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "57268692dd62a815002e8829",
+      "question": "What year saw the merger of two museums in Newcastle?",
+      "annotation": [
+        "2009",
+        0
+      ],
+      "source": "There are several museums and galleries in Newcastle, including the Centre for Life with its Science Village; the Discovery Museum a museum highlighting life on Tyneside, including Tyneside's shipbuilding heritage, and inventions which changed the world; the Great North Museum; in 2009 the Newcastle on Tyne Museum of Antiquities merged with the Great North Museum (Hancock Museum); Seven Stories a museum dedicated to children's books, the Side Gallery historical and contemporary photography from around the world and Northern England and the Newburn Hall Motor Museum.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56f8c5909b226e1400dd0f80",
+      "question": "From whence did Luther want to expel the Jews?",
+      "annotation": [
+        "all German territory",
+        1
+      ],
+      "source": "It was \"entirely devoted to the obdurate Jews, whom it was a matter of great urgency to expel from all German territory,\" according to L\u00e9on Poliakov.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "56f8c8469e9bad19000a04c6",
+      "question": "When were the negotiations finished in Mansfeld?",
+      "annotation": [
+        "17 February 1546",
+        0
+      ],
+      "source": "The negotiations were successfully concluded on 17 February 1546.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56bf41013aeaaa14008c959d",
+      "question": "How old was Newton during Super Bowl 50?",
+      "annotation": [
+        "26",
+        3
+      ],
+      "source": "Manning and Newton also set the record for the largest age difference between opposing Super Bowl quarterbacks at 13 years and 48 days (Manning was 39, Newton was 26).",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "572958cc6aef051400154d2a",
+      "question": "What chloroplast lineage is Cyanophora in?",
+      "annotation": [
+        "glaucophyte",
+        0
+      ],
+      "source": "The alga Cyanophora, a glaucophyte, is thought to be one of the first organisms to contain a chloroplast.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "56bf5b933aeaaa14008c95ef",
+      "question": "What will the number \"50\" be plated with? ",
+      "annotation": [
+        "18-karat gold-plated",
+        0
+      ],
+      "source": "In addition to the Vince Lombardi Trophy that all Super Bowl champions receive, the winner of Super Bowl 50 will also receive a large, 18-karat gold-plated \"50\".",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "572826762ca10214002d9f2e",
+      "question": "For which show did Billie Piper tape an introduction?",
+      "annotation": [
+        "The Christmas Invasion",
+        0
+      ],
+      "source": "For the Canadian broadcast, Christopher Eccleston recorded special video introductions for each episode (including a trivia question as part of a viewer contest) and excerpts from the Doctor Who Confidential documentary were played over the closing credits; for the broadcast of \"The Christmas Invasion\" on 26 December 2005, Billie Piper recorded a special video introduction.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5725ec7538643c19005ace8f",
+      "question": "How much was NASA's procured spending on the Apollo project estimated to be at in 2005 after inflation?",
+      "annotation": [
+        "$170 billion",
+        0
+      ],
+      "source": "In 2009, NASA held a symposium on project costs which presented an estimate of the Apollo program costs in 2005 dollars as roughly $170 billion.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "56bf36b93aeaaa14008c9562",
+      "question": "What was the final score of the game between the Broncos and Steelers?",
+      "annotation": [
+        "23\u201316",
+        0
+      ],
+      "source": "The Broncos defeated the Pittsburgh Steelers in the divisional round, 23\u201316, by scoring 11 points in the final three minutes of the game.",
+      "plans": 1,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5726e4eedd62a815002e9438",
+      "question": "When did the V&A acquired the Costiff collection?",
+      "annotation": [
+        "2002",
+        0
+      ],
+      "source": "In 2002, the Museum acquired the Costiff collection of 178 Vivienne Westwood costumes.",
+      "plans": 3,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56bf1ae93aeaaa14008c951c",
+      "question": "What was the average cost for a TV ad lasting 30 seconds during Super Bowl 50?",
+      "annotation": [
+        "$5 million",
+        0
+      ],
+      "source": "CBS broadcast Super Bowl 50 in the U.S., and charged an average of $5 million for a 30-second commercial during the game.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56f8541da6d7ea1400e1757a",
+      "question": "When was the wedding banquet celebrated?",
+      "annotation": [
+        "27 June",
+        2
+      ],
+      "source": "The ceremonial walk to the church and the wedding banquet were left out, and were made up two weeks later on 27 June.",
+      "plans": 1,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56e0ccaa7aa994140058e71a",
+      "question": "What did Tesla do in Maribor for work?",
+      "annotation": [
+        "draftsman",
+        2
+      ],
+      "source": "Tesla went to Maribor (now in Slovenia), where he worked as a draftsman for 60 florins a month.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56f855caaef2371900625ff3",
+      "question": "What was Luther's marriage seen as by others?",
+      "annotation": [
+        "seal of approval",
+        0
+      ],
+      "source": "Some priests and former religious had already married, including Andreas Karlstadt and Justus Jonas, but Luther's wedding set the seal of approval on clerical marriage.",
+      "plans": 1,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5730d473b7151e1900c0155d",
+      "question": "Who may assign Elders?",
+      "annotation": [
+        "District Superintendents",
+        3
+      ],
+      "source": "Elders may also be assigned as District Superintendents, and they are eligible for election to the episcopacy.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "5727580bf1498d1400e8f69c",
+      "question": "What does zh\u00e8ng mean?",
+      "annotation": [
+        "\"right\", \"just\", or \"true\"",
+        2
+      ],
+      "source": "However, it seems that if they had meant to call Genghis tenggis they could have said, and written, \"Tenggis Khan\", which they did not.) Zh\u00e8ng (Chinese: \u6b63) meaning \"right\", \"just\", or \"true\", would have received the Mongolian adjectival modifier -s, creating \"Jenggis\", which in medieval romanization would be written \"Genghis\".",
+      "plans": 1,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": true,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "56f8046faef2371900625d74",
+      "question": "Where were Tetzel's teachings in line with Church dogma?",
+      "annotation": [
+        "indulgences for the living",
+        1
+      ],
+      "source": "Yet if Tetzel overstated the matter in regard to indulgences for the dead, his teaching on indulgences for the living was in line with Catholic dogma of the time.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "5726cfa3708984140094d20c",
+      "question": "Approximately how many images were digitized during the first year of the digitization project?",
+      "annotation": [
+        "15,000",
+        6
+      ],
+      "source": "15,000 images were taken during the first year of the Factory Project, including drawings, watercolors, computer-generated art, photographs, posters, and woodcuts.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56bf3a223aeaaa14008c9579",
+      "question": "What game did Thomas Davis say he would play in, despite breaking a bone earlier on?",
+      "annotation": [
+        "Super Bowl",
+        1
+      ],
+      "source": "Despite this, he insisted he would still find a way to play in the Super Bowl.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "56dfa3c338dc421700152158",
+      "question": "Did Tesla graduate from the university?",
+      "annotation": [
+        "no",
+        1
+      ],
+      "source": "During his first year, Tesla never missed a lecture, earned the highest grades possible, passed nine exams (nearly twice as many required), started a Serbian culture club, and even received a letter of commendation from the dean of the technical faculty to his father, which stated, \"Your son is a star of first rank.\" Tesla claimed that he worked from 3 a.m. to 11 p.m., no Sundays or holidays excepted.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "56f7c8aba6d7ea1400e1727a",
+      "question": "Since he didn't believe that salvation was acquired through good deeds, how was it achieved?",
+      "annotation": [
+        "gift of God's grace",
+        0
+      ],
+      "source": "Luther taught that salvation and subsequently eternal life is not earned by good deeds but is received only as a free gift of God's grace through faith in Jesus Christ as redeemer from sin.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "572756715951b619008f8879",
+      "question": "From where was the Muslim historical figure Attar, whose murder by the Mongols was long remembered?",
+      "annotation": [
+        "Nishapur",
+        0
+      ],
+      "source": "Although the famous Mughal emperors were proud descendants of Genghis Khan and particularly Timur, they clearly distanced themselves from the Mongol atrocities committed against the Khwarizim Shahs, Turks, Persians, the citizens of Baghdad and Damascus, Nishapur, Bukhara and historical figures such as Attar of Nishapur and many other notable Muslims.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56df9ee138dc421700152108",
+      "question": "In what year did Nikola Tesla emigrate to the United States?",
+      "annotation": [
+        "1884",
+        0
+      ],
+      "source": "Tesla gained experience in telephony and electrical engineering before emigrating to the United States in 1884 to work for Thomas Edison in New York City.",
+      "plans": 4,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "57280f0d3acd2414000df35d",
+      "question": "In what year did Doctor Who state that he was the last Time Lord?",
+      "annotation": [
+        "2005",
+        2
+      ],
+      "source": "The 2005 series reveals that the Ninth Doctor thought he was the last surviving Time Lord, and that his home planet had been destroyed; in \"The Empty Child\" (2005), Dr.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "5729789b6aef051400154f70",
+      "question": "What is different about Cyanidioschyzon merol\u00e6?",
+      "annotation": [
+        "chloroplasts have a third plastid-dividing ring",
+        5
+      ],
+      "source": "In a few species like Cyanidioschyzon merol\u00e6, chloroplasts have a third plastid-dividing ring located in the chloroplast's intermembrane space.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "57295b5b1d04691400779315",
+      "question": "What do red algal chloroplasts have that green chloroplasts don't?",
+      "annotation": [
+        "phycobilisomes",
+        2
+      ],
+      "source": "They differ from glaucophyte and red algal chloroplasts in that they have lost their phycobilisomes, and contain chlorophyll b instead.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "572803493acd2414000df22a",
+      "question": "How many of the episodes produced in the first six seasons are not in BBC's archives?",
+      "annotation": [
+        "97",
+        2
+      ],
+      "source": "In all, 97 of 253 episodes produced during the first six years of the programme are not held in the BBC's archives (most notably seasons 3, 4, & 5, from which 79 episodes are missing).",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "5730cb8df6cb411900e244c5",
+      "question": "What is an annual meeting of all the officers of the church and any interested members?",
+      "annotation": [
+        "church conference",
+        5
+      ],
+      "source": "The church conference is an annual meeting of all the officers of the church and any interested members.",
+      "plans": 1,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": true,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5726ec6ff1498d1400e8eff4",
+      "question": "When was the agreement to acquire ABC approved by UPT's board?",
+      "annotation": [
+        "June 6, 1951",
+        4
+      ],
+      "source": "On June 6, 1951, the tentative agreement was approved by UPT's board of directors.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56e759bb00c9c71400d77002",
+      "question": "Where can you find more information on a country's practices?",
+      "annotation": [
+        "see School corporal punishment.",
+        1
+      ],
+      "source": "For details of individual countries see School corporal punishment.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "572924b53f37b31900478067",
+      "question": "Who treats the majority of the population medically?",
+      "annotation": [
+        "Nurses",
+        0
+      ],
+      "source": "Nurses treat 80% of the population who visit dispensaries, health centres and private clinics in rural and under-served urban areas.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "572963876aef051400154dd4",
+      "question": "What is Plasmodium?",
+      "annotation": [
+        "the malaria parasite",
+        3
+      ],
+      "source": "The apicomplexans include Plasmodium, the malaria parasite.",
+      "plans": 1,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": true,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "57283dbeff5b5019007d9fc7",
+      "question": "How many awards has Doctor Who been nominated for, over the years?",
+      "annotation": [
+        "over 200",
+        3
+      ],
+      "source": "Doctor Who has been nominated for over 200 awards and has won over a hundred of them.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5727590df1498d1400e8f6ba",
+      "question": "2011-12 saw ABC drop to 4th in ratings among what important demographic?",
+      "annotation": [
+        "18\u201349 demographic",
+        2
+      ],
+      "source": "The 2011\u201312 season saw ABC drop to fourth place in the 18\u201349 demographic despite renewing a handful of new shows (including freshmen dramas Scandal, Revenge and Once Upon a Time) for second seasons.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56e0dbb57aa994140058e779",
+      "question": "Who edited Electrical World magazine?",
+      "annotation": [
+        "Thomas Commerford Martin",
+        0
+      ],
+      "source": "In 1888, the editor of Electrical World magazine, Thomas Commerford Martin (a friend and publicist), arranged for Tesla to demonstrate his alternating current system, including his induction motor, at the American Institute of Electrical Engineers (now IEEE).",
+      "plans": 1,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5725e36f89a1e219009ac03a",
+      "question": "What did the astronauts on the moon send back to Earth live via signals?",
+      "annotation": [
+        "black-and-white television",
+        2
+      ],
+      "source": "They spent a total of 21 hours, 36 minutes on the surface, and spent 2 hours, 31 minutes outside the spacecraft, walking on the surface, taking photographs, collecting material samples, and deploying automated scientific instruments, while continuously sending black-and-white television back to Earth.",
+      "plans": 1,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5726e9c65951b619008f8247",
+      "question": "Approximately how many items comprise the jewelry collection of the V&A?",
+      "annotation": [
+        "over 6000",
+        0
+      ],
+      "source": "The jewellery collection, containing over 6000 items is one of the finest and most comprehensive collections of jewellery in the world and includes works dating from Ancient Egypt to the present day, as well as jewellery designs on paper.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "572961f61d04691400779359",
+      "question": "What kind of membrane do primary chloroplasts have?",
+      "annotation": [
+        "double",
+        0
+      ],
+      "source": "While primary chloroplasts have a double membrane from their cyanobacterial ancestor, secondary chloroplasts have additional membranes outside of the original two, as a result of the secondary endosymbiotic event, when a nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it\u2014much like the cyanobacterium at the beginning of this story.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "57273dbbf1498d1400e8f50a",
+      "question": "What was Goldenson's 1991 book about ABC titled?",
+      "annotation": [
+        "Beating the Odds: The Untold Story Behind the Rise of ABC",
+        2
+      ],
+      "source": "However, ABC's issues with its transition to color became secondary compared to the network's financial problems; in 1964, the network found itself, as Goldenson later wrote in the 1991 book \"Beating the Odds: The Untold Story Behind the Rise of ABC\", \"in the middle of a war [where] the battlefield was Wall Street\".",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56e749dd00c9c71400d76f52",
+      "question": "If someone is being taught at their place of residence, what is it called?",
+      "annotation": [
+        "home schooling",
+        0
+      ],
+      "source": "In some countries, formal education can take place through home schooling.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "57296d8d1d04691400779420",
+      "question": "What chloroplast structure is similar to the inner mitochondria membrane?",
+      "annotation": [
+        "the internal thylakoid system",
+        2
+      ],
+      "source": "The only chloroplast structure that can considered analogous to it is the internal thylakoid system.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "5725eb8a38643c19005ace7f",
+      "question": "As the moon has no atmosphere, what is prevalant in many moon rock samples brought back from Apollo missions?",
+      "annotation": [
+        "micrometeoroid impact craters",
+        1
+      ],
+      "source": "Many samples appear to be pitted with micrometeoroid impact craters, which is never seen on Earth rocks, due to the thick atmosphere.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "56e11996e3433e1400422be1",
+      "question": " Where were missing patents later found?",
+      "annotation": [
+        "patent archives",
+        1
+      ],
+      "source": "Some of Tesla's patents are not accounted for, and various sources have discovered some that have lain hidden in patent archives.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "56dfa0d84a1a83140091ebb8",
+      "question": "What was named \"The Tesla\" in his honor?",
+      "annotation": [
+        "SI unit of magnetic flux density",
+        3
+      ],
+      "source": "His work fell into relative obscurity after his death, but in 1960 the General Conference on Weights and Measures named the SI unit of magnetic flux density the tesla in his honor.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "57280cac2ca10214002d9ca9",
+      "question": "What special audio recording was released for the 40th anniversary?",
+      "annotation": [
+        "Zagreus",
+        2
+      ],
+      "source": "To celebrate the 40th anniversary in 2003, an audio drama titled Zagreus featuring Paul McGann, Colin Baker, Sylvester McCoy and Peter Davison was released with additional archive recordings of Jon Pertwee.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "57277cf6dd62a815002e9e79",
+      "question": "Blue ribbons in the logo were used to represent which division of ABC?",
+      "annotation": [
+        "ABC News",
+        4
+      ],
+      "source": "Red ribbons were used to represent the entertainment division, while blue ribbons were used for ABC News.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5727f678ff5b5019007d995a",
+      "question": "In what country was the Doctor Who film not successful enough to spawn a series?",
+      "annotation": [
+        "the United States",
+        3
+      ],
+      "source": "Although the film was successful in the UK (with 9.1 million viewers), it was less so in the United States and did not lead to a series.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "57292449af94a219006aa0e0",
+      "question": "How much of the population is Hindu?",
+      "annotation": [
+        "around 300,000",
+        5
+      ],
+      "source": "In addition, there is a large Hindu population in Kenya (around 300,000), who have played a key role in the local economy; they are mostly of Indian origin.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5725cc2038643c19005acd1c",
+      "question": "What type of antenna was used for communication on the lunar flights?",
+      "annotation": [
+        "high-gain S-band antenna",
+        1
+      ],
+      "source": "A high-gain S-band antenna was used for long-distance communications on the lunar flights.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5725cda338643c19005acd40",
+      "question": "How much thrust was estimated for the translunar flight?",
+      "annotation": [
+        "twice the thrust",
+        1
+      ],
+      "source": "Because the CSM design was started early before the selection of lunar orbit rendezvous, the service propulsion engine was sized to lift the CSM off of the Moon, and thus was oversized to about twice the thrust required for translunar flight.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "572666d9dd62a815002e83b8",
+      "question": "How many times did Newcastle fight off the Scots during the 14th century?",
+      "annotation": [
+        "three times",
+        4
+      ],
+      "source": "Newcastle was successfully defended against the Scots three times during the 14th century, and was created a county corporate with its own sheriff by Henry IV in 1400.",
+      "plans": 5,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "572926653f37b3190047807c",
+      "question": "When was free primary school introduced?",
+      "annotation": [
+        "January 2003",
+        2
+      ],
+      "source": "In January 2003, the Government of Kenya announced the introduction of free primary education.",
+      "plans": 1,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "5726b1d95951b619008f7ad0",
+      "question": "What form of death did Jamukha hope Tem\u00fcjin would allow him? ",
+      "annotation": [
+        "breaking the back",
+        3
+      ],
+      "source": "The custom is to die without spilling blood, which is granted by breaking the back.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "5726afeb708984140094cdda",
+      "question": "A subway tunnel from the museum leads to which tube station?",
+      "annotation": [
+        "South Kensington",
+        5
+      ],
+      "source": "To date several galleries have been redesigned, notably, in 2002: the main Silver Gallery, Contemporary; in 2003: Photography, the main entrance, The Painting Galleries; in 2004: the tunnel to the subway leading to South Kensington tube station, New signage throughout the museum, architecture, V&A and RIBA reading rooms and stores, metalware, Members' Room, contemporary glass, the Gilbert Bayes sculpture gallery; in 2005: portrait miniatures, prints and drawings, displays in Room 117, the garden, sacred silver and stained glass; in 2006: Central Hall Shop, Islamic Middle East, the new caf\u00e9, sculpture galleries.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "572906e23f37b31900477f90",
+      "question": "When did Kenya become an independent country?",
+      "annotation": [
+        "1963",
+        4
+      ],
+      "source": "In this way, Kenya became an independent country under the Kenya Independence Act 1963 of the United Kingdom.",
+      "plans": 3,
+      "anchor_in_gold": true,
+      "all_fixed_roles_in_gold": true,
+      "blocked_gold": false,
+      "raw_matches": []
+    },
+    {
+      "id": "56e748a200c9c71400d76f3a",
+      "question": "What type of teaching would help the most with everyday life?",
+      "annotation": [
+        "life skills",
+        1
+      ],
+      "source": "Teachers may provide instruction in literacy and numeracy, craftsmanship or vocational training, the arts, religion, civics, community roles, or life skills.",
+      "plans": 0,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": true,
+      "raw_matches": []
+    },
+    {
+      "id": "572735a15951b619008f86bf",
+      "question": "Who designed ABC's 1998 new graphic design?",
+      "annotation": [
+        "Pittard Sullivan",
+        0
+      ],
+      "source": "In 1998, the network began using a minimalist graphical identity, designed by Pittard Sullivan, featuring a small black-and-white \"ABC Circle\" logo on a yellow background (promotions during this time also featured a sequence of still photos of the stars of its programs during the timeslot card as well as the schedule sequence that began each night's prime time lineup).",
+      "plans": 1,
+      "anchor_in_gold": false,
+      "all_fixed_roles_in_gold": false,
+      "blocked_gold": false,
+      "raw_matches": []
+    }
+  ]
+}

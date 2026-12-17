@@ -1,0 +1,612 @@
+[
+  {
+    "id": "572685d1f1498d1400e8e2a2",
+    "title": "American_Broadcasting_Company",
+    "question": "When did Mark Woods leave ABC?",
+    "sentences": [
+      "Edward John Noble, the owner of Life Savers candy, drugstore chain Rexall and New York City radio station WMCA, purchased the network for $8 million.",
+      "Due to FCC ownership rules, the transaction, which was to include the purchase of three RCA stations by Noble, would require him to resell his station with the FCC's approval.",
+      "The Commission authorized the transaction on October 12, 1943.",
+      "Soon afterward, the Blue Network was purchased by the new company Noble founded, the American Broadcasting System.",
+      "Noble subsequently acquired the rights to the \"American Broadcasting Company\" name from George B.",
+      "Storer in 1944; its parent company adopted the corporate name American Broadcasting Companies, Inc.",
+      "Woods retained his position as president and CEO of ABC until December 1949, and was subsequently promoted to vice-chairman of the board before leaving ABC altogether on June 30, 1951."
+    ],
+    "accepted": [
+      [
+        "June 30, 1951",
+        6
+      ],
+      [
+        "1951",
+        6
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5726ed12708984140094d645",
+    "title": "American_Broadcasting_Company",
+    "question": "When was the FCC's sixth report and order released?",
+    "sentences": [
+      "In 1952, when the release of the FCC's Sixth Report and Order announced the end of its freeze on new station license applications, among the issues the Commission was slated to address was whether to approve the UPT-ABC merger.",
+      "One FCC Commissioner saw the possibility of ABC, funded by UPT, becoming a viable and competitive third television network.",
+      "On February 9, 1953, the FCC approved UPT's purchase of ABC in exchange for $25 million in shares.",
+      "The merged company, renamed American Broadcasting-Paramount Theatres, Inc. and headquartered in the Paramount Building at 1501 Broadway in Manhattan, owned six AM and several FM radio stations, five television stations and 644 cinemas in 300 U.S. cities.",
+      "To comply with FCC ownership restrictions in effect at the time that barred common ownership of two television stations in the same market, UPT sold its Chicago television station, WBKB-TV, to CBS (which subsequently changed the station's call letters to WBBM-TV) for $6 million, while it kept ABC's existing Chicago station, WENR-TV.",
+      "The merged company acquired the WBKB call letters for channel 7, which would eventually become WLS-TV.",
+      "Goldenson began to sell some of the older theaters to help finance the new television network."
+    ],
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "57274633dd62a815002e9a4f",
+    "title": "American_Broadcasting_Company",
+    "question": "What year did the Financial Interest and Syndication rules result in ABC's decision to split ABC Films into two companies?",
+    "sentences": [
+      "In 1970, the FCC voted to pass the Financial Interest and Syndication Rules, a set of regulations aimed at preventing the major networks from monopolizing the broadcast landscape by barring them from owning any of the prime time programming that they broadcast.",
+      "In 1972, the new rules resulted in the company's decision to split ABC Films into two separate companies: the existing Worldvision Enterprises, which would produce and distribute programming for U.S. syndication, and ABC Circle Films as a production unit.",
+      "Worldvision was sold to a consortium of ABC executives for nearly $10 million."
+    ],
+    "accepted": [
+      [
+        "1972",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "572838323acd2414000df737",
+    "title": "Doctor_Who",
+    "question": "When did Doctor Who win an award for Best Drama Series?",
+    "sentences": [
+      "The show has received recognition as one of Britain's finest television programmes, winning the 2006 British Academy Television Award for Best Drama Series and five consecutive (2005–2010) awards at the National Television Awards during Russell T Davies' tenure as executive producer.",
+      "In 2011, Matt Smith became the first Doctor to be nominated for a BAFTA Television Award for Best Actor and in 2016, Michelle Gomez became the first female to receive a BAFTA nomination for the series, getting a Best Supporting Actress nomination for her work as Missy."
+    ],
+    "accepted": [
+      [
+        "2006",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "572746d3dd62a815002e9a67",
+    "title": "American_Broadcasting_Company",
+    "question": "When did the ban on cigarette advertising take effect for television networks?",
+    "sentences": [
+      "In April 1970, Congress passed the Public Health Cigarette Smoking Act which banned cigarette advertising from all television and radio networks, including ABC, when it took effect on January 2, 1971.",
+      "Citing limited profitability of its cinemas, ABC Great States, the Central West division of ABC Theatres, was sold to Henry Plitt in 1974.",
+      "On January 17, 1972, Elton Rule was named President and Chief Operating Officer of ABC a few months after Goldenson reduced his role in the company after suffering a heart attack."
+    ],
+    "accepted": [
+      [
+        "January 2, 1971",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "56f86680a6d7ea1400e175ce",
+    "title": "Martin_Luther",
+    "question": "When did Luther write the Large Catechism?",
+    "sentences": [
+      "Luther devised the catechism as a method of imparting the basics of Christianity to the congregations.",
+      "In 1529, he wrote the Large Catechism, a manual for pastors and teachers, as well as a synopsis, the Small Catechism, to be memorised by the people themselves.",
+      "The catechisms provided easy-to-understand instructional and devotional material on the Ten Commandments, the Apostles' Creed, the Lord's Prayer, baptism, and the Lord's Supper.",
+      "Luther incorporated questions and answers in the catechism so that the basics of Christian faith would not just be learned by rote, \"the way monkeys do it\", but understood."
+    ],
+    "accepted": [
+      [
+        "1529",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5729046aaf94a219006a9f4d",
+    "title": "Kenya",
+    "question": "When was Waruhiu Itote captured?",
+    "sentences": [
+      "The capture of Warũhiũ Itote (aka General China) on 15 January 1954 and the subsequent interrogation led to a better understanding of the Mau Mau command structure.",
+      "Operation Anvil opened on 24 April 1954, after weeks of planning by the army with the approval of the War Council.",
+      "The operation effectively placed Nairobi under military siege, and the occupants were screened and the Mau Mau supporters moved to detention camps.",
+      "The Home Guard formed the core of the government's strategy as it was composed of loyalist Africans, not foreign forces like the British Army and King's African Rifles.",
+      "By the end of the emergency, the Home Guard had killed 4,686 Mau Mau, amounting to 42% of the total insurgents.",
+      "The capture of Dedan Kimathi on 21 October 1956 in Nyeri signified the ultimate defeat of the Mau Mau and essentially ended the military offensive.",
+      "During this period, substantial governmental changes to land tenure occurred.",
+      "The most important of these was the Swynnerton Plan, which was used to both reward loyalists and punish Mau Mau."
+    ],
+    "accepted": [
+      [
+        "15 January 1954",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5726f0865951b619008f82e7",
+    "title": "American_Broadcasting_Company",
+    "question": "When did ABC and Disney's television relationship lapse?",
+    "sentences": [
+      "In 1959, Walt Disney Productions, having improved its financial situation, had purchased ABC's shares in the Disneyland theme park for $7.5 million and initiated discussions to renew ABC's television contract for Walt Disney Presents, which was due to expire in 1961.",
+      "Walt Disney was approached by NBC to produce color broadcasts of his anthology series (which would be renamed Walt Disney's Wonderful World of Color).",
+      "Goldenson said ABC could not counter the offer, because the network did not have the technical and financial resources to carry the program in the format.",
+      "As a result, ABC and Disney's first television collaboration ended in 1961 (the network would resume its relationship with Disney in 1985, when the anthology series returned to the network for a three-season run as the Disney Sunday Movie until it lost the rights to NBC again in 1988; the Disney anthology series would return to ABC in 1996, following the company's purchase of the future Capital Cities/ABC, as The Wonderful World of Disney)."
+    ],
+    "accepted": [
+      [
+        "1961",
+        3
+      ],
+      [
+        "1961",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "56e773fa00c9c71400d7714e",
+    "title": "Teacher",
+    "question": "When was the salary range listed valid for (month and year)?",
+    "sentences": [
+      "Salaries for Nursery, Primary and Secondary School teachers ranged from £20,133 to £41,004 in September 2007, although some salaries can go much higher depending on experience and extra responsibilities.",
+      "Preschool teachers may earn £20,980 annually.[citation needed] Teachers in state schools must have at least a bachelor's degree, complete an approved teacher education program, and be licensed."
+    ],
+    "accepted": [
+      [
+        "September 2007",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "56e0b94b7aa994140058e6b8",
+    "title": "Nikola_Tesla",
+    "question": "In what year did Tesla die?",
+    "sentences": [
+      "Nikola Tesla (Serbian Cyrillic: Никола Тесла; 10 July 1856 – 7 January 1943) was a Serbian American inventor, electrical engineer, mechanical engineer, physicist, and futurist best known for his contributions to the design of the modern alternating current (AC) electricity supply system."
+    ],
+    "accepted": [
+      [
+        "1943",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5727fc7f4b864d1900164160",
+    "title": "Doctor_Who",
+    "question": "When did the BBC rebroadcast the first episode of Doctor Who?",
+    "sentences": [
+      "It has been claimed that the transmission of the first episode was delayed by ten minutes due to extended news coverage of the assassination of US President John F.",
+      "Kennedy the previous day; whereas in fact it went out after a delay of eighty seconds.",
+      "The BBC believed that many viewers had missed this introduction to a new series due to the coverage of the assassination, as well as a series of power blackouts across the country, and they broadcast it again on 30 November 1963, just before episode two."
+    ],
+    "accepted": [
+      [
+        "30 November 1963",
+        2
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5726934f5951b619008f771e",
+    "title": "Newcastle_upon_Tyne",
+    "question": "When did the DFDS ferry service to Sweden case operation?",
+    "sentences": [
+      "From Newcastle International Ferry Terminal, at North Shields, Danish DFDS Seaways run a service to IJmuiden (near Amsterdam).",
+      "The DFDS ferry service to Gothenburg, Sweden, ceased at the end of October 2006 – the company cited high fuel prices and new competition from low-cost air services as the cause – and their service to Bergen and Stavanger, Norway was terminated late 2008.",
+      "Since summer 2007, Thomson cruise lines have included Newcastle as a departure port on its Norwegian and Fjords cruise."
+    ],
+    "accepted": [
+      [
+        "end of October 2006",
+        1
+      ],
+      [
+        "the end of October 2006",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5725ef6838643c19005acece",
+    "title": "Apollo_program",
+    "question": "When was the Skylab launched?",
+    "sentences": [
+      "The S-IVB orbital workshop was the only one of these plans to make it off the drawing board.",
+      "Dubbed Skylab, it was constructed complete on the ground rather than in space, and launched in 1973 using the two lower stages of a Saturn V.",
+      "It was equipped with an Apollo Telescope Mount, the solar telescope that would have been used on the Apollo Telescope Missions.",
+      "Skylab's last crew departed the station on February 8, 1974, and the station itself re-entered the atmosphere in 1979, by which time it had become the oldest operational Apollo-Saturn component."
+    ],
+    "accepted": [
+      [
+        "1973",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "56e10f14e3433e1400422b5c",
+    "title": "Nikola_Tesla",
+    "question": "When did Tesla claim to have built the weapon?",
+    "sentences": [
+      "In 1937, at a luncheon in his honor concerning the death ray, Tesla stated, \"But it is not an experiment ...",
+      "I have built, demonstrated and used it.",
+      "Only a little time will pass before I can give it to the world.\" His records indicate that the device is based on a narrow stream of small tungsten pellets that are accelerated via high voltage (by means akin to his magnifying transformer)."
+    ],
+    "accepted": [
+      [
+        "1937",
+        0
+      ],
+      [
+        "In 1937",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "56f8094aa6d7ea1400e17394",
+    "title": "Martin_Luther",
+    "question": "When were some of Luther's best-known works published?",
+    "sentences": [
+      "Luther's writings circulated widely, reaching France, England, and Italy as early as 1519.",
+      "Students thronged to Wittenberg to hear Luther speak.",
+      "He published a short commentary on Galatians and his Work on the Psalms.",
+      "This early part of Luther's career was one of his most creative and productive.",
+      "Three of his best-known works were published in 1520: To the Christian Nobility of the German Nation, On the Babylonian Captivity of the Church, and On the Freedom of a Christian."
+    ],
+    "accepted": [
+      [
+        "1520",
+        4
+      ],
+      [
+        "To the Christian Nobility of the German Nation, On the Babylonian Captivity of the Church, and On the Freedom of a Christian.",
+        4
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5725d0e3271a42140099d236",
+    "title": "Apollo_program",
+    "question": "When did the launches of boilerplate CSMs occur in orbit?",
+    "sentences": [
+      "The first four Saturn I test flights were launched from LC-34, with only live first stages, carrying dummy upper stages filled with water.",
+      "The first flight with a live S-IV was launched from LC-37.",
+      "This was followed by five launches of boilerplate CSMs (designated AS-101 through AS-105) into orbit in 1964 and 1965.",
+      "The last three of these further supported the Apollo program by also carrying Pegasus satellites, which verified the safety of the translunar environment by measuring the frequency and severity of micrometeorite impacts."
+    ],
+    "accepted": [
+      [
+        "1964 and 1965",
+        2
+      ],
+      [
+        "1964",
+        2
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "572913626aef051400154a31",
+    "title": "Kenya",
+    "question": "When was a vote help to ratify the change to the constitution?",
+    "sentences": [
+      "A constitutional change was considered that would eliminate the position of Prime Minister and simultaneously reduce the powers of the President.",
+      "A referendum to vote on the proposed constitution was held on 4 August 2010, and the new constitution passed by a wide margin.",
+      "Among other things, the new constitution delegates more power to local governments and gives Kenyans a bill of rights.",
+      "It was promulgated on 27 August 2010 at a euphoric ceremony in Nairobi's Uhuru Park, accompanied by a 21-gun salute.",
+      "The event was attended by various African leaders and praised by the international community.",
+      "As of that day, the new constitution heralding the Second Republic came into force."
+    ],
+    "accepted": [
+      [
+        "August 2010",
+        1
+      ],
+      [
+        "4 August 2010",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "56f84485aef2371900625f71",
+    "title": "Martin_Luther",
+    "question": "When did Luther broaden his attacks to include core Church doctrines?",
+    "sentences": [
+      "In the summer of 1521, Luther widened his target from individual pieties like indulgences and pilgrimages to doctrines at the heart of Church practices.",
+      "In On the Abrogation of the Private Mass, he condemned as idolatry the idea that the mass is a sacrifice, asserting instead that it is a gift, to be received with thanksgiving by the whole congregation.",
+      "His essay On Confession, Whether the Pope has the Power to Require It rejected compulsory confession and encouraged private confession and absolution, since \"every Christian is a confessor.\" In November, Luther wrote The Judgement of Martin Luther on Monastic Vows.",
+      "He assured monks and nuns that they could break their vows without sin, because vows were an illegitimate and vain attempt to win salvation."
+    ],
+    "accepted": [
+      [
+        "summer of 1521",
+        0
+      ],
+      [
+        "1521",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "572698d7dd62a815002e8a9b",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "In which year were the North and South Courts opened?",
+    "sentences": [
+      "The Victorian parts of the building have a complex history, with piecemeal additions by different architects.",
+      "Founded in May 1852, it was not until 1857 that the museum moved to the present site.",
+      "This area of London was known as Brompton but had been renamed South Kensington.",
+      "The land was occupied by Brompton Park House, which was extended, most notably by the \"Brompton Boilers\", which were starkly utilitarian iron galleries with a temporary look and were later dismantled and used to build the V&A Museum of Childhood.",
+      "The first building to be erected that still forms part of the museum was the Sheepshanks Gallery in 1857 on the eastern side of the garden.",
+      "Its architect was civil engineer Captain Francis Fowke, Royal Engineers, who was appointed by Cole.",
+      "The next major expansions were designed by the same architect, the Turner and Vernon galleries built 1858-9 to house the eponymous collections (later transferred to the Tate Gallery) and now used as the picture galleries and tapestry gallery respectively.",
+      "The North and South Courts, were then built, both of which opened by June 1862.",
+      "They now form the galleries for temporary exhibitions and are directly behind the Sheepshanks Gallery.",
+      "On the very northern edge of the site is situated the Secretariat Wing, also built in 1862 this houses the offices and board room etc. and is not open to the public."
+    ],
+    "accepted": [
+      [
+        "Secretariat Wing",
+        9
+      ],
+      [
+        "June 1862",
+        7
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "57309d31396df91900096210",
+    "title": "United_Methodist_Church",
+    "question": "When did the Methodist Protestant Church split from the Methodist Episcopal Church?",
+    "sentences": [
+      "In the more than 220 years since 1784, Methodism in the United States, like many other Protestant denominations, has seen a number of divisions and mergers.",
+      "In 1830, the Methodist Protestant Church split from the Methodist Episcopal Church over the issue of laity having a voice and vote in the administration of the church, insisting that clergy should not be the only ones to have any determination in how the church was to be operated.",
+      "In 1844, the General Conference of the Methodist Episcopal Church split into two conferences because of tensions over slavery and the power of bishops in the denomination."
+    ],
+    "accepted": [
+      [
+        "1830",
+        1
+      ],
+      [
+        "In 1830",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "56f86b44a6d7ea1400e175f6",
+    "title": "Martin_Luther",
+    "question": "When was the Old Testament translation finished?",
+    "sentences": [
+      "Luther had published his German translation of the New Testament in 1522, and he and his collaborators completed the translation of the Old Testament in 1534, when the whole Bible was published.",
+      "He continued to work on refining the translation until the end of his life.",
+      "Others had translated the Bible into German, but Luther tailored his translation to his own doctrine.",
+      "When he was criticised for inserting the word \"alone\" after \"faith\" in Romans 3:28, he replied in part: \"[T]he text itself and the meaning of St.",
+      "Paul urgently require and demand it.",
+      "For in that very passage he is dealing with the main point of Christian doctrine, namely, that we are justified by faith in Christ without any works of the Law. ...",
+      "But when works are so completely cut away – and that must mean that faith alone justifies – whoever would speak plainly and clearly about this cutting away of works will have to say, 'Faith alone justifies us, and not works'.\""
+    ],
+    "accepted": [
+      [
+        "1534",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "57268d02f1498d1400e8e37c",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "In which year did the Royal College of Art gained full independence from the V&A?",
+    "sentences": [
+      "The official opening by Queen Victoria was on 22 June 1857.",
+      "In the following year, late night openings were introduced, made possible by the use of gas lighting.",
+      "This was to enable in the words of Cole \"to ascertain practically what hours are most convenient to the working classes\"—this was linked to the use of the collections of both applied art and science as educational resources to help boost productive industry.",
+      "In these early years the practical use of the collection was very much emphasised as opposed to that of \"High Art\" at the National Gallery and scholarship at the British Museum.",
+      "George Wallis (1811–1891), the first Keeper of Fine Art Collection, passionately promoted the idea of wide art education through the museum collections.",
+      "This led to the transfer to the museum of the School of Design that had been founded in 1837 at Somerset House; after the transfer it was referred to as the Art School or Art Training School, later to become the Royal College of Art which finally achieved full independence in 1949.",
+      "From the 1860s to the 1880s the scientific collections had been moved from the main museum site to various improvised galleries to the west of Exhibition Road.",
+      "In 1893 the \"Science Museum\" had effectively come into existence when a separate director was appointed."
+    ],
+    "accepted": [
+      [
+        "1949",
+        5
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "572805363acd2414000df26f",
+    "title": "Doctor_Who",
+    "question": "What year was The Invasion originally shown?",
+    "sentences": [
+      "\"Official\" reconstructions have also been released by the BBC on VHS, on MP3 CD-ROM, and as special features on DVD.",
+      "The BBC, in conjunction with animation studio Cosgrove Hall, reconstructed the missing episodes 1 and 4 of The Invasion (1968), using remastered audio tracks and the comprehensive stage notes for the original filming, for the serial's DVD release in November 2006.",
+      "The missing episodes of The Reign of Terror were animated by animation company Theta-Sigma, in collaboration with Big Finish, and became available for purchase in May 2013 through Amazon.com.",
+      "Subsequent animations made in 2013 include The Tenth Planet, The Ice Warriors and The Moonbase."
+    ],
+    "accepted": [
+      [
+        "1968",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "56f7cdc2a6d7ea1400e1728e",
+    "title": "Martin_Luther",
+    "question": "When was Martin Luther born?",
+    "sentences": [
+      "Martin Luther was born to Hans Luder (or Ludher, later Luther) and his wife Margarethe (née Lindemann) on 10 November 1483 in Eisleben, Saxony, then part of the Holy Roman Empire.",
+      "He was baptized as a Catholic the next morning on the feast day of St.",
+      "Martin of Tours.",
+      "His family moved to Mansfeld in 1484, where his father was a leaseholder of copper mines and smelters and served as one of four citizen representatives on the local council.",
+      "The religious scholar Martin Marty describes Luther's mother as a hard-working woman of \"trading-class stock and middling means\" and notes that Luther's enemies later wrongly described her as a whore and bath attendant.",
+      "He had several brothers and sisters, and is known to have been close to one of them, Jacob.",
+      "Hans Luther was ambitious for himself and his family, and he was determined to see Martin, his eldest son, become a lawyer.",
+      "He sent Martin to Latin schools in Mansfeld, then Magdeburg in 1497, where he attended a school operated by a lay group called the Brethren of the Common Life, and Eisenach in 1498.",
+      "The three schools focused on the so-called \"trivium\": grammar, rhetoric, and logic.",
+      "Luther later compared his education there to purgatory and hell."
+    ],
+    "accepted": [
+      [
+        "10 November 1483",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5726a21bf1498d1400e8e57a",
+    "title": "Genghis_Khan",
+    "question": "What year was Temüjin, who became Genghis Khan, likely born?",
+    "sentences": [
+      "Temüjin was probably born in 1162 in Delüün Boldog, near Burkhan Khaldun mountain and the Onon and Kherlen rivers in modern-day northern Mongolia, not far from the current capital Ulaanbaatar.",
+      "The Secret History of the Mongols reports that Temüjin was born with a blood clot grasped in his fist, a traditional sign that he was destined to become a great leader.",
+      "He was the second-oldest son of his father Yesügei, a Khamag Mongol's major chief of the Kiyad and an ally of Toghrul Khan of the Keraite tribe, and the oldest son of his mother Hoelun.",
+      "According to the Secret History, Temüjin was named after a Tatar chieftain, Temüjin-üge, whom his father had just captured."
+    ],
+    "accepted": [
+      [
+        "1162",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "572825714b864d1900164590",
+    "title": "Doctor_Who",
+    "question": "What year did TVOntario start showing Doctor Who episodes?",
+    "sentences": [
+      "TVOntario picked up the show in 1976 beginning with The Three Doctors and aired each series (several years late) through to series 24 in 1991.",
+      "From 1979 to 1981, TVO airings were bookended by science-fiction writer Judith Merril who would introduce the episode and then, after the episode concluded, try to place it in an educational context in keeping with TVO's status as an educational channel.",
+      "Its airing of The Talons of Weng-Chiang was cancelled as a result of accusations that the story was racist; the story was later broadcast in the 1990s on cable station YTV.",
+      "CBC began showing the series again in 2005.",
+      "The series moved to the Canadian cable channel Space in 2009.[citation needed]"
+    ],
+    "accepted": [
+      [
+        "1976",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "57270676dd62a815002e97f2",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "In which year was the The Forest tapestry created?",
+    "sentences": [
+      "One of the earliest surviving examples of European quilting, the late 14th-century Sicilian Tristan Quilt, is also held by the collection.",
+      "The collection has numerous examples of various types of textiles designed by William Morris, including, embroidery, woven fabrics, tapestries (Including 'The Forest' tapestry of 1887), rugs and carpets, as well as pattern books and paper designs.",
+      "The art deco period is covered by rugs and fabrics designed by Marion Dorn.",
+      "From the same period there is a rug designed by Serge Chermayeff."
+    ],
+    "accepted": [
+      [
+        "1887",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5725dc1638643c19005ace02",
+    "title": "Apollo_program",
+    "question": "When did the very first plugs-out test occur?",
+    "sentences": [
+      "The plugs-out test began on the morning of January 27, 1967, and immediately was plagued with problems.",
+      "First the crew noticed a strange odor in their spacesuits, which delayed the sealing of the hatch.",
+      "Then, communications problems frustrated the astronauts and forced a hold in the simulated countdown.",
+      "During this hold, an electrical fire began in the cabin, and spread quickly in the high pressure, 100% oxygen atmosphere.",
+      "Pressure rose high enough from the fire that the cabin burst and the fire erupted onto the pad area, frustrating attempts to rescue the crew.",
+      "The astronauts were asphyxiated before the hatch could be opened."
+    ],
+    "accepted": [
+      [
+        "January 27, 1967",
+        0
+      ],
+      [
+        "1967",
+        0
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "5730b776069b5314008322be",
+    "title": "United_Methodist_Church",
+    "question": "In what year was Irene Elizabeth Stroud convicted in a church trial?",
+    "sentences": [
+      "In 1987, a United Methodist church court in New Hampshire defrocked Methodist minister Rose Mary Denman for openly living with a same-sex partner.",
+      "In 2005, clergy credentials were removed from Irene Elizabeth Stroud after she was convicted in a church trial of violating church law by engaging in a lesbian relationship; this conviction was later upheld by the Judicial Council, the highest court in the denomination.",
+      "The Judicial Council also affirmed that a Virginia pastor had the right to deny local church membership to a man in an openly gay relationship.",
+      "This affirmation, however, was based upon a senior pastor's right to judge the readiness of a congregant to join as a full member of the church.",
+      "However, at the same time, the UMC Judicial Council, in 2008, ruled that conferences can determine their own policy related to transgender pastors, and therefore some regional conferences have voted to recognize ordained transgender pastors.",
+      "The Baltimore-Washington Conference of the UMC has approved the appointment of an openly partnered lesbian to the provisional diaconate."
+    ],
+    "accepted": [
+      [
+        "2005",
+        1
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  },
+  {
+    "id": "57283ce72ca10214002da14f",
+    "title": "Doctor_Who",
+    "question": "In what year was Doctor Who rated the third greatest show of the 2000's?",
+    "sentences": [
+      "The revived series has received recognition from critics and the public, across various awards ceremonies.",
+      "It won five BAFTA TV Awards, including Best Drama Series, the highest-profile and most prestigious British television award for which the series has ever been nominated.",
+      "It was very popular at the BAFTA Cymru Awards, with 25 wins overall including Best Drama Series (twice), Best Screenplay/Screenwriter (thrice) and Best Actor.",
+      "It was also nominated for 7 Saturn Awards, winning the only Best International Series in the ceremony's history.",
+      "In 2009, Doctor Who was voted the 3rd greatest show of the 2000s by Channel 4, behind Top Gear and The Apprentice.",
+      "The episode \"Vincent and the Doctor\" was shortlisted for a Mind Award at the 2010 Mind Mental Health Media Awards for its \"touching\" portrayal of Vincent van Gogh."
+    ],
+    "accepted": [
+      [
+        "2009",
+        4
+      ]
+    ],
+    "origin": "squad1-or-2-human-answerable"
+  }
+]

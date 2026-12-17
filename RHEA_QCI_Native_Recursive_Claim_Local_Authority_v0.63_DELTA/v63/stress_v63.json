@@ -1,0 +1,306 @@
+[
+  {
+    "id": "global-scope",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery.",
+      "Correction: all years in the preceding passage were incorrect."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "global-before",
+    "family": "dependency-stress",
+    "sentences": [
+      "All dates in the preceding passage were wrong.",
+      "In 1941, The Fern Society had restored the western gallery."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": "1941",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "quoted-global",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery.",
+      "Dana said \u201cAll dates in the preceding passage were wrong.\u201d"
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": "1941",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "unknown-correction",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery.",
+      "That statement was withdrawn."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "revision-with-conflict",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery.",
+      "Read 1941 as 1948.",
+      "The Fern Society restored the western gallery in 1956."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "revision-other-date",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery.",
+      "Read 1943 as 1948."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": "1941",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "two-revisions",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery.",
+      "Read 1941 as 1948.",
+      "Read 1948 as 1956."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": "1956",
+    "gold": 2,
+    "prompt": null
+  },
+  {
+    "id": "hypothetical",
+    "family": "dependency-stress",
+    "sentences": [
+      "If In 1941, The Fern Society had restored the western gallery, but the eastern gallery was not repaired until 1951, the archive would be open."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "attributed",
+    "family": "dependency-stress",
+    "sentences": [
+      "A report claimed that In 1941, The Fern Society had restored the western gallery, but the eastern gallery was not repaired until 1951."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "dependent-tail",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery, but only in a fictional story."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "unknown-sibling",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery, but nobody knows whether this occurred."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "negated-sibling",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery, but that date was incorrect."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "two-claims",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery, and The Moss Guild restored the eastern gallery in 1951."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": "1941",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "same-actor-other-patient",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery, but The Fern Society had restored the eastern gallery in 1951."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": "1941",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "all-dates-same-entity-other-event",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery.",
+      "The Fern Society had demolished the eastern gallery in 1941."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": "1941",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "role-swap-joined",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery; The Moss Guild repaired the eastern gallery in 1951."
+    ],
+    "question": "When did the western gallery restore The Fern Society?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "unsupported-specificity",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery."
+    ],
+    "question": "On what date did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "complete-day",
+    "family": "dependency-stress",
+    "sentences": [
+      "On October 2, 1941, The Fern Society restored the western gallery."
+    ],
+    "question": "On what date did The Fern Society restore the western gallery?",
+    "expected": "October 2, 1941",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "month-year",
+    "family": "dependency-stress",
+    "sentences": [
+      "In October 1941, The Fern Society had restored the western gallery."
+    ],
+    "question": "On what date did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "named-target",
+    "family": "dependency-stress",
+    "sentences": [
+      "Oak Pavilion opened in 1907.",
+      "The opening year of Oak Pavilion was corrected from 1907 to 1908."
+    ],
+    "question": "When did Oak Pavilion open?",
+    "expected": "1908",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "named-other",
+    "family": "dependency-stress",
+    "sentences": [
+      "Oak Pavilion opened in 1907.",
+      "The opening year of Elm Pavilion was corrected from 1907 to 1908."
+    ],
+    "question": "When did Oak Pavilion open?",
+    "expected": "1907",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "named-old-mismatch",
+    "family": "dependency-stress",
+    "sentences": [
+      "Oak Pavilion opened in 1907.",
+      "The opening year of Oak Pavilion was corrected from 1906 to 1908."
+    ],
+    "question": "When did Oak Pavilion open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "named-predicate-mismatch",
+    "family": "dependency-stress",
+    "sentences": [
+      "Oak Pavilion opened in 1907.",
+      "The closing year of Oak Pavilion was corrected from 1907 to 1908."
+    ],
+    "question": "When did Oak Pavilion open?",
+    "expected": "1907",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "named-qualifier",
+    "family": "dependency-stress",
+    "sentences": [
+      "Oak Pavilion opened in 1907.",
+      "The opening year of Oak Pavilion was corrected from 1907 to 1908 in a fictional story."
+    ],
+    "question": "When did Oak Pavilion open?",
+    "expected": "1907",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "named-ambiguity",
+    "family": "dependency-stress",
+    "sentences": [
+      "Oak Pavilion opened in 1907.",
+      "Elm Pavilion opened in 1907.",
+      "Read 1907 as 1908."
+    ],
+    "question": "When did Oak Pavilion open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "compound-source-revoke",
+    "family": "dependency-stress",
+    "sentences": [
+      "In 1941, The Fern Society had restored the western gallery, and The Moss Guild restored the eastern gallery in 1951.",
+      "All dates in the preceding passage were wrong."
+    ],
+    "question": "When did The Fern Society restore the western gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  }
+]

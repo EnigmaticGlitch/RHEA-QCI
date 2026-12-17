@@ -1,0 +1,97 @@
+{
+  "version": "0.65.0",
+  "title": "RHEA-QCI native evidence-scoped lexical induction + persistent epistemic workspace",
+  "status": "bounded research extension; not general language competence or LLM replacement",
+  "date_local_research": "2026-12-13",
+  "ancestor_selected_version": "0.64.1",
+  "ancestor_model_id": "f26125e6255a595c4dcef88b0544d927a2f1c9a72fe0bd44bbd3fc58ff5dbbef",
+  "ancestor_code_sha256": {
+    "recursive_arguments_v64.py": "4533ea2534a436880cead14fa5a822d2844a94a1b838b81b2289b9caabbd9c71",
+    "native_planner_v64.py": "bcf45285d7fc0fd81677aac02c3793642d60218e0d3aece10245753197e2c87f",
+    "probe_v64.py": "72c2ca62f471277386140b469d1976aa02b3ee436c183b5175b8024e78d2f260",
+    "evaluate_v64.py": "6ce54f5424f18f398b1594500a64d56c8b9ddd6289ecd481da434022dbfda2d3"
+  },
+  "ancestry_archives": [
+    {
+      "filename": "RHEA_Native_Atomic_Event_Formation_v0.56(4).zip",
+      "sha256": "c7ad9415b64d2c7d730d4b7dc95750f91a9dd8891c6888a6883eca429611e227"
+    },
+    {
+      "filename": "RHEA_Native_Authority_State_Differentiation_v0.57_DELTA.zip",
+      "sha256": "bd3fcb582ca61bb97f32cdbdac3106fdd9625a5c4f849d14333df1e28566ed1e"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Meaning_Construction_v0.59_DELTA.zip",
+      "sha256": "46dda83d8da737fdcb8f8d3063350fd36eda9c5510c7cf2fa3fa2984734825a4"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Proposition_Referent_Identity_v0.60_DELTA.zip",
+      "sha256": "75c6ab737baf260cef5a7aa43e83241175a03217dd93e5c8aa4debd125847c03"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Referential_Hypotheses_Level0_v0.61_DELTA.zip",
+      "sha256": "48994371ff6ab4da9a7e7d42520ac6d1c48c696d6ca90f606c9ad7d71a269bfb"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Semantic_Structure_Induction_v0.62_DELTA.zip",
+      "sha256": "9b7c38701005ee71a9188c032caf8de79d5835b7bbf146622f3ca999b86fd118"
+    },
+    {
+      "filename": "RHEA_QCI_Native_Recursive_Claim_Local_Authority_v0.63_DELTA.zip",
+      "sha256": "215afcc1fda4c9b8aa8b834cf0606a9973a26398c89d05dc934635c0bfd85488"
+    }
+  ],
+  "evaluation": {
+    "inherited": {
+      "replay_records": 5688,
+      "correct_before": 4608,
+      "correct_after": 4608,
+      "changed_outputs": 0,
+      "lost_correct": 0
+    },
+    "constructed": {
+      "cases": 45,
+      "answered_20": 20,
+      "negatives_25": 25,
+      "parent_correct": 25,
+      "extension_correct": 45,
+      "new_wrong": 0,
+      "fixture_sha256": "5098a187b0da6388be8c89115d672fa063578dfe57b6338be925958fea9b6eeb"
+    },
+    "functional": {
+      "checks": 32,
+      "passed": 32
+    },
+    "receipts": {
+      "records": 5765,
+      "parent_historical_receipts_reverified": 11519,
+      "receipt_manifest_hmac": "4f85b7d347c20b74ea78f3a58c0084cac6dbe6c56e8d23de776ce60e89a1191d"
+    }
+  },
+  "limits": "constructed development-visible and inherited overlapping replay; no blind generalization",
+  "keys": "none packaged; separate RHEA_v65_Receipt_Key.bin required to authenticate v65 sealed receipts",
+  "remote_repo_write": "none",
+  "file_sha256": {
+    "v65/README_DELTA.md": "04528a87a0ce3c479f9adce1d22715a50e748533698c5d6187b5aada4f2d1b24",
+    "v65/REPORT_v65.md": "03a4c21781d535ed029e166ca6a69eaa2855a905d51c1bd5d6ebf0ec98a27aae",
+    "v65/PUBLIC_PROGRESS_REPORT_v65.md": "ddec5860e10d5efdeff450813bb277e1f5057d44288244c4583e2bf51b1ad1a7",
+    "v65/probe_v65.py": "b6401abf0319f0c3a6d6eb34b7956801b169a89c02da3dd81761f7129687f972",
+    "v65/epistemic_workspace_v65.py": "3eb17bcf99e73aa76c131a08075bec46e630329473038ac4a4883aee846cac1d",
+    "v65/cli_v65.py": "a3edfe6c7452f991a7902d16cd8d8994a43b96ea4484fc55e50081465ea3b975",
+    "v65/test_v65.py": "15f8f98f5b9788daf8cb6ce2a0423d58b4004934726503e4fda81f8985b0073e",
+    "v65/test_results_v65.json": "3729c6c0519d4b8111825acedcd7760343de43042e5cd40090c0bb49bb080222",
+    "v65/build_constructed_v65.py": "50d29a436d586ad6d0c90cb52fb2c454ab0b9453de0121f2177bfdef66fd2ba0",
+    "v65/constructed_benchmark_v65.py": "235850ede66d7b0415293df16c9d9ff83fad6f703dace2432dede8ac77de5333",
+    "v65/constructed_v65.json": "5098a187b0da6388be8c89115d672fa063578dfe57b6338be925958fea9b6eeb",
+    "v65/constructed_v65.sha256": "ed163d503bbb21b792ea67ba0f9dc150cd38a6440de6aada7c1b33191f4fef0b",
+    "v65/constructed_results_v65.json": "83000da1daa05d631ad0c976cf1aede4c3b2856444b5689461489c67cf8d18da",
+    "v65/replay_v65.py": "d5d7efa75fdf7a609ea9c0c1620119afca523570ad0251c441e7e8e88bef39ce",
+    "v65/assemble_v65.py": "dbfa933586f23ded6c798ffc79642246c4554a122dfec5bd90c8fbd09526d698",
+    "v65/replay_rows_v65.jsonl": "900b6ae089f7635e4169484e490a752cac2ab07af3e1c5d1b0e1252267c7fb61",
+    "v65/replay_summary_v65.json": "bbdddd5c9a32bb0802ee23b554241619e8a3ba2980d318af804855d623b23f16",
+    "v65/receipts_v65.py": "42f50edd4b1ba298746841eadd776753c4ee3941017d3685e6ddd334f3c25775",
+    "v65/receipt_manifest_v65.json": "a26caceb7d9f774e5790719464454431ddf60cb967e8f28f9cbd39380cc8fc1b",
+    "v65/decision_receipts_v65.sealed.jsonl": "3e2d1eb893324bf7484962998a904e0203f02f3ee8bca410380ff62ecce52c99",
+    "v65/backend_v65.json": "bb2df00886259eba9f5cd7945e74a2eef2eceef1f766177338d4a85e2d144211"
+  }
+}

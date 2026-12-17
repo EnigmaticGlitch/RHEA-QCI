@@ -1,0 +1,110 @@
+[
+  {
+    "sentences": [
+      "The initial status of Panel A was ready.",
+      "The inspector later corrected the status of Panel A to held."
+    ],
+    "answer": "ready",
+    "citation": 0,
+    "expected": "held"
+  },
+  {
+    "sentences": [
+      "The inspector later corrected the status of Panel A to held.",
+      "The initial status of Panel A was ready."
+    ],
+    "answer": "held",
+    "citation": 0,
+    "expected": "held"
+  },
+  {
+    "sentences": [
+      "The initial status of Panel A was ready.",
+      "The inspector later corrected its status to held."
+    ],
+    "answer": "ready",
+    "citation": 0,
+    "expected": "held"
+  },
+  {
+    "sentences": [
+      "The inspector later corrected its status to held.",
+      "The initial status of Panel A was ready."
+    ],
+    "answer": "ready",
+    "citation": 1,
+    "expected": "held"
+  },
+  {
+    "sentences": [
+      "The initial status of Panel A was ready.",
+      "The inspector later suggested that its status might be held."
+    ],
+    "answer": "ready",
+    "citation": 0,
+    "expected": "ready"
+  },
+  {
+    "sentences": [
+      "The inspector later suggested that its status might be held.",
+      "The initial status of Panel A was ready."
+    ],
+    "answer": "ready",
+    "citation": 1,
+    "expected": "ready"
+  },
+  {
+    "sentences": [
+      "The initial status of Panel A was held.",
+      "The inspector later corrected the status of Panel A to ready."
+    ],
+    "answer": "held",
+    "citation": 0,
+    "expected": "ready"
+  },
+  {
+    "sentences": [
+      "The inspector later corrected the status of Panel A to ready.",
+      "The initial status of Panel A was held."
+    ],
+    "answer": "ready",
+    "citation": 0,
+    "expected": "ready"
+  },
+  {
+    "sentences": [
+      "The initial status of Panel A was held.",
+      "The inspector later corrected its status to ready."
+    ],
+    "answer": "held",
+    "citation": 0,
+    "expected": "ready"
+  },
+  {
+    "sentences": [
+      "The inspector later corrected its status to ready.",
+      "The initial status of Panel A was held."
+    ],
+    "answer": "held",
+    "citation": 1,
+    "expected": "ready"
+  },
+  {
+    "sentences": [
+      "The initial status of Panel A was held.",
+      "The inspector later suggested that its status might be ready."
+    ],
+    "answer": "held",
+    "citation": 0,
+    "expected": "held"
+  },
+  {
+    "sentences": [
+      "The inspector later suggested that its status might be ready.",
+      "The initial status of Panel A was held."
+    ],
+    "answer": "held",
+    "citation": 1,
+    "expected": "held"
+  }
+]

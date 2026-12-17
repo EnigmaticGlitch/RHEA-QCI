@@ -1,0 +1,3727 @@
+{
+  "summary": {
+    "new_cases": 32,
+    "base_new": 16,
+    "plastic_new": 32,
+    "old_cases": 200,
+    "old_changes": 0,
+    "conflict_rejected": true,
+    "authenticated_reload": true,
+    "freeze_sha256": "64d9b4798880583971b08850c31f7f7a0f4879ccaf48ec3bd6dedb5d92221195",
+    "peak_rss_kib": 1071116
+  },
+  "rows": [
+    {
+      "id": "pilot-velation-velated-5",
+      "expected": "March 6, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 101.458057
+      },
+      "plastic": {
+        "answer": "March 6, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 53.354456
+      }
+    },
+    {
+      "id": "pilot-velation-velated-5-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 63.054734
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 47.231564
+      }
+    },
+    {
+      "id": "pilot-velation-velated-6",
+      "expected": "March 7, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 42.241188
+      },
+      "plastic": {
+        "answer": "March 7, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 57.942085
+      }
+    },
+    {
+      "id": "pilot-velation-velated-6-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 44.103312
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 46.745712
+      }
+    },
+    {
+      "id": "pilot-velation-velated-7",
+      "expected": "March 8, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 45.949079
+      },
+      "plastic": {
+        "answer": "March 8, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 52.068254
+      }
+    },
+    {
+      "id": "pilot-velation-velated-7-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 47.849428
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 160.96501
+      }
+    },
+    {
+      "id": "pilot-velation-velated-8",
+      "expected": "March 9, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 103.825448
+      },
+      "plastic": {
+        "answer": "March 9, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 77.636022
+      }
+    },
+    {
+      "id": "pilot-velation-velated-8-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 51.567287
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.687163
+      }
+    },
+    {
+      "id": "pilot-velation-velated-9",
+      "expected": "March 10, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 40.047959
+      },
+      "plastic": {
+        "answer": "March 10, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 49.799614
+      }
+    },
+    {
+      "id": "pilot-velation-velated-9-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.462433
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.295953
+      }
+    },
+    {
+      "id": "pilot-velation-velated-10",
+      "expected": "March 11, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 46.82667
+      },
+      "plastic": {
+        "answer": "March 11, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 47.533983
+      }
+    },
+    {
+      "id": "pilot-velation-velated-10-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.398496
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 58.027468
+      }
+    },
+    {
+      "id": "pilot-velation-velated-11",
+      "expected": "March 12, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 42.324809
+      },
+      "plastic": {
+        "answer": "March 12, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 49.647239
+      }
+    },
+    {
+      "id": "pilot-velation-velated-11-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.772109
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 44.97987
+      }
+    },
+    {
+      "id": "pilot-velation-velated-12",
+      "expected": "March 13, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 42.369936
+      },
+      "plastic": {
+        "answer": "March 13, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 47.15507
+      }
+    },
+    {
+      "id": "pilot-velation-velated-12-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.90858
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.074962
+      }
+    },
+    {
+      "id": "pilot-norification-norified-5",
+      "expected": "March 6, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 38.871988
+      },
+      "plastic": {
+        "answer": "March 6, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.642127
+      }
+    },
+    {
+      "id": "pilot-norification-norified-5-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.433988
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.893064
+      }
+    },
+    {
+      "id": "pilot-norification-norified-6",
+      "expected": "March 7, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 37.010167
+      },
+      "plastic": {
+        "answer": "March 7, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.403568
+      }
+    },
+    {
+      "id": "pilot-norification-norified-6-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.321659
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.388865
+      }
+    },
+    {
+      "id": "pilot-norification-norified-7",
+      "expected": "March 8, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 39.979357
+      },
+      "plastic": {
+        "answer": "March 8, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 47.99293
+      }
+    },
+    {
+      "id": "pilot-norification-norified-7-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.757362
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.904292
+      }
+    },
+    {
+      "id": "pilot-norification-norified-8",
+      "expected": "March 9, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 53.116306
+      },
+      "plastic": {
+        "answer": "March 9, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 49.551276
+      }
+    },
+    {
+      "id": "pilot-norification-norified-8-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.452643
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.556026
+      }
+    },
+    {
+      "id": "pilot-norification-norified-9",
+      "expected": "March 10, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 37.1535
+      },
+      "plastic": {
+        "answer": "March 10, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 48.84985
+      }
+    },
+    {
+      "id": "pilot-norification-norified-9-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.938916
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 44.26677
+      }
+    },
+    {
+      "id": "pilot-norification-norified-10",
+      "expected": "March 11, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 37.577844
+      },
+      "plastic": {
+        "answer": "March 11, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.511736
+      }
+    },
+    {
+      "id": "pilot-norification-norified-10-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.721814
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 44.384664
+      }
+    },
+    {
+      "id": "pilot-norification-norified-11",
+      "expected": "March 12, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 36.044312
+      },
+      "plastic": {
+        "answer": "March 12, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 48.744371
+      }
+    },
+    {
+      "id": "pilot-norification-norified-11-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.013048
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 48.555724
+      }
+    },
+    {
+      "id": "pilot-norification-norified-12",
+      "expected": "March 13, 1984",
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": false,
+        "ms": 50.758777
+      },
+      "plastic": {
+        "answer": "March 13, 1984",
+        "citation": 0,
+        "correct": true,
+        "ms": 49.544253
+      }
+    },
+    {
+      "id": "pilot-norification-norified-12-swap",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.613402
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.614828
+      }
+    },
+    {
+      "id": "heldout-0000",
+      "expected": "May 6, 2002",
+      "base": {
+        "answer": "May 6, 2002",
+        "citation": 0,
+        "correct": true,
+        "ms": 47.936847
+      },
+      "plastic": {
+        "answer": "May 6, 2002",
+        "citation": 0,
+        "correct": true,
+        "ms": 52.694677
+      }
+    },
+    {
+      "id": "heldout-0001",
+      "expected": "June 7, 2003",
+      "base": {
+        "answer": "June 7, 2003",
+        "citation": 0,
+        "correct": true,
+        "ms": 62.425878
+      },
+      "plastic": {
+        "answer": "June 7, 2003",
+        "citation": 0,
+        "correct": true,
+        "ms": 56.761453
+      }
+    },
+    {
+      "id": "heldout-0002",
+      "expected": "July 8, 2004",
+      "base": {
+        "answer": "July 8, 2004",
+        "citation": 0,
+        "correct": true,
+        "ms": 61.801929
+      },
+      "plastic": {
+        "answer": "July 8, 2004",
+        "citation": 0,
+        "correct": true,
+        "ms": 57.329558
+      }
+    },
+    {
+      "id": "heldout-0003",
+      "expected": "August 9, 2005",
+      "base": {
+        "answer": "August 9, 2005",
+        "citation": 0,
+        "correct": true,
+        "ms": 64.912549
+      },
+      "plastic": {
+        "answer": "August 9, 2005",
+        "citation": 0,
+        "correct": true,
+        "ms": 55.153231
+      }
+    },
+    {
+      "id": "heldout-0004",
+      "expected": "March 16, 2012",
+      "base": {
+        "answer": "March 16, 2012",
+        "citation": 0,
+        "correct": true,
+        "ms": 52.202184
+      },
+      "plastic": {
+        "answer": "March 16, 2012",
+        "citation": 0,
+        "correct": true,
+        "ms": 47.02956
+      }
+    },
+    {
+      "id": "heldout-0005",
+      "expected": "April 17, 1902",
+      "base": {
+        "answer": "April 17, 1902",
+        "citation": 0,
+        "correct": true,
+        "ms": 48.238528
+      },
+      "plastic": {
+        "answer": "April 17, 1902",
+        "citation": 0,
+        "correct": true,
+        "ms": 43.906723
+      }
+    },
+    {
+      "id": "heldout-0006",
+      "expected": "May 18, 1903",
+      "base": {
+        "answer": "May 18, 1903",
+        "citation": 0,
+        "correct": true,
+        "ms": 46.99743
+      },
+      "plastic": {
+        "answer": "May 18, 1903",
+        "citation": 0,
+        "correct": true,
+        "ms": 44.791314
+      }
+    },
+    {
+      "id": "heldout-0007",
+      "expected": "June 19, 1904",
+      "base": {
+        "answer": "June 19, 1904",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.347997
+      },
+      "plastic": {
+        "answer": "June 19, 1904",
+        "citation": 0,
+        "correct": true,
+        "ms": 44.064639
+      }
+    },
+    {
+      "id": "heldout-0008",
+      "expected": "January 2, 1911",
+      "base": {
+        "answer": "January 2, 1911",
+        "citation": 0,
+        "correct": true,
+        "ms": 53.796941
+      },
+      "plastic": {
+        "answer": "January 2, 1911",
+        "citation": 0,
+        "correct": true,
+        "ms": 46.069113
+      }
+    },
+    {
+      "id": "heldout-0009",
+      "expected": "February 3, 1912",
+      "base": {
+        "answer": "February 3, 1912",
+        "citation": 0,
+        "correct": true,
+        "ms": 49.36602
+      },
+      "plastic": {
+        "answer": "February 3, 1912",
+        "citation": 0,
+        "correct": true,
+        "ms": 47.670543
+      }
+    },
+    {
+      "id": "heldout-0010",
+      "expected": "March 4, 1913",
+      "base": {
+        "answer": "March 4, 1913",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.86144
+      },
+      "plastic": {
+        "answer": "March 4, 1913",
+        "citation": 0,
+        "correct": true,
+        "ms": 45.694732
+      }
+    },
+    {
+      "id": "heldout-0011",
+      "expected": "April 5, 1914",
+      "base": {
+        "answer": "April 5, 1914",
+        "citation": 0,
+        "correct": true,
+        "ms": 48.262265
+      },
+      "plastic": {
+        "answer": "April 5, 1914",
+        "citation": 0,
+        "correct": true,
+        "ms": 48.711099
+      }
+    },
+    {
+      "id": "heldout-0012",
+      "expected": "November 12, 1921",
+      "base": {
+        "answer": "November 12, 1921",
+        "citation": 0,
+        "correct": true,
+        "ms": 52.422056
+      },
+      "plastic": {
+        "answer": "November 12, 1921",
+        "citation": 0,
+        "correct": true,
+        "ms": 45.127526
+      }
+    },
+    {
+      "id": "heldout-0013",
+      "expected": "December 13, 1922",
+      "base": {
+        "answer": "December 13, 1922",
+        "citation": 0,
+        "correct": true,
+        "ms": 47.372036
+      },
+      "plastic": {
+        "answer": "December 13, 1922",
+        "citation": 0,
+        "correct": true,
+        "ms": 45.615154
+      }
+    },
+    {
+      "id": "heldout-0014",
+      "expected": "January 14, 1923",
+      "base": {
+        "answer": "January 14, 1923",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.418943
+      },
+      "plastic": {
+        "answer": "January 14, 1923",
+        "citation": 0,
+        "correct": true,
+        "ms": 49.414401
+      }
+    },
+    {
+      "id": "heldout-0015",
+      "expected": "February 15, 1924",
+      "base": {
+        "answer": "February 15, 1924",
+        "citation": 0,
+        "correct": true,
+        "ms": 48.973012
+      },
+      "plastic": {
+        "answer": "February 15, 1924",
+        "citation": 0,
+        "correct": true,
+        "ms": 43.826788
+      }
+    },
+    {
+      "id": "heldout-0016",
+      "expected": "October 23, 1932",
+      "base": {
+        "answer": "October 23, 1932",
+        "citation": 0,
+        "correct": true,
+        "ms": 59.217591
+      },
+      "plastic": {
+        "answer": "October 23, 1932",
+        "citation": 0,
+        "correct": true,
+        "ms": 53.907839
+      }
+    },
+    {
+      "id": "heldout-0017",
+      "expected": "November 24, 1933",
+      "base": {
+        "answer": "November 24, 1933",
+        "citation": 0,
+        "correct": true,
+        "ms": 56.152977
+      },
+      "plastic": {
+        "answer": "November 24, 1933",
+        "citation": 0,
+        "correct": true,
+        "ms": 55.690832
+      }
+    },
+    {
+      "id": "heldout-0018",
+      "expected": "December 25, 1934",
+      "base": {
+        "answer": "December 25, 1934",
+        "citation": 0,
+        "correct": true,
+        "ms": 57.620645
+      },
+      "plastic": {
+        "answer": "December 25, 1934",
+        "citation": 0,
+        "correct": true,
+        "ms": 65.325189
+      }
+    },
+    {
+      "id": "heldout-0019",
+      "expected": "January 2, 1935",
+      "base": {
+        "answer": "January 2, 1935",
+        "citation": 0,
+        "correct": true,
+        "ms": 58.080548
+      },
+      "plastic": {
+        "answer": "January 2, 1935",
+        "citation": 0,
+        "correct": true,
+        "ms": 57.123936
+      }
+    },
+    {
+      "id": "heldout-0020",
+      "expected": "August 9, 1942",
+      "base": {
+        "answer": "August 9, 1942",
+        "citation": 0,
+        "correct": true,
+        "ms": 55.60722
+      },
+      "plastic": {
+        "answer": "August 9, 1942",
+        "citation": 0,
+        "correct": true,
+        "ms": 57.592482
+      }
+    },
+    {
+      "id": "heldout-0021",
+      "expected": "September 10, 1943",
+      "base": {
+        "answer": "September 10, 1943",
+        "citation": 0,
+        "correct": true,
+        "ms": 51.158596
+      },
+      "plastic": {
+        "answer": "September 10, 1943",
+        "citation": 0,
+        "correct": true,
+        "ms": 49.503101
+      }
+    },
+    {
+      "id": "heldout-0022",
+      "expected": "October 11, 1944",
+      "base": {
+        "answer": "October 11, 1944",
+        "citation": 0,
+        "correct": true,
+        "ms": 53.014536
+      },
+      "plastic": {
+        "answer": "October 11, 1944",
+        "citation": 0,
+        "correct": true,
+        "ms": 58.229775
+      }
+    },
+    {
+      "id": "heldout-0023",
+      "expected": "November 12, 1945",
+      "base": {
+        "answer": "November 12, 1945",
+        "citation": 0,
+        "correct": true,
+        "ms": 54.602191
+      },
+      "plastic": {
+        "answer": "November 12, 1945",
+        "citation": 0,
+        "correct": true,
+        "ms": 49.276376
+      }
+    },
+    {
+      "id": "heldout-0024",
+      "expected": "June 19, 1952",
+      "base": {
+        "answer": "June 19, 1952",
+        "citation": 0,
+        "correct": true,
+        "ms": 55.211895
+      },
+      "plastic": {
+        "answer": "June 19, 1952",
+        "citation": 0,
+        "correct": true,
+        "ms": 53.002036
+      }
+    },
+    {
+      "id": "heldout-0025",
+      "expected": "July 20, 1953",
+      "base": {
+        "answer": "July 20, 1953",
+        "citation": 0,
+        "correct": true,
+        "ms": 55.368455
+      },
+      "plastic": {
+        "answer": "July 20, 1953",
+        "citation": 0,
+        "correct": true,
+        "ms": 48.500701
+      }
+    },
+    {
+      "id": "heldout-0026",
+      "expected": "August 21, 1954",
+      "base": {
+        "answer": "August 21, 1954",
+        "citation": 0,
+        "correct": true,
+        "ms": 53.371227
+      },
+      "plastic": {
+        "answer": "August 21, 1954",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.871229
+      }
+    },
+    {
+      "id": "heldout-0027",
+      "expected": "September 22, 1955",
+      "base": {
+        "answer": "September 22, 1955",
+        "citation": 0,
+        "correct": true,
+        "ms": 54.920312
+      },
+      "plastic": {
+        "answer": "September 22, 1955",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.813041
+      }
+    },
+    {
+      "id": "heldout-0028",
+      "expected": "April 5, 1962",
+      "base": {
+        "answer": "April 5, 1962",
+        "citation": 0,
+        "correct": true,
+        "ms": 55.994414
+      },
+      "plastic": {
+        "answer": "April 5, 1962",
+        "citation": 0,
+        "correct": true,
+        "ms": 57.096858
+      }
+    },
+    {
+      "id": "heldout-0029",
+      "expected": "May 6, 1963",
+      "base": {
+        "answer": "May 6, 1963",
+        "citation": 0,
+        "correct": true,
+        "ms": 62.507206
+      },
+      "plastic": {
+        "answer": "May 6, 1963",
+        "citation": 0,
+        "correct": true,
+        "ms": 60.084934
+      }
+    },
+    {
+      "id": "heldout-0030",
+      "expected": "June 7, 1964",
+      "base": {
+        "answer": "June 7, 1964",
+        "citation": 0,
+        "correct": true,
+        "ms": 55.57898
+      },
+      "plastic": {
+        "answer": "June 7, 1964",
+        "citation": 0,
+        "correct": true,
+        "ms": 53.850298
+      }
+    },
+    {
+      "id": "heldout-0031",
+      "expected": "July 8, 1965",
+      "base": {
+        "answer": "July 8, 1965",
+        "citation": 0,
+        "correct": true,
+        "ms": 58.59055
+      },
+      "plastic": {
+        "answer": "July 8, 1965",
+        "citation": 0,
+        "correct": true,
+        "ms": 50.433283
+      }
+    },
+    {
+      "id": "swap-predicate-0000",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.643087
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.311497
+      }
+    },
+    {
+      "id": "swap-entity-0001",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 16.689707
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 17.096607
+      }
+    },
+    {
+      "id": "negation-0002",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.70417
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.534376
+      }
+    },
+    {
+      "id": "withdrawal-0003",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.515952
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.778224
+      }
+    },
+    {
+      "id": "competing-0004",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 56.135751
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 62.190896
+      }
+    },
+    {
+      "id": "swap-predicate-0005",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 47.825776
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.711683
+      }
+    },
+    {
+      "id": "swap-entity-0006",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 26.563536
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 28.3879
+      }
+    },
+    {
+      "id": "negation-0007",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 30.555859
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 31.557369
+      }
+    },
+    {
+      "id": "withdrawal-0008",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.524177
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.712203
+      }
+    },
+    {
+      "id": "competing-0009",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 55.609591
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 55.910278
+      }
+    },
+    {
+      "id": "swap-predicate-0010",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.430063
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.88273
+      }
+    },
+    {
+      "id": "swap-entity-0011",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.979472
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.185014
+      }
+    },
+    {
+      "id": "negation-0012",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 29.214609
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 31.168023
+      }
+    },
+    {
+      "id": "withdrawal-0013",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.782239
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.233451
+      }
+    },
+    {
+      "id": "competing-0014",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.4802
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 59.493444
+      }
+    },
+    {
+      "id": "swap-predicate-0015",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.622358
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.931206
+      }
+    },
+    {
+      "id": "swap-entity-0016",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.025121
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.656493
+      }
+    },
+    {
+      "id": "negation-0017",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 29.158782
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 29.95487
+      }
+    },
+    {
+      "id": "withdrawal-0018",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.927454
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.059637
+      }
+    },
+    {
+      "id": "competing-0019",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 55.357512
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 55.33412
+      }
+    },
+    {
+      "id": "swap-predicate-0020",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.839564
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.389459
+      }
+    },
+    {
+      "id": "swap-entity-0021",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 23.159422
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.772272
+      }
+    },
+    {
+      "id": "negation-0022",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.88445
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.169912
+      }
+    },
+    {
+      "id": "withdrawal-0023",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.253304
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.506063
+      }
+    },
+    {
+      "id": "competing-0024",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.775698
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 55.022708
+      }
+    },
+    {
+      "id": "swap-predicate-0025",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.775916
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.168529
+      }
+    },
+    {
+      "id": "swap-entity-0026",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 20.747204
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.369443
+      }
+    },
+    {
+      "id": "negation-0027",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.233139
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 27.916038
+      }
+    },
+    {
+      "id": "withdrawal-0028",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.513128
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.034655
+      }
+    },
+    {
+      "id": "competing-0029",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.392811
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.617335
+      }
+    },
+    {
+      "id": "swap-predicate-0030",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.9617
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.346465
+      }
+    },
+    {
+      "id": "swap-entity-0031",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 11.486501
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 12.013588
+      }
+    },
+    {
+      "id": "negation-0032",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 28.327764
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 28.911609
+      }
+    },
+    {
+      "id": "withdrawal-0033",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.971491
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.392641
+      }
+    },
+    {
+      "id": "competing-0034",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 48.279446
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 45.321924
+      }
+    },
+    {
+      "id": "swap-predicate-0035",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.467329
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.621407
+      }
+    },
+    {
+      "id": "swap-entity-0036",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.165638
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 23.226275
+      }
+    },
+    {
+      "id": "negation-0037",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.333762
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 30.112849
+      }
+    },
+    {
+      "id": "withdrawal-0038",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.428289
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.991326
+      }
+    },
+    {
+      "id": "competing-0039",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 49.795183
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.089952
+      }
+    },
+    {
+      "id": "swap-predicate-0040",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.393697
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.496284
+      }
+    },
+    {
+      "id": "swap-entity-0041",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.922324
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.516886
+      }
+    },
+    {
+      "id": "negation-0042",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 27.97189
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 28.431295
+      }
+    },
+    {
+      "id": "withdrawal-0043",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.292841
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.659579
+      }
+    },
+    {
+      "id": "competing-0044",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 50.607205
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 55.002141
+      }
+    },
+    {
+      "id": "swap-predicate-0045",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.619243
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.22569
+      }
+    },
+    {
+      "id": "swap-entity-0046",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.866422
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.914062
+      }
+    },
+    {
+      "id": "negation-0047",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.839999
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 26.359271
+      }
+    },
+    {
+      "id": "withdrawal-0048",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.893826
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.667873
+      }
+    },
+    {
+      "id": "competing-0049",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.544241
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 55.252035
+      }
+    },
+    {
+      "id": "swap-predicate-0050",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.178677
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.44529
+      }
+    },
+    {
+      "id": "swap-entity-0051",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.058508
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.704269
+      }
+    },
+    {
+      "id": "negation-0052",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.874136
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 26.236215
+      }
+    },
+    {
+      "id": "withdrawal-0053",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.695324
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.154984
+      }
+    },
+    {
+      "id": "competing-0054",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.057322
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 57.690326
+      }
+    },
+    {
+      "id": "swap-predicate-0055",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.925398
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.470885
+      }
+    },
+    {
+      "id": "swap-entity-0056",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 20.942448
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.476775
+      }
+    },
+    {
+      "id": "negation-0057",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.009245
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.977714
+      }
+    },
+    {
+      "id": "withdrawal-0058",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.606757
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.169596
+      }
+    },
+    {
+      "id": "competing-0059",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 50.140542
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 50.621038
+      }
+    },
+    {
+      "id": "swap-predicate-0060",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.625602
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.686227
+      }
+    },
+    {
+      "id": "swap-entity-0061",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.142723
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.096919
+      }
+    },
+    {
+      "id": "negation-0062",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.042592
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.941113
+      }
+    },
+    {
+      "id": "withdrawal-0063",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.183915
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.868505
+      }
+    },
+    {
+      "id": "competing-0064",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 56.767361
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 56.156108
+      }
+    },
+    {
+      "id": "swap-predicate-0065",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.818738
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.854036
+      }
+    },
+    {
+      "id": "swap-entity-0066",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.264036
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.158981
+      }
+    },
+    {
+      "id": "negation-0067",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 26.833346
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 28.326934
+      }
+    },
+    {
+      "id": "withdrawal-0068",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.678918
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.590451
+      }
+    },
+    {
+      "id": "competing-0069",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 50.26456
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.694525
+      }
+    },
+    {
+      "id": "swap-predicate-0070",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.970464
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.539061
+      }
+    },
+    {
+      "id": "swap-entity-0071",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.455108
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.309473
+      }
+    },
+    {
+      "id": "negation-0072",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.072578
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.394251
+      }
+    },
+    {
+      "id": "withdrawal-0073",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.291994
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.276778
+      }
+    },
+    {
+      "id": "competing-0074",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 50.592611
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.420026
+      }
+    },
+    {
+      "id": "swap-predicate-0075",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.265289
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.105864
+      }
+    },
+    {
+      "id": "swap-entity-0076",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.41161
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 23.430169
+      }
+    },
+    {
+      "id": "negation-0077",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 25.333377
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 29.199948
+      }
+    },
+    {
+      "id": "withdrawal-0078",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.95327
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.890099
+      }
+    },
+    {
+      "id": "competing-0079",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.102576
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.990992
+      }
+    },
+    {
+      "id": "swap-predicate-0080",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.060798
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.733771
+      }
+    },
+    {
+      "id": "swap-entity-0081",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.276961
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 23.835363
+      }
+    },
+    {
+      "id": "negation-0082",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.666884
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.545202
+      }
+    },
+    {
+      "id": "withdrawal-0083",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 47.33862
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.850383
+      }
+    },
+    {
+      "id": "competing-0084",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 56.275599
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 58.600614
+      }
+    },
+    {
+      "id": "swap-predicate-0085",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.728262
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.914303
+      }
+    },
+    {
+      "id": "swap-entity-0086",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.707609
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 23.610284
+      }
+    },
+    {
+      "id": "negation-0087",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.549876
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.430139
+      }
+    },
+    {
+      "id": "withdrawal-0088",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 69.101709
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.972916
+      }
+    },
+    {
+      "id": "competing-0089",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 58.975171
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 59.306064
+      }
+    },
+    {
+      "id": "swap-predicate-0090",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.690153
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.831914
+      }
+    },
+    {
+      "id": "swap-entity-0091",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 24.994935
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 23.640039
+      }
+    },
+    {
+      "id": "negation-0092",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.341112
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.100804
+      }
+    },
+    {
+      "id": "withdrawal-0093",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.718037
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.471472
+      }
+    },
+    {
+      "id": "competing-0094",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.113842
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 59.418396
+      }
+    },
+    {
+      "id": "swap-predicate-0095",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 44.615728
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.192188
+      }
+    },
+    {
+      "id": "swap-entity-0096",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.383235
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.670658
+      }
+    },
+    {
+      "id": "negation-0097",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.9431
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.11987
+      }
+    },
+    {
+      "id": "withdrawal-0098",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 47.236466
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 45.663744
+      }
+    },
+    {
+      "id": "competing-0099",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 54.843483
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 64.557707
+      }
+    },
+    {
+      "id": "swap-predicate-0100",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.300944
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.875227
+      }
+    },
+    {
+      "id": "swap-entity-0101",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 18.151867
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.996594
+      }
+    },
+    {
+      "id": "negation-0102",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.396086
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.909421
+      }
+    },
+    {
+      "id": "withdrawal-0103",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.93199
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.041464
+      }
+    },
+    {
+      "id": "competing-0104",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 50.377425
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 51.648473
+      }
+    },
+    {
+      "id": "swap-predicate-0105",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.868585
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 44.188591
+      }
+    },
+    {
+      "id": "swap-entity-0106",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.017993
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.762517
+      }
+    },
+    {
+      "id": "negation-0107",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.279969
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.097024
+      }
+    },
+    {
+      "id": "withdrawal-0108",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.32598
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.792687
+      }
+    },
+    {
+      "id": "competing-0109",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.406239
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 57.134141
+      }
+    },
+    {
+      "id": "swap-predicate-0110",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.929487
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.340989
+      }
+    },
+    {
+      "id": "swap-entity-0111",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 20.979997
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.43335
+      }
+    },
+    {
+      "id": "negation-0112",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.208141
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.121185
+      }
+    },
+    {
+      "id": "withdrawal-0113",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.269148
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.828872
+      }
+    },
+    {
+      "id": "competing-0114",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.162196
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 51.487445
+      }
+    },
+    {
+      "id": "swap-predicate-0115",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.376405
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.55767
+      }
+    },
+    {
+      "id": "swap-entity-0116",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.608777
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.647199
+      }
+    },
+    {
+      "id": "negation-0117",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.66761
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.58907
+      }
+    },
+    {
+      "id": "withdrawal-0118",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.680402
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.901086
+      }
+    },
+    {
+      "id": "competing-0119",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.11549
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.740576
+      }
+    },
+    {
+      "id": "swap-predicate-0120",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.346152
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.558298
+      }
+    },
+    {
+      "id": "swap-entity-0121",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.197458
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.338482
+      }
+    },
+    {
+      "id": "negation-0122",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.283418
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.52812
+      }
+    },
+    {
+      "id": "withdrawal-0123",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.658285
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.136573
+      }
+    },
+    {
+      "id": "competing-0124",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 47.124425
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 51.096466
+      }
+    },
+    {
+      "id": "swap-predicate-0125",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.513921
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.113968
+      }
+    },
+    {
+      "id": "swap-entity-0126",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.029959
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 18.990824
+      }
+    },
+    {
+      "id": "negation-0127",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.191508
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.154883
+      }
+    },
+    {
+      "id": "withdrawal-0128",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.989987
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 44.492922
+      }
+    },
+    {
+      "id": "competing-0129",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 51.349055
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 49.579599
+      }
+    },
+    {
+      "id": "swap-predicate-0130",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 42.37277
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.553858
+      }
+    },
+    {
+      "id": "swap-entity-0131",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 18.628065
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.08027
+      }
+    },
+    {
+      "id": "negation-0132",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 30.784352
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.326046
+      }
+    },
+    {
+      "id": "withdrawal-0133",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.372932
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.684085
+      }
+    },
+    {
+      "id": "competing-0134",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 55.944787
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 54.097497
+      }
+    },
+    {
+      "id": "swap-predicate-0135",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.616851
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.530646
+      }
+    },
+    {
+      "id": "swap-entity-0136",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 18.338595
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 22.05335
+      }
+    },
+    {
+      "id": "negation-0137",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.44944
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.470846
+      }
+    },
+    {
+      "id": "withdrawal-0138",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 39.042508
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.600612
+      }
+    },
+    {
+      "id": "competing-0139",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 50.570256
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 56.043161
+      }
+    },
+    {
+      "id": "swap-predicate-0140",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 45.736256
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.130319
+      }
+    },
+    {
+      "id": "swap-entity-0141",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 18.967907
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 20.489971
+      }
+    },
+    {
+      "id": "negation-0142",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.685211
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.577342
+      }
+    },
+    {
+      "id": "withdrawal-0143",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.942143
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.648343
+      }
+    },
+    {
+      "id": "competing-0144",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 60.41194
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 65.171791
+      }
+    },
+    {
+      "id": "swap-predicate-0145",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 54.001944
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.466118
+      }
+    },
+    {
+      "id": "swap-entity-0146",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 12.121334
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 11.535446
+      }
+    },
+    {
+      "id": "negation-0147",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 51.236477
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 49.661192
+      }
+    },
+    {
+      "id": "withdrawal-0148",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 54.241913
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 49.409577
+      }
+    },
+    {
+      "id": "competing-0149",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 65.609772
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 65.042828
+      }
+    },
+    {
+      "id": "swap-predicate-0150",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 46.708831
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.416747
+      }
+    },
+    {
+      "id": "swap-entity-0151",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 18.609749
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 17.852853
+      }
+    },
+    {
+      "id": "negation-0152",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.499867
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.587266
+      }
+    },
+    {
+      "id": "withdrawal-0153",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.402404
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.256559
+      }
+    },
+    {
+      "id": "competing-0154",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 48.657849
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 54.21981
+      }
+    },
+    {
+      "id": "swap-predicate-0155",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 50.570315
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 44.285752
+      }
+    },
+    {
+      "id": "swap-entity-0156",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 21.683587
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 19.446389
+      }
+    },
+    {
+      "id": "negation-0157",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.611305
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 32.255742
+      }
+    },
+    {
+      "id": "withdrawal-0158",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 43.081161
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 38.913874
+      }
+    },
+    {
+      "id": "competing-0159",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 53.3608
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 52.55116
+      }
+    },
+    {
+      "id": "unseen-predicate-0",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.279952
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.950068
+      }
+    },
+    {
+      "id": "unseen-predicate-1",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.197622
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.663634
+      }
+    },
+    {
+      "id": "unseen-predicate-2",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.018588
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 34.589931
+      }
+    },
+    {
+      "id": "unseen-predicate-3",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 41.164225
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.71934
+      }
+    },
+    {
+      "id": "unseen-predicate-4",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 62.704067
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 33.567696
+      }
+    },
+    {
+      "id": "unseen-predicate-5",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 36.343292
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.995933
+      }
+    },
+    {
+      "id": "unseen-predicate-6",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 40.277819
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.892213
+      }
+    },
+    {
+      "id": "unseen-predicate-7",
+      "expected": null,
+      "base": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 37.927135
+      },
+      "plastic": {
+        "answer": null,
+        "citation": null,
+        "correct": true,
+        "ms": 35.429984
+      }
+    }
+  ]
+}

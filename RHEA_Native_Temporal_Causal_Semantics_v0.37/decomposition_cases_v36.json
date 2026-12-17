@@ -1,0 +1,262 @@
+[
+  [
+    "coord",
+    [
+      "Nora established the Cedar Museum in 1994, and Emil purchased the Flint Archive in 2001."
+    ],
+    "When did Nora found the Cedar Museum?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "coord-second",
+    [
+      "Nora established the Cedar Museum in 1994, and Emil purchased the Flint Archive in 2001."
+    ],
+    "When did Emil buy the Flint Archive?",
+    "2001",
+    [
+      0
+    ]
+  ],
+  [
+    "shared",
+    [
+      "Nora established the Cedar Museum in 1994 and purchased the Flint Archive in 2001."
+    ],
+    "When did Nora buy the Flint Archive?",
+    "2001",
+    [
+      0
+    ]
+  ],
+  [
+    "three",
+    [
+      "Nora established the Cedar Museum in 1994, and Emil purchased the Flint Archive in 2001, and Mina constructed the Oak Gallery in 2003."
+    ],
+    "When did Mina build the Oak Gallery?",
+    "2003",
+    [
+      0
+    ]
+  ],
+  [
+    "subject-relative",
+    [
+      "Nora, who established the Cedar Museum in 1994, purchased the Flint Archive in 2001."
+    ],
+    "When did Nora buy the Flint Archive?",
+    "2001",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-inner",
+    [
+      "Nora, who established the Cedar Museum in 1994, purchased the Flint Archive in 2001."
+    ],
+    "When did Nora found the Cedar Museum?",
+    "1994",
+    [
+      0
+    ]
+  ],
+  [
+    "contrast",
+    [
+      "Nora established the Cedar Museum in 1994, but Emil purchased the Flint Archive in 2001."
+    ],
+    "Who bought the Flint Archive?",
+    "Emil",
+    [
+      0
+    ]
+  ],
+  [
+    "join",
+    [
+      "Nora established the Cedar Museum, and the Cedar Museum is situated in Flint City."
+    ],
+    "Where is the Museum that Nora founded?",
+    "Flint City",
+    [
+      0
+    ]
+  ],
+  [
+    "conditional",
+    [
+      "If Nora established the Cedar Museum in 1994, Emil purchased the Flint Archive in 2001."
+    ],
+    "When did Nora found the Cedar Museum?",
+    null,
+    null
+  ],
+  [
+    "disjunction",
+    [
+      "Nora established the Cedar Museum in 1994 or purchased the Flint Archive in 2001."
+    ],
+    "When did Nora buy the Flint Archive?",
+    null,
+    null
+  ],
+  [
+    "negation",
+    [
+      "Nora established the Cedar Museum in 1994, but Nora did not found the Cedar Museum in 1994."
+    ],
+    "When did Nora found the Cedar Museum?",
+    null,
+    null
+  ],
+  [
+    "swap",
+    [
+      "Nora established the Cedar Museum in 1994, and Emil purchased the Flint Archive in 2001."
+    ],
+    "When did Emil found the Cedar Museum?",
+    null,
+    null
+  ],
+  [
+    "quote",
+    [
+      "Emil said “Nora established the Cedar Museum in 1994, and Mina purchased the Flint Archive in 2001.”"
+    ],
+    "According to Emil, when did Mina buy the Flint Archive?",
+    "2001",
+    [
+      0
+    ]
+  ],
+  [
+    "quote-leak",
+    [
+      "Emil said “Nora established the Cedar Museum in 1994, and Mina purchased the Flint Archive in 2001.”"
+    ],
+    "When did Mina buy the Flint Archive?",
+    null,
+    null
+  ],
+  [
+    "ambiguous-coordination",
+    [
+      "Nora and Emil purchased the Flint Archive in 2001."
+    ],
+    "Who bought the Flint Archive?",
+    null,
+    null
+  ],
+  [
+    "modal",
+    [
+      "Nora might have established the Cedar Museum in 1994 and purchased the Flint Archive in 2001."
+    ],
+    "When did Nora buy the Flint Archive?",
+    null,
+    null
+  ],
+  [
+    "nested-relative",
+    [
+      "Nora, who established the Cedar Museum in 1994, purchased the Flint Archive in 2001 and constructed the Oak Gallery in 2003."
+    ],
+    "When did Nora build the Oak Gallery?",
+    "2003",
+    [
+      0
+    ]
+  ],
+  [
+    "unsupported-branch",
+    [
+      "Nora established the Cedar Museum in 1994, and it was not actually opened at all."
+    ],
+    "When did Nora found the Cedar Museum?",
+    null,
+    null
+  ],
+  [
+    "temporal",
+    [
+      "After Nora established the Cedar Museum in 1994, Emil purchased the Flint Archive in 2001."
+    ],
+    "When did Emil buy the Flint Archive?",
+    "2001",
+    [
+      0
+    ]
+  ],
+  [
+    "before",
+    [
+      "Before Nora established the Cedar Museum in 1994, Emil purchased the Flint Archive in 2001."
+    ],
+    "When did Emil buy the Flint Archive?",
+    null,
+    null
+  ],
+  [
+    "passive-shared-hazard",
+    [
+      "Cedar Museum was established by Nora in 1994 and closed in 2001."
+    ],
+    "When did Nora close?",
+    null,
+    null
+  ],
+  [
+    "modal-scope-hazard",
+    [
+      "Nora established Cedar Museum in 1994 or Emil purchased Flint Archive in 2001."
+    ],
+    "When did Emil buy Flint Archive?",
+    null,
+    null
+  ],
+  [
+    "date-order-conflict",
+    [
+      "After Nora established Cedar Museum in 2004, Emil purchased Flint Archive in 2001."
+    ],
+    "When did Emil buy Flint Archive?",
+    null,
+    null
+  ],
+  [
+    "nested-quote",
+    [
+      "Amir reported “Bela said ‘Nora established Cedar Museum in 1994, and Emil purchased Flint Archive in 2001.’”"
+    ],
+    "According to Amir, according to Bela, when did Emil buy Flint Archive?",
+    "2001",
+    [
+      0
+    ]
+  ],
+  [
+    "semicolons",
+    [
+      "Mina visited Oak Gallery in 1990; Nora established Cedar Museum in 1994, and Emil purchased Flint Archive in 2001."
+    ],
+    "When did Emil buy Flint Archive?",
+    "2001",
+    [
+      0
+    ]
+  ],
+  [
+    "contrast-negative",
+    [
+      "Nora established Cedar Museum in 1994, but Emil did not purchase Flint Archive."
+    ],
+    "Who bought Flint Archive?",
+    null,
+    null
+  ]
+]

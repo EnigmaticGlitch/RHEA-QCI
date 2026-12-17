@@ -1,0 +1,21 @@
+{
+  "version": "0.65.0",
+  "schema": "authenticated-evaluation-receipts-v1",
+  "source_sha256": {
+    "replay_rows_v65.jsonl": "900b6ae089f7635e4169484e490a752cac2ab07af3e1c5d1b0e1252267c7fb61",
+    "constructed_results_v65.json": "83000da1daa05d631ad0c976cf1aede4c3b2856444b5689461489c67cf8d18da",
+    "test_results_v65.json": "3729c6c0519d4b8111825acedcd7760343de43042e5cd40090c0bb49bb080222"
+  },
+  "key_location": "separate, never packaged",
+  "receipt_format": "base64 AESGCM with AAD and chained digests",
+  "signature": "none; symmetric authentication only",
+  "receipt_count": 5765,
+  "counts": {
+    "replay": 5688,
+    "constructed": 45,
+    "invariant": 32
+  },
+  "final_head": "fc98128715f2612a7027e1a20c57027dbcb857be77caf753ef85bc80c49fba26",
+  "sealed_sha256": "3e2d1eb893324bf7484962998a904e0203f02f3ee8bca410380ff62ecce52c99",
+  "manifest_hmac_sha256": "4f85b7d347c20b74ea78f3a58c0084cac6dbe6c56e8d23de776ce60e89a1191d"
+}

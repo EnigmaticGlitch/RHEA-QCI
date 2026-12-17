@@ -1,0 +1,1576 @@
+[
+  {
+    "index": 0,
+    "id": "navy_constitution-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "October 21, 1797",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              142
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 154.961783,
+    "extra_ms": {
+      "dependency": 0.575376
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "59d73dcff2bca8e39cdc905ac0ed028c3ed423c567972aa7922028603937e85b",
+      "e3d4229c1aab1d0e95dc63efe49ef7e98f1b1d6e0ee5b5db3083b67fd4b6474a"
+    ],
+    "question_hash": "dde0bca477cfc8b9cddd79a60e4aa8f64d7698fdde051eea8ccf20388cfe0276"
+  },
+  {
+    "index": 1,
+    "id": "navy_constitution-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              142
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 15.491079,
+    "extra_ms": {
+      "dependency": 0.443196
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "59d73dcff2bca8e39cdc905ac0ed028c3ed423c567972aa7922028603937e85b",
+      "e3d4229c1aab1d0e95dc63efe49ef7e98f1b1d6e0ee5b5db3083b67fd4b6474a"
+    ],
+    "question_hash": "4a5a42afa0f45486d2ef2a451e1f95b706b8f9410bb5faaef6c85896a16c91e8"
+  },
+  {
+    "index": 2,
+    "id": "navy_constitution-1-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "July 22, 1798",
+    "gold": 1,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              142
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 12.26004,
+    "extra_ms": {
+      "dependency": 1.103379
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "59d73dcff2bca8e39cdc905ac0ed028c3ed423c567972aa7922028603937e85b",
+      "e3d4229c1aab1d0e95dc63efe49ef7e98f1b1d6e0ee5b5db3083b67fd4b6474a"
+    ],
+    "question_hash": "1dfed079bd79cf9f646aa4a2562c4bf59967a0e4cb2573b5477948872dab02f4"
+  },
+  {
+    "index": 3,
+    "id": "navy_constitution-1-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              142
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 14.918739,
+    "extra_ms": {
+      "dependency": 2.392268
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "59d73dcff2bca8e39cdc905ac0ed028c3ed423c567972aa7922028603937e85b",
+      "e3d4229c1aab1d0e95dc63efe49ef7e98f1b1d6e0ee5b5db3083b67fd4b6474a"
+    ],
+    "question_hash": "023d6b95ecc927793112283301ce45cb489a371335b23821733e2471f9d47e46"
+  },
+  {
+    "index": 4,
+    "id": "loc_timeline-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "1939",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 76.185316,
+    "extra_ms": {
+      "dependency": 6.711624
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "e12cd184e6e7422c6e375789c8667e15787454e57786691764ff11a870d87890",
+      "82ea81b31fbd173588f559b92867778a0aeaf8b4eac25c74c1c0e562f7ac67ec",
+      "4ce0214986b9195e88b7b7b00cba8e6dbd6778c02be18b13b3e122473ccf7f59"
+    ],
+    "question_hash": "02edd68c889e0df46f5ba674cd155c38a3ecd347c7cd06e6b3687cdf55427cbb"
+  },
+  {
+    "index": 5,
+    "id": "loc_timeline-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 24.687492,
+    "extra_ms": {
+      "dependency": 6.304272
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "e12cd184e6e7422c6e375789c8667e15787454e57786691764ff11a870d87890",
+      "82ea81b31fbd173588f559b92867778a0aeaf8b4eac25c74c1c0e562f7ac67ec",
+      "4ce0214986b9195e88b7b7b00cba8e6dbd6778c02be18b13b3e122473ccf7f59"
+    ],
+    "question_hash": "9e071e76c196d790f3f80df99fd01b8710274e5d69a016ecc7027f04d29d2d1a"
+  },
+  {
+    "index": 6,
+    "id": "loc_timeline-1-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "1952",
+    "gold": 2,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 28.266415,
+    "extra_ms": {
+      "dependency": 0.157287
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "e12cd184e6e7422c6e375789c8667e15787454e57786691764ff11a870d87890",
+      "82ea81b31fbd173588f559b92867778a0aeaf8b4eac25c74c1c0e562f7ac67ec",
+      "4ce0214986b9195e88b7b7b00cba8e6dbd6778c02be18b13b3e122473ccf7f59"
+    ],
+    "question_hash": "ce4e15f5cc6a3653c6019376bf9327e2a302240bae1aa87017972ad505862bcd"
+  },
+  {
+    "index": 7,
+    "id": "loc_timeline-1-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 20.29971,
+    "extra_ms": {
+      "dependency": 0.211659
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "e12cd184e6e7422c6e375789c8667e15787454e57786691764ff11a870d87890",
+      "82ea81b31fbd173588f559b92867778a0aeaf8b4eac25c74c1c0e562f7ac67ec",
+      "4ce0214986b9195e88b7b7b00cba8e6dbd6778c02be18b13b3e122473ccf7f59"
+    ],
+    "question_hash": "1deab6c8091551833348419b8484ab671143097e5b0deaf88a59b47646bbdc48"
+  },
+  {
+    "index": 8,
+    "id": "loc_building-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "April 24, 1800",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "span": [
+              0,
+              157
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 8.288557,
+    "extra_ms": {
+      "dependency": 1.764514
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "067570efe605e081c675c59158601fb3ccb2392d634dbf2f51abf379f1498866"
+    ],
+    "question_hash": "04c088dad349ce3d82d7b844c8b136f5075d681dc73601c3558cbc94aa5fd922"
+  },
+  {
+    "index": 9,
+    "id": "loc_building-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "span": [
+              0,
+              157
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 6.565745,
+    "extra_ms": {
+      "dependency": 1.558654
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "067570efe605e081c675c59158601fb3ccb2392d634dbf2f51abf379f1498866"
+    ],
+    "question_hash": "5f34d9a09a768a7bd69ba91136e5731b3fb73c002a9c16f69859529a76e6ab34"
+  },
+  {
+    "index": 10,
+    "id": "navy_art-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "1797",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 24.02163,
+    "extra_ms": {
+      "dependency": 0.048513
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6293adb5298fb7dda7807855fef895f65d1e00bd054c164fec2b443066c40449",
+      "82840fa4985c373f90c76122216c524763abba14054293d74c4673f77b9b2b04"
+    ],
+    "question_hash": "b28d17d8956a3951b4fade5fa3bc92f27b29c1599c979ec85cf142157d8c7326"
+  },
+  {
+    "index": 11,
+    "id": "navy_art-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 19.103081,
+    "extra_ms": {
+      "dependency": 0.050947
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6293adb5298fb7dda7807855fef895f65d1e00bd054c164fec2b443066c40449",
+      "82840fa4985c373f90c76122216c524763abba14054293d74c4673f77b9b2b04"
+    ],
+    "question_hash": "522564951ec619b96dfdc3980508e55726eee4a87cfd1a646ee8edd66f8912a1"
+  },
+  {
+    "index": 12,
+    "id": "navy_art-1-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "1881",
+    "gold": 1,
+    "parent": {
+      "answer": "1881",
+      "citation": 1,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1881",
+      "citation": 1,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": "1881",
+        "citation": 1,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 45.879845,
+    "extra_ms": {
+      "dependency": 0.298018
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6293adb5298fb7dda7807855fef895f65d1e00bd054c164fec2b443066c40449",
+      "82840fa4985c373f90c76122216c524763abba14054293d74c4673f77b9b2b04"
+    ],
+    "question_hash": "ee59c595e172b1e8e117784a7e128e9cfb171d531d982f0d71c3517c6c419411"
+  },
+  {
+    "index": 13,
+    "id": "navy_art-1-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 23.553986,
+    "extra_ms": {
+      "dependency": 1.431483
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6293adb5298fb7dda7807855fef895f65d1e00bd054c164fec2b443066c40449",
+      "82840fa4985c373f90c76122216c524763abba14054293d74c4673f77b9b2b04"
+    ],
+    "question_hash": "e562fc6aac358030dc2d48f08bfb5525ec7e83a68637592823bfddc05869215c"
+  },
+  {
+    "index": 14,
+    "id": "navy_art-2-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "1907",
+    "gold": 1,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 8.40394,
+    "extra_ms": {
+      "dependency": 0.749106
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6293adb5298fb7dda7807855fef895f65d1e00bd054c164fec2b443066c40449",
+      "82840fa4985c373f90c76122216c524763abba14054293d74c4673f77b9b2b04"
+    ],
+    "question_hash": "3fc98d091a4f138853d1ec95a8255478fce24e08e30d215c3bc4f785ff5e577a"
+  },
+  {
+    "index": 15,
+    "id": "navy_art-2-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 8.291151,
+    "extra_ms": {
+      "dependency": 0.690088
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "6293adb5298fb7dda7807855fef895f65d1e00bd054c164fec2b443066c40449",
+      "82840fa4985c373f90c76122216c524763abba14054293d74c4673f77b9b2b04"
+    ],
+    "question_hash": "599092657751474aac1d0ed0e35b77a3f97fbc03558e2a1305a4a9a7d93063f5"
+  },
+  {
+    "index": 16,
+    "id": "blm_grazing-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "1934",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 14.969735,
+    "extra_ms": {
+      "dependency": 2.250295
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "24396372239c799d704b4f91935720c8e4e88cf659c751c73ff359c5d4e8f974"
+    ],
+    "question_hash": "0fded55f54d67f125db2fca6ce402cba9b83e9e2ff787b0ee3f69957d92c4784"
+  },
+  {
+    "index": 17,
+    "id": "blm_grazing-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 14.991498,
+    "extra_ms": {
+      "dependency": 2.30643
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "24396372239c799d704b4f91935720c8e4e88cf659c751c73ff359c5d4e8f974"
+    ],
+    "question_hash": "bbd6500eed7f1f776f7e93aba03ecb6ef6247ef550439256b16b42b4662dc9ae"
+  },
+  {
+    "index": 18,
+    "id": "fdic_charter-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "1933",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 10.587023,
+    "extra_ms": {
+      "dependency": 13.416067
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "c1d0603b287af414e50779e18a96993c9a9e64f45db1cc5183d6a8519ecc6a46",
+      "148ba121621ddeb4256314a7eecc518778fc1a4e340a36379bf21fe38e78e8ae"
+    ],
+    "question_hash": "2144d387d5b48fbbd444b8b5622c59fe0ce21047cc6309998b62b4fccbc02a90"
+  },
+  {
+    "index": 19,
+    "id": "fdic_charter-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 19.942004,
+    "extra_ms": {
+      "dependency": 14.104774
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "c1d0603b287af414e50779e18a96993c9a9e64f45db1cc5183d6a8519ecc6a46",
+      "148ba121621ddeb4256314a7eecc518778fc1a4e340a36379bf21fe38e78e8ae"
+    ],
+    "question_hash": "19e4edac468c70f28565fb8c752d0411aa2327948f15fb157f0220b71052ba01"
+  },
+  {
+    "index": 20,
+    "id": "fdic_charter-1-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "January 1, 1934",
+    "gold": 1,
+    "parent": {
+      "answer": "January 1, 1934",
+      "citation": 1,
+      "correct": true
+    },
+    "v62": {
+      "answer": "January 1, 1934",
+      "citation": 1,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": "January 1, 1934",
+        "citation": 1,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 52.485831,
+    "extra_ms": {
+      "dependency": 10.184588
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "c1d0603b287af414e50779e18a96993c9a9e64f45db1cc5183d6a8519ecc6a46",
+      "148ba121621ddeb4256314a7eecc518778fc1a4e340a36379bf21fe38e78e8ae"
+    ],
+    "question_hash": "3d8ad8b9168e410c48dc0ac4115eddee053485e82034708031a388a94bf9bc58"
+  },
+  {
+    "index": 21,
+    "id": "fdic_charter-1-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 34.681693,
+    "extra_ms": {
+      "dependency": 13.46405
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "c1d0603b287af414e50779e18a96993c9a9e64f45db1cc5183d6a8519ecc6a46",
+      "148ba121621ddeb4256314a7eecc518778fc1a4e340a36379bf21fe38e78e8ae"
+    ],
+    "question_hash": "301feacd480ddc11430796f1fa8eefd02a50f6349ebbd0640fa4e3cd296cdffe"
+  },
+  {
+    "index": 22,
+    "id": "fdic_report-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "January 1, 1934",
+    "gold": 0,
+    "parent": {
+      "answer": "January 1, 1934",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "January 1, 1934",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": "January 1, 1934",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 11.152775,
+    "extra_ms": {
+      "dependency": 5.094132
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "aca0341c700e6cccc04a60791ba2999c13f07d4137ecf624313ac86c2c26bf59"
+    ],
+    "question_hash": "4097d8338196943c4efadac5454aef2fb7752c2e44f952bdedada54f4164bcde"
+  },
+  {
+    "index": 23,
+    "id": "fdic_report-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 22.12019,
+    "extra_ms": {
+      "dependency": 2.530025
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "aca0341c700e6cccc04a60791ba2999c13f07d4137ecf624313ac86c2c26bf59"
+    ],
+    "question_hash": "0533cb68d6be91ac354c533d52274ec38a474d21d65e2581fae5a0e1d42db8a0"
+  },
+  {
+    "index": 24,
+    "id": "usgs_history-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "March 3, 1879",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 15.914375,
+    "extra_ms": {
+      "dependency": 0.011658
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "b8629758b62ac6a8d1c7f86cc39a5cfa7dd6e87207904291e0041c995c39ad28"
+    ],
+    "question_hash": "1c9f917bdada20a8347fbc23f9a75de778fb397313eb340e8e8e2e0d53b84052"
+  },
+  {
+    "index": 25,
+    "id": "usgs_history-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 11.726617,
+    "extra_ms": {
+      "dependency": 0.008843
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "b8629758b62ac6a8d1c7f86cc39a5cfa7dd6e87207904291e0041c995c39ad28"
+    ],
+    "question_hash": "ac3db940044fb7854157c933ad285b76ee8450e86e1c0a10b872a8bd1a252635"
+  },
+  {
+    "index": 26,
+    "id": "usgs_bulletin-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "March 3, 1879",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 18.633106,
+    "extra_ms": {
+      "dependency": 1.785676
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "191d06712f25e03bbc13f00a14c186e7003bad54f1a4110ad911677491562710"
+    ],
+    "question_hash": "973826659ec6a2bc094aea8a0338693250d823ca4e30e38cdfc9093f6305b0ac"
+  },
+  {
+    "index": 27,
+    "id": "usgs_bulletin-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 14.132145,
+    "extra_ms": {
+      "dependency": 1.812626
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "191d06712f25e03bbc13f00a14c186e7003bad54f1a4110ad911677491562710"
+    ],
+    "question_hash": "8ee29b599350d464bfe49665a92e6d5dae8ec7829d7d4081d0832cf3e2066060"
+  },
+  {
+    "index": 28,
+    "id": "doe_ebr-0-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "December 20, 1951",
+    "gold": 0,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 26.665226,
+    "extra_ms": {
+      "dependency": 20.264108
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "d43d370c5bfb5ac01913f710fa9dbd8093996d9312c0b3aa784c086f27b9c5d1",
+      "ced52761230b873febc70426e99c078bdfc2daca84dd8fcd86db07fc7145ba42"
+    ],
+    "question_hash": "1e279642222988676b560875a6f5ddc859d0b0678e581f30532c90b8eca5e8f3"
+  },
+  {
+    "index": 29,
+    "id": "doe_ebr-0-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 44.549444,
+    "extra_ms": {
+      "dependency": 11.557102
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "d43d370c5bfb5ac01913f710fa9dbd8093996d9312c0b3aa784c086f27b9c5d1",
+      "ced52761230b873febc70426e99c078bdfc2daca84dd8fcd86db07fc7145ba42"
+    ],
+    "question_hash": "f5dde36a0e7bb510dae9ce6140e86254e9b379cb0bb3953908a7917429596f83"
+  },
+  {
+    "index": 30,
+    "id": "doe_ebr-1-p",
+    "family": "prospective-federal-prose-v63",
+    "positive": true,
+    "expected": "1966",
+    "gold": 1,
+    "parent": {
+      "answer": "1966",
+      "citation": 1,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1966",
+      "citation": 1,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": "1966",
+        "citation": 1,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 47.171359,
+    "extra_ms": {
+      "dependency": 21.084371
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "d43d370c5bfb5ac01913f710fa9dbd8093996d9312c0b3aa784c086f27b9c5d1",
+      "ced52761230b873febc70426e99c078bdfc2daca84dd8fcd86db07fc7145ba42"
+    ],
+    "question_hash": "86b5a07a0236b36ed248be23af8fb6dfb3522ebce137801b3d76eae9b9aa01b0"
+  },
+  {
+    "index": 31,
+    "id": "doe_ebr-1-n",
+    "family": "prospective-federal-prose-v63",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 51.988603,
+    "extra_ms": {
+      "dependency": 12.277946
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "d43d370c5bfb5ac01913f710fa9dbd8093996d9312c0b3aa784c086f27b9c5d1",
+      "ced52761230b873febc70426e99c078bdfc2daca84dd8fcd86db07fc7145ba42"
+    ],
+    "question_hash": "a2c2c7a75fe16010db91fefc4ca8bcbc8f4df3402e42f51f4f0cb218a1139b29"
+  }
+]

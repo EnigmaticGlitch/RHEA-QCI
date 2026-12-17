@@ -1,0 +1,240 @@
+{
+  "mode": "qualified",
+  "groups": {
+    "fresh-human": {
+      "base": {
+        "total": 40,
+        "positive": 40,
+        "negative": 0,
+        "correct": 1,
+        "cited": 1,
+        "wrong_positive": 0,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 41.5887,
+        "p95_ms": 93.5456
+      },
+      "selected": {
+        "total": 40,
+        "positive": 40,
+        "negative": 0,
+        "correct": 1,
+        "cited": 1,
+        "wrong_positive": 0,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 42.8041,
+        "p95_ms": 97.4098
+      }
+    },
+    "new-controls": {
+      "base": {
+        "total": 155,
+        "positive": 85,
+        "negative": 70,
+        "correct": 136,
+        "cited": 70,
+        "wrong_positive": 0,
+        "unsupported": 4,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 11.3655,
+        "p95_ms": 31.0167
+      },
+      "selected": {
+        "total": 155,
+        "positive": 85,
+        "negative": 70,
+        "correct": 153,
+        "cited": 83,
+        "wrong_positive": 0,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 17,
+        "mean_ms": 12.2864,
+        "p95_ms": 33.424
+      }
+    },
+    "adversarial": {
+      "base": {
+        "total": 42,
+        "positive": 15,
+        "negative": 27,
+        "correct": 26,
+        "cited": 15,
+        "wrong_positive": 0,
+        "unsupported": 16,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 8.1932,
+        "p95_ms": 13.1574
+      },
+      "selected": {
+        "total": 42,
+        "positive": 15,
+        "negative": 27,
+        "correct": 42,
+        "cited": 15,
+        "wrong_positive": 0,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 16,
+        "mean_ms": 8.4821,
+        "p95_ms": 13.5345
+      }
+    },
+    "natural-development": {
+      "base": {
+        "total": 22,
+        "positive": 15,
+        "negative": 7,
+        "correct": 7,
+        "cited": 0,
+        "wrong_positive": 0,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 26.0452,
+        "p95_ms": 48.0633
+      },
+      "selected": {
+        "total": 22,
+        "positive": 15,
+        "negative": 7,
+        "correct": 9,
+        "cited": 2,
+        "wrong_positive": 0,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 2,
+        "mean_ms": 27.3425,
+        "p95_ms": 48.838
+      }
+    },
+    "recovered-negatives": {
+      "base": {
+        "total": 23,
+        "positive": 0,
+        "negative": 23,
+        "correct": 23,
+        "cited": 0,
+        "wrong_positive": 0,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 47.5011,
+        "p95_ms": 120.7756
+      },
+      "selected": {
+        "total": 23,
+        "positive": 0,
+        "negative": 23,
+        "correct": 23,
+        "cited": 0,
+        "wrong_positive": 0,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 48.9756,
+        "p95_ms": 122.6289
+      }
+    },
+    "inherited": {
+      "base": {
+        "total": 4236,
+        "positive": 2077,
+        "negative": 2159,
+        "correct": 3301,
+        "cited": 1142,
+        "wrong_positive": 2,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 14.1527,
+        "p95_ms": 47.1814
+      },
+      "selected": {
+        "total": 4236,
+        "positive": 2077,
+        "negative": 2159,
+        "correct": 3301,
+        "cited": 1142,
+        "wrong_positive": 2,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 14.3735,
+        "p95_ms": 48.1199
+      }
+    },
+    "all": {
+      "base": {
+        "total": 4518,
+        "positive": 2232,
+        "negative": 2286,
+        "correct": 3494,
+        "cited": 1228,
+        "wrong_positive": 2,
+        "unsupported": 20,
+        "lost": 0,
+        "gained": 0,
+        "mean_ms": 14.4723,
+        "p95_ms": 48.2859
+      },
+      "selected": {
+        "total": 4518,
+        "positive": 2232,
+        "negative": 2286,
+        "correct": 3529,
+        "cited": 1243,
+        "wrong_positive": 2,
+        "unsupported": 0,
+        "lost": 0,
+        "gained": 35,
+        "mean_ms": 14.7381,
+        "p95_ms": 49.3651
+      }
+    }
+  },
+  "changed": [
+    4262,
+    4263,
+    4282,
+    4288,
+    4295,
+    4298,
+    4313,
+    4319,
+    4320,
+    4321,
+    4323,
+    4324,
+    4326,
+    4357,
+    4360,
+    4388,
+    4391,
+    4419,
+    4422,
+    4437,
+    4438,
+    4444,
+    4448,
+    4450,
+    4451,
+    4452,
+    4456,
+    4458,
+    4462,
+    4464,
+    4465,
+    4466,
+    4470,
+    4472,
+    4476
+  ],
+  "receipt_count": 4518,
+  "peak_rss_kib": 895480
+}

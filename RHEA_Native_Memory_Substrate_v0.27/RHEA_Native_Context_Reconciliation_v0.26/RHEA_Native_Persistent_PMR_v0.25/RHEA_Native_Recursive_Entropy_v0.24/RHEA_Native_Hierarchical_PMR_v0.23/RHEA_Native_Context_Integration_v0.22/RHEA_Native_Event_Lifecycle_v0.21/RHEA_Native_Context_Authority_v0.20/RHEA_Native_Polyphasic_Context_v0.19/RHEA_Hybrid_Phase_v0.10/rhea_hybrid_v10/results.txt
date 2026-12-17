@@ -1,0 +1,7 @@
+authenticated 15000
+open {'discrepancy': 0.698009, 'post': 0.832361, 'entropy': 0.33359, 'final_entropy': 0.278028, 'native_trust': 0.464946, 'local_trust': 0.0, 'seconds': 0.136814}
+fixed {'discrepancy': 0.686247, 'post': 0.8244, 'entropy': 0.302589, 'final_entropy': 0.25306, 'native_trust': 0.461544, 'local_trust': 0.0, 'seconds': 0.134896}
+sentinel {'discrepancy': 0.688236, 'post': 0.825458, 'entropy': 0.308131, 'final_entropy': 0.256906, 'native_trust': 0.462163, 'local_trust': 0.0, 'seconds': 0.138202}
+adaptive {'discrepancy': 0.321043, 'post': 0.31478, 'entropy': 0.280468, 'final_entropy': 0.225768, 'native_trust': 0.571299, 'local_trust': 0.029099, 'seconds': 0.137353}
+adaptive_only {'discrepancy': 0.32096, 'post': 0.309142, 'entropy': 0.304469, 'final_entropy': 0.248733, 'native_trust': 0.576143, 'local_trust': 0.014551, 'seconds': 0.137486}
+entropy diagnostic -1473.6544595162532 6.0

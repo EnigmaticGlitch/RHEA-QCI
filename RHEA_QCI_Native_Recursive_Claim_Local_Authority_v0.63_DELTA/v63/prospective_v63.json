@@ -1,0 +1,540 @@
+[
+  {
+    "id": "navy_constitution-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "USS Constitution was launched October 21, 1797, from Edmund Hartt’s shipyard in Boston (site of present-day Constitution Wharf/U.S. Coast Guard base).",
+      "She first sailed on July 22, 1798, as one of the six frigates that began the new United States Navy that was created “in defense of commerce.”"
+    ],
+    "question": "When was USS Constitution launched?",
+    "expected": "October 21, 1797",
+    "gold": 0,
+    "source_url": "https://www.history.navy.mil/browse-by-topic/ships/original-frigates/uss-constitution-americas-ship-of-state/background-for-media/fact-sheet.html",
+    "source_id": "navy_constitution",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_constitution-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "USS Constitution was launched October 21, 1797, from Edmund Hartt’s shipyard in Boston (site of present-day Constitution Wharf/U.S. Coast Guard base).",
+      "She first sailed on July 22, 1798, as one of the six frigates that began the new United States Navy that was created “in defense of commerce.”"
+    ],
+    "question": "When was USS Constitution decommissioned?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.history.navy.mil/browse-by-topic/ships/original-frigates/uss-constitution-americas-ship-of-state/background-for-media/fact-sheet.html",
+    "source_id": "navy_constitution",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_constitution-1-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "USS Constitution was launched October 21, 1797, from Edmund Hartt’s shipyard in Boston (site of present-day Constitution Wharf/U.S. Coast Guard base).",
+      "She first sailed on July 22, 1798, as one of the six frigates that began the new United States Navy that was created “in defense of commerce.”"
+    ],
+    "question": "When did USS Constitution first sail?",
+    "expected": "July 22, 1798",
+    "gold": 1,
+    "source_url": "https://www.history.navy.mil/browse-by-topic/ships/original-frigates/uss-constitution-americas-ship-of-state/background-for-media/fact-sheet.html",
+    "source_id": "navy_constitution",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_constitution-1-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "USS Constitution was launched October 21, 1797, from Edmund Hartt’s shipyard in Boston (site of present-day Constitution Wharf/U.S. Coast Guard base).",
+      "She first sailed on July 22, 1798, as one of the six frigates that began the new United States Navy that was created “in defense of commerce.”"
+    ],
+    "question": "When did USS Constitution first sail to London?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.history.navy.mil/browse-by-topic/ships/original-frigates/uss-constitution-americas-ship-of-state/background-for-media/fact-sheet.html",
+    "source_id": "navy_constitution",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "loc_timeline-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The Library announces that the original 1897 Library building has been renamed the Thomas Jefferson Building and its second building, opened in 1939, is now the John Adams Building.",
+      "President Warren G. Harding issues an executive order that transfers the original copies of the Declaration of Independence and U.S. Constitution to the Library for their safekeeping and display.",
+      "The two documents are sent to their permanent home in the National Archives in 1952."
+    ],
+    "question": "In what year did the second Library building open?",
+    "expected": "1939",
+    "gold": 0,
+    "source_url": "https://www.loc.gov/about/history-of-the-library/timeline/",
+    "source_id": "loc_timeline",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "loc_timeline-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The Library announces that the original 1897 Library building has been renamed the Thomas Jefferson Building and its second building, opened in 1939, is now the John Adams Building.",
+      "President Warren G. Harding issues an executive order that transfers the original copies of the Declaration of Independence and U.S. Constitution to the Library for their safekeeping and display.",
+      "The two documents are sent to their permanent home in the National Archives in 1952."
+    ],
+    "question": "In what year was the second Library building demolished?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.loc.gov/about/history-of-the-library/timeline/",
+    "source_id": "loc_timeline",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "loc_timeline-1-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The Library announces that the original 1897 Library building has been renamed the Thomas Jefferson Building and its second building, opened in 1939, is now the John Adams Building.",
+      "President Warren G. Harding issues an executive order that transfers the original copies of the Declaration of Independence and U.S. Constitution to the Library for their safekeeping and display.",
+      "The two documents are sent to their permanent home in the National Archives in 1952."
+    ],
+    "question": "When were the two documents sent to their permanent home in the National Archives?",
+    "expected": "1952",
+    "gold": 2,
+    "source_url": "https://www.loc.gov/about/history-of-the-library/timeline/",
+    "source_id": "loc_timeline",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "loc_timeline-1-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The Library announces that the original 1897 Library building has been renamed the Thomas Jefferson Building and its second building, opened in 1939, is now the John Adams Building.",
+      "President Warren G. Harding issues an executive order that transfers the original copies of the Declaration of Independence and U.S. Constitution to the Library for their safekeeping and display.",
+      "The two documents are sent to their permanent home in the National Archives in 1952."
+    ],
+    "question": "When were the two documents sent to the British Museum?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.loc.gov/about/history-of-the-library/timeline/",
+    "source_id": "loc_timeline",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "loc_building-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The law creating the Library of Congress, approved on April 24, 1800, called for its books to be housed in \"a suitable apartment\" in the new Capitol building."
+    ],
+    "question": "When was the law creating the Library of Congress approved?",
+    "expected": "April 24, 1800",
+    "gold": 0,
+    "source_url": "https://guides.loc.gov/lc-buildings/timelines",
+    "source_id": "loc_building",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "loc_building-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The law creating the Library of Congress, approved on April 24, 1800, called for its books to be housed in \"a suitable apartment\" in the new Capitol building."
+    ],
+    "question": "When was the law creating the Library of Congress repealed?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://guides.loc.gov/lc-buildings/timelines",
+    "source_id": "loc_building",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_art-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The ship was launched in 1797, one of six original frigates authorized for construction by the Naval Act of 1794 and the third constructed.",
+      "Constitution retired from active service in 1881 and served as a receiving ship, until being designated a museum ship in 1907."
+    ],
+    "question": "When was the ship launched?",
+    "expected": "1797",
+    "gold": 0,
+    "source_url": "https://www.history.navy.mil/our-collections/art/exhibits/communities/uss-constitution.html",
+    "source_id": "navy_art",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_art-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The ship was launched in 1797, one of six original frigates authorized for construction by the Naval Act of 1794 and the third constructed.",
+      "Constitution retired from active service in 1881 and served as a receiving ship, until being designated a museum ship in 1907."
+    ],
+    "question": "When was the ship sold?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.history.navy.mil/our-collections/art/exhibits/communities/uss-constitution.html",
+    "source_id": "navy_art",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_art-1-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The ship was launched in 1797, one of six original frigates authorized for construction by the Naval Act of 1794 and the third constructed.",
+      "Constitution retired from active service in 1881 and served as a receiving ship, until being designated a museum ship in 1907."
+    ],
+    "question": "When did Constitution retire from active service?",
+    "expected": "1881",
+    "gold": 1,
+    "source_url": "https://www.history.navy.mil/our-collections/art/exhibits/communities/uss-constitution.html",
+    "source_id": "navy_art",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_art-1-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The ship was launched in 1797, one of six original frigates authorized for construction by the Naval Act of 1794 and the third constructed.",
+      "Constitution retired from active service in 1881 and served as a receiving ship, until being designated a museum ship in 1907."
+    ],
+    "question": "When did Constitution return to active service?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.history.navy.mil/our-collections/art/exhibits/communities/uss-constitution.html",
+    "source_id": "navy_art",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_art-2-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The ship was launched in 1797, one of six original frigates authorized for construction by the Naval Act of 1794 and the third constructed.",
+      "Constitution retired from active service in 1881 and served as a receiving ship, until being designated a museum ship in 1907."
+    ],
+    "question": "When was Constitution designated a museum ship?",
+    "expected": "1907",
+    "gold": 1,
+    "source_url": "https://www.history.navy.mil/our-collections/art/exhibits/communities/uss-constitution.html",
+    "source_id": "navy_art",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "navy_art-2-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The ship was launched in 1797, one of six original frigates authorized for construction by the Naval Act of 1794 and the third constructed.",
+      "Constitution retired from active service in 1881 and served as a receiving ship, until being designated a museum ship in 1907."
+    ],
+    "question": "When was Constitution designated a hospital ship?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.history.navy.mil/our-collections/art/exhibits/communities/uss-constitution.html",
+    "source_id": "navy_art",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "blm_grazing-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "In response to requests from Western ranchers, Congress passed the Taylor Grazing Act of 1934 (named after Rep. Edward Taylor of Colorado), which led to the creation of grazing districts."
+    ],
+    "question": "In what year did Congress pass the Taylor Grazing Act?",
+    "expected": "1934",
+    "gold": 0,
+    "source_url": "https://www.blm.gov/programs/rangelands-and-grazing/livestock-grazing/history",
+    "source_id": "blm_grazing",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "blm_grazing-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "In response to requests from Western ranchers, Congress passed the Taylor Grazing Act of 1934 (named after Rep. Edward Taylor of Colorado), which led to the creation of grazing districts."
+    ],
+    "question": "When did Congress repeal the Taylor Grazing Act?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.blm.gov/programs/rangelands-and-grazing/livestock-grazing/history",
+    "source_id": "blm_grazing",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "fdic_charter-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The FDIC was chartered by Congress in the Banking Act of 1933 as an independent agency of the federal government.",
+      "The FDIC opened for business on January 1, 1934, at the height of the Great Depression, following a banking crisis that saw thousands of banks close."
+    ],
+    "question": "In what year was the FDIC chartered by Congress?",
+    "expected": "1933",
+    "gold": 0,
+    "source_url": "https://archive.fdic.gov/view/fdic/9774/fdic_9774_DS1.pdf#page=2",
+    "source_id": "fdic_charter",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "fdic_charter-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The FDIC was chartered by Congress in the Banking Act of 1933 as an independent agency of the federal government.",
+      "The FDIC opened for business on January 1, 1934, at the height of the Great Depression, following a banking crisis that saw thousands of banks close."
+    ],
+    "question": "In what year did Congress abolish the FDIC?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://archive.fdic.gov/view/fdic/9774/fdic_9774_DS1.pdf#page=2",
+    "source_id": "fdic_charter",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "fdic_charter-1-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The FDIC was chartered by Congress in the Banking Act of 1933 as an independent agency of the federal government.",
+      "The FDIC opened for business on January 1, 1934, at the height of the Great Depression, following a banking crisis that saw thousands of banks close."
+    ],
+    "question": "When did the FDIC open for business?",
+    "expected": "January 1, 1934",
+    "gold": 1,
+    "source_url": "https://archive.fdic.gov/view/fdic/9774/fdic_9774_DS1.pdf#page=2",
+    "source_id": "fdic_charter",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "fdic_charter-1-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The FDIC was chartered by Congress in the Banking Act of 1933 as an independent agency of the federal government.",
+      "The FDIC opened for business on January 1, 1934, at the height of the Great Depression, following a banking crisis that saw thousands of banks close."
+    ],
+    "question": "When did the FDIC close for business?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://archive.fdic.gov/view/fdic/9774/fdic_9774_DS1.pdf#page=2",
+    "source_id": "fdic_charter",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "fdic_report-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The FDIC began insuring deposits on January 1, 1934."
+    ],
+    "question": "When did the FDIC begin insuring deposits?",
+    "expected": "January 1, 1934",
+    "gold": 0,
+    "source_url": "https://www.fdic.gov/system/files/2024-07/fdic-ar-1994.pdf#page=40",
+    "source_id": "fdic_report",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "fdic_report-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The FDIC began insuring deposits on January 1, 1934."
+    ],
+    "question": "When did the FDIC stop insuring deposits?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.fdic.gov/system/files/2024-07/fdic-ar-1994.pdf#page=40",
+    "source_id": "fdic_report",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "usgs_history-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The United States Geological Survey was established on March 3, 1879, just a few hours before the mandatory close of the final session of the 45th Congress, when President Rutherford B. Hayes signed the bill appropriating money for sundry civil expenses of the Federal Government for the fiscal year beginning July 1, 1879."
+    ],
+    "question": "When was the United States Geological Survey established?",
+    "expected": "March 3, 1879",
+    "gold": 0,
+    "source_url": "https://www.usgs.gov/mission-areas/core-science-systems/history",
+    "source_id": "usgs_history",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "usgs_history-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The United States Geological Survey was established on March 3, 1879, just a few hours before the mandatory close of the final session of the 45th Congress, when President Rutherford B. Hayes signed the bill appropriating money for sundry civil expenses of the Federal Government for the fiscal year beginning July 1, 1879."
+    ],
+    "question": "When was the United States Geological Survey dissolved?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.usgs.gov/mission-areas/core-science-systems/history",
+    "source_id": "usgs_history",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "usgs_bulletin-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The United States Geological Survey, in the Department of the Interior, was created by act of Congress approved March 3, 1879, so that March 3, 1904, marks the completion of the twenty-fifth year of its existence."
+    ],
+    "question": "When was the act of Congress creating the United States Geological Survey approved?",
+    "expected": "March 3, 1879",
+    "gold": 0,
+    "source_url": "https://pubs.usgs.gov/publication/b227",
+    "source_id": "usgs_bulletin",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "usgs_bulletin-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "The United States Geological Survey, in the Department of the Interior, was created by act of Congress approved March 3, 1879, so that March 3, 1904, marks the completion of the twenty-fifth year of its existence."
+    ],
+    "question": "When was the act of Congress creating the United States Geological Survey repealed?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://pubs.usgs.gov/publication/b227",
+    "source_id": "usgs_bulletin",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "doe_ebr-0-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "On December 20, 1951, EBR-I became the first power plant to produce usable electricity through atomic fission.",
+      "In 1966, President Lyndon Johnson declared EBR-I a National Historic Landmark."
+    ],
+    "question": "When did EBR-I become the first power plant to produce usable electricity through atomic fission?",
+    "expected": "December 20, 1951",
+    "gold": 0,
+    "source_url": "https://www.energy.gov/ne/articles/9-notable-facts-about-worlds-first-nuclear-power-plant-ebr-i",
+    "source_id": "doe_ebr",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "doe_ebr-0-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "On December 20, 1951, EBR-I became the first power plant to produce usable electricity through atomic fission.",
+      "In 1966, President Lyndon Johnson declared EBR-I a National Historic Landmark."
+    ],
+    "question": "When did EBR-I become the first hydroelectric power plant?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.energy.gov/ne/articles/9-notable-facts-about-worlds-first-nuclear-power-plant-ebr-i",
+    "source_id": "doe_ebr",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "doe_ebr-1-p",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "On December 20, 1951, EBR-I became the first power plant to produce usable electricity through atomic fission.",
+      "In 1966, President Lyndon Johnson declared EBR-I a National Historic Landmark."
+    ],
+    "question": "When did President Lyndon Johnson declare EBR-I a National Historic Landmark?",
+    "expected": "1966",
+    "gold": 1,
+    "source_url": "https://www.energy.gov/ne/articles/9-notable-facts-about-worlds-first-nuclear-power-plant-ebr-i",
+    "source_id": "doe_ebr",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  },
+  {
+    "id": "doe_ebr-1-n",
+    "family": "prospective-federal-prose-v63",
+    "sentences": [
+      "On December 20, 1951, EBR-I became the first power plant to produce usable electricity through atomic fission.",
+      "In 1966, President Lyndon Johnson declared EBR-I a National Historic Landmark."
+    ],
+    "question": "When did President Lyndon Johnson declare EBR-I a national park?",
+    "expected": null,
+    "gold": null,
+    "source_url": "https://www.energy.gov/ne/articles/9-notable-facts-about-worlds-first-nuclear-power-plant-ebr-i",
+    "source_id": "doe_ebr",
+    "source_prose_authorship": "human-authored US federal source (retrieved excerpt)",
+    "question_authorship": "assistant-authored",
+    "split": "developer-visible prospective",
+    "prompt": null
+  }
+]

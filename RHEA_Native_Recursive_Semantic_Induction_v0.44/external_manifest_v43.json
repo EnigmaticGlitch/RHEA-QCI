@@ -1,0 +1,23 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v2.0.json",
+  "source_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "dataset": "SQuAD 2.0 Dev",
+  "source_total": 11873,
+  "pool_sha256": "2a72cc165ab363e717280cd1e48e9db466af2010a0b09d22b2c3906aa501b972",
+  "cases_sha256": "0d9c6f3c363600657800da6316837c19429471844c1beb34308320ffcc068051",
+  "answerable": 60,
+  "unanswerable": 60,
+  "topics": 33,
+  "excluded": {
+    "overlap": 51
+  },
+  "selection": "FNV1a rank of v43:id, first 180 per class in source pool, max 6 per topic per class; screened vs archived and prior external; up to 60 per class, max 4 per topic per class",
+  "license": "CC BY-SA 4.0; Rajpurkar, Jia, Liang; https://rajpurkar.github.io/SQuAD-explorer/; derived punctuation segmentation and filtered sample",
+  "predeclared_gate": {
+    "correct_cited_min": 6,
+    "unsupported_max": 0,
+    "inherited_correctness_losses_max": 0,
+    "controlled_failures_max": 0
+  },
+  "engine_sha256": "ff537f1eac74c3570c07bd2ed3a8f7ef2bd4e7a5a3236eb19cd0804cd9ac36d0"
+}

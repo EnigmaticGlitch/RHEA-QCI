@@ -1,0 +1,35 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v1.1.json",
+  "source_blob_sha": "e9a3f913ad1468ebe105b891334ca7b0bc0e2510",
+  "secondary_source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v2.0.json",
+  "secondary_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "license": "SQuAD data CC BY-SA 4.0; https://rajpurkar.github.io/SQuAD-explorer/",
+  "selection": "FNV1a v51-v1:id 2000 candidates from dev1.1, SHA256 v52:id order, one distinct new passage per positive, max six per topic, overlap against all previous training/evaluation, deterministic cross-topic negative matching; previous v51 passages excluded",
+  "pool_sha256": "9f28c37e5b10b1c38f7063918cc5a69a33ee18885da1ec369bb2e17a36a1ac1e",
+  "cases_sha256": "70de3d4fdf3eaf7d1ea2ac43438df541c7688c6b872d153821813f6dad433425",
+  "human_answerable": 60,
+  "constructed_negative": 60,
+  "remainder_answerable": 0,
+  "remainder_negative": 0,
+  "answerable": 60,
+  "unanswerable": 60,
+  "topics": 13,
+  "excluded": {
+    "overlap_or_same_passage": 146,
+    "annotation": 1
+  },
+  "gate": {
+    "candidate_recall_min": 0.8,
+    "correct_cited_min": 6,
+    "unsupported_max": 0,
+    "inherited_losses_max": 0,
+    "control_failures_max": 0,
+    "fresh_net_improvement_min": 1
+  },
+  "engine_sha256": "fe3003e2ff54682a3bcf13c74422e4cee12ce2ed13a1cf9147aea356e1a229c6",
+  "control_sha256": "1937d1489bb1aa32f1fa22bfca3d51d1a88977af6c01c170ff005a383eccdda3",
+  "seed_sha256": "01724b9ae5e40668a4b82a1bb2702c1b7ab8c8e83ad421524cb7d0088cf33f97",
+  "audit_sha256": "938382e70b822445dbac62b4459c6b527a8179f73b5171e6bde8bebd6aa1cd0e",
+  "rulebook_sha256": "72e7bcf398bcaf9805f52a4824d540afe3ff4ff7b985c01c805d7b08381e36f4",
+  "training_sha256": "c83af85084311c0c07d41110b7a2ebfd44404913e199b087e91fd43c9be7c1b0"
+}

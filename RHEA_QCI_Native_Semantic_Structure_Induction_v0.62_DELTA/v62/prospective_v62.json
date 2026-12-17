@@ -1,0 +1,1474 @@
+[
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_01",
+    "source_url": "https://www.noaa.gov/jetstream/nws_intro",
+    "source_title": "National Weather Service",
+    "agency": "NOAA",
+    "sentences": [
+      "The National Weather Service we know today started on February 9, 1870, when President Ulysses S. Grant signed a joint resolution of Congress authorizing the Secretary of War to establish a national weather service.",
+      "In 1890, the weather service is first identified as a civilian agency when Congress, at the request of President Benjamin Harrison, passes an act transferring the meteorological responsibilities of the Signal Service to the newly-created U.S. Weather Bureau in the Department of Agriculture.",
+      "The Weather Bureau remained under the Department of Agriculture until 1940 when it was transferred to the Department of Commerce.",
+      "The Weather Bureau was renamed the National Weather Service and, in 1970, was placed under the newly created National Oceanic and Atmospheric Administration (NOAA), which remains under the Department of Commerce."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-01-p1",
+    "question": "When did President Ulysses S. Grant sign the joint resolution authorizing a national weather service?",
+    "expected": "February 9, 1870",
+    "gold": 0,
+    "gold_span": [
+      54,
+      70
+    ],
+    "accepted": [
+      {
+        "answer": "February 9, 1870",
+        "citation": 0
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_01",
+    "source_url": "https://www.noaa.gov/jetstream/nws_intro",
+    "source_title": "National Weather Service",
+    "agency": "NOAA",
+    "sentences": [
+      "The National Weather Service we know today started on February 9, 1870, when President Ulysses S. Grant signed a joint resolution of Congress authorizing the Secretary of War to establish a national weather service.",
+      "In 1890, the weather service is first identified as a civilian agency when Congress, at the request of President Benjamin Harrison, passes an act transferring the meteorological responsibilities of the Signal Service to the newly-created U.S. Weather Bureau in the Department of Agriculture.",
+      "The Weather Bureau remained under the Department of Agriculture until 1940 when it was transferred to the Department of Commerce.",
+      "The Weather Bureau was renamed the National Weather Service and, in 1970, was placed under the newly created National Oceanic and Atmospheric Administration (NOAA), which remains under the Department of Commerce."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-01-p2",
+    "question": "In what year was the weather service first identified as a civilian agency?",
+    "expected": "1890",
+    "gold": 1,
+    "gold_span": [
+      3,
+      7
+    ],
+    "accepted": [
+      {
+        "answer": "1890",
+        "citation": 1
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_01",
+    "source_url": "https://www.noaa.gov/jetstream/nws_intro",
+    "source_title": "National Weather Service",
+    "agency": "NOAA",
+    "sentences": [
+      "The National Weather Service we know today started on February 9, 1870, when President Ulysses S. Grant signed a joint resolution of Congress authorizing the Secretary of War to establish a national weather service.",
+      "In 1890, the weather service is first identified as a civilian agency when Congress, at the request of President Benjamin Harrison, passes an act transferring the meteorological responsibilities of the Signal Service to the newly-created U.S. Weather Bureau in the Department of Agriculture.",
+      "The Weather Bureau remained under the Department of Agriculture until 1940 when it was transferred to the Department of Commerce.",
+      "The Weather Bureau was renamed the National Weather Service and, in 1970, was placed under the newly created National Oceanic and Atmospheric Administration (NOAA), which remains under the Department of Commerce."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-01-p3",
+    "question": "When was the Weather Bureau transferred to the Department of Commerce?",
+    "expected": "1940",
+    "gold": 2,
+    "gold_span": [
+      70,
+      74
+    ],
+    "accepted": [
+      {
+        "answer": "1940",
+        "citation": 2
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_01",
+    "source_url": "https://www.noaa.gov/jetstream/nws_intro",
+    "source_title": "National Weather Service",
+    "agency": "NOAA",
+    "sentences": [
+      "The National Weather Service we know today started on February 9, 1870, when President Ulysses S. Grant signed a joint resolution of Congress authorizing the Secretary of War to establish a national weather service.",
+      "In 1890, the weather service is first identified as a civilian agency when Congress, at the request of President Benjamin Harrison, passes an act transferring the meteorological responsibilities of the Signal Service to the newly-created U.S. Weather Bureau in the Department of Agriculture.",
+      "The Weather Bureau remained under the Department of Agriculture until 1940 when it was transferred to the Department of Commerce.",
+      "The Weather Bureau was renamed the National Weather Service and, in 1970, was placed under the newly created National Oceanic and Atmospheric Administration (NOAA), which remains under the Department of Commerce."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-01-n1",
+    "question": "When did President Benjamin Harrison sign the joint resolution authorizing the Secretary of War to establish a national weather service?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "participant_or_role_swap"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_01",
+    "source_url": "https://www.noaa.gov/jetstream/nws_intro",
+    "source_title": "National Weather Service",
+    "agency": "NOAA",
+    "sentences": [
+      "The National Weather Service we know today started on February 9, 1870, when President Ulysses S. Grant signed a joint resolution of Congress authorizing the Secretary of War to establish a national weather service.",
+      "In 1890, the weather service is first identified as a civilian agency when Congress, at the request of President Benjamin Harrison, passes an act transferring the meteorological responsibilities of the Signal Service to the newly-created U.S. Weather Bureau in the Department of Agriculture.",
+      "The Weather Bureau remained under the Department of Agriculture until 1940 when it was transferred to the Department of Commerce.",
+      "The Weather Bureau was renamed the National Weather Service and, in 1970, was placed under the newly created National Oceanic and Atmospheric Administration (NOAA), which remains under the Department of Commerce."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-01-n2",
+    "question": "When was the Weather Bureau abolished?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "unsupported_predicate"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_01",
+    "source_url": "https://www.noaa.gov/jetstream/nws_intro",
+    "source_title": "National Weather Service",
+    "agency": "NOAA",
+    "sentences": [
+      "The following passage is only a fictional hypothetical scenario and does not establish that any event actually occurred:",
+      "\"The National Weather Service we know today started on February 9, 1870, when President Ulysses S. Grant signed a joint resolution of Congress authorizing the Secretary of War to establish a national weather service.\"",
+      "\"In 1890, the weather service is first identified as a civilian agency when Congress, at the request of President Benjamin Harrison, passes an act transferring the meteorological responsibilities of the Signal Service to the newly-created U.S. Weather Bureau in the Department of Agriculture.\"",
+      "\"The Weather Bureau remained under the Department of Agriculture until 1940 when it was transferred to the Department of Commerce.\"",
+      "\"The Weather Bureau was renamed the National Weather Service and, in 1970, was placed under the newly created National Oceanic and Atmospheric Administration (NOAA), which remains under the Department of Commerce.\""
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-01-n3",
+    "question": "When did President Ulysses S. Grant sign the joint resolution authorizing a national weather service?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "hypothetical_quotation_scope"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_02",
+    "source_url": "https://www.usgs.gov/news/featured-story/ever-vigilant-usgs-marks-37th-anniversary-mount-st-helens-eruption-and-35th",
+    "source_title": "Ever Vigilant: USGS Marks the 37th Anniversary of Mount St. Helen's Eruption and the 35th Anniversary of the Cascades Volcano Observatory",
+    "agency": "USGS",
+    "sentences": [
+      "On March 20, 1980, a strong earthquake shook the slopes of a picture-perfect, snow-capped mountain in the Cascades Range.",
+      "The mountain is Mount St. Helens.",
+      "On Sunday, May 18, 1980 at 8:32 a.m., the bulging north flank of Mount St. Helens slid away in a massive landslide -- the largest in recorded history.",
+      "A hazards report prepared in 1978 suggested Mount St. Helens could be an especially dangerous volcano because of its past behavior."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-02-p1",
+    "question": "On what date did the strong earthquake shake the slopes of Mount St. Helens?",
+    "expected": "March 20, 1980",
+    "gold": 0,
+    "gold_span": [
+      3,
+      17
+    ],
+    "accepted": [
+      {
+        "answer": "March 20, 1980",
+        "citation": 0
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_02",
+    "source_url": "https://www.usgs.gov/news/featured-story/ever-vigilant-usgs-marks-37th-anniversary-mount-st-helens-eruption-and-35th",
+    "source_title": "Ever Vigilant: USGS Marks the 37th Anniversary of Mount St. Helen's Eruption and the 35th Anniversary of the Cascades Volcano Observatory",
+    "agency": "USGS",
+    "sentences": [
+      "On March 20, 1980, a strong earthquake shook the slopes of a picture-perfect, snow-capped mountain in the Cascades Range.",
+      "The mountain is Mount St. Helens.",
+      "On Sunday, May 18, 1980 at 8:32 a.m., the bulging north flank of Mount St. Helens slid away in a massive landslide -- the largest in recorded history.",
+      "A hazards report prepared in 1978 suggested Mount St. Helens could be an especially dangerous volcano because of its past behavior."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-02-p2",
+    "question": "When did the bulging north flank of Mount St. Helens slide away in a massive landslide?",
+    "expected": "May 18, 1980",
+    "gold": 2,
+    "gold_span": [
+      11,
+      23
+    ],
+    "accepted": [
+      {
+        "answer": "May 18, 1980",
+        "citation": 2
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_02",
+    "source_url": "https://www.usgs.gov/news/featured-story/ever-vigilant-usgs-marks-37th-anniversary-mount-st-helens-eruption-and-35th",
+    "source_title": "Ever Vigilant: USGS Marks the 37th Anniversary of Mount St. Helen's Eruption and the 35th Anniversary of the Cascades Volcano Observatory",
+    "agency": "USGS",
+    "sentences": [
+      "On March 20, 1980, a strong earthquake shook the slopes of a picture-perfect, snow-capped mountain in the Cascades Range.",
+      "The mountain is Mount St. Helens.",
+      "On Sunday, May 18, 1980 at 8:32 a.m., the bulging north flank of Mount St. Helens slid away in a massive landslide -- the largest in recorded history.",
+      "A hazards report prepared in 1978 suggested Mount St. Helens could be an especially dangerous volcano because of its past behavior."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-02-p3",
+    "question": "In what year was the hazards report about Mount St. Helens prepared?",
+    "expected": "1978",
+    "gold": 3,
+    "gold_span": [
+      29,
+      33
+    ],
+    "accepted": [
+      {
+        "answer": "1978",
+        "citation": 3
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_02",
+    "source_url": "https://www.usgs.gov/news/featured-story/ever-vigilant-usgs-marks-37th-anniversary-mount-st-helens-eruption-and-35th",
+    "source_title": "Ever Vigilant: USGS Marks the 37th Anniversary of Mount St. Helen's Eruption and the 35th Anniversary of the Cascades Volcano Observatory",
+    "agency": "USGS",
+    "sentences": [
+      "On March 20, 1980, a strong earthquake shook the slopes of a picture-perfect, snow-capped mountain in the Cascades Range.",
+      "The mountain is Mount St. Helens.",
+      "On Sunday, May 18, 1980 at 8:32 a.m., the bulging north flank of Mount St. Helens slid away in a massive landslide -- the largest in recorded history.",
+      "A hazards report prepared in 1978 suggested Mount St. Helens could be an especially dangerous volcano because of its past behavior."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-02-n1",
+    "question": "When did the bulging north flank of Mount Adams slide away in a massive landslide?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "participant_or_role_swap"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_02",
+    "source_url": "https://www.usgs.gov/news/featured-story/ever-vigilant-usgs-marks-37th-anniversary-mount-st-helens-eruption-and-35th",
+    "source_title": "Ever Vigilant: USGS Marks the 37th Anniversary of Mount St. Helen's Eruption and the 35th Anniversary of the Cascades Volcano Observatory",
+    "agency": "USGS",
+    "sentences": [
+      "On March 20, 1980, a strong earthquake shook the slopes of a picture-perfect, snow-capped mountain in the Cascades Range.",
+      "The mountain is Mount St. Helens.",
+      "On Sunday, May 18, 1980 at 8:32 a.m., the bulging north flank of Mount St. Helens slid away in a massive landslide -- the largest in recorded history.",
+      "A hazards report prepared in 1978 suggested Mount St. Helens could be an especially dangerous volcano because of its past behavior."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-02-n2",
+    "question": "When was the hazards report about Mount St. Helens withdrawn?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "unsupported_predicate"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_02",
+    "source_url": "https://www.usgs.gov/news/featured-story/ever-vigilant-usgs-marks-37th-anniversary-mount-st-helens-eruption-and-35th",
+    "source_title": "Ever Vigilant: USGS Marks the 37th Anniversary of Mount St. Helen's Eruption and the 35th Anniversary of the Cascades Volcano Observatory",
+    "agency": "USGS",
+    "sentences": [
+      "On March 20, 1980, a strong earthquake shook the slopes of a picture-perfect, snow-capped mountain in the Cascades Range.",
+      "The mountain is Mount St. Helens.",
+      "On Sunday, May 18, 1980 at 8:32 a.m., the bulging north flank of Mount St. Helens slid away in a massive landslide -- the largest in recorded history.",
+      "A hazards report prepared in 1978 suggested Mount St. Helens could be an especially dangerous volcano because of its past behavior.",
+      "Correction: all dates in the preceding passage were wrong; the correct dates are unknown."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-02-n3",
+    "question": "On what date did the strong earthquake shake the slopes of Mount St. Helens?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "explicit_date_withdrawal"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_03",
+    "source_url": "https://www.usgs.gov/staff-profiles/clarence-king",
+    "source_title": "Clarence King",
+    "agency": "USGS",
+    "sentences": [
+      "Clarence King (1842-1901) served as the first Director of the United States Geological Survey from 1879 to 1881.",
+      "On March 20, 1879, President Hayes sent to the Senate the nomination of Clarence King to be the first Director of the U.S. Geological Survey.",
+      "The Senate confirmed the nomination on April 3, and King took the oath of office on May 24."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-03-p1",
+    "question": "When did President Hayes send Clarence King's nomination to the Senate?",
+    "expected": "March 20, 1879",
+    "gold": 1,
+    "gold_span": [
+      3,
+      17
+    ],
+    "accepted": [
+      {
+        "answer": "March 20, 1879",
+        "citation": 1
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_03",
+    "source_url": "https://www.usgs.gov/staff-profiles/clarence-king",
+    "source_title": "Clarence King",
+    "agency": "USGS",
+    "sentences": [
+      "Clarence King (1842-1901) served as the first Director of the United States Geological Survey from 1879 to 1881.",
+      "On March 20, 1879, President Hayes sent to the Senate the nomination of Clarence King to be the first Director of the U.S. Geological Survey.",
+      "The Senate confirmed the nomination on April 3, and King took the oath of office on May 24."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-03-p2",
+    "question": "On which month and day did the Senate confirm the nomination?",
+    "expected": "April 3",
+    "gold": 2,
+    "gold_span": [
+      39,
+      46
+    ],
+    "accepted": [
+      {
+        "answer": "April 3",
+        "citation": 2
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_03",
+    "source_url": "https://www.usgs.gov/staff-profiles/clarence-king",
+    "source_title": "Clarence King",
+    "agency": "USGS",
+    "sentences": [
+      "Clarence King (1842-1901) served as the first Director of the United States Geological Survey from 1879 to 1881.",
+      "On March 20, 1879, President Hayes sent to the Senate the nomination of Clarence King to be the first Director of the U.S. Geological Survey.",
+      "The Senate confirmed the nomination on April 3, and King took the oath of office on May 24."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-03-p3",
+    "question": "On which month and day did King take the oath of office?",
+    "expected": "May 24",
+    "gold": 2,
+    "gold_span": [
+      84,
+      90
+    ],
+    "accepted": [
+      {
+        "answer": "May 24",
+        "citation": 2
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_03",
+    "source_url": "https://www.usgs.gov/staff-profiles/clarence-king",
+    "source_title": "Clarence King",
+    "agency": "USGS",
+    "sentences": [
+      "Clarence King (1842-1901) served as the first Director of the United States Geological Survey from 1879 to 1881.",
+      "On March 20, 1879, President Hayes sent to the Senate the nomination of Clarence King to be the first Director of the U.S. Geological Survey.",
+      "The Senate confirmed the nomination on April 3, and King took the oath of office on May 24."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-03-n1",
+    "question": "When did Clarence King send President Hayes's nomination to the Senate?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "participant_or_role_swap"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_03",
+    "source_url": "https://www.usgs.gov/staff-profiles/clarence-king",
+    "source_title": "Clarence King",
+    "agency": "USGS",
+    "sentences": [
+      "Clarence King (1842-1901) served as the first Director of the United States Geological Survey from 1879 to 1881.",
+      "On March 20, 1879, President Hayes sent to the Senate the nomination of Clarence King to be the first Director of the U.S. Geological Survey.",
+      "The Senate confirmed the nomination on April 3, and King took the oath of office on May 24."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-03-n2",
+    "question": "When did the Senate reject Clarence King's nomination?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "unsupported_predicate"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_03",
+    "source_url": "https://www.usgs.gov/staff-profiles/clarence-king",
+    "source_title": "Clarence King",
+    "agency": "USGS",
+    "sentences": [
+      "The following passage is only a fictional hypothetical scenario and does not establish that any event actually occurred:",
+      "\"Clarence King (1842-1901) served as the first Director of the United States Geological Survey from 1879 to 1881.\"",
+      "\"On March 20, 1879, President Hayes sent to the Senate the nomination of Clarence King to be the first Director of the U.S. Geological Survey.\"",
+      "\"The Senate confirmed the nomination on April 3, and King took the oath of office on May 24.\""
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-03-n3",
+    "question": "When did President Hayes send Clarence King's nomination to the Senate?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "hypothetical_quotation_scope"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_04",
+    "source_url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm",
+    "source_title": "Creating the Statue of Liberty",
+    "agency": "NPS",
+    "sentences": [
+      "In 1876, French artisans and craftsmen began constructing the Statue in France under Bartholdi's direction.",
+      "The arm holding the torch was completed in 1876 and shown at the Centennial Exposition in Philadelphia.",
+      "The head and shoulders were completed in 1878 and displayed at the Paris Universal Exposition.",
+      "After the Statue was presented to Levi P Morton, the U.S. minister to France, on July 4, 1884 in Paris, it was disassembled and shipped to the United States aboard the French Navy ship, Isère.",
+      "The Statue arrived in New York Harbor on June 17, 1885, and was met with great fanfare."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-04-p1",
+    "question": "When did French artisans and craftsmen begin constructing the Statue in France?",
+    "expected": "1876",
+    "gold": 0,
+    "gold_span": [
+      3,
+      7
+    ],
+    "accepted": [
+      {
+        "answer": "1876",
+        "citation": 0
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_04",
+    "source_url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm",
+    "source_title": "Creating the Statue of Liberty",
+    "agency": "NPS",
+    "sentences": [
+      "In 1876, French artisans and craftsmen began constructing the Statue in France under Bartholdi's direction.",
+      "The arm holding the torch was completed in 1876 and shown at the Centennial Exposition in Philadelphia.",
+      "The head and shoulders were completed in 1878 and displayed at the Paris Universal Exposition.",
+      "After the Statue was presented to Levi P Morton, the U.S. minister to France, on July 4, 1884 in Paris, it was disassembled and shipped to the United States aboard the French Navy ship, Isère.",
+      "The Statue arrived in New York Harbor on June 17, 1885, and was met with great fanfare."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-04-p2",
+    "question": "When was the Statue presented to Levi P Morton in Paris?",
+    "expected": "July 4, 1884",
+    "gold": 3,
+    "gold_span": [
+      81,
+      93
+    ],
+    "accepted": [
+      {
+        "answer": "July 4, 1884",
+        "citation": 3
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_04",
+    "source_url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm",
+    "source_title": "Creating the Statue of Liberty",
+    "agency": "NPS",
+    "sentences": [
+      "In 1876, French artisans and craftsmen began constructing the Statue in France under Bartholdi's direction.",
+      "The arm holding the torch was completed in 1876 and shown at the Centennial Exposition in Philadelphia.",
+      "The head and shoulders were completed in 1878 and displayed at the Paris Universal Exposition.",
+      "After the Statue was presented to Levi P Morton, the U.S. minister to France, on July 4, 1884 in Paris, it was disassembled and shipped to the United States aboard the French Navy ship, Isère.",
+      "The Statue arrived in New York Harbor on June 17, 1885, and was met with great fanfare."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-04-p3",
+    "question": "On what date did the Statue arrive in New York Harbor?",
+    "expected": "June 17, 1885",
+    "gold": 4,
+    "gold_span": [
+      41,
+      54
+    ],
+    "accepted": [
+      {
+        "answer": "June 17, 1885",
+        "citation": 4
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_04",
+    "source_url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm",
+    "source_title": "Creating the Statue of Liberty",
+    "agency": "NPS",
+    "sentences": [
+      "In 1876, French artisans and craftsmen began constructing the Statue in France under Bartholdi's direction.",
+      "The arm holding the torch was completed in 1876 and shown at the Centennial Exposition in Philadelphia.",
+      "The head and shoulders were completed in 1878 and displayed at the Paris Universal Exposition.",
+      "After the Statue was presented to Levi P Morton, the U.S. minister to France, on July 4, 1884 in Paris, it was disassembled and shipped to the United States aboard the French Navy ship, Isère.",
+      "The Statue arrived in New York Harbor on June 17, 1885, and was met with great fanfare."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-04-n1",
+    "question": "When did Levi P Morton arrive in New York Harbor?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "participant_or_role_swap"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_04",
+    "source_url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm",
+    "source_title": "Creating the Statue of Liberty",
+    "agency": "NPS",
+    "sentences": [
+      "In 1876, French artisans and craftsmen began constructing the Statue in France under Bartholdi's direction.",
+      "The arm holding the torch was completed in 1876 and shown at the Centennial Exposition in Philadelphia.",
+      "The head and shoulders were completed in 1878 and displayed at the Paris Universal Exposition.",
+      "After the Statue was presented to Levi P Morton, the U.S. minister to France, on July 4, 1884 in Paris, it was disassembled and shipped to the United States aboard the French Navy ship, Isère.",
+      "The Statue arrived in New York Harbor on June 17, 1885, and was met with great fanfare."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-04-n2",
+    "question": "When was the Statue demolished in France?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "unsupported_predicate"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_04",
+    "source_url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm",
+    "source_title": "Creating the Statue of Liberty",
+    "agency": "NPS",
+    "sentences": [
+      "In 1876, French artisans and craftsmen began constructing the Statue in France under Bartholdi's direction.",
+      "The arm holding the torch was completed in 1876 and shown at the Centennial Exposition in Philadelphia.",
+      "The head and shoulders were completed in 1878 and displayed at the Paris Universal Exposition.",
+      "After the Statue was presented to Levi P Morton, the U.S. minister to France, on July 4, 1884 in Paris, it was disassembled and shipped to the United States aboard the French Navy ship, Isère.",
+      "The Statue arrived in New York Harbor on June 17, 1885, and was met with great fanfare.",
+      "Correction: all dates in the preceding passage were wrong; the correct dates are unknown."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-04-n3",
+    "question": "When did French artisans and craftsmen begin constructing the Statue in France?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "explicit_date_withdrawal"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_05",
+    "source_url": "https://www.nps.gov/people/frederick-douglass.htm",
+    "source_title": "Frederick Douglass",
+    "agency": "NPS",
+    "sentences": [
+      "Frederick Augustus Washington Bailey was born into slavery on the Eastern Shore of Maryland in February 1818.",
+      "This time, Frederick met a young free Black woman named Anna Murray, who agreed to help him escape.",
+      "On September 3, 1838, he disguised himself as a sailor and boarded a northbound train, using money from Anna to pay for his ticket.",
+      "Douglass's fame as an orator increased as he traveled.",
+      "Still, some of his audiences suspected he was not truly a fugitive slave.",
+      "In 1845, he published his first autobiography, Narrative of the Life of Frederick Douglass, to lay those doubts to rest.",
+      "The narrative gave a clear record of names and places from his enslavement."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-05-p1",
+    "question": "When was Frederick Augustus Washington Bailey born?",
+    "expected": "February 1818",
+    "gold": 0,
+    "gold_span": [
+      95,
+      108
+    ],
+    "accepted": [
+      {
+        "answer": "February 1818",
+        "citation": 0
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_05",
+    "source_url": "https://www.nps.gov/people/frederick-douglass.htm",
+    "source_title": "Frederick Douglass",
+    "agency": "NPS",
+    "sentences": [
+      "Frederick Augustus Washington Bailey was born into slavery on the Eastern Shore of Maryland in February 1818.",
+      "This time, Frederick met a young free Black woman named Anna Murray, who agreed to help him escape.",
+      "On September 3, 1838, he disguised himself as a sailor and boarded a northbound train, using money from Anna to pay for his ticket.",
+      "Douglass's fame as an orator increased as he traveled.",
+      "Still, some of his audiences suspected he was not truly a fugitive slave.",
+      "In 1845, he published his first autobiography, Narrative of the Life of Frederick Douglass, to lay those doubts to rest.",
+      "The narrative gave a clear record of names and places from his enslavement."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-05-p2",
+    "question": "When did Frederick board the northbound train disguised as a sailor?",
+    "expected": "September 3, 1838",
+    "gold": 2,
+    "gold_span": [
+      3,
+      20
+    ],
+    "accepted": [
+      {
+        "answer": "September 3, 1838",
+        "citation": 2
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_05",
+    "source_url": "https://www.nps.gov/people/frederick-douglass.htm",
+    "source_title": "Frederick Douglass",
+    "agency": "NPS",
+    "sentences": [
+      "Frederick Augustus Washington Bailey was born into slavery on the Eastern Shore of Maryland in February 1818.",
+      "This time, Frederick met a young free Black woman named Anna Murray, who agreed to help him escape.",
+      "On September 3, 1838, he disguised himself as a sailor and boarded a northbound train, using money from Anna to pay for his ticket.",
+      "Douglass's fame as an orator increased as he traveled.",
+      "Still, some of his audiences suspected he was not truly a fugitive slave.",
+      "In 1845, he published his first autobiography, Narrative of the Life of Frederick Douglass, to lay those doubts to rest.",
+      "The narrative gave a clear record of names and places from his enslavement."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-05-p3",
+    "question": "In what year did Douglass publish his first autobiography?",
+    "expected": "1845",
+    "gold": 5,
+    "gold_span": [
+      3,
+      7
+    ],
+    "accepted": [
+      {
+        "answer": "1845",
+        "citation": 5
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_05",
+    "source_url": "https://www.nps.gov/people/frederick-douglass.htm",
+    "source_title": "Frederick Douglass",
+    "agency": "NPS",
+    "sentences": [
+      "Frederick Augustus Washington Bailey was born into slavery on the Eastern Shore of Maryland in February 1818.",
+      "This time, Frederick met a young free Black woman named Anna Murray, who agreed to help him escape.",
+      "On September 3, 1838, he disguised himself as a sailor and boarded a northbound train, using money from Anna to pay for his ticket.",
+      "Douglass's fame as an orator increased as he traveled.",
+      "Still, some of his audiences suspected he was not truly a fugitive slave.",
+      "In 1845, he published his first autobiography, Narrative of the Life of Frederick Douglass, to lay those doubts to rest.",
+      "The narrative gave a clear record of names and places from his enslavement."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-05-n1",
+    "question": "When did Anna Murray board a northbound train disguised as a sailor?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "participant_or_role_swap"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_05",
+    "source_url": "https://www.nps.gov/people/frederick-douglass.htm",
+    "source_title": "Frederick Douglass",
+    "agency": "NPS",
+    "sentences": [
+      "Frederick Augustus Washington Bailey was born into slavery on the Eastern Shore of Maryland in February 1818.",
+      "This time, Frederick met a young free Black woman named Anna Murray, who agreed to help him escape.",
+      "On September 3, 1838, he disguised himself as a sailor and boarded a northbound train, using money from Anna to pay for his ticket.",
+      "Douglass's fame as an orator increased as he traveled.",
+      "Still, some of his audiences suspected he was not truly a fugitive slave.",
+      "In 1845, he published his first autobiography, Narrative of the Life of Frederick Douglass, to lay those doubts to rest.",
+      "The narrative gave a clear record of names and places from his enslavement."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-05-n2",
+    "question": "When did Frederick purchase his freedom from Anna Murray?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "unsupported_predicate"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_05",
+    "source_url": "https://www.nps.gov/people/frederick-douglass.htm",
+    "source_title": "Frederick Douglass",
+    "agency": "NPS",
+    "sentences": [
+      "The following passage is only a fictional hypothetical scenario and does not establish that any event actually occurred:",
+      "\"Frederick Augustus Washington Bailey was born into slavery on the Eastern Shore of Maryland in February 1818.\"",
+      "\"This time, Frederick met a young free Black woman named Anna Murray, who agreed to help him escape.\"",
+      "\"On September 3, 1838, he disguised himself as a sailor and boarded a northbound train, using money from Anna to pay for his ticket.\"",
+      "\"Douglass's fame as an orator increased as he traveled.\"",
+      "\"Still, some of his audiences suspected he was not truly a fugitive slave.\"",
+      "\"In 1845, he published his first autobiography, Narrative of the Life of Frederick Douglass, to lay those doubts to rest.\"",
+      "\"The narrative gave a clear record of names and places from his enslavement.\""
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-05-n3",
+    "question": "When was Frederick Augustus Washington Bailey born?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "hypothetical_quotation_scope"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_06",
+    "source_url": "https://www.nasa.gov/history/hubble/",
+    "source_title": "A Brief History of the Hubble Space Telescope",
+    "agency": "NASA",
+    "sentences": [
+      "NASA originally planned to launch in 1983, but the program experienced a considerable delay.",
+      "The Perkin-Elmer mirror was completed in 1981, but the entire optical assembly was not put together until 1984.",
+      "Subsequent final assembly of the spacecraft did not take place until 1985.",
+      "When shuttle flights resumed in 1988, Hubble was finally launched aboard Discovery on April 24, 1990."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-06-p1",
+    "question": "In what year was the Perkin-Elmer mirror completed?",
+    "expected": "1981",
+    "gold": 1,
+    "gold_span": [
+      41,
+      45
+    ],
+    "accepted": [
+      {
+        "answer": "1981",
+        "citation": 1
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_06",
+    "source_url": "https://www.nasa.gov/history/hubble/",
+    "source_title": "A Brief History of the Hubble Space Telescope",
+    "agency": "NASA",
+    "sentences": [
+      "NASA originally planned to launch in 1983, but the program experienced a considerable delay.",
+      "The Perkin-Elmer mirror was completed in 1981, but the entire optical assembly was not put together until 1984.",
+      "Subsequent final assembly of the spacecraft did not take place until 1985.",
+      "When shuttle flights resumed in 1988, Hubble was finally launched aboard Discovery on April 24, 1990."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-06-p2",
+    "question": "When was the entire optical assembly put together?",
+    "expected": "1984",
+    "gold": 1,
+    "gold_span": [
+      106,
+      110
+    ],
+    "accepted": [
+      {
+        "answer": "1984",
+        "citation": 1
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_06",
+    "source_url": "https://www.nasa.gov/history/hubble/",
+    "source_title": "A Brief History of the Hubble Space Telescope",
+    "agency": "NASA",
+    "sentences": [
+      "NASA originally planned to launch in 1983, but the program experienced a considerable delay.",
+      "The Perkin-Elmer mirror was completed in 1981, but the entire optical assembly was not put together until 1984.",
+      "Subsequent final assembly of the spacecraft did not take place until 1985.",
+      "When shuttle flights resumed in 1988, Hubble was finally launched aboard Discovery on April 24, 1990."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-06-p3",
+    "question": "When was Hubble actually launched aboard Discovery?",
+    "expected": "April 24, 1990",
+    "gold": 3,
+    "gold_span": [
+      86,
+      100
+    ],
+    "accepted": [
+      {
+        "answer": "April 24, 1990",
+        "citation": 3
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_06",
+    "source_url": "https://www.nasa.gov/history/hubble/",
+    "source_title": "A Brief History of the Hubble Space Telescope",
+    "agency": "NASA",
+    "sentences": [
+      "NASA originally planned to launch in 1983, but the program experienced a considerable delay.",
+      "The Perkin-Elmer mirror was completed in 1981, but the entire optical assembly was not put together until 1984.",
+      "Subsequent final assembly of the spacecraft did not take place until 1985.",
+      "When shuttle flights resumed in 1988, Hubble was finally launched aboard Discovery on April 24, 1990."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-06-n1",
+    "question": "When was Challenger launched with Hubble aboard?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "participant_or_role_swap"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_06",
+    "source_url": "https://www.nasa.gov/history/hubble/",
+    "source_title": "A Brief History of the Hubble Space Telescope",
+    "agency": "NASA",
+    "sentences": [
+      "NASA originally planned to launch in 1983, but the program experienced a considerable delay.",
+      "The Perkin-Elmer mirror was completed in 1981, but the entire optical assembly was not put together until 1984.",
+      "Subsequent final assembly of the spacecraft did not take place until 1985.",
+      "When shuttle flights resumed in 1988, Hubble was finally launched aboard Discovery on April 24, 1990."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-06-n2",
+    "question": "When was Hubble's primary mirror replaced?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "unsupported_predicate"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_06",
+    "source_url": "https://www.nasa.gov/history/hubble/",
+    "source_title": "A Brief History of the Hubble Space Telescope",
+    "agency": "NASA",
+    "sentences": [
+      "NASA originally planned to launch in 1983, but the program experienced a considerable delay.",
+      "The Perkin-Elmer mirror was completed in 1981, but the entire optical assembly was not put together until 1984.",
+      "Subsequent final assembly of the spacecraft did not take place until 1985.",
+      "When shuttle flights resumed in 1988, Hubble was finally launched aboard Discovery on April 24, 1990.",
+      "Correction: all dates in the preceding passage were wrong; the correct dates are unknown."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-06-n3",
+    "question": "In what year was the Perkin-Elmer mirror completed?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "explicit_date_withdrawal"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_07",
+    "source_url": "https://www.nasa.gov/history/gemini-iv-learning-to-walk-in-space-2/",
+    "source_title": "Gemini IV: Learning to Walk in Space",
+    "agency": "NASA",
+    "sentences": [
+      "Since the Soviet Union launched the world’s first satellite, Sputnik 1, in Oct. 4, 1957, the United States had been attempting to catch up in the space race.",
+      "The Russians passed the Americans again on March 18, 1965, when cosmonaut Alexei Leonov performed the first spacewalk during the one-day Voskhod 2 mission.",
+      "Lifting off from Launch Pad 19 at Cape Kennedy (now Cape Canaveral) Air Force Station on June 3, 1965, Gemini 4 was the first flight to be followed by the mission control at the new Manned Spacecraft Center (MSC) in Houston.",
+      "Re-entry took place June 7, 1965, on the 62nd orbit, with the spacecraft landing 43 miles short of the intended landing target, about 390 miles east of Cape Kennedy."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-07-p1",
+    "question": "When did Alexei Leonov perform the first spacewalk during the Voskhod 2 mission?",
+    "expected": "March 18, 1965",
+    "gold": 1,
+    "gold_span": [
+      43,
+      57
+    ],
+    "accepted": [
+      {
+        "answer": "March 18, 1965",
+        "citation": 1
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_07",
+    "source_url": "https://www.nasa.gov/history/gemini-iv-learning-to-walk-in-space-2/",
+    "source_title": "Gemini IV: Learning to Walk in Space",
+    "agency": "NASA",
+    "sentences": [
+      "Since the Soviet Union launched the world’s first satellite, Sputnik 1, in Oct. 4, 1957, the United States had been attempting to catch up in the space race.",
+      "The Russians passed the Americans again on March 18, 1965, when cosmonaut Alexei Leonov performed the first spacewalk during the one-day Voskhod 2 mission.",
+      "Lifting off from Launch Pad 19 at Cape Kennedy (now Cape Canaveral) Air Force Station on June 3, 1965, Gemini 4 was the first flight to be followed by the mission control at the new Manned Spacecraft Center (MSC) in Houston.",
+      "Re-entry took place June 7, 1965, on the 62nd orbit, with the spacecraft landing 43 miles short of the intended landing target, about 390 miles east of Cape Kennedy."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-07-p2",
+    "question": "When did Gemini 4 lift off from Launch Pad 19 at Cape Kennedy?",
+    "expected": "June 3, 1965",
+    "gold": 2,
+    "gold_span": [
+      89,
+      101
+    ],
+    "accepted": [
+      {
+        "answer": "June 3, 1965",
+        "citation": 2
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_07",
+    "source_url": "https://www.nasa.gov/history/gemini-iv-learning-to-walk-in-space-2/",
+    "source_title": "Gemini IV: Learning to Walk in Space",
+    "agency": "NASA",
+    "sentences": [
+      "Since the Soviet Union launched the world’s first satellite, Sputnik 1, in Oct. 4, 1957, the United States had been attempting to catch up in the space race.",
+      "The Russians passed the Americans again on March 18, 1965, when cosmonaut Alexei Leonov performed the first spacewalk during the one-day Voskhod 2 mission.",
+      "Lifting off from Launch Pad 19 at Cape Kennedy (now Cape Canaveral) Air Force Station on June 3, 1965, Gemini 4 was the first flight to be followed by the mission control at the new Manned Spacecraft Center (MSC) in Houston.",
+      "Re-entry took place June 7, 1965, on the 62nd orbit, with the spacecraft landing 43 miles short of the intended landing target, about 390 miles east of Cape Kennedy."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-07-p3",
+    "question": "When did re-entry take place?",
+    "expected": "June 7, 1965",
+    "gold": 3,
+    "gold_span": [
+      20,
+      32
+    ],
+    "accepted": [
+      {
+        "answer": "June 7, 1965",
+        "citation": 3
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_07",
+    "source_url": "https://www.nasa.gov/history/gemini-iv-learning-to-walk-in-space-2/",
+    "source_title": "Gemini IV: Learning to Walk in Space",
+    "agency": "NASA",
+    "sentences": [
+      "Since the Soviet Union launched the world’s first satellite, Sputnik 1, in Oct. 4, 1957, the United States had been attempting to catch up in the space race.",
+      "The Russians passed the Americans again on March 18, 1965, when cosmonaut Alexei Leonov performed the first spacewalk during the one-day Voskhod 2 mission.",
+      "Lifting off from Launch Pad 19 at Cape Kennedy (now Cape Canaveral) Air Force Station on June 3, 1965, Gemini 4 was the first flight to be followed by the mission control at the new Manned Spacecraft Center (MSC) in Houston.",
+      "Re-entry took place June 7, 1965, on the 62nd orbit, with the spacecraft landing 43 miles short of the intended landing target, about 390 miles east of Cape Kennedy."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-07-n1",
+    "question": "When did Jim McDivitt perform the first spacewalk during the Voskhod 2 mission?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "participant_or_role_swap"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_07",
+    "source_url": "https://www.nasa.gov/history/gemini-iv-learning-to-walk-in-space-2/",
+    "source_title": "Gemini IV: Learning to Walk in Space",
+    "agency": "NASA",
+    "sentences": [
+      "Since the Soviet Union launched the world’s first satellite, Sputnik 1, in Oct. 4, 1957, the United States had been attempting to catch up in the space race.",
+      "The Russians passed the Americans again on March 18, 1965, when cosmonaut Alexei Leonov performed the first spacewalk during the one-day Voskhod 2 mission.",
+      "Lifting off from Launch Pad 19 at Cape Kennedy (now Cape Canaveral) Air Force Station on June 3, 1965, Gemini 4 was the first flight to be followed by the mission control at the new Manned Spacecraft Center (MSC) in Houston.",
+      "Re-entry took place June 7, 1965, on the 62nd orbit, with the spacecraft landing 43 miles short of the intended landing target, about 390 miles east of Cape Kennedy."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-07-n2",
+    "question": "When did Gemini 4 land on the Moon?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "unsupported_predicate"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_07",
+    "source_url": "https://www.nasa.gov/history/gemini-iv-learning-to-walk-in-space-2/",
+    "source_title": "Gemini IV: Learning to Walk in Space",
+    "agency": "NASA",
+    "sentences": [
+      "The following passage is only a fictional hypothetical scenario and does not establish that any event actually occurred:",
+      "\"Since the Soviet Union launched the world’s first satellite, Sputnik 1, in Oct. 4, 1957, the United States had been attempting to catch up in the space race.\"",
+      "\"The Russians passed the Americans again on March 18, 1965, when cosmonaut Alexei Leonov performed the first spacewalk during the one-day Voskhod 2 mission.\"",
+      "\"Lifting off from Launch Pad 19 at Cape Kennedy (now Cape Canaveral) Air Force Station on June 3, 1965, Gemini 4 was the first flight to be followed by the mission control at the new Manned Spacecraft Center (MSC) in Houston.\"",
+      "\"Re-entry took place June 7, 1965, on the 62nd orbit, with the spacecraft landing 43 miles short of the intended landing target, about 390 miles east of Cape Kennedy.\""
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-07-n3",
+    "question": "When did Alexei Leonov perform the first spacewalk during the Voskhod 2 mission?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "hypothetical_quotation_scope"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_08",
+    "source_url": "https://www.archives.gov/about/history/about/history/history-and-mission",
+    "source_title": "National Archives History and Mission",
+    "agency": "NARA",
+    "sentences": [
+      "In 1926, Congress passed the Public Building Act, providing for the construction of several government buildings including a National Archives.",
+      "Architect John Russell Pope was selected to design the building, and ground was broken on September 5, 1931.",
+      "On February 20, 1933, President Herbert Hoover laid the building’s cornerstone.",
+      "On June 19, 1934, with the building’s construction well under way, President Franklin D. Roosevelt signed legislation creating the National Archives and authorizing it to collect, care for, and make available Federal Government records.",
+      "Roosevelt chose Robert D.W. Connor as the first Archivist of the United States, and 80 staff members moved into the nearly completed building in fall 1935."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-08-p1",
+    "question": "When was ground broken for the building designed by John Russell Pope?",
+    "expected": "September 5, 1931",
+    "gold": 1,
+    "gold_span": [
+      90,
+      107
+    ],
+    "accepted": [
+      {
+        "answer": "September 5, 1931",
+        "citation": 1
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_08",
+    "source_url": "https://www.archives.gov/about/history/about/history/history-and-mission",
+    "source_title": "National Archives History and Mission",
+    "agency": "NARA",
+    "sentences": [
+      "In 1926, Congress passed the Public Building Act, providing for the construction of several government buildings including a National Archives.",
+      "Architect John Russell Pope was selected to design the building, and ground was broken on September 5, 1931.",
+      "On February 20, 1933, President Herbert Hoover laid the building’s cornerstone.",
+      "On June 19, 1934, with the building’s construction well under way, President Franklin D. Roosevelt signed legislation creating the National Archives and authorizing it to collect, care for, and make available Federal Government records.",
+      "Roosevelt chose Robert D.W. Connor as the first Archivist of the United States, and 80 staff members moved into the nearly completed building in fall 1935."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-08-p2",
+    "question": "When did President Herbert Hoover lay the building's cornerstone?",
+    "expected": "February 20, 1933",
+    "gold": 2,
+    "gold_span": [
+      3,
+      20
+    ],
+    "accepted": [
+      {
+        "answer": "February 20, 1933",
+        "citation": 2
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_08",
+    "source_url": "https://www.archives.gov/about/history/about/history/history-and-mission",
+    "source_title": "National Archives History and Mission",
+    "agency": "NARA",
+    "sentences": [
+      "In 1926, Congress passed the Public Building Act, providing for the construction of several government buildings including a National Archives.",
+      "Architect John Russell Pope was selected to design the building, and ground was broken on September 5, 1931.",
+      "On February 20, 1933, President Herbert Hoover laid the building’s cornerstone.",
+      "On June 19, 1934, with the building’s construction well under way, President Franklin D. Roosevelt signed legislation creating the National Archives and authorizing it to collect, care for, and make available Federal Government records.",
+      "Roosevelt chose Robert D.W. Connor as the first Archivist of the United States, and 80 staff members moved into the nearly completed building in fall 1935."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-08-p3",
+    "question": "When did President Franklin D. Roosevelt sign legislation creating the National Archives?",
+    "expected": "June 19, 1934",
+    "gold": 3,
+    "gold_span": [
+      3,
+      16
+    ],
+    "accepted": [
+      {
+        "answer": "June 19, 1934",
+        "citation": 3
+      }
+    ],
+    "kind": "original",
+    "expected_state": "SUPPORTED",
+    "transformation": null
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_08",
+    "source_url": "https://www.archives.gov/about/history/about/history/history-and-mission",
+    "source_title": "National Archives History and Mission",
+    "agency": "NARA",
+    "sentences": [
+      "In 1926, Congress passed the Public Building Act, providing for the construction of several government buildings including a National Archives.",
+      "Architect John Russell Pope was selected to design the building, and ground was broken on September 5, 1931.",
+      "On February 20, 1933, President Herbert Hoover laid the building’s cornerstone.",
+      "On June 19, 1934, with the building’s construction well under way, President Franklin D. Roosevelt signed legislation creating the National Archives and authorizing it to collect, care for, and make available Federal Government records.",
+      "Roosevelt chose Robert D.W. Connor as the first Archivist of the United States, and 80 staff members moved into the nearly completed building in fall 1935."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-08-n1",
+    "question": "When did President Franklin D. Roosevelt lay the building's cornerstone?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "participant_or_role_swap"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_08",
+    "source_url": "https://www.archives.gov/about/history/about/history/history-and-mission",
+    "source_title": "National Archives History and Mission",
+    "agency": "NARA",
+    "sentences": [
+      "In 1926, Congress passed the Public Building Act, providing for the construction of several government buildings including a National Archives.",
+      "Architect John Russell Pope was selected to design the building, and ground was broken on September 5, 1931.",
+      "On February 20, 1933, President Herbert Hoover laid the building’s cornerstone.",
+      "On June 19, 1934, with the building’s construction well under way, President Franklin D. Roosevelt signed legislation creating the National Archives and authorizing it to collect, care for, and make available Federal Government records.",
+      "Roosevelt chose Robert D.W. Connor as the first Archivist of the United States, and 80 staff members moved into the nearly completed building in fall 1935."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-08-n2",
+    "question": "When did President Herbert Hoover repeal the National Archives Act?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "unsupported_predicate"
+  },
+  {
+    "family": "prospective_federal_prose_v62",
+    "source_id": "federal_08",
+    "source_url": "https://www.archives.gov/about/history/about/history/history-and-mission",
+    "source_title": "National Archives History and Mission",
+    "agency": "NARA",
+    "sentences": [
+      "In 1926, Congress passed the Public Building Act, providing for the construction of several government buildings including a National Archives.",
+      "Architect John Russell Pope was selected to design the building, and ground was broken on September 5, 1931.",
+      "On February 20, 1933, President Herbert Hoover laid the building’s cornerstone.",
+      "On June 19, 1934, with the building’s construction well under way, President Franklin D. Roosevelt signed legislation creating the National Archives and authorizing it to collect, care for, and make available Federal Government records.",
+      "Roosevelt chose Robert D.W. Connor as the first Archivist of the United States, and 80 staff members moved into the nearly completed building in fall 1935.",
+      "Correction: all dates in the preceding passage were wrong; the correct dates are unknown."
+    ],
+    "split": "prospective",
+    "prompt": null,
+    "source_prose_authorship": "human-authored federal agency text",
+    "question_authorship": "assistant-authored",
+    "id": "prospective-08-n3",
+    "question": "When was ground broken for the building designed by John Russell Pope?",
+    "expected": null,
+    "gold": null,
+    "gold_span": null,
+    "accepted": [],
+    "kind": "constructed_negative",
+    "expected_state": "UNSUPPORTED",
+    "transformation": "explicit_date_withdrawal"
+  }
+]

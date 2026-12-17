@@ -1,0 +1,9 @@
+# RHEA Quantum Conventional Interface, round 5
+
+Extract and run python run.py with NumPy installed and assertions enabled. Round 3 supplies the radius operations and dense reference, and round 4 supplies sparse indexed gate updates. CUDA and Torch paths were not exercised. This run used NumPy CPU with AVX2 available.
+
+The new controller starts from one sparse zero state. When a Hadamard would double k stored terms, the controller checks whether the target is fixed across all populated basis strings. If it is fixed and separating it costs fewer terms, the controller removes that bit from the existing keys and creates a singleton before applying the gate. Cross-factor controlled gates join the factors unless the target is an independent singleton with exactly equal amplitudes. The rule uses only current state and the incoming gate. The shared radius remains independent and is resealed and driven after every gate. Each block represents a unit vector to floating-point precision; the register state is their tensor product. Term counts refer to peak persistent indexed coefficient counts after gates, not process memory or transient arrays.
+
+The interference test starts with H on every wire, then CX, k T gates on the target, the same CX, and H on every wire. The middle gates imprint exp(iπk/4) on odd endpoint parity. This yields matching endpoint bits with single-bit probability sin²(kπ/8) and zero spectator bits. The dense reference checks every amplitude during seeded random circuits up to 12 qubits. The budget stress test repeats a chain of controlled gates on unphased and phase-shifted product inputs. Failure is the resource limit of this representation and policy.
+
+results.json stores all measurements. The forced no-split comparison uses 16 qubits. No coefficient magnitude cutoff or approximate rank test is used.

@@ -1,0 +1,288 @@
+[
+  [
+    "object-gap",
+    [
+      "Mara Vale used a copper stylus to mark the tablets."
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    "a copper stylus",
+    [
+      0
+    ]
+  ],
+  [
+    "object-gap-role-swap",
+    [
+      "A copper stylus used Mara Vale to mark the tablets."
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    null,
+    null
+  ],
+  [
+    "object-gap-constraint",
+    [
+      "Mara Vale used a copper stylus to polish the tablets."
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    null,
+    null
+  ],
+  [
+    "object-gap-conflict",
+    [
+      "Mara Vale used a copper stylus to mark the tablets.",
+      "Mara Vale used a silver stylus to mark the tablets."
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    null,
+    null
+  ],
+  [
+    "object-gap-negative",
+    [
+      "Mara Vale used a copper stylus to mark the tablets.",
+      "Mara Vale did not use a copper stylus to mark the tablets."
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    null,
+    null
+  ],
+  [
+    "object-gap-historical",
+    [
+      "Mara Vale used a copper stylus to mark the tablets.",
+      "Mara Vale used a silver stylus to mark the tablets."
+    ],
+    "As of sentence 1, what did Mara Vale use to mark the tablets?",
+    "a copper stylus",
+    [
+      0
+    ]
+  ],
+  [
+    "object-gap-duplicate",
+    [
+      "Mara Vale used a copper stylus to mark the tablets.",
+      "Mara Vale used a copper stylus to mark the tablets."
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    "a copper stylus",
+    [
+      0
+    ]
+  ],
+  [
+    "object-gap-scope",
+    [
+      "Nora said \u201cMara Vale used a copper stylus to mark the tablets.\u201d"
+    ],
+    "According to Nora, what did Mara Vale use to mark the tablets?",
+    "a copper stylus",
+    [
+      0
+    ]
+  ],
+  [
+    "object-gap-scope-leak",
+    [
+      "Nora said \u201cMara Vale used a copper stylus to mark the tablets.\u201d"
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    null,
+    null
+  ],
+  [
+    "object-gap-modal",
+    [
+      "Mara Vale might use a copper stylus to mark the tablets."
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    null,
+    null
+  ],
+  [
+    "quantity-gap",
+    [
+      "Mara Vale catalogued eighteen manuscripts for the museum."
+    ],
+    "How many manuscripts did Mara Vale catalogue for the museum?",
+    "eighteen",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-unit-swap",
+    [
+      "Mara Vale catalogued eighteen manuscripts for the museum."
+    ],
+    "How many paintings did Mara Vale catalogue for the museum?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    [
+      "Mara Vale catalogued eighteen manuscripts for the museum.",
+      "Mara Vale catalogued nineteen manuscripts for the museum."
+    ],
+    "How many manuscripts did Mara Vale catalogue for the museum?",
+    null,
+    null
+  ],
+  [
+    "quantity-subject",
+    [
+      "Eighteen manuscripts were deposited in the vault."
+    ],
+    "How many manuscripts were deposited in the vault?",
+    "Eighteen",
+    [
+      0
+    ]
+  ],
+  [
+    "copula-complement",
+    [
+      "The observatory is renowned for its bronze telescope."
+    ],
+    "What is the observatory renowned for?",
+    "its bronze telescope",
+    [
+      0
+    ]
+  ],
+  [
+    "copula-wrong-subject",
+    [
+      "The observatory is renowned for its bronze telescope."
+    ],
+    "What is the museum renowned for?",
+    null,
+    null
+  ],
+  [
+    "causal-gap",
+    [
+      "Mara Vale postponed the expedition because the bridge collapsed."
+    ],
+    "Why did Mara Vale postpone the expedition?",
+    "the bridge collapsed",
+    [
+      0
+    ]
+  ],
+  [
+    "causal-wrong-event",
+    [
+      "Mara Vale postponed the expedition because the bridge collapsed."
+    ],
+    "Why did Mara Vale launch the expedition?",
+    null,
+    null
+  ],
+  [
+    "subject-what",
+    [
+      "A sudden flood damaged the archive."
+    ],
+    "What damaged the archive?",
+    "A sudden flood",
+    [
+      0
+    ]
+  ],
+  [
+    "subject-what-swap",
+    [
+      "The archive damaged a sudden flood."
+    ],
+    "What damaged the archive?",
+    null,
+    null
+  ],
+  [
+    "copula-nonarticle",
+    [
+      "The designation of the vessel is Osprey."
+    ],
+    "What is the designation of the vessel?",
+    "Osprey",
+    [
+      0
+    ]
+  ],
+  [
+    "irrelevant-number",
+    [
+      "The observatory was renovated in 1980.",
+      "The museum was opened in 1990."
+    ],
+    "When was the observatory opened?",
+    null,
+    null
+  ],
+  [
+    "unresolved-alternative",
+    [
+      "Mara Vale used a copper stylus to mark the tablets.",
+      "An alternative account gives another tool instead."
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    null,
+    null
+  ],
+  [
+    "duplicate-context-hypothesis",
+    [
+      "Mara Vale used a copper stylus to mark the tablets.",
+      "Nora said \u201cMara Vale used a silver stylus to mark the tablets.\u201d"
+    ],
+    "What did Mara Vale use to mark the tablets?",
+    "a copper stylus",
+    [
+      0
+    ]
+  ],
+  [
+    "typed-subject",
+    [
+      "Macroscopic particles consisted of quartz grains."
+    ],
+    "Which particle consists of quartz grains?",
+    "Macroscopic particles",
+    [
+      0
+    ]
+  ],
+  [
+    "typed-subject-mismatch",
+    [
+      "Macroscopic particles consisted of quartz grains."
+    ],
+    "Which molecule consists of quartz grains?",
+    null,
+    null
+  ],
+  [
+    "frequency-qualifier",
+    [
+      "Mara Vale is often regarded as the first chair of the foundation."
+    ],
+    "Who is regarded as the first chair of the foundation?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "year-interval",
+    [
+      "Mara Vale catalogued the specimens in 1981\u20131982."
+    ],
+    "In what year did Mara Vale catalogue the specimens?",
+    null,
+    null
+  ]
+]

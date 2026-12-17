@@ -1,0 +1,14 @@
+{
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "nvidia_smi": false,
+  "torch": {
+    "installed": false,
+    "cuda": false
+  },
+  "numpy": {
+    "version": "2.3.5",
+    "AVX2": true
+  },
+  "executed_path": "scalar CPU Python and original native RHEA PMR; AVX2 availability is not proof of vectorization"
+}

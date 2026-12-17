@@ -1,0 +1,10 @@
+{
+  "cases_sha256": "51192769df2198f1f52e35a977cd90456fed5ebf074b36de4044d8b7ef813c1d",
+  "original_positive_cases_sha256": "8283ab62755f66617dee8be302e13e68f9d6732dd70e2eb3de3ec2649e5a227b",
+  "original_selection_script_sha256": "5b2dc2fb72c644ba5e46430c08d1af3568bab309d479c23bfe08e8e957a5d00b",
+  "original_engine_sha256": "3e7c07dfda8d177dcb24ec1ea2448b46f502c6eb0663032ea8b06b9169dbf23d",
+  "original_rulebook_sha256": "0bd2585c5dc43cd67628dc371812397f3b19ea7ae2055052f804f439a08faa1a",
+  "count": 23,
+  "origin": "constructed-same-topic-cross-passage-mismatch",
+  "note": "Original deterministic selection generated 23 negatives but froze a list copy before appending them. Recovery changes only output serialization; positives byte/row-identical, no engine changes, negative content not scored previously. Separate post-scoring recovery, not part of the original frozen case digest."
+}

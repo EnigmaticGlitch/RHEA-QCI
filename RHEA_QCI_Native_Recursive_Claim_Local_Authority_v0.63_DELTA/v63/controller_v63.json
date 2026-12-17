@@ -1,0 +1,892 @@
+{
+  "records": [
+    {
+      "request": {
+        "sentences": [
+          "In 1941, The Fern Society had restored the western gallery."
+        ],
+        "question": "When did The Fern Society restore the western gallery?"
+      },
+      "state": {
+        "turn": 0,
+        "action": "ANSWER",
+        "answer": "1941",
+        "citation": 0,
+        "authority": true,
+        "hypothesis_count": 0,
+        "ambiguity_count": 0,
+        "entropy": 0.0,
+        "entropy_baseline": null,
+        "entropy_delta": null,
+        "anomalous": false,
+        "reason": "native-pmr-root-matched",
+        "source_sha256": [
+          "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c"
+        ],
+        "question_sha256": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1",
+        "previous_digest": null,
+        "digest": "2071ae3cca6bbd82c3822e821c5cc755fea52426843d610849a414df27f9726e"
+      },
+      "diagnostics": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "authority_trace": [
+        {
+          "support": [
+            0
+          ],
+          "values": [
+            "1941"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "eb36d48abf74d799a69af226e6a712d736ed4410678a7e9fe0507a26b59286ad"
+          ],
+          "parent_roots": [
+            "eb36d48abf74d799a69af226e6a712d736ed4410678a7e9fe0507a26b59286ad"
+          ],
+          "archives": 1
+        }
+      ]
+    },
+    {
+      "request": {
+        "sentences": [
+          "In 1941, The Fern Society had restored the western gallery.",
+          "Read 1941 as 1948.",
+          "Read 1948 as 1956."
+        ],
+        "question": "When did The Fern Society restore the western gallery?"
+      },
+      "state": {
+        "turn": 1,
+        "action": "REVOKE",
+        "answer": null,
+        "citation": null,
+        "authority": false,
+        "hypothesis_count": 2,
+        "ambiguity_count": 0,
+        "entropy": 1.09861229,
+        "entropy_baseline": 0.0,
+        "entropy_delta": 1.09861229,
+        "anomalous": false,
+        "reason": "previous-output-authority-withdrawn-or-conflicted",
+        "source_sha256": [
+          "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+          "5a67a8ae9ff602f868023d57965c6e4ada0af8023d14ce08c14f1b298c21086f",
+          "37e5a5601bacb859c266e1be813df7842318754b4d0de0d754ba6a4f837032ba"
+        ],
+        "question_sha256": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1",
+        "previous_digest": "2071ae3cca6bbd82c3822e821c5cc755fea52426843d610849a414df27f9726e",
+        "digest": "5bf48e90f79208721d04e09589635a733c7aad2ae49ac1595e5dd1d3dd918eb5"
+      },
+      "diagnostics": {
+        "state": "PROOF_READY_REVISION",
+        "hypotheses": [
+          {
+            "source": 1,
+            "value": "1948",
+            "value_span": [
+              13,
+              17
+            ],
+            "kind": "explicit-date-substitution",
+            "original": {
+              "source": 0,
+              "claim": [
+                0,
+                58
+              ],
+              "roles": {
+                "time": {
+                  "text": "1941",
+                  "span": [
+                    3,
+                    7
+                  ]
+                },
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restored",
+                  "span": [
+                    30,
+                    38
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    39,
+                    58
+                  ]
+                }
+              },
+              "query_roles": {
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restore",
+                  "span": [
+                    26,
+                    33
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    34,
+                    53
+                  ]
+                }
+              },
+              "value": "1941",
+              "value_span": [
+                3,
+                7
+              ],
+              "scope": [],
+              "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+              "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+              "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+              "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+              "dependencies": [
+                0
+              ],
+              "match_span": [
+                0,
+                58
+              ],
+              "supporting_witnesses": [
+                {
+                  "source": 0,
+                  "value_span": [
+                    3,
+                    7
+                  ],
+                  "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde"
+                }
+              ]
+            },
+            "replaces_source": 0,
+            "replaces_value": "1941",
+            "dependencies": [
+              0,
+              1
+            ]
+          },
+          {
+            "source": 2,
+            "value": "1956",
+            "value_span": [
+              13,
+              17
+            ],
+            "kind": "explicit-date-substitution",
+            "original": {
+              "source": 0,
+              "claim": [
+                0,
+                58
+              ],
+              "roles": {
+                "time": {
+                  "text": "1941",
+                  "span": [
+                    3,
+                    7
+                  ]
+                },
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restored",
+                  "span": [
+                    30,
+                    38
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    39,
+                    58
+                  ]
+                }
+              },
+              "query_roles": {
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restore",
+                  "span": [
+                    26,
+                    33
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    34,
+                    53
+                  ]
+                }
+              },
+              "value": "1941",
+              "value_span": [
+                3,
+                7
+              ],
+              "scope": [],
+              "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+              "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+              "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+              "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+              "dependencies": [
+                0
+              ],
+              "match_span": [
+                0,
+                58
+              ],
+              "supporting_witnesses": [
+                {
+                  "source": 0,
+                  "value_span": [
+                    3,
+                    7
+                  ],
+                  "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde"
+                }
+              ]
+            },
+            "replaces_source": 1,
+            "replaces_value": "1948",
+            "dependencies": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "kind": "replaces",
+            "source": 1,
+            "target_source": 0
+          },
+          {
+            "kind": "replaces",
+            "source": 2,
+            "target_source": 1
+          }
+        ],
+        "ambiguities": [],
+        "native_trace": [
+          {
+            "support": [
+              0
+            ],
+            "values": [
+              "1941"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+            ],
+            "parent_roots": [
+              "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+            ],
+            "archives": 1
+          },
+          {
+            "support": [
+              1
+            ],
+            "values": [
+              "1948"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+            ],
+            "parent_roots": [
+              "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+            ],
+            "archives": 3
+          },
+          {
+            "support": [
+              2
+            ],
+            "values": [
+              "1956"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+            ],
+            "parent_roots": [
+              "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+            ],
+            "archives": 5
+          }
+        ],
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "archives": 5
+      },
+      "authority_trace": [
+        {
+          "support": [
+            0
+          ],
+          "values": [
+            "1941"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+          ],
+          "parent_roots": [
+            "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+          ],
+          "archives": 1
+        },
+        {
+          "support": [
+            1
+          ],
+          "values": [
+            "1948"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+          ],
+          "parent_roots": [
+            "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+          ],
+          "archives": 3
+        },
+        {
+          "support": [
+            2
+          ],
+          "values": [
+            "1956"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+          ],
+          "parent_roots": [
+            "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+          ],
+          "archives": 5
+        }
+      ]
+    },
+    {
+      "request": {
+        "sentences": [
+          "In 1941, The Fern Society had restored the western gallery.",
+          "Read 1941 as 1948.",
+          "Read 1948 as 1956."
+        ],
+        "question": "When did The Fern Society restore the western gallery?"
+      },
+      "state": {
+        "turn": 2,
+        "action": "ANSWER",
+        "answer": "1956",
+        "citation": 2,
+        "authority": true,
+        "hypothesis_count": 2,
+        "ambiguity_count": 0,
+        "entropy": 1.09861229,
+        "entropy_baseline": 0.54930614,
+        "entropy_delta": 0.54930615,
+        "anomalous": false,
+        "reason": "native-pmr-root-matched",
+        "source_sha256": [
+          "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c",
+          "5a67a8ae9ff602f868023d57965c6e4ada0af8023d14ce08c14f1b298c21086f",
+          "37e5a5601bacb859c266e1be813df7842318754b4d0de0d754ba6a4f837032ba"
+        ],
+        "question_sha256": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1",
+        "previous_digest": "5bf48e90f79208721d04e09589635a733c7aad2ae49ac1595e5dd1d3dd918eb5",
+        "digest": "57321d4eecc0c3a296a4044b4d59bcae9108291e3aa31fadfe0da1b502fd09af"
+      },
+      "diagnostics": {
+        "state": "PROOF_READY_REVISION",
+        "hypotheses": [
+          {
+            "source": 1,
+            "value": "1948",
+            "value_span": [
+              13,
+              17
+            ],
+            "kind": "explicit-date-substitution",
+            "original": {
+              "source": 0,
+              "claim": [
+                0,
+                58
+              ],
+              "roles": {
+                "time": {
+                  "text": "1941",
+                  "span": [
+                    3,
+                    7
+                  ]
+                },
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restored",
+                  "span": [
+                    30,
+                    38
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    39,
+                    58
+                  ]
+                }
+              },
+              "query_roles": {
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restore",
+                  "span": [
+                    26,
+                    33
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    34,
+                    53
+                  ]
+                }
+              },
+              "value": "1941",
+              "value_span": [
+                3,
+                7
+              ],
+              "scope": [],
+              "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+              "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+              "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+              "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+              "dependencies": [
+                0
+              ],
+              "match_span": [
+                0,
+                58
+              ],
+              "supporting_witnesses": [
+                {
+                  "source": 0,
+                  "value_span": [
+                    3,
+                    7
+                  ],
+                  "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde"
+                }
+              ]
+            },
+            "replaces_source": 0,
+            "replaces_value": "1941",
+            "dependencies": [
+              0,
+              1
+            ]
+          },
+          {
+            "source": 2,
+            "value": "1956",
+            "value_span": [
+              13,
+              17
+            ],
+            "kind": "explicit-date-substitution",
+            "original": {
+              "source": 0,
+              "claim": [
+                0,
+                58
+              ],
+              "roles": {
+                "time": {
+                  "text": "1941",
+                  "span": [
+                    3,
+                    7
+                  ]
+                },
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restored",
+                  "span": [
+                    30,
+                    38
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    39,
+                    58
+                  ]
+                }
+              },
+              "query_roles": {
+                "actor": {
+                  "text": "The Fern Society",
+                  "span": [
+                    9,
+                    25
+                  ]
+                },
+                "predicate": {
+                  "text": "restore",
+                  "span": [
+                    26,
+                    33
+                  ]
+                },
+                "patient": {
+                  "text": "the western gallery",
+                  "span": [
+                    34,
+                    53
+                  ]
+                }
+              },
+              "value": "1941",
+              "value_span": [
+                3,
+                7
+              ],
+              "scope": [],
+              "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+              "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+              "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+              "source_hash": "81423cdd41e5038bb8775a79890ffcce86f7daa2da15c8477a43ecf827aa6292",
+              "dependencies": [
+                0
+              ],
+              "match_span": [
+                0,
+                58
+              ],
+              "supporting_witnesses": [
+                {
+                  "source": 0,
+                  "value_span": [
+                    3,
+                    7
+                  ],
+                  "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde"
+                }
+              ]
+            },
+            "replaces_source": 1,
+            "replaces_value": "1948",
+            "dependencies": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "kind": "replaces",
+            "source": 1,
+            "target_source": 0
+          },
+          {
+            "kind": "replaces",
+            "source": 2,
+            "target_source": 1
+          }
+        ],
+        "ambiguities": [],
+        "native_trace": [
+          {
+            "support": [
+              0
+            ],
+            "values": [
+              "1941"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+            ],
+            "parent_roots": [
+              "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+            ],
+            "archives": 1
+          },
+          {
+            "support": [
+              1
+            ],
+            "values": [
+              "1948"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+            ],
+            "parent_roots": [
+              "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+            ],
+            "archives": 3
+          },
+          {
+            "support": [
+              2
+            ],
+            "values": [
+              "1956"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+            ],
+            "parent_roots": [
+              "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+            ],
+            "archives": 5
+          }
+        ],
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "archives": 5
+      },
+      "authority_trace": [
+        {
+          "support": [
+            0
+          ],
+          "values": [
+            "1941"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+          ],
+          "parent_roots": [
+            "bbf7eb2ae52e976e51d7e65ed88531b25353f3899c30c0f0a8171c0e140354b0"
+          ],
+          "archives": 1
+        },
+        {
+          "support": [
+            1
+          ],
+          "values": [
+            "1948"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+          ],
+          "parent_roots": [
+            "0888bc7c816bc7d20708792aa4b23d4b5a78acc6e99c666b4bf476fdde338c60"
+          ],
+          "archives": 3
+        },
+        {
+          "support": [
+            2
+          ],
+          "values": [
+            "1956"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+          ],
+          "parent_roots": [
+            "4a3128d5e2a7d1713bfd60b130c6cfc6fa70469e8978a5f8b229f58ef9d376b5"
+          ],
+          "archives": 5
+        }
+      ]
+    },
+    {
+      "request": {
+        "sentences": [
+          "In 1941, The Fern Society had restored the western gallery."
+        ],
+        "question": "When did The Fern Society restore the western gallery?"
+      },
+      "state": {
+        "turn": 3,
+        "action": "REVOKE",
+        "answer": null,
+        "citation": null,
+        "authority": false,
+        "hypothesis_count": 0,
+        "ambiguity_count": 0,
+        "entropy": 0.0,
+        "entropy_baseline": 1.09861229,
+        "entropy_delta": -1.09861229,
+        "anomalous": true,
+        "reason": "previous-output-authority-withdrawn-or-conflicted",
+        "source_sha256": [
+          "691bd1dd0a39b09f246cfe32f03afbea20d54714c472e053f0b4b2aa026c519c"
+        ],
+        "question_sha256": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1",
+        "previous_digest": "57321d4eecc0c3a296a4044b4d59bcae9108291e3aa31fadfe0da1b502fd09af",
+        "digest": "c3ddc8c1c522cfa8ee1bd1baf62f0459dbc19ac893e5e3e47f4edf7e6afec87b"
+      },
+      "diagnostics": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "authority_trace": [
+        {
+          "support": [
+            0
+          ],
+          "values": [
+            "1941"
+          ],
+          "roots": 1,
+          "local_roots": [
+            "eb36d48abf74d799a69af226e6a712d736ed4410678a7e9fe0507a26b59286ad"
+          ],
+          "parent_roots": [
+            "eb36d48abf74d799a69af226e6a712d736ed4410678a7e9fe0507a26b59286ad"
+          ],
+          "archives": 1
+        }
+      ]
+    },
+    {
+      "request": {
+        "sentences": [
+          "The northern depot remained quiet."
+        ],
+        "question": "When did The Fern Society restore the western gallery?"
+      },
+      "state": {
+        "turn": 4,
+        "action": "REQUEST_EVIDENCE",
+        "answer": null,
+        "citation": null,
+        "authority": false,
+        "hypothesis_count": 0,
+        "ambiguity_count": 0,
+        "entropy": 0.0,
+        "entropy_baseline": 0.54930614,
+        "entropy_delta": -0.54930614,
+        "anomalous": false,
+        "reason": "NO_REPRESENTATION",
+        "source_sha256": [
+          "40a2f99018559154b30c6fd97b4b2f2b335f5c728931184e3d7f09beaf6ab5b0"
+        ],
+        "question_sha256": "42353b8a3c329d2250039d36eaccfff66ae9a103beb7a33032d35a7a2a989cc1",
+        "previous_digest": "c3ddc8c1c522cfa8ee1bd1baf62f0459dbc19ac893e5e3e47f4edf7e6afec87b",
+        "digest": "2799c278849676605f0b0d3652cbab5e3be23d3cb3022916c6e99ccef3e72083"
+      },
+      "diagnostics": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "authority_trace": [
+        {
+          "support": [],
+          "values": [],
+          "roots": 0,
+          "local_roots": [],
+          "parent_roots": [],
+          "archives": 0
+        }
+      ]
+    }
+  ],
+  "ledger_verified": true,
+  "scope": "in-process, not cross-session durable"
+}

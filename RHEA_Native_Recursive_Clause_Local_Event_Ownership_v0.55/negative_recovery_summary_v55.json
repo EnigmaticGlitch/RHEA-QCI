@@ -1,0 +1,13 @@
+{
+  "total": 23,
+  "answerable": 0,
+  "unanswerable": 23,
+  "correct_cited": 0,
+  "parent_cited": 0,
+  "unsupported": 0,
+  "parent_unsupported": 0,
+  "correct": 23,
+  "partitions": 0,
+  "raw_gold": 0,
+  "receipts_replayed": 23
+}

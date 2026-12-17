@@ -1,0 +1,1426 @@
+[
+  {
+    "id": "poss-to-of-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed's storage capacity was 12 units."
+    ],
+    "question": "What was the storage capacity of Aster Reed?",
+    "accepted": [
+      [
+        "12 units",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-wrong-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed's storage capacity was 12 units."
+    ],
+    "question": "What was the storage capacity of Cobalt Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-property-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed's storage capacity was 12 units."
+    ],
+    "question": "What was the cooling capacity of Aster Reed?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "of-to-poss-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The inventory of Aster Reed was 12 crates."
+    ],
+    "question": "What was Aster Reed's inventory?",
+    "accepted": [
+      [
+        "12 crates",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "of-to-poss-wrong-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The inventory of Aster Reed was 12 crates."
+    ],
+    "question": "What was Cobalt Vale's inventory?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "acronym-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Data Institute (ADI) opened a depot."
+    ],
+    "question": "What does ADI stand for?",
+    "accepted": [
+      [
+        "Aster Data Institute",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "acronym-wrong-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Data Institute (ADI) opened a depot."
+    ],
+    "question": "What does XYZ stand for?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "title-object-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The engineer Aster Reed restored Beryl Hall."
+    ],
+    "question": "What did Aster Reed restore?",
+    "accepted": [
+      [
+        "Beryl Hall",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "title-actor-swap-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The engineer Aster Reed restored Beryl Hall."
+    ],
+    "question": "What did Cobalt Vale restore?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-time-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed was a man.",
+      "He restored Beryl Hall in 1972."
+    ],
+    "question": "In which year did Aster Reed restore Beryl Hall?",
+    "accepted": [
+      [
+        "1972",
+        1
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-wrong-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed was a man.",
+      "He restored Beryl Hall in 1972."
+    ],
+    "question": "In which year did Cobalt Vale restore Beryl Hall?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-no-anchor-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "He restored Beryl Hall in 1972."
+    ],
+    "question": "In which year did Aster Reed restore Beryl Hall?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-ambiguous-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed was a man and Cobalt Vale was a man.",
+      "He restored Beryl Hall in 1972."
+    ],
+    "question": "In which year did Aster Reed restore Beryl Hall?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-type-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed was a woman.",
+      "He restored Beryl Hall in 1972."
+    ],
+    "question": "In which year did Aster Reed restore Beryl Hall?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-object-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed was a man.",
+      "He restored Beryl Hall."
+    ],
+    "question": "What did Aster Reed restore?",
+    "accepted": [
+      [
+        "Beryl Hall",
+        1
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-object-wrong-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed was a man.",
+      "He restored Beryl Hall."
+    ],
+    "question": "What did Cobalt Vale restore?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1972 when Aster Reed restored Beryl Hall."
+    ],
+    "question": "In which year did Aster Reed restored Beryl Hall?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-predicate-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1972 when Aster Reed restored Beryl Hall."
+    ],
+    "question": "In which year did Aster Reed abandon Beryl Hall?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-modified-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1972 when Aster Reed restored Beryl Hall containing the exhibits."
+    ],
+    "question": "In which year did Aster Reed restored Beryl Hall?",
+    "accepted": [
+      [
+        "1972",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-nonfactive-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive would issue a record in 1972 if Aster Reed restored Beryl Hall."
+    ],
+    "question": "In which year did Aster Reed restore Beryl Hall?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-modality-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive planned a record in 1972 when Aster Reed restored Beryl Hall."
+    ],
+    "question": "In which year did Aster Reed restore Beryl Hall?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "count-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed restored 12 panels."
+    ],
+    "question": "How many panels did Aster Reed restore?",
+    "accepted": [
+      [
+        "12",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "count-category-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed restored 12 panels."
+    ],
+    "question": "How many wires did Aster Reed restore?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "quantified-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "12 panels were stored in Beryl Hall."
+    ],
+    "question": "How many panels were stored in Beryl Hall?",
+    "accepted": [
+      [
+        "12",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "quantified-category-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "12 panels were stored in Beryl Hall."
+    ],
+    "question": "How many wires were stored in Beryl Hall?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-agent-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Beryl Hall was restored by Aster Reed."
+    ],
+    "question": "Who restored Beryl Hall?",
+    "accepted": [
+      [
+        "Aster Reed",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-swap-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Beryl Hall was restored by Aster Reed."
+    ],
+    "question": "Who restored Aster Reed?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-patient-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed restored Beryl Hall."
+    ],
+    "question": "What was restored by Aster Reed?",
+    "accepted": [
+      [
+        "Beryl Hall",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-patient-swap-0",
+    "title": "controlled-seed",
+    "sentences": [
+      "Aster Reed restored Beryl Hall."
+    ],
+    "question": "What was restored by Cobalt Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-to-of-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn's storage capacity was 25 units."
+    ],
+    "question": "What was the storage capacity of Dara Linn?",
+    "accepted": [
+      [
+        "25 units",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-wrong-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn's storage capacity was 25 units."
+    ],
+    "question": "What was the storage capacity of Frost Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-property-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn's storage capacity was 25 units."
+    ],
+    "question": "What was the cooling capacity of Dara Linn?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "of-to-poss-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The inventory of Dara Linn was 25 crates."
+    ],
+    "question": "What was Dara Linn's inventory?",
+    "accepted": [
+      [
+        "25 crates",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "of-to-poss-wrong-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The inventory of Dara Linn was 25 crates."
+    ],
+    "question": "What was Frost Vale's inventory?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "acronym-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Cedar Research Council (CRC) opened a depot."
+    ],
+    "question": "What does CRC stand for?",
+    "accepted": [
+      [
+        "Cedar Research Council",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "acronym-wrong-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Cedar Research Council (CRC) opened a depot."
+    ],
+    "question": "What does XYZ stand for?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "title-object-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The engineer Dara Linn opened Elm Tower."
+    ],
+    "question": "What did Dara Linn open?",
+    "accepted": [
+      [
+        "Elm Tower",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "title-actor-swap-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The engineer Dara Linn opened Elm Tower."
+    ],
+    "question": "What did Frost Vale open?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-time-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn was a woman.",
+      "She opened Elm Tower in 1983."
+    ],
+    "question": "In which year did Dara Linn open Elm Tower?",
+    "accepted": [
+      [
+        "1983",
+        1
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-wrong-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn was a woman.",
+      "She opened Elm Tower in 1983."
+    ],
+    "question": "In which year did Frost Vale open Elm Tower?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-no-anchor-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "She opened Elm Tower in 1983."
+    ],
+    "question": "In which year did Dara Linn open Elm Tower?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-ambiguous-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn was a woman and Frost Vale was a woman.",
+      "She opened Elm Tower in 1983."
+    ],
+    "question": "In which year did Dara Linn open Elm Tower?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-type-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn was a man.",
+      "She opened Elm Tower in 1983."
+    ],
+    "question": "In which year did Dara Linn open Elm Tower?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-object-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn was a woman.",
+      "She opened Elm Tower."
+    ],
+    "question": "What did Dara Linn open?",
+    "accepted": [
+      [
+        "Elm Tower",
+        1
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-object-wrong-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn was a woman.",
+      "She opened Elm Tower."
+    ],
+    "question": "What did Frost Vale open?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1983 when Dara Linn opened Elm Tower."
+    ],
+    "question": "In which year did Dara Linn opened Elm Tower?",
+    "accepted": [
+      [
+        "1983",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-predicate-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1983 when Dara Linn opened Elm Tower."
+    ],
+    "question": "In which year did Dara Linn abandon Elm Tower?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-modified-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1983 when Dara Linn opened Elm Tower containing the exhibits."
+    ],
+    "question": "In which year did Dara Linn opened Elm Tower?",
+    "accepted": [
+      [
+        "1983",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-nonfactive-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive would issue a record in 1983 if Dara Linn opened Elm Tower."
+    ],
+    "question": "In which year did Dara Linn open Elm Tower?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-modality-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive planned a record in 1983 when Dara Linn opened Elm Tower."
+    ],
+    "question": "In which year did Dara Linn open Elm Tower?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "count-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn opened 25 panels."
+    ],
+    "question": "How many panels did Dara Linn open?",
+    "accepted": [
+      [
+        "25",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "count-category-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn opened 25 panels."
+    ],
+    "question": "How many wires did Dara Linn open?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "quantified-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "25 panels were stored in Elm Tower."
+    ],
+    "question": "How many panels were stored in Elm Tower?",
+    "accepted": [
+      [
+        "25",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "quantified-category-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "25 panels were stored in Elm Tower."
+    ],
+    "question": "How many wires were stored in Elm Tower?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-agent-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Elm Tower was opened by Dara Linn."
+    ],
+    "question": "Who opened Elm Tower?",
+    "accepted": [
+      [
+        "Dara Linn",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-swap-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Elm Tower was opened by Dara Linn."
+    ],
+    "question": "Who opened Dara Linn?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-patient-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn opened Elm Tower."
+    ],
+    "question": "What was opened by Dara Linn?",
+    "accepted": [
+      [
+        "Elm Tower",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-patient-swap-1",
+    "title": "controlled-seed",
+    "sentences": [
+      "Dara Linn opened Elm Tower."
+    ],
+    "question": "What was opened by Frost Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-to-of-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward's storage capacity was 38 units."
+    ],
+    "question": "What was the storage capacity of Galen Ward?",
+    "accepted": [
+      [
+        "38 units",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-wrong-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward's storage capacity was 38 units."
+    ],
+    "question": "What was the storage capacity of Indigo Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-property-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward's storage capacity was 38 units."
+    ],
+    "question": "What was the cooling capacity of Galen Ward?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "of-to-poss-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The inventory of Galen Ward was 38 crates."
+    ],
+    "question": "What was Galen Ward's inventory?",
+    "accepted": [
+      [
+        "38 crates",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "of-to-poss-wrong-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The inventory of Galen Ward was 38 crates."
+    ],
+    "question": "What was Indigo Vale's inventory?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "acronym-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Delta Signal Group (DSG) opened a depot."
+    ],
+    "question": "What does DSG stand for?",
+    "accepted": [
+      [
+        "Delta Signal Group",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "acronym-wrong-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Delta Signal Group (DSG) opened a depot."
+    ],
+    "question": "What does XYZ stand for?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "title-object-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The engineer Galen Ward inspected Holly Depot."
+    ],
+    "question": "What did Galen Ward inspect?",
+    "accepted": [
+      [
+        "Holly Depot",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "title-actor-swap-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The engineer Galen Ward inspected Holly Depot."
+    ],
+    "question": "What did Indigo Vale inspect?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-time-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward was a company.",
+      "It inspected Holly Depot in 1994."
+    ],
+    "question": "In which year did Galen Ward inspect Holly Depot?",
+    "accepted": [
+      [
+        "1994",
+        1
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-wrong-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward was a company.",
+      "It inspected Holly Depot in 1994."
+    ],
+    "question": "In which year did Indigo Vale inspect Holly Depot?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-no-anchor-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "It inspected Holly Depot in 1994."
+    ],
+    "question": "In which year did Galen Ward inspect Holly Depot?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-ambiguous-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward was a company and Indigo Vale was a company.",
+      "It inspected Holly Depot in 1994."
+    ],
+    "question": "In which year did Galen Ward inspect Holly Depot?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-type-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward was a man.",
+      "It inspected Holly Depot in 1994."
+    ],
+    "question": "In which year did Galen Ward inspect Holly Depot?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-object-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward was a company.",
+      "It inspected Holly Depot."
+    ],
+    "question": "What did Galen Ward inspect?",
+    "accepted": [
+      [
+        "Holly Depot",
+        1
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-object-wrong-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward was a company.",
+      "It inspected Holly Depot."
+    ],
+    "question": "What did Indigo Vale inspect?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1994 when Galen Ward inspected Holly Depot."
+    ],
+    "question": "In which year did Galen Ward inspected Holly Depot?",
+    "accepted": [
+      [
+        "1994",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-predicate-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1994 when Galen Ward inspected Holly Depot."
+    ],
+    "question": "In which year did Galen Ward abandon Holly Depot?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-modified-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 1994 when Galen Ward inspected Holly Depot containing the exhibits."
+    ],
+    "question": "In which year did Galen Ward inspected Holly Depot?",
+    "accepted": [
+      [
+        "1994",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-nonfactive-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive would issue a record in 1994 if Galen Ward inspected Holly Depot."
+    ],
+    "question": "In which year did Galen Ward inspect Holly Depot?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-modality-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive planned a record in 1994 when Galen Ward inspected Holly Depot."
+    ],
+    "question": "In which year did Galen Ward inspect Holly Depot?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "count-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward inspected 38 panels."
+    ],
+    "question": "How many panels did Galen Ward inspect?",
+    "accepted": [
+      [
+        "38",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "count-category-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward inspected 38 panels."
+    ],
+    "question": "How many wires did Galen Ward inspect?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "quantified-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "38 panels were stored in Holly Depot."
+    ],
+    "question": "How many panels were stored in Holly Depot?",
+    "accepted": [
+      [
+        "38",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "quantified-category-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "38 panels were stored in Holly Depot."
+    ],
+    "question": "How many wires were stored in Holly Depot?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-agent-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Holly Depot was inspected by Galen Ward."
+    ],
+    "question": "Who inspected Holly Depot?",
+    "accepted": [
+      [
+        "Galen Ward",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-swap-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Holly Depot was inspected by Galen Ward."
+    ],
+    "question": "Who inspected Galen Ward?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-patient-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward inspected Holly Depot."
+    ],
+    "question": "What was inspected by Galen Ward?",
+    "accepted": [
+      [
+        "Holly Depot",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-patient-swap-2",
+    "title": "controlled-seed",
+    "sentences": [
+      "Galen Ward inspected Holly Depot."
+    ],
+    "question": "What was inspected by Indigo Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-to-of-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale's storage capacity was 41 units."
+    ],
+    "question": "What was the storage capacity of Jules Vale?",
+    "accepted": [
+      [
+        "41 units",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-wrong-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale's storage capacity was 41 units."
+    ],
+    "question": "What was the storage capacity of Larch Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "poss-property-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale's storage capacity was 41 units."
+    ],
+    "question": "What was the cooling capacity of Jules Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "of-to-poss-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The inventory of Jules Vale was 41 crates."
+    ],
+    "question": "What was Jules Vale's inventory?",
+    "accepted": [
+      [
+        "41 crates",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "of-to-poss-wrong-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The inventory of Jules Vale was 41 crates."
+    ],
+    "question": "What was Larch Vale's inventory?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "acronym-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Eastern Test Bureau (ETB) opened a depot."
+    ],
+    "question": "What does ETB stand for?",
+    "accepted": [
+      [
+        "Eastern Test Bureau",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "acronym-wrong-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Eastern Test Bureau (ETB) opened a depot."
+    ],
+    "question": "What does XYZ stand for?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "title-object-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The engineer Jules Vale designed Kestrel House."
+    ],
+    "question": "What did Jules Vale design?",
+    "accepted": [
+      [
+        "Kestrel House",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "title-actor-swap-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The engineer Jules Vale designed Kestrel House."
+    ],
+    "question": "What did Larch Vale design?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-time-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale was a man.",
+      "He designed Kestrel House in 2006."
+    ],
+    "question": "In which year did Jules Vale design Kestrel House?",
+    "accepted": [
+      [
+        "2006",
+        1
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-wrong-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale was a man.",
+      "He designed Kestrel House in 2006."
+    ],
+    "question": "In which year did Larch Vale design Kestrel House?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-no-anchor-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "He designed Kestrel House in 2006."
+    ],
+    "question": "In which year did Jules Vale design Kestrel House?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-ambiguous-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale was a man and Larch Vale was a man.",
+      "He designed Kestrel House in 2006."
+    ],
+    "question": "In which year did Jules Vale design Kestrel House?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-type-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale was a woman.",
+      "He designed Kestrel House in 2006."
+    ],
+    "question": "In which year did Jules Vale design Kestrel House?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-object-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale was a man.",
+      "He designed Kestrel House."
+    ],
+    "question": "What did Jules Vale design?",
+    "accepted": [
+      [
+        "Kestrel House",
+        1
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "pronoun-object-wrong-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale was a man.",
+      "He designed Kestrel House."
+    ],
+    "question": "What did Larch Vale design?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 2006 when Jules Vale designed Kestrel House."
+    ],
+    "question": "In which year did Jules Vale designed Kestrel House?",
+    "accepted": [
+      [
+        "2006",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-predicate-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 2006 when Jules Vale designed Kestrel House."
+    ],
+    "question": "In which year did Jules Vale abandon Kestrel House?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-modified-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive issued a record in 2006 when Jules Vale designed Kestrel House containing the exhibits."
+    ],
+    "question": "In which year did Jules Vale designed Kestrel House?",
+    "accepted": [
+      [
+        "2006",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-nonfactive-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive would issue a record in 2006 if Jules Vale designed Kestrel House."
+    ],
+    "question": "In which year did Jules Vale design Kestrel House?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "when-modality-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "The archive planned a record in 2006 when Jules Vale designed Kestrel House."
+    ],
+    "question": "In which year did Jules Vale design Kestrel House?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "count-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale designed 41 panels."
+    ],
+    "question": "How many panels did Jules Vale design?",
+    "accepted": [
+      [
+        "41",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "count-category-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale designed 41 panels."
+    ],
+    "question": "How many wires did Jules Vale design?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "quantified-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "41 panels were stored in Kestrel House."
+    ],
+    "question": "How many panels were stored in Kestrel House?",
+    "accepted": [
+      [
+        "41",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "quantified-category-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "41 panels were stored in Kestrel House."
+    ],
+    "question": "How many wires were stored in Kestrel House?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-agent-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Kestrel House was designed by Jules Vale."
+    ],
+    "question": "Who designed Kestrel House?",
+    "accepted": [
+      [
+        "Jules Vale",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-swap-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Kestrel House was designed by Jules Vale."
+    ],
+    "question": "Who designed Jules Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-patient-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale designed Kestrel House."
+    ],
+    "question": "What was designed by Jules Vale?",
+    "accepted": [
+      [
+        "Kestrel House",
+        0
+      ]
+    ],
+    "origin": "normalization-seed"
+  },
+  {
+    "id": "voice-patient-swap-3",
+    "title": "controlled-seed",
+    "sentences": [
+      "Jules Vale designed Kestrel House."
+    ],
+    "question": "What was designed by Larch Vale?",
+    "accepted": [],
+    "origin": "normalization-seed"
+  }
+]

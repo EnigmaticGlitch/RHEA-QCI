@@ -1,0 +1,17 @@
+{
+  "controls": true,
+  "inherited_correct": true,
+  "inherited_unsupported": true,
+  "exact": true,
+  "reversible": true,
+  "tampered_value": true,
+  "tampered_scope": true,
+  "learned_diversity": true,
+  "embedded": true,
+  "role_and_direction": true,
+  "nested": true,
+  "historical": true,
+  "revocation": true,
+  "literal_visibility": true,
+  "no_runtime_errors": true
+}

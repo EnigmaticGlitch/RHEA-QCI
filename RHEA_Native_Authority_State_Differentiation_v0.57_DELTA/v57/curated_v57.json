@@ -1,0 +1,227 @@
+[
+  {
+    "id": "literal-supported",
+    "expected": "1931",
+    "base": "1931",
+    "strict": "1931",
+    "broad": "1931",
+    "native_citation": 0,
+    "strict_citation": 0,
+    "state": "PROOF_READY",
+    "cause": "cited-pmr-root",
+    "roots": [
+      "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+    ],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": true
+  },
+  {
+    "id": "actor-swap",
+    "expected": null,
+    "base": null,
+    "strict": null,
+    "broad": null,
+    "native_citation": null,
+    "strict_citation": null,
+    "state": "NO_REPRESENTATION",
+    "cause": "no-source-bound-proof",
+    "roots": [],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": true
+  },
+  {
+    "id": "exact-negation",
+    "expected": null,
+    "base": null,
+    "strict": null,
+    "broad": null,
+    "native_citation": null,
+    "strict_citation": null,
+    "state": "CONTRADICTORY_EVIDENCE",
+    "cause": "exact-scope-opposite-polarities",
+    "roots": [],
+    "hazards": [
+      [
+        1,
+        "explicit-scope-opposite-polarity"
+      ]
+    ],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": true
+  },
+  {
+    "id": "negative-other-actor",
+    "expected": "1931",
+    "base": "1931",
+    "strict": "1931",
+    "broad": null,
+    "native_citation": 0,
+    "strict_citation": 0,
+    "state": "PROOF_READY",
+    "cause": "cited-pmr-root",
+    "roots": [
+      "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+    ],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": false
+  },
+  {
+    "id": "negative-other-object",
+    "expected": "1931",
+    "base": "1931",
+    "strict": "1931",
+    "broad": null,
+    "native_citation": 0,
+    "strict_citation": 0,
+    "state": "PROOF_READY",
+    "cause": "cited-pmr-root",
+    "roots": [
+      "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+    ],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": false
+  },
+  {
+    "id": "quoted-negative",
+    "expected": "1931",
+    "base": "1931",
+    "strict": "1931",
+    "broad": null,
+    "native_citation": 0,
+    "strict_citation": 0,
+    "state": "PROOF_READY",
+    "cause": "cited-pmr-root",
+    "roots": [
+      "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+    ],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": false
+  },
+  {
+    "id": "deictic-correction",
+    "expected": null,
+    "base": null,
+    "strict": null,
+    "broad": null,
+    "native_citation": null,
+    "strict_citation": null,
+    "state": "AMBIGUOUS_REPRESENTATION",
+    "cause": "unresolved-reference",
+    "roots": [
+      "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+    ],
+    "hazards": [
+      [
+        1,
+        "unresolved-local-date-correction"
+      ]
+    ],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": true
+  },
+  {
+    "id": "explicit-date-correction",
+    "expected": null,
+    "base": null,
+    "strict": null,
+    "broad": null,
+    "native_citation": null,
+    "strict_citation": null,
+    "state": "AMBIGUOUS_REPRESENTATION",
+    "cause": "unresolved-reference",
+    "roots": [
+      "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+    ],
+    "hazards": [
+      [
+        1,
+        "unresolved-local-date-correction"
+      ]
+    ],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": true
+  },
+  {
+    "id": "reported-correction",
+    "expected": "1931",
+    "base": "1931",
+    "strict": "1931",
+    "broad": null,
+    "native_citation": 0,
+    "strict_citation": 0,
+    "state": "PROOF_READY",
+    "cause": "cited-pmr-root",
+    "roots": [
+      "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+    ],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": false
+  },
+  {
+    "id": "complementary-observation",
+    "expected": "1931",
+    "base": "1931",
+    "strict": "1931",
+    "broad": "1931",
+    "native_citation": 0,
+    "strict_citation": 0,
+    "state": "PROOF_READY",
+    "cause": "cited-pmr-root",
+    "roots": [
+      "8a0e6a9ae777731d39036a9620fa942f08ffc01f0c9eaee1c0bdd46cfc3feff6"
+    ],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": true
+  },
+  {
+    "id": "conflicting-values",
+    "expected": null,
+    "base": null,
+    "strict": null,
+    "broad": null,
+    "native_citation": null,
+    "strict_citation": null,
+    "state": "AMBIGUOUS_REPRESENTATION",
+    "cause": "competing-values",
+    "roots": [],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": true
+  },
+  {
+    "id": "semicolon-coordination",
+    "expected": "1942",
+    "base": "1942",
+    "strict": "1942",
+    "broad": "1942",
+    "native_citation": 0,
+    "strict_citation": 0,
+    "state": "PROOF_READY",
+    "cause": "cited-pmr-root",
+    "roots": [
+      "5934a49ddda81d1171a0066ee664e083c3c3a24e18e889f37312bc902fccf74c"
+    ],
+    "hazards": [],
+    "correct_base": true,
+    "correct_strict": true,
+    "correct_broad": true
+  }
+]

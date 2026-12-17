@@ -1,0 +1,214 @@
+{
+  "summary": {
+    "cases": 8,
+    "baseline_correct": 4,
+    "candidate_correct": 8,
+    "gain": 4,
+    "loss": 0,
+    "new_wrong": 0,
+    "changed": 4,
+    "median_parent_ms": 22.905624,
+    "median_candidate_ms": 26.35476,
+    "mean_parent_ms": 127.384913,
+    "mean_candidate_ms": 26.624789874999998,
+    "peak_rss_kib": 1072812,
+    "cache": {
+      "bind_fast_rejections": 224,
+      "bind_delegated": 2156,
+      "typed_structure_v62._slot_valid": {
+        "hits": 0,
+        "misses": 0,
+        "maxsize": 4096,
+        "currsize": 0
+      },
+      "native_meaning_graph_v58.normal": {
+        "hits": 0,
+        "misses": 0,
+        "maxsize": 4096,
+        "currsize": 0
+      },
+      "native_meaning_graph_v58.morphset": {
+        "hits": 0,
+        "misses": 0,
+        "maxsize": 2048,
+        "currsize": 0
+      },
+      "native_meaning_graph_v58.nominal": {
+        "hits": 0,
+        "misses": 0,
+        "maxsize": 2048,
+        "currsize": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "heldout-0000",
+      "question": "When was the amber bridge inspected?",
+      "expected": "May 6, 2002",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "May 6, 2002",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 859.002,
+      "ms_opt": 37.554
+    },
+    {
+      "id": "heldout-0001",
+      "question": "When was the cobalt pavilion inspected?",
+      "expected": "June 7, 2003",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "June 7, 2003",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 37.874,
+      "ms_opt": 36.64
+    },
+    {
+      "id": "heldout-0002",
+      "question": "When was the marble archive inspected?",
+      "expected": "July 8, 2004",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "July 8, 2004",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.456,
+      "ms_opt": 28.0
+    },
+    {
+      "id": "heldout-0003",
+      "question": "When was the river beacon inspected?",
+      "expected": "August 9, 2005",
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "candidate": {
+        "answer": "August 9, 2005",
+        "citation": 0,
+        "correct": true
+      },
+      "changed": true,
+      "native": true,
+      "why": "NATIVE_GROUNDED_COMPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 21.003,
+      "ms_opt": 30.103
+    },
+    {
+      "id": "swap-predicate-0000",
+      "question": "When was the amber bridge restored?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 24.355,
+      "ms_opt": 20.735
+    },
+    {
+      "id": "swap-entity-0001",
+      "question": "When was the amber bridge inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 8.844,
+      "ms_opt": 11.91
+    },
+    {
+      "id": "negation-0002",
+      "question": "When was the amber bridge inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 20.41,
+      "ms_opt": 23.347
+    },
+    {
+      "id": "withdrawal-0003",
+      "question": "When was the amber bridge inspected?",
+      "expected": null,
+      "baseline": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "candidate": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "changed": false,
+      "native": false,
+      "why": "NO_UNAMBIGUOUS_GROUNDED_PROPOSITION",
+      "state": "NO_REPRESENTATION",
+      "ms_parent": 26.135,
+      "ms_opt": 24.71
+    }
+  ]
+}

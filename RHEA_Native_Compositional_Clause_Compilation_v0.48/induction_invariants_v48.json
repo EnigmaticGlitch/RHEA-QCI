@@ -1,0 +1,13 @@
+{
+  "all_controlled": true,
+  "multi_example_support": true,
+  "masked_answer": true,
+  "negative_training_quarantine": true,
+  "human_rules": true,
+  "learned_transfer": true,
+  "exact_offsets": true,
+  "late_revocation": true,
+  "duplicate_root_stability": true,
+  "historical_scope": true,
+  "human_transfer": true
+}

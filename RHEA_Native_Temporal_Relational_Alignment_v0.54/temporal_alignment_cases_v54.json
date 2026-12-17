@@ -1,0 +1,1910 @@
+[
+  [
+    "active-active-front-supported",
+    [
+      "In 1910, Aster Guild A built the Nilo Artifact A."
+    ],
+    "In what year did Aster Guild A build the Nilo Artifact A?",
+    "1910",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-front-actor-swap",
+    [
+      "In 1910, Aster Guild A built the Nilo Artifact A."
+    ],
+    "In what year did the Nilo Artifact A build Aster Guild A?",
+    null,
+    null
+  ],
+  [
+    "active-active-front-wrong-patient",
+    [
+      "In 1910, Aster Guild A built the Nilo Artifact A."
+    ],
+    "In what year did Aster Guild A build the Leto Artifact?",
+    null,
+    null
+  ],
+  [
+    "active-active-front-opaque-owner",
+    [
+      "Mira said \u201cIn 1910, Aster Guild A built the Nilo Artifact A.\u201d"
+    ],
+    "In what year did Aster Guild A build the Nilo Artifact A?",
+    null,
+    null
+  ],
+  [
+    "active-active-front-owned-quote",
+    [
+      "Mira said \u201cIn 1910, Aster Guild A built the Nilo Artifact A.\u201d"
+    ],
+    "According to Mira, In what year did Aster Guild A build the Nilo Artifact A?",
+    "1910",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-front-negative",
+    [
+      "Aster Guild A did not build the Nilo Artifact A in 1910."
+    ],
+    "In what year did Aster Guild A build the Nilo Artifact A?",
+    null,
+    null
+  ],
+  [
+    "active-active-front-disagreement",
+    [
+      "In 1910, Aster Guild A built the Nilo Artifact A.",
+      "In 1911, Aster Guild A built the Nilo Artifact A."
+    ],
+    "In what year did Aster Guild A build the Nilo Artifact A?",
+    null,
+    null
+  ],
+  [
+    "active-active-front-historical",
+    [
+      "In 1910, Aster Guild A built the Nilo Artifact A.",
+      "In 1911, Aster Guild A built the Nilo Artifact A."
+    ],
+    "As of sentence 1, In what year did Aster Guild A build the Nilo Artifact A?",
+    "1910",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-front-late-negation",
+    [
+      "In 1910, Aster Guild A built the Nilo Artifact A.",
+      "Aster Guild A did not build the Nilo Artifact A in 1910."
+    ],
+    "In what year did Aster Guild A build the Nilo Artifact A?",
+    null,
+    null
+  ],
+  [
+    "active-active-pre-predicate-supported",
+    [
+      "Aster Guild B, in 1911, wrote the Nilo Artifact B."
+    ],
+    "In what year did Aster Guild B write the Nilo Artifact B?",
+    "1911",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-pre-predicate-actor-swap",
+    [
+      "Aster Guild B, in 1911, wrote the Nilo Artifact B."
+    ],
+    "In what year did the Nilo Artifact B write Aster Guild B?",
+    null,
+    null
+  ],
+  [
+    "active-active-pre-predicate-wrong-patient",
+    [
+      "Aster Guild B, in 1911, wrote the Nilo Artifact B."
+    ],
+    "In what year did Aster Guild B write the Leto Artifact?",
+    null,
+    null
+  ],
+  [
+    "active-active-pre-predicate-opaque-owner",
+    [
+      "Mira said \u201cAster Guild B, in 1911, wrote the Nilo Artifact B.\u201d"
+    ],
+    "In what year did Aster Guild B write the Nilo Artifact B?",
+    null,
+    null
+  ],
+  [
+    "active-active-pre-predicate-owned-quote",
+    [
+      "Mira said \u201cAster Guild B, in 1911, wrote the Nilo Artifact B.\u201d"
+    ],
+    "According to Mira, In what year did Aster Guild B write the Nilo Artifact B?",
+    "1911",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-pre-predicate-negative",
+    [
+      "Aster Guild B did not write the Nilo Artifact B in 1911."
+    ],
+    "In what year did Aster Guild B write the Nilo Artifact B?",
+    null,
+    null
+  ],
+  [
+    "active-active-pre-predicate-disagreement",
+    [
+      "Aster Guild B, in 1911, wrote the Nilo Artifact B.",
+      "Aster Guild B, in 1912, wrote the Nilo Artifact B."
+    ],
+    "In what year did Aster Guild B write the Nilo Artifact B?",
+    null,
+    null
+  ],
+  [
+    "active-active-pre-predicate-historical",
+    [
+      "Aster Guild B, in 1911, wrote the Nilo Artifact B.",
+      "Aster Guild B, in 1912, wrote the Nilo Artifact B."
+    ],
+    "As of sentence 1, In what year did Aster Guild B write the Nilo Artifact B?",
+    "1911",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-pre-predicate-late-negation",
+    [
+      "Aster Guild B, in 1911, wrote the Nilo Artifact B.",
+      "Aster Guild B did not write the Nilo Artifact B in 1911."
+    ],
+    "In what year did Aster Guild B write the Nilo Artifact B?",
+    null,
+    null
+  ],
+  [
+    "active-active-post-predicate-supported",
+    [
+      "Aster Guild C purchased in 1912 the Nilo Artifact C."
+    ],
+    "In what year did Aster Guild C purchase the Nilo Artifact C?",
+    "1912",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-post-predicate-actor-swap",
+    [
+      "Aster Guild C purchased in 1912 the Nilo Artifact C."
+    ],
+    "In what year did the Nilo Artifact C purchase Aster Guild C?",
+    null,
+    null
+  ],
+  [
+    "active-active-post-predicate-wrong-patient",
+    [
+      "Aster Guild C purchased in 1912 the Nilo Artifact C."
+    ],
+    "In what year did Aster Guild C purchase the Leto Artifact?",
+    null,
+    null
+  ],
+  [
+    "active-active-post-predicate-opaque-owner",
+    [
+      "Mira said \u201cAster Guild C purchased in 1912 the Nilo Artifact C.\u201d"
+    ],
+    "In what year did Aster Guild C purchase the Nilo Artifact C?",
+    null,
+    null
+  ],
+  [
+    "active-active-post-predicate-owned-quote",
+    [
+      "Mira said \u201cAster Guild C purchased in 1912 the Nilo Artifact C.\u201d"
+    ],
+    "According to Mira, In what year did Aster Guild C purchase the Nilo Artifact C?",
+    "1912",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-post-predicate-negative",
+    [
+      "Aster Guild C did not purchase the Nilo Artifact C in 1912."
+    ],
+    "In what year did Aster Guild C purchase the Nilo Artifact C?",
+    null,
+    null
+  ],
+  [
+    "active-active-post-predicate-disagreement",
+    [
+      "Aster Guild C purchased in 1912 the Nilo Artifact C.",
+      "Aster Guild C purchased in 1913 the Nilo Artifact C."
+    ],
+    "In what year did Aster Guild C purchase the Nilo Artifact C?",
+    null,
+    null
+  ],
+  [
+    "active-active-post-predicate-historical",
+    [
+      "Aster Guild C purchased in 1912 the Nilo Artifact C.",
+      "Aster Guild C purchased in 1913 the Nilo Artifact C."
+    ],
+    "As of sentence 1, In what year did Aster Guild C purchase the Nilo Artifact C?",
+    "1912",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-post-predicate-late-negation",
+    [
+      "Aster Guild C purchased in 1912 the Nilo Artifact C.",
+      "Aster Guild C did not purchase the Nilo Artifact C in 1912."
+    ],
+    "In what year did Aster Guild C purchase the Nilo Artifact C?",
+    null,
+    null
+  ],
+  [
+    "active-active-tail-supported",
+    [
+      "Aster Guild D released the Nilo Artifact D in 1913."
+    ],
+    "In what year did Aster Guild D release the Nilo Artifact D?",
+    "1913",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-tail-actor-swap",
+    [
+      "Aster Guild D released the Nilo Artifact D in 1913."
+    ],
+    "In what year did the Nilo Artifact D release Aster Guild D?",
+    null,
+    null
+  ],
+  [
+    "active-active-tail-wrong-patient",
+    [
+      "Aster Guild D released the Nilo Artifact D in 1913."
+    ],
+    "In what year did Aster Guild D release the Leto Artifact?",
+    null,
+    null
+  ],
+  [
+    "active-active-tail-opaque-owner",
+    [
+      "Mira said \u201cAster Guild D released the Nilo Artifact D in 1913.\u201d"
+    ],
+    "In what year did Aster Guild D release the Nilo Artifact D?",
+    null,
+    null
+  ],
+  [
+    "active-active-tail-owned-quote",
+    [
+      "Mira said \u201cAster Guild D released the Nilo Artifact D in 1913.\u201d"
+    ],
+    "According to Mira, In what year did Aster Guild D release the Nilo Artifact D?",
+    "1913",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-tail-negative",
+    [
+      "Aster Guild D did not release the Nilo Artifact D in 1913."
+    ],
+    "In what year did Aster Guild D release the Nilo Artifact D?",
+    null,
+    null
+  ],
+  [
+    "active-active-tail-disagreement",
+    [
+      "Aster Guild D released the Nilo Artifact D in 1913.",
+      "Aster Guild D released the Nilo Artifact D in 1914."
+    ],
+    "In what year did Aster Guild D release the Nilo Artifact D?",
+    null,
+    null
+  ],
+  [
+    "active-active-tail-historical",
+    [
+      "Aster Guild D released the Nilo Artifact D in 1913.",
+      "Aster Guild D released the Nilo Artifact D in 1914."
+    ],
+    "As of sentence 1, In what year did Aster Guild D release the Nilo Artifact D?",
+    "1913",
+    [
+      0
+    ]
+  ],
+  [
+    "active-active-tail-late-negation",
+    [
+      "Aster Guild D released the Nilo Artifact D in 1913.",
+      "Aster Guild D did not release the Nilo Artifact D in 1913."
+    ],
+    "In what year did Aster Guild D release the Nilo Artifact D?",
+    null,
+    null
+  ],
+  [
+    "active-passive-front-supported",
+    [
+      "In 1914, the Nilo Artifact E was approved by Aster Guild E."
+    ],
+    "In what year did Aster Guild E approve the Nilo Artifact E?",
+    "1914",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-front-actor-swap",
+    [
+      "In 1914, the Nilo Artifact E was approved by Aster Guild E."
+    ],
+    "In what year did the Nilo Artifact E approve Aster Guild E?",
+    null,
+    null
+  ],
+  [
+    "active-passive-front-wrong-patient",
+    [
+      "In 1914, the Nilo Artifact E was approved by Aster Guild E."
+    ],
+    "In what year did Aster Guild E approve the Leto Artifact?",
+    null,
+    null
+  ],
+  [
+    "active-passive-front-opaque-owner",
+    [
+      "Mira said \u201cIn 1914, the Nilo Artifact E was approved by Aster Guild E.\u201d"
+    ],
+    "In what year did Aster Guild E approve the Nilo Artifact E?",
+    null,
+    null
+  ],
+  [
+    "active-passive-front-owned-quote",
+    [
+      "Mira said \u201cIn 1914, the Nilo Artifact E was approved by Aster Guild E.\u201d"
+    ],
+    "According to Mira, In what year did Aster Guild E approve the Nilo Artifact E?",
+    "1914",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-front-negative",
+    [
+      "In 1914, the Nilo Artifact E was not approved by Aster Guild E."
+    ],
+    "In what year did Aster Guild E approve the Nilo Artifact E?",
+    null,
+    null
+  ],
+  [
+    "active-passive-front-disagreement",
+    [
+      "In 1914, the Nilo Artifact E was approved by Aster Guild E.",
+      "In 1915, the Nilo Artifact E was approved by Aster Guild E."
+    ],
+    "In what year did Aster Guild E approve the Nilo Artifact E?",
+    null,
+    null
+  ],
+  [
+    "active-passive-front-historical",
+    [
+      "In 1914, the Nilo Artifact E was approved by Aster Guild E.",
+      "In 1915, the Nilo Artifact E was approved by Aster Guild E."
+    ],
+    "As of sentence 1, In what year did Aster Guild E approve the Nilo Artifact E?",
+    "1914",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-front-late-negation",
+    [
+      "In 1914, the Nilo Artifact E was approved by Aster Guild E.",
+      "In 1914, the Nilo Artifact E was not approved by Aster Guild E."
+    ],
+    "In what year did Aster Guild E approve the Nilo Artifact E?",
+    null,
+    null
+  ],
+  [
+    "active-passive-pre-predicate-supported",
+    [
+      "the Nilo Artifact F, in 1915, was repaired by Aster Guild F."
+    ],
+    "In what year did Aster Guild F repair the Nilo Artifact F?",
+    "1915",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-pre-predicate-actor-swap",
+    [
+      "the Nilo Artifact F, in 1915, was repaired by Aster Guild F."
+    ],
+    "In what year did the Nilo Artifact F repair Aster Guild F?",
+    null,
+    null
+  ],
+  [
+    "active-passive-pre-predicate-wrong-patient",
+    [
+      "the Nilo Artifact F, in 1915, was repaired by Aster Guild F."
+    ],
+    "In what year did Aster Guild F repair the Leto Artifact?",
+    null,
+    null
+  ],
+  [
+    "active-passive-pre-predicate-opaque-owner",
+    [
+      "Mira said \u201cthe Nilo Artifact F, in 1915, was repaired by Aster Guild F.\u201d"
+    ],
+    "In what year did Aster Guild F repair the Nilo Artifact F?",
+    null,
+    null
+  ],
+  [
+    "active-passive-pre-predicate-owned-quote",
+    [
+      "Mira said \u201cthe Nilo Artifact F, in 1915, was repaired by Aster Guild F.\u201d"
+    ],
+    "According to Mira, In what year did Aster Guild F repair the Nilo Artifact F?",
+    "1915",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-pre-predicate-negative",
+    [
+      "the Nilo Artifact F, in 1915, was not repaired by Aster Guild F."
+    ],
+    "In what year did Aster Guild F repair the Nilo Artifact F?",
+    null,
+    null
+  ],
+  [
+    "active-passive-pre-predicate-disagreement",
+    [
+      "the Nilo Artifact F, in 1915, was repaired by Aster Guild F.",
+      "the Nilo Artifact F, in 1916, was repaired by Aster Guild F."
+    ],
+    "In what year did Aster Guild F repair the Nilo Artifact F?",
+    null,
+    null
+  ],
+  [
+    "active-passive-pre-predicate-historical",
+    [
+      "the Nilo Artifact F, in 1915, was repaired by Aster Guild F.",
+      "the Nilo Artifact F, in 1916, was repaired by Aster Guild F."
+    ],
+    "As of sentence 1, In what year did Aster Guild F repair the Nilo Artifact F?",
+    "1915",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-pre-predicate-late-negation",
+    [
+      "the Nilo Artifact F, in 1915, was repaired by Aster Guild F.",
+      "the Nilo Artifact F, in 1915, was not repaired by Aster Guild F."
+    ],
+    "In what year did Aster Guild F repair the Nilo Artifact F?",
+    null,
+    null
+  ],
+  [
+    "active-passive-post-predicate-supported",
+    [
+      "the Nilo Artifact G was selected in 1916 by Aster Guild G."
+    ],
+    "In what year did Aster Guild G select the Nilo Artifact G?",
+    "1916",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-post-predicate-actor-swap",
+    [
+      "the Nilo Artifact G was selected in 1916 by Aster Guild G."
+    ],
+    "In what year did the Nilo Artifact G select Aster Guild G?",
+    null,
+    null
+  ],
+  [
+    "active-passive-post-predicate-wrong-patient",
+    [
+      "the Nilo Artifact G was selected in 1916 by Aster Guild G."
+    ],
+    "In what year did Aster Guild G select the Leto Artifact?",
+    null,
+    null
+  ],
+  [
+    "active-passive-post-predicate-opaque-owner",
+    [
+      "Mira said \u201cthe Nilo Artifact G was selected in 1916 by Aster Guild G.\u201d"
+    ],
+    "In what year did Aster Guild G select the Nilo Artifact G?",
+    null,
+    null
+  ],
+  [
+    "active-passive-post-predicate-owned-quote",
+    [
+      "Mira said \u201cthe Nilo Artifact G was selected in 1916 by Aster Guild G.\u201d"
+    ],
+    "According to Mira, In what year did Aster Guild G select the Nilo Artifact G?",
+    "1916",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-post-predicate-negative",
+    [
+      "the Nilo Artifact G was not selected in 1916 by Aster Guild G."
+    ],
+    "In what year did Aster Guild G select the Nilo Artifact G?",
+    null,
+    null
+  ],
+  [
+    "active-passive-post-predicate-disagreement",
+    [
+      "the Nilo Artifact G was selected in 1916 by Aster Guild G.",
+      "the Nilo Artifact G was selected in 1917 by Aster Guild G."
+    ],
+    "In what year did Aster Guild G select the Nilo Artifact G?",
+    null,
+    null
+  ],
+  [
+    "active-passive-post-predicate-historical",
+    [
+      "the Nilo Artifact G was selected in 1916 by Aster Guild G.",
+      "the Nilo Artifact G was selected in 1917 by Aster Guild G."
+    ],
+    "As of sentence 1, In what year did Aster Guild G select the Nilo Artifact G?",
+    "1916",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-post-predicate-late-negation",
+    [
+      "the Nilo Artifact G was selected in 1916 by Aster Guild G.",
+      "the Nilo Artifact G was not selected in 1916 by Aster Guild G."
+    ],
+    "In what year did Aster Guild G select the Nilo Artifact G?",
+    null,
+    null
+  ],
+  [
+    "active-passive-tail-supported",
+    [
+      "the Nilo Artifact H was assembled by Aster Guild H in 1917."
+    ],
+    "In what year did Aster Guild H assemble the Nilo Artifact H?",
+    "1917",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-tail-actor-swap",
+    [
+      "the Nilo Artifact H was assembled by Aster Guild H in 1917."
+    ],
+    "In what year did the Nilo Artifact H assemble Aster Guild H?",
+    null,
+    null
+  ],
+  [
+    "active-passive-tail-wrong-patient",
+    [
+      "the Nilo Artifact H was assembled by Aster Guild H in 1917."
+    ],
+    "In what year did Aster Guild H assemble the Leto Artifact?",
+    null,
+    null
+  ],
+  [
+    "active-passive-tail-opaque-owner",
+    [
+      "Mira said \u201cthe Nilo Artifact H was assembled by Aster Guild H in 1917.\u201d"
+    ],
+    "In what year did Aster Guild H assemble the Nilo Artifact H?",
+    null,
+    null
+  ],
+  [
+    "active-passive-tail-owned-quote",
+    [
+      "Mira said \u201cthe Nilo Artifact H was assembled by Aster Guild H in 1917.\u201d"
+    ],
+    "According to Mira, In what year did Aster Guild H assemble the Nilo Artifact H?",
+    "1917",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-tail-negative",
+    [
+      "the Nilo Artifact H was not assembled by Aster Guild H in 1917."
+    ],
+    "In what year did Aster Guild H assemble the Nilo Artifact H?",
+    null,
+    null
+  ],
+  [
+    "active-passive-tail-disagreement",
+    [
+      "the Nilo Artifact H was assembled by Aster Guild H in 1917.",
+      "the Nilo Artifact H was assembled by Aster Guild H in 1918."
+    ],
+    "In what year did Aster Guild H assemble the Nilo Artifact H?",
+    null,
+    null
+  ],
+  [
+    "active-passive-tail-historical",
+    [
+      "the Nilo Artifact H was assembled by Aster Guild H in 1917.",
+      "the Nilo Artifact H was assembled by Aster Guild H in 1918."
+    ],
+    "As of sentence 1, In what year did Aster Guild H assemble the Nilo Artifact H?",
+    "1917",
+    [
+      0
+    ]
+  ],
+  [
+    "active-passive-tail-late-negation",
+    [
+      "the Nilo Artifact H was assembled by Aster Guild H in 1917.",
+      "the Nilo Artifact H was not assembled by Aster Guild H in 1917."
+    ],
+    "In what year did Aster Guild H assemble the Nilo Artifact H?",
+    null,
+    null
+  ],
+  [
+    "passive-active-front-supported",
+    [
+      "In 1918, Aster Guild I built the Nilo Artifact I."
+    ],
+    "When was the Nilo Artifact I built by Aster Guild I?",
+    "1918",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-front-actor-swap",
+    [
+      "In 1918, Aster Guild I built the Nilo Artifact I."
+    ],
+    "When was Aster Guild I built by the Nilo Artifact I?",
+    null,
+    null
+  ],
+  [
+    "passive-active-front-wrong-patient",
+    [
+      "In 1918, Aster Guild I built the Nilo Artifact I."
+    ],
+    "When was the Leto Artifact built by Aster Guild I?",
+    null,
+    null
+  ],
+  [
+    "passive-active-front-opaque-owner",
+    [
+      "Mira said \u201cIn 1918, Aster Guild I built the Nilo Artifact I.\u201d"
+    ],
+    "When was the Nilo Artifact I built by Aster Guild I?",
+    null,
+    null
+  ],
+  [
+    "passive-active-front-owned-quote",
+    [
+      "Mira said \u201cIn 1918, Aster Guild I built the Nilo Artifact I.\u201d"
+    ],
+    "According to Mira, When was the Nilo Artifact I built by Aster Guild I?",
+    "1918",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-front-negative",
+    [
+      "Aster Guild I did not build the Nilo Artifact I in 1918."
+    ],
+    "When was the Nilo Artifact I built by Aster Guild I?",
+    null,
+    null
+  ],
+  [
+    "passive-active-front-disagreement",
+    [
+      "In 1918, Aster Guild I built the Nilo Artifact I.",
+      "In 1919, Aster Guild I built the Nilo Artifact I."
+    ],
+    "When was the Nilo Artifact I built by Aster Guild I?",
+    null,
+    null
+  ],
+  [
+    "passive-active-front-historical",
+    [
+      "In 1918, Aster Guild I built the Nilo Artifact I.",
+      "In 1919, Aster Guild I built the Nilo Artifact I."
+    ],
+    "As of sentence 1, When was the Nilo Artifact I built by Aster Guild I?",
+    "1918",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-front-late-negation",
+    [
+      "In 1918, Aster Guild I built the Nilo Artifact I.",
+      "Aster Guild I did not build the Nilo Artifact I in 1918."
+    ],
+    "When was the Nilo Artifact I built by Aster Guild I?",
+    null,
+    null
+  ],
+  [
+    "passive-active-pre-predicate-supported",
+    [
+      "Aster Guild J, in 1919, wrote the Nilo Artifact J."
+    ],
+    "When was the Nilo Artifact J written by Aster Guild J?",
+    "1919",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-pre-predicate-actor-swap",
+    [
+      "Aster Guild J, in 1919, wrote the Nilo Artifact J."
+    ],
+    "When was Aster Guild J written by the Nilo Artifact J?",
+    null,
+    null
+  ],
+  [
+    "passive-active-pre-predicate-wrong-patient",
+    [
+      "Aster Guild J, in 1919, wrote the Nilo Artifact J."
+    ],
+    "When was the Leto Artifact written by Aster Guild J?",
+    null,
+    null
+  ],
+  [
+    "passive-active-pre-predicate-opaque-owner",
+    [
+      "Mira said \u201cAster Guild J, in 1919, wrote the Nilo Artifact J.\u201d"
+    ],
+    "When was the Nilo Artifact J written by Aster Guild J?",
+    null,
+    null
+  ],
+  [
+    "passive-active-pre-predicate-owned-quote",
+    [
+      "Mira said \u201cAster Guild J, in 1919, wrote the Nilo Artifact J.\u201d"
+    ],
+    "According to Mira, When was the Nilo Artifact J written by Aster Guild J?",
+    "1919",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-pre-predicate-negative",
+    [
+      "Aster Guild J did not write the Nilo Artifact J in 1919."
+    ],
+    "When was the Nilo Artifact J written by Aster Guild J?",
+    null,
+    null
+  ],
+  [
+    "passive-active-pre-predicate-disagreement",
+    [
+      "Aster Guild J, in 1919, wrote the Nilo Artifact J.",
+      "Aster Guild J, in 1920, wrote the Nilo Artifact J."
+    ],
+    "When was the Nilo Artifact J written by Aster Guild J?",
+    null,
+    null
+  ],
+  [
+    "passive-active-pre-predicate-historical",
+    [
+      "Aster Guild J, in 1919, wrote the Nilo Artifact J.",
+      "Aster Guild J, in 1920, wrote the Nilo Artifact J."
+    ],
+    "As of sentence 1, When was the Nilo Artifact J written by Aster Guild J?",
+    "1919",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-pre-predicate-late-negation",
+    [
+      "Aster Guild J, in 1919, wrote the Nilo Artifact J.",
+      "Aster Guild J did not write the Nilo Artifact J in 1919."
+    ],
+    "When was the Nilo Artifact J written by Aster Guild J?",
+    null,
+    null
+  ],
+  [
+    "passive-active-post-predicate-supported",
+    [
+      "Aster Guild K purchased in 1920 the Nilo Artifact K."
+    ],
+    "When was the Nilo Artifact K purchased by Aster Guild K?",
+    "1920",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-post-predicate-actor-swap",
+    [
+      "Aster Guild K purchased in 1920 the Nilo Artifact K."
+    ],
+    "When was Aster Guild K purchased by the Nilo Artifact K?",
+    null,
+    null
+  ],
+  [
+    "passive-active-post-predicate-wrong-patient",
+    [
+      "Aster Guild K purchased in 1920 the Nilo Artifact K."
+    ],
+    "When was the Leto Artifact purchased by Aster Guild K?",
+    null,
+    null
+  ],
+  [
+    "passive-active-post-predicate-opaque-owner",
+    [
+      "Mira said \u201cAster Guild K purchased in 1920 the Nilo Artifact K.\u201d"
+    ],
+    "When was the Nilo Artifact K purchased by Aster Guild K?",
+    null,
+    null
+  ],
+  [
+    "passive-active-post-predicate-owned-quote",
+    [
+      "Mira said \u201cAster Guild K purchased in 1920 the Nilo Artifact K.\u201d"
+    ],
+    "According to Mira, When was the Nilo Artifact K purchased by Aster Guild K?",
+    "1920",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-post-predicate-negative",
+    [
+      "Aster Guild K did not purchase the Nilo Artifact K in 1920."
+    ],
+    "When was the Nilo Artifact K purchased by Aster Guild K?",
+    null,
+    null
+  ],
+  [
+    "passive-active-post-predicate-disagreement",
+    [
+      "Aster Guild K purchased in 1920 the Nilo Artifact K.",
+      "Aster Guild K purchased in 1921 the Nilo Artifact K."
+    ],
+    "When was the Nilo Artifact K purchased by Aster Guild K?",
+    null,
+    null
+  ],
+  [
+    "passive-active-post-predicate-historical",
+    [
+      "Aster Guild K purchased in 1920 the Nilo Artifact K.",
+      "Aster Guild K purchased in 1921 the Nilo Artifact K."
+    ],
+    "As of sentence 1, When was the Nilo Artifact K purchased by Aster Guild K?",
+    "1920",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-post-predicate-late-negation",
+    [
+      "Aster Guild K purchased in 1920 the Nilo Artifact K.",
+      "Aster Guild K did not purchase the Nilo Artifact K in 1920."
+    ],
+    "When was the Nilo Artifact K purchased by Aster Guild K?",
+    null,
+    null
+  ],
+  [
+    "passive-active-tail-supported",
+    [
+      "Aster Guild L released the Nilo Artifact L in 1921."
+    ],
+    "When was the Nilo Artifact L released by Aster Guild L?",
+    "1921",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-tail-actor-swap",
+    [
+      "Aster Guild L released the Nilo Artifact L in 1921."
+    ],
+    "When was Aster Guild L released by the Nilo Artifact L?",
+    null,
+    null
+  ],
+  [
+    "passive-active-tail-wrong-patient",
+    [
+      "Aster Guild L released the Nilo Artifact L in 1921."
+    ],
+    "When was the Leto Artifact released by Aster Guild L?",
+    null,
+    null
+  ],
+  [
+    "passive-active-tail-opaque-owner",
+    [
+      "Mira said \u201cAster Guild L released the Nilo Artifact L in 1921.\u201d"
+    ],
+    "When was the Nilo Artifact L released by Aster Guild L?",
+    null,
+    null
+  ],
+  [
+    "passive-active-tail-owned-quote",
+    [
+      "Mira said \u201cAster Guild L released the Nilo Artifact L in 1921.\u201d"
+    ],
+    "According to Mira, When was the Nilo Artifact L released by Aster Guild L?",
+    "1921",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-tail-negative",
+    [
+      "Aster Guild L did not release the Nilo Artifact L in 1921."
+    ],
+    "When was the Nilo Artifact L released by Aster Guild L?",
+    null,
+    null
+  ],
+  [
+    "passive-active-tail-disagreement",
+    [
+      "Aster Guild L released the Nilo Artifact L in 1921.",
+      "Aster Guild L released the Nilo Artifact L in 1922."
+    ],
+    "When was the Nilo Artifact L released by Aster Guild L?",
+    null,
+    null
+  ],
+  [
+    "passive-active-tail-historical",
+    [
+      "Aster Guild L released the Nilo Artifact L in 1921.",
+      "Aster Guild L released the Nilo Artifact L in 1922."
+    ],
+    "As of sentence 1, When was the Nilo Artifact L released by Aster Guild L?",
+    "1921",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-active-tail-late-negation",
+    [
+      "Aster Guild L released the Nilo Artifact L in 1921.",
+      "Aster Guild L did not release the Nilo Artifact L in 1921."
+    ],
+    "When was the Nilo Artifact L released by Aster Guild L?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-front-supported",
+    [
+      "In 1922, the Nilo Artifact M was approved by Aster Guild M."
+    ],
+    "When was the Nilo Artifact M approved by Aster Guild M?",
+    "1922",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-front-actor-swap",
+    [
+      "In 1922, the Nilo Artifact M was approved by Aster Guild M."
+    ],
+    "When was Aster Guild M approved by the Nilo Artifact M?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-front-wrong-patient",
+    [
+      "In 1922, the Nilo Artifact M was approved by Aster Guild M."
+    ],
+    "When was the Leto Artifact approved by Aster Guild M?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-front-opaque-owner",
+    [
+      "Mira said \u201cIn 1922, the Nilo Artifact M was approved by Aster Guild M.\u201d"
+    ],
+    "When was the Nilo Artifact M approved by Aster Guild M?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-front-owned-quote",
+    [
+      "Mira said \u201cIn 1922, the Nilo Artifact M was approved by Aster Guild M.\u201d"
+    ],
+    "According to Mira, When was the Nilo Artifact M approved by Aster Guild M?",
+    "1922",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-front-negative",
+    [
+      "In 1922, the Nilo Artifact M was not approved by Aster Guild M."
+    ],
+    "When was the Nilo Artifact M approved by Aster Guild M?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-front-disagreement",
+    [
+      "In 1922, the Nilo Artifact M was approved by Aster Guild M.",
+      "In 1923, the Nilo Artifact M was approved by Aster Guild M."
+    ],
+    "When was the Nilo Artifact M approved by Aster Guild M?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-front-historical",
+    [
+      "In 1922, the Nilo Artifact M was approved by Aster Guild M.",
+      "In 1923, the Nilo Artifact M was approved by Aster Guild M."
+    ],
+    "As of sentence 1, When was the Nilo Artifact M approved by Aster Guild M?",
+    "1922",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-front-late-negation",
+    [
+      "In 1922, the Nilo Artifact M was approved by Aster Guild M.",
+      "In 1922, the Nilo Artifact M was not approved by Aster Guild M."
+    ],
+    "When was the Nilo Artifact M approved by Aster Guild M?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-pre-predicate-supported",
+    [
+      "the Nilo Artifact N, in 1923, was repaired by Aster Guild N."
+    ],
+    "When was the Nilo Artifact N repaired by Aster Guild N?",
+    "1923",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-pre-predicate-actor-swap",
+    [
+      "the Nilo Artifact N, in 1923, was repaired by Aster Guild N."
+    ],
+    "When was Aster Guild N repaired by the Nilo Artifact N?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-pre-predicate-wrong-patient",
+    [
+      "the Nilo Artifact N, in 1923, was repaired by Aster Guild N."
+    ],
+    "When was the Leto Artifact repaired by Aster Guild N?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-pre-predicate-opaque-owner",
+    [
+      "Mira said \u201cthe Nilo Artifact N, in 1923, was repaired by Aster Guild N.\u201d"
+    ],
+    "When was the Nilo Artifact N repaired by Aster Guild N?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-pre-predicate-owned-quote",
+    [
+      "Mira said \u201cthe Nilo Artifact N, in 1923, was repaired by Aster Guild N.\u201d"
+    ],
+    "According to Mira, When was the Nilo Artifact N repaired by Aster Guild N?",
+    "1923",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-pre-predicate-negative",
+    [
+      "the Nilo Artifact N, in 1923, was not repaired by Aster Guild N."
+    ],
+    "When was the Nilo Artifact N repaired by Aster Guild N?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-pre-predicate-disagreement",
+    [
+      "the Nilo Artifact N, in 1923, was repaired by Aster Guild N.",
+      "the Nilo Artifact N, in 1924, was repaired by Aster Guild N."
+    ],
+    "When was the Nilo Artifact N repaired by Aster Guild N?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-pre-predicate-historical",
+    [
+      "the Nilo Artifact N, in 1923, was repaired by Aster Guild N.",
+      "the Nilo Artifact N, in 1924, was repaired by Aster Guild N."
+    ],
+    "As of sentence 1, When was the Nilo Artifact N repaired by Aster Guild N?",
+    "1923",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-pre-predicate-late-negation",
+    [
+      "the Nilo Artifact N, in 1923, was repaired by Aster Guild N.",
+      "the Nilo Artifact N, in 1923, was not repaired by Aster Guild N."
+    ],
+    "When was the Nilo Artifact N repaired by Aster Guild N?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-post-predicate-supported",
+    [
+      "the Nilo Artifact O was selected in 1924 by Aster Guild O."
+    ],
+    "When was the Nilo Artifact O selected by Aster Guild O?",
+    "1924",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-post-predicate-actor-swap",
+    [
+      "the Nilo Artifact O was selected in 1924 by Aster Guild O."
+    ],
+    "When was Aster Guild O selected by the Nilo Artifact O?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-post-predicate-wrong-patient",
+    [
+      "the Nilo Artifact O was selected in 1924 by Aster Guild O."
+    ],
+    "When was the Leto Artifact selected by Aster Guild O?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-post-predicate-opaque-owner",
+    [
+      "Mira said \u201cthe Nilo Artifact O was selected in 1924 by Aster Guild O.\u201d"
+    ],
+    "When was the Nilo Artifact O selected by Aster Guild O?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-post-predicate-owned-quote",
+    [
+      "Mira said \u201cthe Nilo Artifact O was selected in 1924 by Aster Guild O.\u201d"
+    ],
+    "According to Mira, When was the Nilo Artifact O selected by Aster Guild O?",
+    "1924",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-post-predicate-negative",
+    [
+      "the Nilo Artifact O was not selected in 1924 by Aster Guild O."
+    ],
+    "When was the Nilo Artifact O selected by Aster Guild O?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-post-predicate-disagreement",
+    [
+      "the Nilo Artifact O was selected in 1924 by Aster Guild O.",
+      "the Nilo Artifact O was selected in 1925 by Aster Guild O."
+    ],
+    "When was the Nilo Artifact O selected by Aster Guild O?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-post-predicate-historical",
+    [
+      "the Nilo Artifact O was selected in 1924 by Aster Guild O.",
+      "the Nilo Artifact O was selected in 1925 by Aster Guild O."
+    ],
+    "As of sentence 1, When was the Nilo Artifact O selected by Aster Guild O?",
+    "1924",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-post-predicate-late-negation",
+    [
+      "the Nilo Artifact O was selected in 1924 by Aster Guild O.",
+      "the Nilo Artifact O was not selected in 1924 by Aster Guild O."
+    ],
+    "When was the Nilo Artifact O selected by Aster Guild O?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-tail-supported",
+    [
+      "the Nilo Artifact P was assembled by Aster Guild P in 1925."
+    ],
+    "When was the Nilo Artifact P assembled by Aster Guild P?",
+    "1925",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-tail-actor-swap",
+    [
+      "the Nilo Artifact P was assembled by Aster Guild P in 1925."
+    ],
+    "When was Aster Guild P assembled by the Nilo Artifact P?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-tail-wrong-patient",
+    [
+      "the Nilo Artifact P was assembled by Aster Guild P in 1925."
+    ],
+    "When was the Leto Artifact assembled by Aster Guild P?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-tail-opaque-owner",
+    [
+      "Mira said \u201cthe Nilo Artifact P was assembled by Aster Guild P in 1925.\u201d"
+    ],
+    "When was the Nilo Artifact P assembled by Aster Guild P?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-tail-owned-quote",
+    [
+      "Mira said \u201cthe Nilo Artifact P was assembled by Aster Guild P in 1925.\u201d"
+    ],
+    "According to Mira, When was the Nilo Artifact P assembled by Aster Guild P?",
+    "1925",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-tail-negative",
+    [
+      "the Nilo Artifact P was not assembled by Aster Guild P in 1925."
+    ],
+    "When was the Nilo Artifact P assembled by Aster Guild P?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-tail-disagreement",
+    [
+      "the Nilo Artifact P was assembled by Aster Guild P in 1925.",
+      "the Nilo Artifact P was assembled by Aster Guild P in 1926."
+    ],
+    "When was the Nilo Artifact P assembled by Aster Guild P?",
+    null,
+    null
+  ],
+  [
+    "passive-passive-tail-historical",
+    [
+      "the Nilo Artifact P was assembled by Aster Guild P in 1925.",
+      "the Nilo Artifact P was assembled by Aster Guild P in 1926."
+    ],
+    "As of sentence 1, When was the Nilo Artifact P assembled by Aster Guild P?",
+    "1925",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-passive-tail-late-negation",
+    [
+      "the Nilo Artifact P was assembled by Aster Guild P in 1925.",
+      "the Nilo Artifact P was not assembled by Aster Guild P in 1925."
+    ],
+    "When was the Nilo Artifact P assembled by Aster Guild P?",
+    null,
+    null
+  ],
+  [
+    "relative-0-supported",
+    [
+      "the Pica Hall 0 was built in 1970 by Iota Society 0, who supervised the work."
+    ],
+    "When was the Pica Hall 0 built by Iota Society 0?",
+    "1970",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-0-wrong-patient",
+    [
+      "the Pica Hall 0 was built in 1970 by Iota Society 0, who supervised the work."
+    ],
+    "When was the Taro Hall built by Iota Society 0?",
+    null,
+    null
+  ],
+  [
+    "relative-0-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 0 was built in 1970 by Iota Society 0, who supervised the work.\u201d"
+    ],
+    "When was the Pica Hall 0 built by Iota Society 0?",
+    null,
+    null
+  ],
+  [
+    "relative-0-late-conflict",
+    [
+      "the Pica Hall 0 was built in 1970 by Iota Society 0, who supervised the work.",
+      "the Pica Hall 0 was built in 1971 by Iota Society 0, who supervised the work."
+    ],
+    "When was the Pica Hall 0 built by Iota Society 0?",
+    null,
+    null
+  ],
+  [
+    "child-0-supported",
+    [
+      "the Pica Hall 0, built in 1970, is a landmark."
+    ],
+    "When was the Pica Hall 0 built?",
+    "1970",
+    [
+      0
+    ]
+  ],
+  [
+    "child-0-wrong-patient",
+    [
+      "the Pica Hall 0, built in 1970, is a landmark."
+    ],
+    "When was the Taro Hall built?",
+    null,
+    null
+  ],
+  [
+    "child-0-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 0, built in 1970, is a landmark.\u201d"
+    ],
+    "When was the Pica Hall 0 built?",
+    null,
+    null
+  ],
+  [
+    "child-0-late-conflict",
+    [
+      "the Pica Hall 0, built in 1970, is a landmark.",
+      "the Pica Hall 0, built in 1971, is a landmark."
+    ],
+    "When was the Pica Hall 0 built?",
+    null,
+    null
+  ],
+  [
+    "spatial-0-supported",
+    [
+      "the Pica Hall 0 was built at the workshop in 1970 by Iota Society 0."
+    ],
+    "When was the Pica Hall 0 built?",
+    "1970",
+    [
+      0
+    ]
+  ],
+  [
+    "spatial-0-wrong-patient",
+    [
+      "the Pica Hall 0 was built at the workshop in 1970 by Iota Society 0."
+    ],
+    "When was the Taro Hall built?",
+    null,
+    null
+  ],
+  [
+    "spatial-0-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 0 was built at the workshop in 1970 by Iota Society 0.\u201d"
+    ],
+    "When was the Pica Hall 0 built?",
+    null,
+    null
+  ],
+  [
+    "spatial-0-late-conflict",
+    [
+      "the Pica Hall 0 was built at the workshop in 1970 by Iota Society 0.",
+      "the Pica Hall 0 was built at the workshop in 1971 by Iota Society 0."
+    ],
+    "When was the Pica Hall 0 built?",
+    null,
+    null
+  ],
+  [
+    "relative-1-supported",
+    [
+      "the Pica Hall 1 was inspected in 1971 by Iota Society 1, who supervised the work."
+    ],
+    "When was the Pica Hall 1 inspected by Iota Society 1?",
+    "1971",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-1-wrong-patient",
+    [
+      "the Pica Hall 1 was inspected in 1971 by Iota Society 1, who supervised the work."
+    ],
+    "When was the Taro Hall inspected by Iota Society 1?",
+    null,
+    null
+  ],
+  [
+    "relative-1-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 1 was inspected in 1971 by Iota Society 1, who supervised the work.\u201d"
+    ],
+    "When was the Pica Hall 1 inspected by Iota Society 1?",
+    null,
+    null
+  ],
+  [
+    "relative-1-late-conflict",
+    [
+      "the Pica Hall 1 was inspected in 1971 by Iota Society 1, who supervised the work.",
+      "the Pica Hall 1 was inspected in 1972 by Iota Society 1, who supervised the work."
+    ],
+    "When was the Pica Hall 1 inspected by Iota Society 1?",
+    null,
+    null
+  ],
+  [
+    "child-1-supported",
+    [
+      "the Pica Hall 1, inspected in 1971, is a landmark."
+    ],
+    "When was the Pica Hall 1 inspected?",
+    "1971",
+    [
+      0
+    ]
+  ],
+  [
+    "child-1-wrong-patient",
+    [
+      "the Pica Hall 1, inspected in 1971, is a landmark."
+    ],
+    "When was the Taro Hall inspected?",
+    null,
+    null
+  ],
+  [
+    "child-1-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 1, inspected in 1971, is a landmark.\u201d"
+    ],
+    "When was the Pica Hall 1 inspected?",
+    null,
+    null
+  ],
+  [
+    "child-1-late-conflict",
+    [
+      "the Pica Hall 1, inspected in 1971, is a landmark.",
+      "the Pica Hall 1, inspected in 1972, is a landmark."
+    ],
+    "When was the Pica Hall 1 inspected?",
+    null,
+    null
+  ],
+  [
+    "spatial-1-supported",
+    [
+      "the Pica Hall 1 was inspected at the workshop in 1971 by Iota Society 1."
+    ],
+    "When was the Pica Hall 1 inspected?",
+    "1971",
+    [
+      0
+    ]
+  ],
+  [
+    "spatial-1-wrong-patient",
+    [
+      "the Pica Hall 1 was inspected at the workshop in 1971 by Iota Society 1."
+    ],
+    "When was the Taro Hall inspected?",
+    null,
+    null
+  ],
+  [
+    "spatial-1-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 1 was inspected at the workshop in 1971 by Iota Society 1.\u201d"
+    ],
+    "When was the Pica Hall 1 inspected?",
+    null,
+    null
+  ],
+  [
+    "spatial-1-late-conflict",
+    [
+      "the Pica Hall 1 was inspected at the workshop in 1971 by Iota Society 1.",
+      "the Pica Hall 1 was inspected at the workshop in 1972 by Iota Society 1."
+    ],
+    "When was the Pica Hall 1 inspected?",
+    null,
+    null
+  ],
+  [
+    "relative-2-supported",
+    [
+      "the Pica Hall 2 was assembled in 1972 by Iota Society 2, who supervised the work."
+    ],
+    "When was the Pica Hall 2 assembled by Iota Society 2?",
+    "1972",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-2-wrong-patient",
+    [
+      "the Pica Hall 2 was assembled in 1972 by Iota Society 2, who supervised the work."
+    ],
+    "When was the Taro Hall assembled by Iota Society 2?",
+    null,
+    null
+  ],
+  [
+    "relative-2-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 2 was assembled in 1972 by Iota Society 2, who supervised the work.\u201d"
+    ],
+    "When was the Pica Hall 2 assembled by Iota Society 2?",
+    null,
+    null
+  ],
+  [
+    "relative-2-late-conflict",
+    [
+      "the Pica Hall 2 was assembled in 1972 by Iota Society 2, who supervised the work.",
+      "the Pica Hall 2 was assembled in 1973 by Iota Society 2, who supervised the work."
+    ],
+    "When was the Pica Hall 2 assembled by Iota Society 2?",
+    null,
+    null
+  ],
+  [
+    "child-2-supported",
+    [
+      "the Pica Hall 2, assembled in 1972, is a landmark."
+    ],
+    "When was the Pica Hall 2 assembled?",
+    "1972",
+    [
+      0
+    ]
+  ],
+  [
+    "child-2-wrong-patient",
+    [
+      "the Pica Hall 2, assembled in 1972, is a landmark."
+    ],
+    "When was the Taro Hall assembled?",
+    null,
+    null
+  ],
+  [
+    "child-2-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 2, assembled in 1972, is a landmark.\u201d"
+    ],
+    "When was the Pica Hall 2 assembled?",
+    null,
+    null
+  ],
+  [
+    "child-2-late-conflict",
+    [
+      "the Pica Hall 2, assembled in 1972, is a landmark.",
+      "the Pica Hall 2, assembled in 1973, is a landmark."
+    ],
+    "When was the Pica Hall 2 assembled?",
+    null,
+    null
+  ],
+  [
+    "spatial-2-supported",
+    [
+      "the Pica Hall 2 was assembled at the workshop in 1972 by Iota Society 2."
+    ],
+    "When was the Pica Hall 2 assembled?",
+    "1972",
+    [
+      0
+    ]
+  ],
+  [
+    "spatial-2-wrong-patient",
+    [
+      "the Pica Hall 2 was assembled at the workshop in 1972 by Iota Society 2."
+    ],
+    "When was the Taro Hall assembled?",
+    null,
+    null
+  ],
+  [
+    "spatial-2-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 2 was assembled at the workshop in 1972 by Iota Society 2.\u201d"
+    ],
+    "When was the Pica Hall 2 assembled?",
+    null,
+    null
+  ],
+  [
+    "spatial-2-late-conflict",
+    [
+      "the Pica Hall 2 was assembled at the workshop in 1972 by Iota Society 2.",
+      "the Pica Hall 2 was assembled at the workshop in 1973 by Iota Society 2."
+    ],
+    "When was the Pica Hall 2 assembled?",
+    null,
+    null
+  ],
+  [
+    "relative-3-supported",
+    [
+      "the Pica Hall 3 was selected in 1973 by Iota Society 3, who supervised the work."
+    ],
+    "When was the Pica Hall 3 selected by Iota Society 3?",
+    "1973",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-3-wrong-patient",
+    [
+      "the Pica Hall 3 was selected in 1973 by Iota Society 3, who supervised the work."
+    ],
+    "When was the Taro Hall selected by Iota Society 3?",
+    null,
+    null
+  ],
+  [
+    "relative-3-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 3 was selected in 1973 by Iota Society 3, who supervised the work.\u201d"
+    ],
+    "When was the Pica Hall 3 selected by Iota Society 3?",
+    null,
+    null
+  ],
+  [
+    "relative-3-late-conflict",
+    [
+      "the Pica Hall 3 was selected in 1973 by Iota Society 3, who supervised the work.",
+      "the Pica Hall 3 was selected in 1974 by Iota Society 3, who supervised the work."
+    ],
+    "When was the Pica Hall 3 selected by Iota Society 3?",
+    null,
+    null
+  ],
+  [
+    "child-3-supported",
+    [
+      "the Pica Hall 3, selected in 1973, is a landmark."
+    ],
+    "When was the Pica Hall 3 selected?",
+    "1973",
+    [
+      0
+    ]
+  ],
+  [
+    "child-3-wrong-patient",
+    [
+      "the Pica Hall 3, selected in 1973, is a landmark."
+    ],
+    "When was the Taro Hall selected?",
+    null,
+    null
+  ],
+  [
+    "child-3-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 3, selected in 1973, is a landmark.\u201d"
+    ],
+    "When was the Pica Hall 3 selected?",
+    null,
+    null
+  ],
+  [
+    "child-3-late-conflict",
+    [
+      "the Pica Hall 3, selected in 1973, is a landmark.",
+      "the Pica Hall 3, selected in 1974, is a landmark."
+    ],
+    "When was the Pica Hall 3 selected?",
+    null,
+    null
+  ],
+  [
+    "spatial-3-supported",
+    [
+      "the Pica Hall 3 was selected at the workshop in 1973 by Iota Society 3."
+    ],
+    "When was the Pica Hall 3 selected?",
+    "1973",
+    [
+      0
+    ]
+  ],
+  [
+    "spatial-3-wrong-patient",
+    [
+      "the Pica Hall 3 was selected at the workshop in 1973 by Iota Society 3."
+    ],
+    "When was the Taro Hall selected?",
+    null,
+    null
+  ],
+  [
+    "spatial-3-nested-owner",
+    [
+      "Mira said \u201cthe Pica Hall 3 was selected at the workshop in 1973 by Iota Society 3.\u201d"
+    ],
+    "When was the Pica Hall 3 selected?",
+    null,
+    null
+  ],
+  [
+    "spatial-3-late-conflict",
+    [
+      "the Pica Hall 3 was selected at the workshop in 1973 by Iota Society 3.",
+      "the Pica Hall 3 was selected at the workshop in 1974 by Iota Society 3."
+    ],
+    "When was the Pica Hall 3 selected?",
+    null,
+    null
+  ]
+]

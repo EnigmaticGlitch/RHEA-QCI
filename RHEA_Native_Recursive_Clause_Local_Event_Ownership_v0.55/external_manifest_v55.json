@@ -1,0 +1,39 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v1.1.json",
+  "source_blob_sha": "e9a3f913ad1468ebe105b891334ca7b0bc0e2510",
+  "secondary_source_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "license": "SQuAD data CC BY-SA 4.0; https://rajpurkar.github.io/SQuAD-explorer/",
+  "selection": "Full SQuAD1.1 dev blob (10570 questions, 928 temporal-wh); SQuAD2 dev pool 11873, SHA256 v55:id order; temporal-wh and conjunction/year source stratum; positive label has year in annotated span in one such record; genuine human negatives sought first; if exhausted, constructed same-topic mismatches with absent annotated answer and >=2 absent content terms; all earlier training and evaluation overlap excluded, max five per title/label, distinct passage for every row",
+  "pool_sha256": "3139906ab7d3c9dc84bb253b6de9ed0f11aed89be9516b49d5cd5eb72c78602b",
+  "secondary_pool_sha256": "9332ee2285de7e1480517ea099109b5e22b452ed4d6735b1e9937b0f0c71f4a4",
+  "cases_sha256": "8283ab62755f66617dee8be302e13e68f9d6732dd70e2eb3de3ec2649e5a227b",
+  "human_answerable": 30,
+  "human_unanswerable": 0,
+  "constructed_negative": 23,
+  "answerable": 30,
+  "unanswerable": 23,
+  "topics": 11,
+  "excluded": {
+    "prior_or_same_passage": 476
+  },
+  "gate": {
+    "candidate_recall_min": 0.8,
+    "correct_cited_min": 2,
+    "fresh_net_improvement_min": 1,
+    "unsupported_max": 0,
+    "inherited_losses_max": 0,
+    "control_failures_max": 0
+  },
+  "rulebook_sha256": "0bd2585c5dc43cd67628dc371812397f3b19ea7ae2055052f804f439a08faa1a",
+  "engine_sha256": "3e7c07dfda8d177dcb24ec1ea2448b46f502c6eb0663032ea8b06b9169dbf23d",
+  "control_sha256": "75b35da2d77177a04929f48b6bcb3c9827146f2f2b3ec39c21fa014f4fcef8b1",
+  "seed_sha256": "c8859b645229119fada1115203501540cd99a79b6a290fa50a07d7fb943e6978",
+  "audit_sha256": "4d50673de4ed8413fad2e2d5ca71c3367ab16b176d4f5e8777e088ab292f4982",
+  "training_sha256": "c83af85084311c0c07d41110b7a2ebfd44404913e199b087e91fd43c9be7c1b0",
+  "pre_holdout_changes": [
+    "Recursive unique source-only compound partition; exact per-node offsets and explicit borrowed role provenance.",
+    "Guarded and undated siblings cannot emit dates; unresolved global envelope remains blocked.",
+    "Undated repetition initially mislabeled as unsupported in controlled development; corrected label to supported because dated event is explicit, added genuine negation controls and no additional root for literal undated duplicate.",
+    "No fresh cases read during development."
+  ]
+}

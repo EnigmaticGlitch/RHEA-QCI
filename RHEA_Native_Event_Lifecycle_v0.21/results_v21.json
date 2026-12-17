@@ -1,0 +1,246 @@
+{
+  "tests": [
+    {
+      "test": "baseline drops distinct event",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "baseline permits separated replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "baseline mutable nested history",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "direct publish rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "wrong capability rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "producer quota",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "first commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "distinct metadata same state committed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "callbacks receive isolated snapshots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "latest entity snapshot isolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "latest source snapshot isolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "recent snapshot isolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "entity history snapshot isolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "source history snapshot isolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "export isolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "zero history request",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "separated replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "cross producer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "future sequence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "forged entity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "forged source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "tampered ciphertext",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "duplicate JSON keys",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "boolean numeric",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "nested numeric overflow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "metadata depth limit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "metadata cardinality limit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "reserved metadata forgery",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "outer reentrant commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "nested bound refusal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "bound refusal permits same-sequence retry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "bounded global history",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "commit distinguished from callback success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "callback failure does not undo commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "concurrent same-sequence exactly one commit",
+      "passed": true,
+      "detail": {
+        "attempts": 64,
+        "commits": 1
+      }
+    },
+    {
+      "test": "independent producer sequence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "reseal advances epoch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "logical old epoch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "new epoch commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "native latest entity and aggregate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "history reset does not reset sequence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "post-reset next commit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "test": "closed lifecycle",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "authenticated_test_receipts": 43,
+  "timing": [
+    {
+      "mode": "native",
+      "ms_per_event": [
+        0.009118320999988327,
+        0.005520029999985354,
+        0.005261308000001463,
+        0.005648576999988109,
+        0.0060725430000161396
+      ]
+    },
+    {
+      "mode": "authenticated",
+      "ms_per_event": [
+        0.16091049599998541,
+        0.11985612500001253,
+        0.13639292800002067,
+        0.14742046099999584,
+        0.12111730899999884
+      ]
+    }
+  ],
+  "notes": "RAM-only, synthetic, no restart or production singleton integration"
+}

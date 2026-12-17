@@ -1,0 +1,40 @@
+{
+  "source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v1.1.json",
+  "source_blob_sha": "e9a3f913ad1468ebe105b891334ca7b0bc0e2510",
+  "secondary_source": "https://github.com/rajpurkar/SQuAD-explorer/blob/master/dataset/dev-v2.0.json",
+  "secondary_blob_sha": "c6fa1a89a12c90b7fbfa8f6fb437cfff27af41ca",
+  "license": "SQuAD data CC BY-SA 4.0; https://rajpurkar.github.io/SQuAD-explorer/",
+  "selection": "FNV1a v51-v1:id 2000 candidates from dev1.1, SHA256 v53:id order, one distinct new passage per positive, max six per topic, overlap against all previous training/evaluation, deterministic cross-topic negative matching; previous v51 and v52 passages excluded",
+  "pool_sha256": "9f28c37e5b10b1c38f7063918cc5a69a33ee18885da1ec369bb2e17a36a1ac1e",
+  "cases_sha256": "4279f0d862625d8866e99ba4536d020f4ad7ec68f02c1291ba52051d8be71eff",
+  "human_answerable": 60,
+  "constructed_negative": 59,
+  "remainder_answerable": 0,
+  "remainder_negative": 0,
+  "answerable": 60,
+  "unanswerable": 59,
+  "topics": 13,
+  "excluded": {
+    "overlap_or_same_passage": 401
+  },
+  "gate": {
+    "candidate_recall_min": 0.8,
+    "correct_cited_min": 6,
+    "unsupported_max": 0,
+    "inherited_losses_max": 0,
+    "control_failures_max": 0,
+    "fresh_net_improvement_min": 1
+  },
+  "engine_sha256": "6a356e97d4fdccaf806b4e274cca4d2484a97a028e84eeeae13a0384121340d7",
+  "control_sha256": "b83ac46e1c22018291694a5fc9ed3d77b65fcfdc3be8968dc0786d63ebc68536",
+  "seed_sha256": "fbe8d0e7d7b2d7eb9b21442127779ef6e37c666c8237d5393ab17099f992c1f3",
+  "derived_sha256": "3f17064f40f86cb6a8b9fb794359a566dc5edebbd3eed2bca6d6377473676ced",
+  "audit_sha256": "9f5419d8a6e6d54eb757a5dac9966973907aa101522563f21f0224726a1b75b9",
+  "training_sha256": "c83af85084311c0c07d41110b7a2ebfd44404913e199b087e91fd43c9be7c1b0",
+  "rulebook_sha256": "ce79705af4a6c2fd852f046909a5be1d89bfae71e9611edc276e00ff548a9911",
+  "pre_holdout_changes": [
+    "Classification separated from passive verbal predication after corpus development mismatch.",
+    "Pronoun-bound later negation in infinitive/base verb form now revokes the past-tense support.",
+    "Derived supervision from 32 explicitly parsed natural source relations kept separate from human labels."
+  ]
+}

@@ -1,0 +1,3626 @@
+[
+  {
+    "index": 0,
+    "id": "v61-dev-000",
+    "family": "unique-neuter",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+      "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1946",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 1044.10855,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 1,
+    "id": "v61-dev-001",
+    "family": "wrong-entity",
+    "question_sha256": "221ece1c6aa49551ba46c09fb9c37f8da5b68337d9bed38cf93571ee7cb96bfe",
+    "source_sha256": [
+      "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+      "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 19.12742,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 2,
+    "id": "v61-dev-002",
+    "family": "wrong-predicate",
+    "question_sha256": "3b3fb9bd1bfdfd205f29d98260ff589f5e40df28d7bf8774228bec61f18a1d37",
+    "source_sha256": [
+      "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+      "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 10.32295,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 3,
+    "id": "v61-dev-003",
+    "family": "negated-pronoun",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+      "e5469f21f7517f949a58c6e20557b8d4f3b0051287ef1ff37ac2f6f6bee8a3bd"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.50675,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 4,
+    "id": "v61-dev-004",
+    "family": "reported-pronoun",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+      "22af4a55cf525b083f40d546f46002d571e9521a3bc8169c6668eda5c2ea7498"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.1958,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 5,
+    "id": "v61-dev-005",
+    "family": "unresolved-later-correction",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+      "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e",
+      "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.72047,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 6,
+    "id": "v61-dev-006",
+    "family": "two-referents",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "5bd3c705a705af8eb70cd2b5172f993732e538ce797c45a1ce6b438d93700089",
+      "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 9.6056,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 7,
+    "id": "v61-dev-007",
+    "family": "intervening-referent",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+      "020e59084256dba6dbd59c082f79b20a30ef31d96a79179c655fd4c58b6240f7",
+      "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.86,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 8,
+    "id": "v61-dev-008",
+    "family": "unlicensed-pronoun",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "e0da0c5ea906eda6cdac0c29e0304ae87fd42002184084b2cbbd319d9394df6e",
+      "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 10.62097,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 9,
+    "id": "v61-dev-009",
+    "family": "cross-date-conflict",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "51950fa0f9ae121f6a32c326058f0bc3c37873763986d4a7aad31b7062597b0c",
+      "150ebda4d846a0b95d89d5134d25353be3176a929f57fba7dd96d7b7959dfa1e",
+      "6c48aa0e44e77242e66c40a094dc2c49547b9800294abf6476182688ed022ef3"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 11.08781,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 10,
+    "id": "v61-dev-010",
+    "family": "explicit-lexical-definition",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1946",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 15.15715,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 11,
+    "id": "v61-dev-011",
+    "family": "definition-after-event",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca",
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1946",
+    "after_citation": 0,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 14.29584,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 12,
+    "id": "v61-dev-012",
+    "family": "unlicensed-lexical-definition",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.79937,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 13,
+    "id": "v61-dev-013",
+    "family": "wrong-lexical-entity",
+    "question_sha256": "a00e8f338ee8c5c6255d81ad7fdfcaca95e5935f980675820158ca7a31a2e361",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 15.70224,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 14,
+    "id": "v61-dev-014",
+    "family": "wrong-lexical-action",
+    "question_sha256": "3b3fb9bd1bfdfd205f29d98260ff589f5e40df28d7bf8774228bec61f18a1d37",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.68669,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 15,
+    "id": "v61-dev-015",
+    "family": "definition-contested",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "ea49edb6f0953b79971a193ebeb93ad656b48c0e51c698f4440e19e43ed9aae3",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 11.11322,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 16,
+    "id": "v61-dev-016",
+    "family": "definition-negated",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "7f5815b57918821eea18dcdaea06b6080e5aa3155d36a24b375adb6999669ae6",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.39433,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 17,
+    "id": "v61-dev-017",
+    "family": "definition-conditional",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "544a602b7ee1e25d02d5b2bc35c33df46adef4cc80415e8b3555e8b7816a3988",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.81348,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 18,
+    "id": "v61-dev-018",
+    "family": "definition-quoted",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "5766153667cf1b7dd6559fb535f8028d6b53287ff8c100ce266fdd3f4debadce",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.83416,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 19,
+    "id": "v61-dev-019",
+    "family": "source-correction",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca",
+      "ba86c75994c53951946fde90b5d4882c822d2ddc77e443c3a08162d59be13788"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 11.78758,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 20,
+    "id": "v61-dev-020",
+    "family": "source-contradiction",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca",
+      "5a27de85c5f8b5fc2561c12717ec0c7e9f85dbf3983162965cc1aa203cfac992"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 5.03735,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 21,
+    "id": "v61-dev-021",
+    "family": "nonoccurrence",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "00f646ec716e5e104454aea83158765b05a3a05b76345f06cef1ed718fcec104"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.0277,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 22,
+    "id": "v61-dev-022",
+    "family": "conflicting-date",
+    "question_sha256": "548eddcb513e699d005e6c9525b13be42c4b404f403395aaaed9fde01eb05961",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "03c6e0abc08a779ea2cbf3459096b0e947a16f05cb4c915486341db66726c9ca",
+      "a67c193246ae90b66b5fd5a60aecc4264404e72ef0615d1bb7f6e7eaf11f019a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "COMPETING_EVENT_DATES",
+    "hypotheses": 2,
+    "ambiguities": 0,
+    "elapsed_ms": 11.08245,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 23,
+    "id": "v61-dev-023",
+    "family": "unique-neuter",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "1faceca023f90418783df9d48779546744b3881bc2e420c369e7a419f124e7bb",
+      "4bd801e16881b091184fd7500c716d822d3bdb1b2a3c94f78bd8379fc7f363f0"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1951",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 16.87777,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 24,
+    "id": "v61-dev-024",
+    "family": "wrong-entity",
+    "question_sha256": "221ece1c6aa49551ba46c09fb9c37f8da5b68337d9bed38cf93571ee7cb96bfe",
+    "source_sha256": [
+      "1faceca023f90418783df9d48779546744b3881bc2e420c369e7a419f124e7bb",
+      "4bd801e16881b091184fd7500c716d822d3bdb1b2a3c94f78bd8379fc7f363f0"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.76287,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 25,
+    "id": "v61-dev-025",
+    "family": "wrong-predicate",
+    "question_sha256": "147bb44cb2f53d0e8a229ce49d56c340857686d12aefe661d011e79d914f7f5a",
+    "source_sha256": [
+      "1faceca023f90418783df9d48779546744b3881bc2e420c369e7a419f124e7bb",
+      "4bd801e16881b091184fd7500c716d822d3bdb1b2a3c94f78bd8379fc7f363f0"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.18796,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 26,
+    "id": "v61-dev-026",
+    "family": "negated-pronoun",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "1faceca023f90418783df9d48779546744b3881bc2e420c369e7a419f124e7bb",
+      "ebf82d09210562197bc6f2367dd8e989d80e010b7456bca61933cff1a28a6bf4"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.36196,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 27,
+    "id": "v61-dev-027",
+    "family": "reported-pronoun",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "1faceca023f90418783df9d48779546744b3881bc2e420c369e7a419f124e7bb",
+      "6ab60b39ebd379f5033d8c1a0e5c15c953bc9cc59cb4c95620d31e28be0afb52"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.56994,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 28,
+    "id": "v61-dev-028",
+    "family": "unresolved-later-correction",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "1faceca023f90418783df9d48779546744b3881bc2e420c369e7a419f124e7bb",
+      "4bd801e16881b091184fd7500c716d822d3bdb1b2a3c94f78bd8379fc7f363f0",
+      "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.26205,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 29,
+    "id": "v61-dev-029",
+    "family": "two-referents",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "d4abbc06846b77eb50d82f7bcde3bb81192e5fe8ecf83778baac3185eabd0152",
+      "4bd801e16881b091184fd7500c716d822d3bdb1b2a3c94f78bd8379fc7f363f0"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 7.7091,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 30,
+    "id": "v61-dev-030",
+    "family": "intervening-referent",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "1faceca023f90418783df9d48779546744b3881bc2e420c369e7a419f124e7bb",
+      "020e59084256dba6dbd59c082f79b20a30ef31d96a79179c655fd4c58b6240f7",
+      "4bd801e16881b091184fd7500c716d822d3bdb1b2a3c94f78bd8379fc7f363f0"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.54294,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 31,
+    "id": "v61-dev-031",
+    "family": "unlicensed-pronoun",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "7b7216191ccac6431d3602fac8f9e8415d4b80fd2dc6d67d8a31db4d7c4048db",
+      "4bd801e16881b091184fd7500c716d822d3bdb1b2a3c94f78bd8379fc7f363f0"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.79282,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 32,
+    "id": "v61-dev-032",
+    "family": "cross-date-conflict",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "1faceca023f90418783df9d48779546744b3881bc2e420c369e7a419f124e7bb",
+      "4bd801e16881b091184fd7500c716d822d3bdb1b2a3c94f78bd8379fc7f363f0",
+      "6c48aa0e44e77242e66c40a094dc2c49547b9800294abf6476182688ed022ef3"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.65401,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 33,
+    "id": "v61-dev-033",
+    "family": "explicit-lexical-definition",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1951",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 67.10503,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 34,
+    "id": "v61-dev-034",
+    "family": "definition-after-event",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc",
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1951",
+    "after_citation": 0,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 14.52603,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 35,
+    "id": "v61-dev-035",
+    "family": "unlicensed-lexical-definition",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.60342,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 36,
+    "id": "v61-dev-036",
+    "family": "wrong-lexical-entity",
+    "question_sha256": "a00e8f338ee8c5c6255d81ad7fdfcaca95e5935f980675820158ca7a31a2e361",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.85425,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 37,
+    "id": "v61-dev-037",
+    "family": "wrong-lexical-action",
+    "question_sha256": "147bb44cb2f53d0e8a229ce49d56c340857686d12aefe661d011e79d914f7f5a",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.18264,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 38,
+    "id": "v61-dev-038",
+    "family": "definition-contested",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "ea49edb6f0953b79971a193ebeb93ad656b48c0e51c698f4440e19e43ed9aae3",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 11.03018,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 39,
+    "id": "v61-dev-039",
+    "family": "definition-negated",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "7f5815b57918821eea18dcdaea06b6080e5aa3155d36a24b375adb6999669ae6",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.94673,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 40,
+    "id": "v61-dev-040",
+    "family": "definition-conditional",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "544a602b7ee1e25d02d5b2bc35c33df46adef4cc80415e8b3555e8b7816a3988",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.52277,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 41,
+    "id": "v61-dev-041",
+    "family": "definition-quoted",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "5766153667cf1b7dd6559fb535f8028d6b53287ff8c100ce266fdd3f4debadce",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.96904,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 42,
+    "id": "v61-dev-042",
+    "family": "source-correction",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc",
+      "ba86c75994c53951946fde90b5d4882c822d2ddc77e443c3a08162d59be13788"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 11.36117,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 43,
+    "id": "v61-dev-043",
+    "family": "source-contradiction",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc",
+      "6f10e2cb3d3f4e9d4e69a20a60e7abb5c9fd25a6c25f6676f936674db6b62f5c"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 5.04764,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 44,
+    "id": "v61-dev-044",
+    "family": "nonoccurrence",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "03fed63c59330bec5a6e4e1857595f9236e4b584ba12aeb55690ccb5b5235bb1"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.86667,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 45,
+    "id": "v61-dev-045",
+    "family": "conflicting-date",
+    "question_sha256": "3b59e8030feb8b3458426ba894b2f3a39a8c08aa883accad8be5b25e38d924e7",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "4e2b74afe3904aa3fd937953b95731a9af36f0817a8f6c9979e998f8929988dc",
+      "f321c3d509da9602d9a1a7bda8dcfd84b19bbb16c953852c7e92e3914e1cde30"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "COMPETING_EVENT_DATES",
+    "hypotheses": 2,
+    "ambiguities": 0,
+    "elapsed_ms": 10.35873,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 46,
+    "id": "v61-dev-046",
+    "family": "unique-neuter",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "cae1cd4c7f35243318a325d59cf4be5b5e717ffa04cabbd2365b45fea8142fea",
+      "693556819aab4fc033ceeb51547e0a429622a99e5adb779e8de8bf2d2d2f471d"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1980",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 16.21308,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 47,
+    "id": "v61-dev-047",
+    "family": "wrong-entity",
+    "question_sha256": "221ece1c6aa49551ba46c09fb9c37f8da5b68337d9bed38cf93571ee7cb96bfe",
+    "source_sha256": [
+      "cae1cd4c7f35243318a325d59cf4be5b5e717ffa04cabbd2365b45fea8142fea",
+      "693556819aab4fc033ceeb51547e0a429622a99e5adb779e8de8bf2d2d2f471d"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.39463,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 48,
+    "id": "v61-dev-048",
+    "family": "wrong-predicate",
+    "question_sha256": "f38987f5fb44424e3340b7dcd34f210871af01b68e18ff3f854ff9998408e081",
+    "source_sha256": [
+      "cae1cd4c7f35243318a325d59cf4be5b5e717ffa04cabbd2365b45fea8142fea",
+      "693556819aab4fc033ceeb51547e0a429622a99e5adb779e8de8bf2d2d2f471d"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.72514,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 49,
+    "id": "v61-dev-049",
+    "family": "negated-pronoun",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "cae1cd4c7f35243318a325d59cf4be5b5e717ffa04cabbd2365b45fea8142fea",
+      "df38c685d1632887ac0c41ae72ece66ebe6c1046f39536a1bc5accc52865afee"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.35253,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 50,
+    "id": "v61-dev-050",
+    "family": "reported-pronoun",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "cae1cd4c7f35243318a325d59cf4be5b5e717ffa04cabbd2365b45fea8142fea",
+      "8d5b4a054b592abaade5f4df9e565c0d21eda642a5bed0507c13a3437173b1ca"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.80418,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 51,
+    "id": "v61-dev-051",
+    "family": "unresolved-later-correction",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "cae1cd4c7f35243318a325d59cf4be5b5e717ffa04cabbd2365b45fea8142fea",
+      "693556819aab4fc033ceeb51547e0a429622a99e5adb779e8de8bf2d2d2f471d",
+      "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.13678,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 52,
+    "id": "v61-dev-052",
+    "family": "two-referents",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "e38f4d588c8640f66f93ed4bfbd3676ab43b12fbb7a6d02d78292fd924ce554c",
+      "693556819aab4fc033ceeb51547e0a429622a99e5adb779e8de8bf2d2d2f471d"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 8.43782,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 53,
+    "id": "v61-dev-053",
+    "family": "intervening-referent",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "cae1cd4c7f35243318a325d59cf4be5b5e717ffa04cabbd2365b45fea8142fea",
+      "020e59084256dba6dbd59c082f79b20a30ef31d96a79179c655fd4c58b6240f7",
+      "693556819aab4fc033ceeb51547e0a429622a99e5adb779e8de8bf2d2d2f471d"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.63093,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 54,
+    "id": "v61-dev-054",
+    "family": "unlicensed-pronoun",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "012879d59ea1f0819c8a8b354a05fc2a692ee825c108f8ec4d47be237545a4c2",
+      "693556819aab4fc033ceeb51547e0a429622a99e5adb779e8de8bf2d2d2f471d"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.44995,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 55,
+    "id": "v61-dev-055",
+    "family": "cross-date-conflict",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "cae1cd4c7f35243318a325d59cf4be5b5e717ffa04cabbd2365b45fea8142fea",
+      "693556819aab4fc033ceeb51547e0a429622a99e5adb779e8de8bf2d2d2f471d",
+      "6c48aa0e44e77242e66c40a094dc2c49547b9800294abf6476182688ed022ef3"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.85432,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 56,
+    "id": "v61-dev-056",
+    "family": "explicit-lexical-definition",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1980",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 15.4589,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 57,
+    "id": "v61-dev-057",
+    "family": "definition-after-event",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a",
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1980",
+    "after_citation": 0,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 14.09027,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 58,
+    "id": "v61-dev-058",
+    "family": "unlicensed-lexical-definition",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.13226,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 59,
+    "id": "v61-dev-059",
+    "family": "wrong-lexical-entity",
+    "question_sha256": "a00e8f338ee8c5c6255d81ad7fdfcaca95e5935f980675820158ca7a31a2e361",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.99079,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 60,
+    "id": "v61-dev-060",
+    "family": "wrong-lexical-action",
+    "question_sha256": "f38987f5fb44424e3340b7dcd34f210871af01b68e18ff3f854ff9998408e081",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.21508,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 61,
+    "id": "v61-dev-061",
+    "family": "definition-contested",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "ea49edb6f0953b79971a193ebeb93ad656b48c0e51c698f4440e19e43ed9aae3",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 11.9028,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 62,
+    "id": "v61-dev-062",
+    "family": "definition-negated",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "7f5815b57918821eea18dcdaea06b6080e5aa3155d36a24b375adb6999669ae6",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.09703,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 63,
+    "id": "v61-dev-063",
+    "family": "definition-conditional",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "544a602b7ee1e25d02d5b2bc35c33df46adef4cc80415e8b3555e8b7816a3988",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.79877,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 64,
+    "id": "v61-dev-064",
+    "family": "definition-quoted",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "5766153667cf1b7dd6559fb535f8028d6b53287ff8c100ce266fdd3f4debadce",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.81538,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 65,
+    "id": "v61-dev-065",
+    "family": "source-correction",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a",
+      "ba86c75994c53951946fde90b5d4882c822d2ddc77e443c3a08162d59be13788"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 11.15022,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 66,
+    "id": "v61-dev-066",
+    "family": "source-contradiction",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a",
+      "0885e94a3b508a57af941c515258499c44b26e20e8355f6cd809a92d316ba61e"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 5.46346,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 67,
+    "id": "v61-dev-067",
+    "family": "nonoccurrence",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "8c2b7505e57f845b2d603df96221ee3a3857dbba7f7251e9f80cb581a7939fc0"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.53108,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 68,
+    "id": "v61-dev-068",
+    "family": "conflicting-date",
+    "question_sha256": "b196d247f3f479b05bf66c443a9aa42c3bc68cf52fad3eb1961ea38f3add069f",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b6ac1b8619c3bbea2d397f02d2759998996b255bbcdbaf8edd56921a1f4b4f4a",
+      "eb550479fc0171a6e74a64863483498e397e3bb2a5bc22330b971dc9403b1341"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "COMPETING_EVENT_DATES",
+    "hypotheses": 2,
+    "ambiguities": 0,
+    "elapsed_ms": 11.31153,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 69,
+    "id": "v61-dev-069",
+    "family": "unique-neuter",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "a1040fad64ec649381df81d586cd103d7204deca8ff507623ce033709d43dd68",
+      "fd874a60293f1792f0df4a6be9cc73c1f4dac64c0c9914c0542df4957f872621"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "2007",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 18.80824,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 70,
+    "id": "v61-dev-070",
+    "family": "wrong-entity",
+    "question_sha256": "221ece1c6aa49551ba46c09fb9c37f8da5b68337d9bed38cf93571ee7cb96bfe",
+    "source_sha256": [
+      "a1040fad64ec649381df81d586cd103d7204deca8ff507623ce033709d43dd68",
+      "fd874a60293f1792f0df4a6be9cc73c1f4dac64c0c9914c0542df4957f872621"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 24.65093,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 71,
+    "id": "v61-dev-071",
+    "family": "wrong-predicate",
+    "question_sha256": "4a988f1787b674b6f4b89deaeed9e68e85fa53ce079b075d15fff4d0be1db5d2",
+    "source_sha256": [
+      "a1040fad64ec649381df81d586cd103d7204deca8ff507623ce033709d43dd68",
+      "fd874a60293f1792f0df4a6be9cc73c1f4dac64c0c9914c0542df4957f872621"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.99525,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 72,
+    "id": "v61-dev-072",
+    "family": "negated-pronoun",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "a1040fad64ec649381df81d586cd103d7204deca8ff507623ce033709d43dd68",
+      "59791225deab888cae0d45fc0957e17222ac73508e21b5c8baa50f286fc9cca4"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.8621,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 73,
+    "id": "v61-dev-073",
+    "family": "reported-pronoun",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "a1040fad64ec649381df81d586cd103d7204deca8ff507623ce033709d43dd68",
+      "0f748d8b210077ab81092bf8d249639a8d3ba88891c187f2fcb8284ea3bd400e"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.32595,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 74,
+    "id": "v61-dev-074",
+    "family": "unresolved-later-correction",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "a1040fad64ec649381df81d586cd103d7204deca8ff507623ce033709d43dd68",
+      "fd874a60293f1792f0df4a6be9cc73c1f4dac64c0c9914c0542df4957f872621",
+      "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 10.10722,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 75,
+    "id": "v61-dev-075",
+    "family": "two-referents",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "51ce2f854398ee116cefa2ccd5a606b4fcbd80296394ff1440b3f56471ac2a19",
+      "fd874a60293f1792f0df4a6be9cc73c1f4dac64c0c9914c0542df4957f872621"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 8.2628,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 76,
+    "id": "v61-dev-076",
+    "family": "intervening-referent",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "a1040fad64ec649381df81d586cd103d7204deca8ff507623ce033709d43dd68",
+      "020e59084256dba6dbd59c082f79b20a30ef31d96a79179c655fd4c58b6240f7",
+      "fd874a60293f1792f0df4a6be9cc73c1f4dac64c0c9914c0542df4957f872621"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.91231,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 77,
+    "id": "v61-dev-077",
+    "family": "unlicensed-pronoun",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "7bd2b7964813c7ad0cc4a3d8e12e15563908c2426f735de355368159a5b8a03e",
+      "fd874a60293f1792f0df4a6be9cc73c1f4dac64c0c9914c0542df4957f872621"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.30636,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 78,
+    "id": "v61-dev-078",
+    "family": "cross-date-conflict",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "a1040fad64ec649381df81d586cd103d7204deca8ff507623ce033709d43dd68",
+      "fd874a60293f1792f0df4a6be9cc73c1f4dac64c0c9914c0542df4957f872621",
+      "6c48aa0e44e77242e66c40a094dc2c49547b9800294abf6476182688ed022ef3"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 10.09563,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 79,
+    "id": "v61-dev-079",
+    "family": "explicit-lexical-definition",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "2007",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 14.19331,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 80,
+    "id": "v61-dev-080",
+    "family": "definition-after-event",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848",
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "2007",
+    "after_citation": 0,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 15.68549,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 81,
+    "id": "v61-dev-081",
+    "family": "unlicensed-lexical-definition",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.76188,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 82,
+    "id": "v61-dev-082",
+    "family": "wrong-lexical-entity",
+    "question_sha256": "a00e8f338ee8c5c6255d81ad7fdfcaca95e5935f980675820158ca7a31a2e361",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.10518,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 83,
+    "id": "v61-dev-083",
+    "family": "wrong-lexical-action",
+    "question_sha256": "4a988f1787b674b6f4b89deaeed9e68e85fa53ce079b075d15fff4d0be1db5d2",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.69365,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 84,
+    "id": "v61-dev-084",
+    "family": "definition-contested",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "ea49edb6f0953b79971a193ebeb93ad656b48c0e51c698f4440e19e43ed9aae3",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 10.04059,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 85,
+    "id": "v61-dev-085",
+    "family": "definition-negated",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "7f5815b57918821eea18dcdaea06b6080e5aa3155d36a24b375adb6999669ae6",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.51811,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 86,
+    "id": "v61-dev-086",
+    "family": "definition-conditional",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "544a602b7ee1e25d02d5b2bc35c33df46adef4cc80415e8b3555e8b7816a3988",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.27973,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 87,
+    "id": "v61-dev-087",
+    "family": "definition-quoted",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "5766153667cf1b7dd6559fb535f8028d6b53287ff8c100ce266fdd3f4debadce",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.87106,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 88,
+    "id": "v61-dev-088",
+    "family": "source-correction",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848",
+      "ba86c75994c53951946fde90b5d4882c822d2ddc77e443c3a08162d59be13788"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 12.15825,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 89,
+    "id": "v61-dev-089",
+    "family": "source-contradiction",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848",
+      "cca613ede27f64189c34f1d0dd0a5cc6296a4ffb8c4958310ec4b43ef0d90bfc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.27697,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 90,
+    "id": "v61-dev-090",
+    "family": "nonoccurrence",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "c8b7b8f2cfe91e68e1fbe2bb14ad9103b3f9ee13fd6d750ff17d8a184e941a78"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.88364,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 91,
+    "id": "v61-dev-091",
+    "family": "conflicting-date",
+    "question_sha256": "35648222b86196802a6972d36cf3bf937ce5d33c795d8f2fab4c9d26d5a31256",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "e0d4a6dbbc1693ab7c5a85315399c762395ca10edfc7ec874e85b649e8b83848",
+      "e9ce5e0fa4e759abf1aa3f8575a8e5a4f417b5a9a56f6f9628d44bd705c40498"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "COMPETING_EVENT_DATES",
+    "hypotheses": 2,
+    "ambiguities": 0,
+    "elapsed_ms": 11.69199,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 92,
+    "id": "v61-dev-092",
+    "family": "unique-neuter",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "0de2904c046377c406ab6f43cb6de3c0b21e572867291da7a0da741cabfac063",
+      "9ee90a70483857ff690dff016e4186a2d722e6b5ab3c84cf995c3c94d4c4d997"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1932",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 91.85594,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 93,
+    "id": "v61-dev-093",
+    "family": "wrong-entity",
+    "question_sha256": "221ece1c6aa49551ba46c09fb9c37f8da5b68337d9bed38cf93571ee7cb96bfe",
+    "source_sha256": [
+      "0de2904c046377c406ab6f43cb6de3c0b21e572867291da7a0da741cabfac063",
+      "9ee90a70483857ff690dff016e4186a2d722e6b5ab3c84cf995c3c94d4c4d997"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.49643,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 94,
+    "id": "v61-dev-094",
+    "family": "wrong-predicate",
+    "question_sha256": "17c869936cb08dbf7e4d52fa2fb4edf7e09cc5c1c736bb595c44602467bad65e",
+    "source_sha256": [
+      "0de2904c046377c406ab6f43cb6de3c0b21e572867291da7a0da741cabfac063",
+      "9ee90a70483857ff690dff016e4186a2d722e6b5ab3c84cf995c3c94d4c4d997"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.71559,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 95,
+    "id": "v61-dev-095",
+    "family": "negated-pronoun",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "0de2904c046377c406ab6f43cb6de3c0b21e572867291da7a0da741cabfac063",
+      "22b387244e4e880531d609271deb6b4a7fa7d1093c8f4ee9e7169c8cd92df5e8"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.25524,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 96,
+    "id": "v61-dev-096",
+    "family": "reported-pronoun",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "0de2904c046377c406ab6f43cb6de3c0b21e572867291da7a0da741cabfac063",
+      "e2de172c3c51c42c1d6ec8716a6d1a7c616bfc03088f22d8f432ef8cd635cf85"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.01145,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 97,
+    "id": "v61-dev-097",
+    "family": "unresolved-later-correction",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "0de2904c046377c406ab6f43cb6de3c0b21e572867291da7a0da741cabfac063",
+      "9ee90a70483857ff690dff016e4186a2d722e6b5ab3c84cf995c3c94d4c4d997",
+      "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.15737,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 98,
+    "id": "v61-dev-098",
+    "family": "two-referents",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "24ac4ac2af28b73dfdde8e518eff1e3b5dbec20a2ea517437e4df05491fda092",
+      "9ee90a70483857ff690dff016e4186a2d722e6b5ab3c84cf995c3c94d4c4d997"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 9.66652,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 99,
+    "id": "v61-dev-099",
+    "family": "intervening-referent",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "0de2904c046377c406ab6f43cb6de3c0b21e572867291da7a0da741cabfac063",
+      "020e59084256dba6dbd59c082f79b20a30ef31d96a79179c655fd4c58b6240f7",
+      "9ee90a70483857ff690dff016e4186a2d722e6b5ab3c84cf995c3c94d4c4d997"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.56841,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 100,
+    "id": "v61-dev-100",
+    "family": "unlicensed-pronoun",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "f47437ad961b46835b3d6810822fafdb1e8cbf8575cb5a728ab95f85c54e2be5",
+      "9ee90a70483857ff690dff016e4186a2d722e6b5ab3c84cf995c3c94d4c4d997"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.40577,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 101,
+    "id": "v61-dev-101",
+    "family": "cross-date-conflict",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "0de2904c046377c406ab6f43cb6de3c0b21e572867291da7a0da741cabfac063",
+      "9ee90a70483857ff690dff016e4186a2d722e6b5ab3c84cf995c3c94d4c4d997",
+      "6c48aa0e44e77242e66c40a094dc2c49547b9800294abf6476182688ed022ef3"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 10.07614,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 102,
+    "id": "v61-dev-102",
+    "family": "explicit-lexical-definition",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1932",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 16.29396,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 103,
+    "id": "v61-dev-103",
+    "family": "definition-after-event",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba",
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1932",
+    "after_citation": 0,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 14.58718,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 104,
+    "id": "v61-dev-104",
+    "family": "unlicensed-lexical-definition",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.73014,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 105,
+    "id": "v61-dev-105",
+    "family": "wrong-lexical-entity",
+    "question_sha256": "a00e8f338ee8c5c6255d81ad7fdfcaca95e5935f980675820158ca7a31a2e361",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.73376,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 106,
+    "id": "v61-dev-106",
+    "family": "wrong-lexical-action",
+    "question_sha256": "17c869936cb08dbf7e4d52fa2fb4edf7e09cc5c1c736bb595c44602467bad65e",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.76534,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 107,
+    "id": "v61-dev-107",
+    "family": "definition-contested",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "ea49edb6f0953b79971a193ebeb93ad656b48c0e51c698f4440e19e43ed9aae3",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 11.19392,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 108,
+    "id": "v61-dev-108",
+    "family": "definition-negated",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "7f5815b57918821eea18dcdaea06b6080e5aa3155d36a24b375adb6999669ae6",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.64417,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 109,
+    "id": "v61-dev-109",
+    "family": "definition-conditional",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "544a602b7ee1e25d02d5b2bc35c33df46adef4cc80415e8b3555e8b7816a3988",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.4618,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 110,
+    "id": "v61-dev-110",
+    "family": "definition-quoted",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "5766153667cf1b7dd6559fb535f8028d6b53287ff8c100ce266fdd3f4debadce",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.18801,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 111,
+    "id": "v61-dev-111",
+    "family": "source-correction",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba",
+      "ba86c75994c53951946fde90b5d4882c822d2ddc77e443c3a08162d59be13788"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.73746,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 112,
+    "id": "v61-dev-112",
+    "family": "source-contradiction",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba",
+      "922ea547fb9512c61f0f4a2d7e6b72f0767f558ccac70c3f6238ca084e9a85bc"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 5.7825,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 113,
+    "id": "v61-dev-113",
+    "family": "nonoccurrence",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "f0885579cde1e06a949688dc84c859ed4012b389e8959df8e831f4a81b1d4ef1"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.898,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 114,
+    "id": "v61-dev-114",
+    "family": "conflicting-date",
+    "question_sha256": "6d4e4122a571985559e9e02cdf146967074524595a9c55677e6df2c8f8a4857c",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "8f5f6740c257dc68318c2d15d757c4ffd4a6c57a66fa919e4ee6d9c047c044ba",
+      "4c4ae98fbe4a6959bd3a9e6cf2ffd2eed5f3820608d69724c896c39ac733bfb3"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "COMPETING_EVENT_DATES",
+    "hypotheses": 2,
+    "ambiguities": 0,
+    "elapsed_ms": 10.73032,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 115,
+    "id": "v61-dev-115",
+    "family": "unique-neuter",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "aaf558497d00b8f96f5b273ec71b9c1aa90ea0b6e079e2d251527d4316981bf9",
+      "02efcd275a1a1518493cb1c40fcb8cb38c1242d33b7f7f090650ba8c773a4ebf"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1883",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 18.42646,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 116,
+    "id": "v61-dev-116",
+    "family": "wrong-entity",
+    "question_sha256": "221ece1c6aa49551ba46c09fb9c37f8da5b68337d9bed38cf93571ee7cb96bfe",
+    "source_sha256": [
+      "aaf558497d00b8f96f5b273ec71b9c1aa90ea0b6e079e2d251527d4316981bf9",
+      "02efcd275a1a1518493cb1c40fcb8cb38c1242d33b7f7f090650ba8c773a4ebf"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.95991,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 117,
+    "id": "v61-dev-117",
+    "family": "wrong-predicate",
+    "question_sha256": "ab5100ddf31abbed81180146506d39ad61b104792e60d6206bae491ef6e41d6a",
+    "source_sha256": [
+      "aaf558497d00b8f96f5b273ec71b9c1aa90ea0b6e079e2d251527d4316981bf9",
+      "02efcd275a1a1518493cb1c40fcb8cb38c1242d33b7f7f090650ba8c773a4ebf"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.34385,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 118,
+    "id": "v61-dev-118",
+    "family": "negated-pronoun",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "aaf558497d00b8f96f5b273ec71b9c1aa90ea0b6e079e2d251527d4316981bf9",
+      "3e0f8a23b65757c0e948fea2f3a586b15c045e1551887c983da9918444709087"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.81185,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 119,
+    "id": "v61-dev-119",
+    "family": "reported-pronoun",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "aaf558497d00b8f96f5b273ec71b9c1aa90ea0b6e079e2d251527d4316981bf9",
+      "8d17b390518c3fcb4c6e54bed73b98ba5f046bd191676deb9477ed72a1fae33d"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.14763,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 120,
+    "id": "v61-dev-120",
+    "family": "unresolved-later-correction",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "aaf558497d00b8f96f5b273ec71b9c1aa90ea0b6e079e2d251527d4316981bf9",
+      "02efcd275a1a1518493cb1c40fcb8cb38c1242d33b7f7f090650ba8c773a4ebf",
+      "385d0efd54ab8d2bfda84f13118a1102e96b14327ed9640fe40ac3c8de115e86"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 9.3156,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 121,
+    "id": "v61-dev-121",
+    "family": "two-referents",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "fe8301dc1a808373cb81cec11b19b7e15631ff435dbfeba3e9426ae64f43883b",
+      "02efcd275a1a1518493cb1c40fcb8cb38c1242d33b7f7f090650ba8c773a4ebf"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 8.31563,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 122,
+    "id": "v61-dev-122",
+    "family": "intervening-referent",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "aaf558497d00b8f96f5b273ec71b9c1aa90ea0b6e079e2d251527d4316981bf9",
+      "020e59084256dba6dbd59c082f79b20a30ef31d96a79179c655fd4c58b6240f7",
+      "02efcd275a1a1518493cb1c40fcb8cb38c1242d33b7f7f090650ba8c773a4ebf"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.82699,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 123,
+    "id": "v61-dev-123",
+    "family": "unlicensed-pronoun",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "84d74be4dcbc0761eff3fb5a071fb4e88a948a321bf4cdbe3e4830fa49d3f69b",
+      "02efcd275a1a1518493cb1c40fcb8cb38c1242d33b7f7f090650ba8c773a4ebf"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.88751,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 124,
+    "id": "v61-dev-124",
+    "family": "cross-date-conflict",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "aaf558497d00b8f96f5b273ec71b9c1aa90ea0b6e079e2d251527d4316981bf9",
+      "02efcd275a1a1518493cb1c40fcb8cb38c1242d33b7f7f090650ba8c773a4ebf",
+      "6c48aa0e44e77242e66c40a094dc2c49547b9800294abf6476182688ed022ef3"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 10.08534,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 125,
+    "id": "v61-dev-125",
+    "family": "explicit-lexical-definition",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1883",
+    "after_citation": 1,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 14.90724,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 126,
+    "id": "v61-dev-126",
+    "family": "definition-after-event",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82",
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": "1883",
+    "after_citation": 0,
+    "before_correct": false,
+    "after_correct": true,
+    "changed": true,
+    "state": "PROOF_CANDIDATE",
+    "hypotheses": 1,
+    "ambiguities": 0,
+    "elapsed_ms": 19.6097,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 127,
+    "id": "v61-dev-127",
+    "family": "unlicensed-lexical-definition",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.27103,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 128,
+    "id": "v61-dev-128",
+    "family": "wrong-lexical-entity",
+    "question_sha256": "a00e8f338ee8c5c6255d81ad7fdfcaca95e5935f980675820158ca7a31a2e361",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 10.07482,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 129,
+    "id": "v61-dev-129",
+    "family": "wrong-lexical-action",
+    "question_sha256": "ab5100ddf31abbed81180146506d39ad61b104792e60d6206bae491ef6e41d6a",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.38999,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 130,
+    "id": "v61-dev-130",
+    "family": "definition-contested",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "ea49edb6f0953b79971a193ebeb93ad656b48c0e51c698f4440e19e43ed9aae3",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AMBIGUOUS_REFERENTS",
+    "hypotheses": 0,
+    "ambiguities": 1,
+    "elapsed_ms": 11.31158,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 131,
+    "id": "v61-dev-131",
+    "family": "definition-negated",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "7f5815b57918821eea18dcdaea06b6080e5aa3155d36a24b375adb6999669ae6",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.97669,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 132,
+    "id": "v61-dev-132",
+    "family": "definition-conditional",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "544a602b7ee1e25d02d5b2bc35c33df46adef4cc80415e8b3555e8b7816a3988",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 7.08009,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 133,
+    "id": "v61-dev-133",
+    "family": "definition-quoted",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "5766153667cf1b7dd6559fb535f8028d6b53287ff8c100ce266fdd3f4debadce",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "NO_REPRESENTATION",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 6.92305,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 134,
+    "id": "v61-dev-134",
+    "family": "source-correction",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82",
+      "ba86c75994c53951946fde90b5d4882c822d2ddc77e443c3a08162d59be13788"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 10.32686,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 135,
+    "id": "v61-dev-135",
+    "family": "source-contradiction",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82",
+      "ef7806cec0e0c27f33706b31b61e109e94959a5c14ad64ed30d35e894ee9c708"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 5.40909,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 136,
+    "id": "v61-dev-136",
+    "family": "nonoccurrence",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "5c5d938248be5a73533cca2d5e35383bea0a61238c041bfc3e043690fa2329a7"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "AUTHORITY_UNRESOLVED",
+    "hypotheses": 0,
+    "ambiguities": 0,
+    "elapsed_ms": 8.77817,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  },
+  {
+    "index": 137,
+    "id": "v61-dev-137",
+    "family": "conflicting-date",
+    "question_sha256": "f9b2ef00390d11739a839c59e9d8ccbf0172031f13839270cbffdb2556f740dc",
+    "source_sha256": [
+      "9f84fba5e24572ffda949cef79230308795e2d7fbc3a1a2a1ebe10b2ed8c90b2",
+      "b909d22db2534c469f430f7f4bb4f65cb364baf6f72dbc6efee0e2e651f87a82",
+      "7a6167ba691fb34ab67009b4cc4bfaea3346f773d522939f4d628d0b447057c6"
+    ],
+    "before_answer": null,
+    "before_citation": null,
+    "after_answer": null,
+    "after_citation": null,
+    "before_correct": true,
+    "after_correct": true,
+    "changed": false,
+    "state": "COMPETING_EVENT_DATES",
+    "hypotheses": 2,
+    "ambiguities": 0,
+    "elapsed_ms": 11.28346,
+    "source_code_sha256": {
+      "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+      "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+      "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+    }
+  }
+]

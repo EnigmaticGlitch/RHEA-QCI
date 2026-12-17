@@ -1,0 +1,9 @@
+{
+  "source": "full SQuAD1.1 dev (e9a3f913ad1468ebe105b891334ca7b0bc0e2510), CC BY-SA 4.0",
+  "selection": "ranked source-only multi-year conjunction records; seven retained records with multiple explicit event/date statements (two of nine originally annotated sources excluded after recovered negative passage overlap, before challenge scoring), including subordinate and guarded contexts; investigator authored questions and same-source role/negative premises after engine freeze but before any challenge scoring; not human external labels or preregistered release gate",
+  "source_candidates_sha256": "363b76aee9e1cfff0e3f577d25d99488f7c1e56d33e714687e307187e08a4782",
+  "cases_sha256": "082a496eb542ed416b3f72e026ab8d7de98353d800697c278372be9ae0df4cec",
+  "answerable": 15,
+  "unanswerable": 7,
+  "sources": 7
+}

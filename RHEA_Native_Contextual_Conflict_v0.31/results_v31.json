@@ -1,0 +1,1625 @@
+{
+  "checks": [
+    {
+      "name": "R1 A 0 scheduled",
+      "passed": true
+    },
+    {
+      "name": "R1 A 1 scheduled",
+      "passed": true
+    },
+    {
+      "name": "R1 A 2 scheduled",
+      "passed": true
+    },
+    {
+      "name": "R1 A 3 scheduled",
+      "passed": true
+    },
+    {
+      "name": "R1 advances despite scheduled conflict",
+      "passed": true
+    },
+    {
+      "name": "R1 only conflicted causal lane waits",
+      "passed": true
+    },
+    {
+      "name": "R1 retains pending observation and dependent correction",
+      "passed": true
+    },
+    {
+      "name": "R1 conflict does not admit competing root",
+      "passed": true
+    },
+    {
+      "name": "R1 ancestor held without deleting prior support",
+      "passed": true
+    },
+    {
+      "name": "R1 direct release refused",
+      "passed": true
+    },
+    {
+      "name": "R1 direct calculation refused",
+      "passed": true
+    },
+    {
+      "name": "R1 direct propagation refused",
+      "passed": true
+    },
+    {
+      "name": "R1 independent branch still calculates and exports",
+      "passed": true
+    },
+    {
+      "name": "R1 no automatic reattempt or oscillation",
+      "passed": true
+    },
+    {
+      "name": "R2 A 0 scheduled",
+      "passed": true
+    },
+    {
+      "name": "R2 A 1 scheduled",
+      "passed": true
+    },
+    {
+      "name": "R2 A 2 scheduled",
+      "passed": true
+    },
+    {
+      "name": "R2 A 3 scheduled",
+      "passed": true
+    },
+    {
+      "name": "R2 advances despite scheduled conflict",
+      "passed": true
+    },
+    {
+      "name": "R2 only conflicted causal lane waits",
+      "passed": true
+    },
+    {
+      "name": "R2 retains pending observation and dependent correction",
+      "passed": true
+    },
+    {
+      "name": "R2 conflict does not admit competing root",
+      "passed": true
+    },
+    {
+      "name": "R2 ancestor held without deleting prior support",
+      "passed": true
+    },
+    {
+      "name": "R2 direct release refused",
+      "passed": true
+    },
+    {
+      "name": "R2 direct calculation refused",
+      "passed": true
+    },
+    {
+      "name": "R2 direct propagation refused",
+      "passed": true
+    },
+    {
+      "name": "R2 independent branch still calculates and exports",
+      "passed": true
+    },
+    {
+      "name": "R2 no automatic reattempt or oscillation",
+      "passed": true
+    },
+    {
+      "name": "R1 cancel_suffix rejected",
+      "passed": true
+    },
+    {
+      "name": "R1 cancel_suffix rejected",
+      "passed": true
+    },
+    {
+      "name": "R1 retry rejected",
+      "passed": true
+    },
+    {
+      "name": "actual abrupt before_commit",
+      "passed": true
+    },
+    {
+      "name": "precommit cancellation crash keeps exact quarantine",
+      "passed": true
+    },
+    {
+      "name": "R1 cancel_suffix cancel_suffix",
+      "passed": true
+    },
+    {
+      "name": "cancellation retains history but removes pending causal suffix",
+      "passed": true
+    },
+    {
+      "name": "no automatic release or trust elevation",
+      "passed": true
+    },
+    {
+      "name": "post-resolution calculation requires explicit release",
+      "passed": true
+    },
+    {
+      "name": "release alone cannot authorize export",
+      "passed": true
+    },
+    {
+      "name": "canceled claims never become active",
+      "passed": true
+    },
+    {
+      "name": "R1 cancel_suffix rejected",
+      "passed": true
+    },
+    {
+      "name": "R1 B 0 duplicate",
+      "passed": true
+    },
+    {
+      "name": "R1 A 4 rejected",
+      "passed": true
+    },
+    {
+      "name": "R1 A 4 scheduled",
+      "passed": true
+    },
+    {
+      "name": "fresh source-authorized replacement progresses",
+      "passed": true
+    },
+    {
+      "name": "explicit revalidation restores normal propagation",
+      "passed": true
+    },
+    {
+      "name": "R2 A 4 scheduled",
+      "passed": true
+    },
+    {
+      "name": "incumbent withdrawal progresses while conflicting source stays blocked",
+      "passed": true
+    },
+    {
+      "name": "no automatic takeover after incumbent withdrawal",
+      "passed": true
+    },
+    {
+      "name": "actual abrupt after_commit",
+      "passed": true
+    },
+    {
+      "name": "postcommit retry restores observation and causal correction once",
+      "passed": true
+    },
+    {
+      "name": "resolved retry preserves original conflict audit",
+      "passed": true
+    },
+    {
+      "name": "R2 retry rejected",
+      "passed": true
+    },
+    {
+      "name": "historical evidence view stays as known before retry",
+      "passed": true
+    },
+    {
+      "name": "R1 A 5 quarantined",
+      "passed": true
+    },
+    {
+      "name": "R1 A 6 quarantined",
+      "passed": true
+    },
+    {
+      "name": "immediate competing claims quarantine independently",
+      "passed": true
+    },
+    {
+      "name": "R1 cancel_suffix cancel_suffix",
+      "passed": true
+    },
+    {
+      "name": "resolving one lane cannot release another",
+      "passed": true
+    },
+    {
+      "name": "multiple conflict history retained",
+      "passed": true
+    },
+    {
+      "name": "affected calculation still blocked",
+      "passed": true
+    },
+    {
+      "name": "R1 cancel_suffix cancel_suffix",
+      "passed": true
+    },
+    {
+      "name": "all conflict resolutions preserve held state",
+      "passed": true
+    }
+  ],
+  "authenticated_receipts": 62,
+  "worker_calls": 50,
+  "quarantine": {
+    "R1": {
+      "result": "advanced",
+      "horizon": 29,
+      "step": 7,
+      "source": {
+        "a": 1,
+        "b": 2,
+        "c": 1
+      },
+      "applied": {
+        "a": 1,
+        "b": 0,
+        "c": 1
+      },
+      "history": [
+        {
+          "source": "a",
+          "event": {
+            "dependency": "shared",
+            "event_time": 10,
+            "op": "observe",
+            "original": "a0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.3
+          },
+          "received": 1,
+          "received_horizon": 0
+        },
+        {
+          "source": "b",
+          "event": {
+            "dependency": "shared",
+            "event_time": 20,
+            "op": "observe",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 20,
+            "value": 0.9
+          },
+          "received": 3,
+          "received_horizon": 10
+        },
+        {
+          "source": "b",
+          "event": {
+            "dependency": "shared",
+            "event_time": 21,
+            "op": "correct",
+            "original": "b0",
+            "quantity": "q",
+            "replacement": "b1",
+            "sequence": 1,
+            "sigma": 0.05,
+            "valid_from": 21,
+            "value": 0.8
+          },
+          "received": 4,
+          "received_horizon": 10
+        },
+        {
+          "source": "c",
+          "event": {
+            "dependency": "independent",
+            "event_time": 20,
+            "op": "observe",
+            "original": "c0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 20,
+            "value": 0.5
+          },
+          "received": 5,
+          "received_horizon": 10
+        }
+      ],
+      "apply_log": [
+        {
+          "source": "a",
+          "sequence": 0,
+          "horizon": 10,
+          "step": 2,
+          "status": "applied"
+        },
+        {
+          "source": "c",
+          "sequence": 0,
+          "horizon": 25,
+          "step": 6,
+          "status": "applied"
+        }
+      ],
+      "pending": {
+        "a": [],
+        "b": [
+          {
+            "dependency": "shared",
+            "event_time": 20,
+            "op": "observe",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 20,
+            "value": 0.9
+          },
+          {
+            "dependency": "shared",
+            "event_time": 21,
+            "op": "correct",
+            "original": "b0",
+            "quantity": "q",
+            "replacement": "b1",
+            "sequence": 1,
+            "sigma": 0.05,
+            "valid_from": 21,
+            "value": 0.8
+          }
+        ],
+        "c": []
+      },
+      "blocked": {
+        "b": {
+          "source": "b",
+          "sequence": 0,
+          "digest": "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+          "dependency": "shared",
+          "incumbents": [
+            "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+          ],
+          "step": 6,
+          "horizon": 25
+        }
+      },
+      "controls": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "conflict_log": [
+        {
+          "source": "b",
+          "sequence": 0,
+          "digest": "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+          "dependency": "shared",
+          "incumbents": [
+            "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+          ],
+          "step": 6,
+          "horizon": 25
+        }
+      ],
+      "control_log": [],
+      "view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "shared",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+          "source": "c",
+          "quantity": "q",
+          "dependency": "independent",
+          "value": 0.5,
+          "sigma": 0.05
+        }
+      },
+      "old_view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "shared",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+          "source": "c",
+          "quantity": "q",
+          "dependency": "independent",
+          "value": 0.5,
+          "sigma": 0.05
+        }
+      },
+      "affected": [
+        "local",
+        "parent"
+      ],
+      "registry": [
+        "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4",
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+        "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418"
+      ],
+      "roots": [
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+        "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418"
+      ],
+      "parent": [
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+      ],
+      "other_parent": [
+        "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4"
+      ],
+      "native": {
+        "psi": 0.46325,
+        "phi": 0.295375,
+        "delta": 0.33575,
+        "trust": 0.87,
+        "entropy": 0.33575,
+        "mu": 0.36666666666666664,
+        "sigma": 0.028867513459481284,
+        "pmr": 0.7730179858333333,
+        "pmr_count": 3,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "unrelated": {
+        "psi": 0.17,
+        "phi": 0.085,
+        "delta": 0.17,
+        "trust": 0.87,
+        "entropy": 0.17,
+        "mu": 0.25,
+        "sigma": 0.035355339059327376,
+        "pmr": 0.346884,
+        "pmr_count": 2,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "held": [
+        "local",
+        "other_parent",
+        "parent",
+        "unrelated"
+      ],
+      "archives": 0
+    },
+    "R2": {
+      "result": "advanced",
+      "horizon": 29,
+      "step": 7,
+      "source": {
+        "a": 1,
+        "b": 2,
+        "c": 1
+      },
+      "applied": {
+        "a": 1,
+        "b": 0,
+        "c": 1
+      },
+      "history": [
+        {
+          "source": "a",
+          "event": {
+            "dependency": "shared",
+            "event_time": 10,
+            "op": "observe",
+            "original": "a0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 10,
+            "value": 0.3
+          },
+          "received": 1,
+          "received_horizon": 0
+        },
+        {
+          "source": "b",
+          "event": {
+            "dependency": "shared",
+            "event_time": 20,
+            "op": "observe",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 20,
+            "value": 0.9
+          },
+          "received": 3,
+          "received_horizon": 10
+        },
+        {
+          "source": "b",
+          "event": {
+            "dependency": "shared",
+            "event_time": 21,
+            "op": "correct",
+            "original": "b0",
+            "quantity": "q",
+            "replacement": "b1",
+            "sequence": 1,
+            "sigma": 0.05,
+            "valid_from": 21,
+            "value": 0.8
+          },
+          "received": 4,
+          "received_horizon": 10
+        },
+        {
+          "source": "c",
+          "event": {
+            "dependency": "independent",
+            "event_time": 20,
+            "op": "observe",
+            "original": "c0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 20,
+            "value": 0.5
+          },
+          "received": 5,
+          "received_horizon": 10
+        }
+      ],
+      "apply_log": [
+        {
+          "source": "a",
+          "sequence": 0,
+          "horizon": 10,
+          "step": 2,
+          "status": "applied"
+        },
+        {
+          "source": "c",
+          "sequence": 0,
+          "horizon": 25,
+          "step": 6,
+          "status": "applied"
+        }
+      ],
+      "pending": {
+        "a": [],
+        "b": [
+          {
+            "dependency": "shared",
+            "event_time": 20,
+            "op": "observe",
+            "original": "b0",
+            "quantity": "q",
+            "sequence": 0,
+            "sigma": 0.05,
+            "valid_from": 20,
+            "value": 0.9
+          },
+          {
+            "dependency": "shared",
+            "event_time": 21,
+            "op": "correct",
+            "original": "b0",
+            "quantity": "q",
+            "replacement": "b1",
+            "sequence": 1,
+            "sigma": 0.05,
+            "valid_from": 21,
+            "value": 0.8
+          }
+        ],
+        "c": []
+      },
+      "blocked": {
+        "b": {
+          "source": "b",
+          "sequence": 0,
+          "digest": "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+          "dependency": "shared",
+          "incumbents": [
+            "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+          ],
+          "step": 6,
+          "horizon": 25
+        }
+      },
+      "controls": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "conflict_log": [
+        {
+          "source": "b",
+          "sequence": 0,
+          "digest": "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+          "dependency": "shared",
+          "incumbents": [
+            "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+          ],
+          "step": 6,
+          "horizon": 25
+        }
+      ],
+      "control_log": [],
+      "view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "shared",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+          "source": "c",
+          "quantity": "q",
+          "dependency": "independent",
+          "value": 0.5,
+          "sigma": 0.05
+        }
+      },
+      "old_view": {
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+          "source": "a",
+          "quantity": "q",
+          "dependency": "shared",
+          "value": 0.3,
+          "sigma": 0.05
+        },
+        "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+          "source": "c",
+          "quantity": "q",
+          "dependency": "independent",
+          "value": 0.5,
+          "sigma": 0.05
+        }
+      },
+      "affected": [
+        "local",
+        "parent"
+      ],
+      "registry": [
+        "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4",
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+        "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418"
+      ],
+      "roots": [
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+        "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418"
+      ],
+      "parent": [
+        "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+      ],
+      "other_parent": [
+        "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4"
+      ],
+      "native": {
+        "psi": 0.46325,
+        "phi": 0.295375,
+        "delta": 0.33575,
+        "trust": 0.87,
+        "entropy": 0.33575,
+        "mu": 0.36666666666666664,
+        "sigma": 0.028867513459481284,
+        "pmr": 0.7730179858333333,
+        "pmr_count": 3,
+        "evidence_count": 2,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "unrelated": {
+        "psi": 0.17,
+        "phi": 0.085,
+        "delta": 0.17,
+        "trust": 0.87,
+        "entropy": 0.17,
+        "mu": 0.25,
+        "sigma": 0.035355339059327376,
+        "pmr": 0.346884,
+        "pmr_count": 2,
+        "evidence_count": 1,
+        "mode": "open",
+        "seal": "unsealed"
+      },
+      "held": [
+        "local",
+        "other_parent",
+        "parent",
+        "unrelated"
+      ],
+      "archives": 0
+    }
+  },
+  "cancel_repair": {
+    "result": "propagated",
+    "horizon": 30,
+    "step": 11,
+    "source": {
+      "a": 1,
+      "b": 3,
+      "c": 1
+    },
+    "applied": {
+      "a": 1,
+      "b": 3,
+      "c": 1
+    },
+    "history": [
+      {
+        "source": "a",
+        "event": {
+          "dependency": "shared",
+          "event_time": 10,
+          "op": "observe",
+          "original": "a0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 10,
+          "value": 0.3
+        },
+        "received": 1,
+        "received_horizon": 0
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "shared",
+          "event_time": 20,
+          "op": "observe",
+          "original": "b0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 20,
+          "value": 0.9
+        },
+        "received": 3,
+        "received_horizon": 10
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "shared",
+          "event_time": 21,
+          "op": "correct",
+          "original": "b0",
+          "quantity": "q",
+          "replacement": "b1",
+          "sequence": 1,
+          "sigma": 0.05,
+          "valid_from": 21,
+          "value": 0.8
+        },
+        "received": 4,
+        "received_horizon": 10
+      },
+      {
+        "source": "c",
+        "event": {
+          "dependency": "independent",
+          "event_time": 20,
+          "op": "observe",
+          "original": "c0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 20,
+          "value": 0.5
+        },
+        "received": 5,
+        "received_horizon": 10
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "fresh",
+          "event_time": 30,
+          "op": "observe",
+          "original": "b2",
+          "quantity": "q",
+          "sequence": 2,
+          "sigma": 0.05,
+          "valid_from": 30,
+          "value": 0.8
+        },
+        "received": 10,
+        "received_horizon": 29
+      }
+    ],
+    "apply_log": [
+      {
+        "source": "a",
+        "sequence": 0,
+        "horizon": 10,
+        "step": 2,
+        "status": "applied"
+      },
+      {
+        "source": "c",
+        "sequence": 0,
+        "horizon": 25,
+        "step": 6,
+        "status": "applied"
+      },
+      {
+        "source": "b",
+        "sequence": 0,
+        "horizon": 29,
+        "step": 8,
+        "status": "canceled"
+      },
+      {
+        "source": "b",
+        "sequence": 1,
+        "horizon": 29,
+        "step": 8,
+        "status": "canceled"
+      },
+      {
+        "source": "b",
+        "sequence": 2,
+        "horizon": 30,
+        "step": 11,
+        "status": "applied"
+      }
+    ],
+    "pending": {
+      "a": [],
+      "b": [],
+      "c": []
+    },
+    "blocked": {},
+    "controls": {
+      "a": 0,
+      "b": 1,
+      "c": 0
+    },
+    "conflict_log": [
+      {
+        "source": "b",
+        "sequence": 0,
+        "digest": "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+        "dependency": "shared",
+        "incumbents": [
+          "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+        ],
+        "step": 6,
+        "horizon": 25
+      }
+    ],
+    "control_log": [
+      {
+        "source": "b",
+        "control": {
+          "action": "cancel_suffix",
+          "sequence": 0,
+          "targets": [
+            "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+            "42e1b4c2009462864142eb66b0354a0cd21c8d8de7a8417e2dcc72cfbf176e48"
+          ]
+        },
+        "step": 8,
+        "horizon": 29
+      }
+    ],
+    "view": {
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "shared",
+        "value": 0.3,
+        "sigma": 0.05
+      },
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6": {
+        "source": "b",
+        "quantity": "q",
+        "dependency": "fresh",
+        "value": 0.8,
+        "sigma": 0.05
+      },
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+        "source": "c",
+        "quantity": "q",
+        "dependency": "independent",
+        "value": 0.5,
+        "sigma": 0.05
+      }
+    },
+    "old_view": {
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "shared",
+        "value": 0.3,
+        "sigma": 0.05
+      },
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+        "source": "c",
+        "quantity": "q",
+        "dependency": "independent",
+        "value": 0.5,
+        "sigma": 0.05
+      }
+    },
+    "affected": [],
+    "registry": [
+      "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4",
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418",
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6"
+    ],
+    "roots": [
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418",
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6"
+    ],
+    "parent": [
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418",
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6"
+    ],
+    "other_parent": [
+      "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4"
+    ],
+    "native": {
+      "psi": 0.7494875000000001,
+      "phi": 0.52243125,
+      "delta": 0.4541125000000001,
+      "trust": 0.87,
+      "entropy": 0.4541125000000001,
+      "mu": 0.475,
+      "sigma": 0.025,
+      "pmr": 1.18105675843125,
+      "pmr_count": 5,
+      "evidence_count": 3,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "unrelated": {
+      "psi": 0.17,
+      "phi": 0.085,
+      "delta": 0.17,
+      "trust": 0.87,
+      "entropy": 0.17,
+      "mu": 0.25,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.346884,
+      "pmr_count": 2,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "held": [
+      "other_parent",
+      "unrelated"
+    ],
+    "archives": 0
+  },
+  "retry": {
+    "result": "inspect",
+    "horizon": 30,
+    "step": 10,
+    "source": {
+      "a": 2,
+      "b": 2,
+      "c": 1
+    },
+    "applied": {
+      "a": 2,
+      "b": 2,
+      "c": 1
+    },
+    "history": [
+      {
+        "source": "a",
+        "event": {
+          "dependency": "shared",
+          "event_time": 10,
+          "op": "observe",
+          "original": "a0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 10,
+          "value": 0.3
+        },
+        "received": 1,
+        "received_horizon": 0
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "shared",
+          "event_time": 20,
+          "op": "observe",
+          "original": "b0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 20,
+          "value": 0.9
+        },
+        "received": 3,
+        "received_horizon": 10
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "shared",
+          "event_time": 21,
+          "op": "correct",
+          "original": "b0",
+          "quantity": "q",
+          "replacement": "b1",
+          "sequence": 1,
+          "sigma": 0.05,
+          "valid_from": 21,
+          "value": 0.8
+        },
+        "received": 4,
+        "received_horizon": 10
+      },
+      {
+        "source": "c",
+        "event": {
+          "dependency": "independent",
+          "event_time": 20,
+          "op": "observe",
+          "original": "c0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 20,
+          "value": 0.5
+        },
+        "received": 5,
+        "received_horizon": 10
+      },
+      {
+        "source": "a",
+        "event": {
+          "event_time": 30,
+          "op": "withdraw",
+          "original": "a0",
+          "quantity": "q",
+          "sequence": 1,
+          "valid_from": 30
+        },
+        "received": 8,
+        "received_horizon": 29
+      }
+    ],
+    "apply_log": [
+      {
+        "source": "a",
+        "sequence": 0,
+        "horizon": 10,
+        "step": 2,
+        "status": "applied"
+      },
+      {
+        "source": "c",
+        "sequence": 0,
+        "horizon": 25,
+        "step": 6,
+        "status": "applied"
+      },
+      {
+        "source": "a",
+        "sequence": 1,
+        "horizon": 30,
+        "step": 9,
+        "status": "applied"
+      },
+      {
+        "source": "b",
+        "sequence": 0,
+        "horizon": 30,
+        "step": 10,
+        "status": "applied"
+      },
+      {
+        "source": "b",
+        "sequence": 1,
+        "horizon": 30,
+        "step": 10,
+        "status": "applied"
+      }
+    ],
+    "pending": {
+      "a": [],
+      "b": [],
+      "c": []
+    },
+    "blocked": {},
+    "controls": {
+      "a": 0,
+      "b": 1,
+      "c": 0
+    },
+    "conflict_log": [
+      {
+        "source": "b",
+        "sequence": 0,
+        "digest": "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+        "dependency": "shared",
+        "incumbents": [
+          "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+        ],
+        "step": 6,
+        "horizon": 25
+      }
+    ],
+    "control_log": [
+      {
+        "source": "b",
+        "control": {
+          "action": "retry",
+          "sequence": 0,
+          "targets": [
+            "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f"
+          ]
+        },
+        "step": 10,
+        "horizon": 30
+      }
+    ],
+    "view": {
+      "867174ee432f8a5fb405d67e26a8f49aa9c8ee33080fad39310025f67750c823": {
+        "source": "b",
+        "quantity": "q",
+        "dependency": "shared",
+        "value": 0.8,
+        "sigma": 0.05
+      },
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+        "source": "c",
+        "quantity": "q",
+        "dependency": "independent",
+        "value": 0.5,
+        "sigma": 0.05
+      }
+    },
+    "old_view": {
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "shared",
+        "value": 0.3,
+        "sigma": 0.05
+      },
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+        "source": "c",
+        "quantity": "q",
+        "dependency": "independent",
+        "value": 0.5,
+        "sigma": 0.05
+      }
+    },
+    "affected": [],
+    "registry": [
+      "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4",
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418",
+      "1658ac4025f9e38ddd667e640fee7b651c0c8de13d6e316a88aae7d79fbcf327",
+      "867174ee432f8a5fb405d67e26a8f49aa9c8ee33080fad39310025f67750c823"
+    ],
+    "roots": [
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418",
+      "867174ee432f8a5fb405d67e26a8f49aa9c8ee33080fad39310025f67750c823"
+    ],
+    "parent": [],
+    "other_parent": [
+      "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4"
+    ],
+    "native": {
+      "psi": 0.74375,
+      "phi": 0.478125,
+      "delta": 0.53125,
+      "trust": 0.87,
+      "entropy": 0.53125,
+      "mu": 0.5333333333333332,
+      "sigma": 0.028867513459481284,
+      "pmr": 1.1688619791666666,
+      "pmr_count": 3,
+      "evidence_count": 2,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "unrelated": {
+      "psi": 0.17,
+      "phi": 0.085,
+      "delta": 0.17,
+      "trust": 0.87,
+      "entropy": 0.17,
+      "mu": 0.25,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.346884,
+      "pmr_count": 2,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "held": [
+      "local",
+      "other_parent",
+      "parent",
+      "unrelated"
+    ],
+    "archives": 3
+  },
+  "multiple": {
+    "result": "cancel_suffix",
+    "horizon": 30,
+    "step": 15,
+    "source": {
+      "a": 1,
+      "b": 4,
+      "c": 2
+    },
+    "applied": {
+      "a": 1,
+      "b": 4,
+      "c": 2
+    },
+    "history": [
+      {
+        "source": "a",
+        "event": {
+          "dependency": "shared",
+          "event_time": 10,
+          "op": "observe",
+          "original": "a0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 10,
+          "value": 0.3
+        },
+        "received": 1,
+        "received_horizon": 0
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "shared",
+          "event_time": 20,
+          "op": "observe",
+          "original": "b0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 20,
+          "value": 0.9
+        },
+        "received": 3,
+        "received_horizon": 10
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "shared",
+          "event_time": 21,
+          "op": "correct",
+          "original": "b0",
+          "quantity": "q",
+          "replacement": "b1",
+          "sequence": 1,
+          "sigma": 0.05,
+          "valid_from": 21,
+          "value": 0.8
+        },
+        "received": 4,
+        "received_horizon": 10
+      },
+      {
+        "source": "c",
+        "event": {
+          "dependency": "independent",
+          "event_time": 20,
+          "op": "observe",
+          "original": "c0",
+          "quantity": "q",
+          "sequence": 0,
+          "sigma": 0.05,
+          "valid_from": 20,
+          "value": 0.5
+        },
+        "received": 5,
+        "received_horizon": 10
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "fresh",
+          "event_time": 30,
+          "op": "observe",
+          "original": "b2",
+          "quantity": "q",
+          "sequence": 2,
+          "sigma": 0.05,
+          "valid_from": 30,
+          "value": 0.8
+        },
+        "received": 10,
+        "received_horizon": 29
+      },
+      {
+        "source": "c",
+        "event": {
+          "dependency": "shared",
+          "event_time": 30,
+          "op": "observe",
+          "original": "c1",
+          "quantity": "q",
+          "sequence": 1,
+          "sigma": 0.05,
+          "valid_from": 30,
+          "value": 0.1
+        },
+        "received": 12,
+        "received_horizon": 30
+      },
+      {
+        "source": "b",
+        "event": {
+          "dependency": "fresh",
+          "event_time": 30,
+          "op": "observe",
+          "original": "b3",
+          "quantity": "q",
+          "sequence": 3,
+          "sigma": 0.05,
+          "valid_from": 30,
+          "value": 0.2
+        },
+        "received": 13,
+        "received_horizon": 30
+      }
+    ],
+    "apply_log": [
+      {
+        "source": "a",
+        "sequence": 0,
+        "horizon": 10,
+        "step": 2,
+        "status": "applied"
+      },
+      {
+        "source": "c",
+        "sequence": 0,
+        "horizon": 25,
+        "step": 6,
+        "status": "applied"
+      },
+      {
+        "source": "b",
+        "sequence": 0,
+        "horizon": 29,
+        "step": 8,
+        "status": "canceled"
+      },
+      {
+        "source": "b",
+        "sequence": 1,
+        "horizon": 29,
+        "step": 8,
+        "status": "canceled"
+      },
+      {
+        "source": "b",
+        "sequence": 2,
+        "horizon": 30,
+        "step": 11,
+        "status": "applied"
+      },
+      {
+        "source": "c",
+        "sequence": 1,
+        "horizon": 30,
+        "step": 14,
+        "status": "canceled"
+      },
+      {
+        "source": "b",
+        "sequence": 3,
+        "horizon": 30,
+        "step": 15,
+        "status": "canceled"
+      }
+    ],
+    "pending": {
+      "a": [],
+      "b": [],
+      "c": []
+    },
+    "blocked": {},
+    "controls": {
+      "a": 0,
+      "b": 2,
+      "c": 1
+    },
+    "conflict_log": [
+      {
+        "source": "b",
+        "sequence": 0,
+        "digest": "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+        "dependency": "shared",
+        "incumbents": [
+          "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+        ],
+        "step": 6,
+        "horizon": 25
+      },
+      {
+        "source": "c",
+        "sequence": 1,
+        "digest": "13e749f04a786239fcb220604fea9fd4f7b70201df356a1d221b3dc06a47992f",
+        "dependency": "shared",
+        "incumbents": [
+          "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931"
+        ],
+        "step": 12,
+        "horizon": 30
+      },
+      {
+        "source": "b",
+        "sequence": 3,
+        "digest": "187be4859eb643e4d0ead377ce5ba51e09f8716dd25b7a0ec02c94eea4191cce",
+        "dependency": "fresh",
+        "incumbents": [
+          "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6"
+        ],
+        "step": 13,
+        "horizon": 30
+      }
+    ],
+    "control_log": [
+      {
+        "source": "b",
+        "control": {
+          "action": "cancel_suffix",
+          "sequence": 0,
+          "targets": [
+            "7115c06db90e9e2ebfb381b170649406d6b98c7a6e955243c6cbf2b795b1367f",
+            "42e1b4c2009462864142eb66b0354a0cd21c8d8de7a8417e2dcc72cfbf176e48"
+          ]
+        },
+        "step": 8,
+        "horizon": 29
+      },
+      {
+        "source": "c",
+        "control": {
+          "action": "cancel_suffix",
+          "sequence": 0,
+          "targets": [
+            "13e749f04a786239fcb220604fea9fd4f7b70201df356a1d221b3dc06a47992f"
+          ]
+        },
+        "step": 14,
+        "horizon": 30
+      },
+      {
+        "source": "b",
+        "control": {
+          "action": "cancel_suffix",
+          "sequence": 1,
+          "targets": [
+            "187be4859eb643e4d0ead377ce5ba51e09f8716dd25b7a0ec02c94eea4191cce"
+          ]
+        },
+        "step": 15,
+        "horizon": 30
+      }
+    ],
+    "view": {
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "shared",
+        "value": 0.3,
+        "sigma": 0.05
+      },
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6": {
+        "source": "b",
+        "quantity": "q",
+        "dependency": "fresh",
+        "value": 0.8,
+        "sigma": 0.05
+      },
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+        "source": "c",
+        "quantity": "q",
+        "dependency": "independent",
+        "value": 0.5,
+        "sigma": 0.05
+      }
+    },
+    "old_view": {
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931": {
+        "source": "a",
+        "quantity": "q",
+        "dependency": "shared",
+        "value": 0.3,
+        "sigma": 0.05
+      },
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418": {
+        "source": "c",
+        "quantity": "q",
+        "dependency": "independent",
+        "value": 0.5,
+        "sigma": 0.05
+      }
+    },
+    "affected": [],
+    "registry": [
+      "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4",
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418",
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6"
+    ],
+    "roots": [
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418",
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6"
+    ],
+    "parent": [
+      "b3ee77e8f09674e08288e416ec2b5a0d542e7a3bc1bbaa94119af6bcc19b8931",
+      "708ddfc9e91e75e5853ea4e85723ae89bc01c8c17f28a877eca8b48030d8c418",
+      "f29e261764bbdb1399282f52cc487b6a653472aa175242ad9b561c7586e986f6"
+    ],
+    "other_parent": [
+      "7ac6db57b29ec549168b4a5442cea0843d0c541025edda21b21590ef9400e6d4"
+    ],
+    "native": {
+      "psi": 0.7494875000000001,
+      "phi": 0.52243125,
+      "delta": 0.4541125000000001,
+      "trust": 0.87,
+      "entropy": 0.4541125000000001,
+      "mu": 0.475,
+      "sigma": 0.025,
+      "pmr": 1.18105675843125,
+      "pmr_count": 5,
+      "evidence_count": 3,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "unrelated": {
+      "psi": 0.17,
+      "phi": 0.085,
+      "delta": 0.17,
+      "trust": 0.87,
+      "entropy": 0.17,
+      "mu": 0.25,
+      "sigma": 0.035355339059327376,
+      "pmr": 0.346884,
+      "pmr_count": 2,
+      "evidence_count": 1,
+      "mode": "open",
+      "seal": "unsealed"
+    },
+    "held": [
+      "local",
+      "other_parent",
+      "parent",
+      "unrelated"
+    ],
+    "archives": 0
+  }
+}

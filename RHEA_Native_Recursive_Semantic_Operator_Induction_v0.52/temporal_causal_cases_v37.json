@@ -1,0 +1,498 @@
+[
+  [
+    "absolute-period",
+    [
+      "The East Gate was constructed in the early nineteenth century."
+    ],
+    "When was the East Gate built?",
+    "the early nineteenth century",
+    [
+      0
+    ]
+  ],
+  [
+    "period-not-year",
+    [
+      "The East Gate was constructed in the early nineteenth century."
+    ],
+    "In what year was the East Gate built?",
+    null,
+    null
+  ],
+  [
+    "period-conflict",
+    [
+      "The East Gate was constructed in the early nineteenth century.",
+      "The East Gate was constructed in the late twentieth century."
+    ],
+    "When was the East Gate built?",
+    null,
+    null
+  ],
+  [
+    "period-role-swap",
+    [
+      "The East Gate was constructed in the early nineteenth century."
+    ],
+    "When did the East Gate build the town?",
+    null,
+    null
+  ],
+  [
+    "nominalization",
+    [
+      "The village expanded following the construction of a stone bridge in the early nineteenth century."
+    ],
+    "When was the bridge built?",
+    "early nineteenth century",
+    [
+      0
+    ]
+  ],
+  [
+    "nominalization-ambiguity",
+    [
+      "The village expanded following the construction of a stone bridge in the early nineteenth century.",
+      "The town maintained a wooden bridge."
+    ],
+    "When was the bridge built?",
+    null,
+    null
+  ],
+  [
+    "relative-surface",
+    [
+      "The depot opened in 1980; the station reopened three years later."
+    ],
+    "When did the station reopen?",
+    "three years later",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-year",
+    [
+      "The depot opened in 1980; the station reopened three years later."
+    ],
+    "In what year did the station reopen?",
+    "1983",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-cross-sentence",
+    [
+      "The depot opened in 1980.",
+      "The station reopened three years later."
+    ],
+    "In what year did the station reopen?",
+    "1983",
+    [
+      1
+    ]
+  ],
+  [
+    "vague-offset",
+    [
+      "The depot opened in 1980; the station reopened several years later."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "vague-relative",
+    [
+      "The depot opened in 1980; the station reopened several years later."
+    ],
+    "When did the station reopen?",
+    "several years later",
+    [
+      0
+    ]
+  ],
+  [
+    "missing-anchor",
+    [
+      "The station reopened three years later."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "ambiguous-anchor",
+    [
+      "The depot opened in 1980 and the pier opened in 1982.",
+      "The station reopened three years later."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "relative-earlier",
+    [
+      "The depot opened in 1980; the station reopened two years earlier."
+    ],
+    "In what year did the station reopen?",
+    "1978",
+    [
+      0
+    ]
+  ],
+  [
+    "relative-conflict",
+    [
+      "The depot opened in 1980; the station reopened three years later.",
+      "The station reopened in 1984."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "relative-confirmation",
+    [
+      "The depot opened in 1980; the station reopened three years later.",
+      "The station reopened in 1983."
+    ],
+    "In what year did the station reopen?",
+    "1983",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-isolation",
+    [
+      "The depot opened in 1980.",
+      "Mara said “The station reopened three years later.”"
+    ],
+    "According to Mara, in what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "scope-with-anchor",
+    [
+      "Mara said “The depot opened in 1980; the station reopened three years later.”"
+    ],
+    "According to Mara, in what year did the station reopen?",
+    "1983",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-leak",
+    [
+      "Mara said “The depot opened in 1980; the station reopened three years later.”"
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "causal-force",
+    [
+      "Flooding forced the council to close the road."
+    ],
+    "What caused the council to close the road?",
+    "Flooding",
+    [
+      0
+    ]
+  ],
+  [
+    "causal-actor-swap",
+    [
+      "Flooding forced the council to close the road."
+    ],
+    "What caused the road to close the council?",
+    null,
+    null
+  ],
+  [
+    "causal-object-swap",
+    [
+      "Flooding forced the council to close the road."
+    ],
+    "What caused the council to close the bridge?",
+    null,
+    null
+  ],
+  [
+    "mere-sequence",
+    [
+      "The depot opened in 1980.",
+      "The council closed the road in 1981."
+    ],
+    "What caused the council to close the road?",
+    null,
+    null
+  ],
+  [
+    "causal-because",
+    [
+      "The council closed the road because the bridge collapsed."
+    ],
+    "Why did the council close the road?",
+    "the bridge collapsed",
+    [
+      0
+    ]
+  ],
+  [
+    "causal-negation",
+    [
+      "Flooding forced the council to close the road.",
+      "Flooding did not force the council to close the road."
+    ],
+    "What caused the council to close the road?",
+    null,
+    null
+  ],
+  [
+    "causal-modal",
+    [
+      "Flooding might have forced the council to close the road."
+    ],
+    "What caused the council to close the road?",
+    null,
+    null
+  ],
+  [
+    "causal-conditional",
+    [
+      "If flooding forced the council to close the road, traffic would stop."
+    ],
+    "What caused the council to close the road?",
+    null,
+    null
+  ],
+  [
+    "causal-quoted",
+    [
+      "Mara said “Flooding forced the council to close the road.”"
+    ],
+    "According to Mara, what caused the council to close the road?",
+    "Flooding",
+    [
+      0
+    ]
+  ],
+  [
+    "causal-no-leak",
+    [
+      "Mara said “Flooding forced the council to close the road.”"
+    ],
+    "What caused the council to close the road?",
+    null,
+    null
+  ],
+  [
+    "causal-multiple",
+    [
+      "Flooding forced the council to close the road.",
+      "Snow forced the council to close the road."
+    ],
+    "What caused the council to close the road?",
+    null,
+    null
+  ],
+  [
+    "causal-not-transitive",
+    [
+      "Flooding forced the council to close the road.",
+      "The closure forced the mayor to cancel the parade."
+    ],
+    "What caused the mayor to cancel the parade?",
+    "The closure",
+    [
+      1
+    ]
+  ],
+  [
+    "quantity-occupy",
+    [
+      "Five classrooms occupy the second floor, with offices on the ground level."
+    ],
+    "How many classrooms occupy the second floor?",
+    "Five",
+    [
+      0
+    ]
+  ],
+  [
+    "quantity-unit",
+    [
+      "Five classrooms occupy the second floor, with offices on the ground level."
+    ],
+    "How many offices occupy the second floor?",
+    null,
+    null
+  ],
+  [
+    "quantity-scope",
+    [
+      "Five classrooms occupy the second floor, with offices on the ground level."
+    ],
+    "How many classrooms occupy the ground level?",
+    null,
+    null
+  ],
+  [
+    "quantity-conflict",
+    [
+      "Five classrooms occupy the second floor.",
+      "Six classrooms occupy the second floor."
+    ],
+    "How many classrooms occupy the second floor?",
+    null,
+    null
+  ],
+  [
+    "quantity-modal",
+    [
+      "Five classrooms may occupy the second floor."
+    ],
+    "How many classrooms occupy the second floor?",
+    null,
+    null
+  ],
+  [
+    "anchor-conflict",
+    [
+      "The depot opened in 1980.",
+      "The station reopened three years later.",
+      "The depot opened in 1981."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "anchor-negation",
+    [
+      "The depot opened in 1980.",
+      "The station reopened three years later.",
+      "The depot did not open in 1980."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "relative-chain",
+    [
+      "The depot opened in 1980.",
+      "The station reopened three years later.",
+      "The museum opened two years later."
+    ],
+    "In what year did the museum open?",
+    "1985",
+    [
+      2
+    ]
+  ],
+  [
+    "observation-not-event",
+    [
+      "The station reopened three years later.",
+      "The record was written in 2005."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "relative-directional",
+    [
+      "The festival moved to the south bank in 1999; the previous venue reopened several years later."
+    ],
+    "When did the previous venue reopen?",
+    "several years later",
+    [
+      0
+    ]
+  ],
+  [
+    "because-modal",
+    [
+      "The council closed the road because the bridge might have collapsed."
+    ],
+    "Why did the council close the road?",
+    null,
+    null
+  ],
+  [
+    "cause-after",
+    [
+      "The council closed the road after the bridge collapsed."
+    ],
+    "Why did the council close the road?",
+    null,
+    null
+  ],
+  [
+    "cause-negated-clause",
+    [
+      "The council closed the road because the bridge did not collapse."
+    ],
+    "Why did the council close the road?",
+    null,
+    null
+  ],
+  [
+    "one-year",
+    [
+      "The depot opened in 1980.",
+      "The station reopened one year later."
+    ],
+    "In what year did the station reopen?",
+    "1981",
+    [
+      1
+    ]
+  ],
+  [
+    "same-sentence-anchor-negation",
+    [
+      "The depot opened in 1980; the station reopened three years later; the depot did not open in 1980."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "same-sentence-event-negation",
+    [
+      "The depot opened in 1980; the station reopened three years later; the station did not reopen in 1983."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "same-sentence-anchor-conflict",
+    [
+      "The depot opened in 1980; the station reopened three years later; the depot opened in 1981."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ],
+  [
+    "recorded-not-occurrence",
+    [
+      "The station reopened three years later.",
+      "The event was recorded in 2005."
+    ],
+    "In what year did the station reopen?",
+    null,
+    null
+  ]
+]

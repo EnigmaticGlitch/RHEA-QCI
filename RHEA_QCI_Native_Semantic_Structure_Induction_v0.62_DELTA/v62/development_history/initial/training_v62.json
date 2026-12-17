@@ -1,0 +1,2126 @@
+[
+  {
+    "id": "train-active-0",
+    "source": "Aster Civic Trust restored the east gallery in 1931.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "actor": [
+        0,
+        17
+      ],
+      "predicate": [
+        18,
+        26
+      ],
+      "patient": [
+        27,
+        43
+      ],
+      "time": [
+        47,
+        51
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active"
+  },
+  {
+    "id": "train-active-1",
+    "source": "Kiva Works Council renovated the river archive in 1942.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "actor": [
+        0,
+        18
+      ],
+      "predicate": [
+        19,
+        28
+      ],
+      "patient": [
+        29,
+        46
+      ],
+      "time": [
+        50,
+        54
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active"
+  },
+  {
+    "id": "train-active-2",
+    "source": "Linden Research Society refurbished the stone observatory in 1953.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "actor": [
+        0,
+        23
+      ],
+      "predicate": [
+        24,
+        35
+      ],
+      "patient": [
+        36,
+        57
+      ],
+      "time": [
+        61,
+        65
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active"
+  },
+  {
+    "id": "train-active-had-0",
+    "source": "Aster Civic Trust had restored the east gallery in 1931.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "actor": [
+        0,
+        17
+      ],
+      "predicate": [
+        22,
+        30
+      ],
+      "patient": [
+        31,
+        47
+      ],
+      "time": [
+        51,
+        55
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-had"
+  },
+  {
+    "id": "train-active-had-1",
+    "source": "Kiva Works Council had renovated the river archive in 1942.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "actor": [
+        0,
+        18
+      ],
+      "predicate": [
+        23,
+        32
+      ],
+      "patient": [
+        33,
+        50
+      ],
+      "time": [
+        54,
+        58
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-had"
+  },
+  {
+    "id": "train-active-had-2",
+    "source": "Linden Research Society had refurbished the stone observatory in 1953.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "actor": [
+        0,
+        23
+      ],
+      "predicate": [
+        28,
+        39
+      ],
+      "patient": [
+        40,
+        61
+      ],
+      "time": [
+        65,
+        69
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-had"
+  },
+  {
+    "id": "train-active-official-0",
+    "source": "Aster Civic Trust officially restored the east gallery in 1931.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "actor": [
+        0,
+        17
+      ],
+      "predicate": [
+        29,
+        37
+      ],
+      "patient": [
+        38,
+        54
+      ],
+      "time": [
+        58,
+        62
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-official"
+  },
+  {
+    "id": "train-active-official-1",
+    "source": "Kiva Works Council officially renovated the river archive in 1942.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "actor": [
+        0,
+        18
+      ],
+      "predicate": [
+        30,
+        39
+      ],
+      "patient": [
+        40,
+        57
+      ],
+      "time": [
+        61,
+        65
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-official"
+  },
+  {
+    "id": "train-active-official-2",
+    "source": "Linden Research Society officially refurbished the stone observatory in 1953.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "actor": [
+        0,
+        23
+      ],
+      "predicate": [
+        35,
+        46
+      ],
+      "patient": [
+        47,
+        68
+      ],
+      "time": [
+        72,
+        76
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-official"
+  },
+  {
+    "id": "train-active-initial-0",
+    "source": "Aster Civic Trust initially restored the east gallery in 1931.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "actor": [
+        0,
+        17
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        53
+      ],
+      "time": [
+        57,
+        61
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-initial"
+  },
+  {
+    "id": "train-active-initial-1",
+    "source": "Kiva Works Council initially renovated the river archive in 1942.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "actor": [
+        0,
+        18
+      ],
+      "predicate": [
+        29,
+        38
+      ],
+      "patient": [
+        39,
+        56
+      ],
+      "time": [
+        60,
+        64
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-initial"
+  },
+  {
+    "id": "train-active-initial-2",
+    "source": "Linden Research Society initially refurbished the stone observatory in 1953.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "actor": [
+        0,
+        23
+      ],
+      "predicate": [
+        34,
+        45
+      ],
+      "patient": [
+        46,
+        67
+      ],
+      "time": [
+        71,
+        75
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-initial"
+  },
+  {
+    "id": "train-active-year-0",
+    "source": "Aster Civic Trust restored the east gallery in the year 1931.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "actor": [
+        0,
+        17
+      ],
+      "predicate": [
+        18,
+        26
+      ],
+      "patient": [
+        27,
+        43
+      ],
+      "time": [
+        56,
+        60
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-year"
+  },
+  {
+    "id": "train-active-year-1",
+    "source": "Kiva Works Council renovated the river archive in the year 1942.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "actor": [
+        0,
+        18
+      ],
+      "predicate": [
+        19,
+        28
+      ],
+      "patient": [
+        29,
+        46
+      ],
+      "time": [
+        59,
+        63
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-year"
+  },
+  {
+    "id": "train-active-year-2",
+    "source": "Linden Research Society refurbished the stone observatory in the year 1953.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "actor": [
+        0,
+        23
+      ],
+      "predicate": [
+        24,
+        35
+      ],
+      "patient": [
+        36,
+        57
+      ],
+      "time": [
+        70,
+        74
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-year"
+  },
+  {
+    "id": "train-active-during-0",
+    "source": "Aster Civic Trust restored the east gallery during 1931.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "actor": [
+        0,
+        17
+      ],
+      "predicate": [
+        18,
+        26
+      ],
+      "patient": [
+        27,
+        43
+      ],
+      "time": [
+        51,
+        55
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-during"
+  },
+  {
+    "id": "train-active-during-1",
+    "source": "Kiva Works Council renovated the river archive during 1942.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "actor": [
+        0,
+        18
+      ],
+      "predicate": [
+        19,
+        28
+      ],
+      "patient": [
+        29,
+        46
+      ],
+      "time": [
+        54,
+        58
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-during"
+  },
+  {
+    "id": "train-active-during-2",
+    "source": "Linden Research Society refurbished the stone observatory during 1953.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "actor": [
+        0,
+        23
+      ],
+      "predicate": [
+        24,
+        35
+      ],
+      "patient": [
+        36,
+        57
+      ],
+      "time": [
+        65,
+        69
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "active-during"
+  },
+  {
+    "id": "train-front-in-0",
+    "source": "In 1931, Aster Civic Trust restored the east gallery.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        35
+      ],
+      "patient": [
+        36,
+        52
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-in"
+  },
+  {
+    "id": "train-front-in-1",
+    "source": "In 1942, Kiva Works Council renovated the river archive.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        37
+      ],
+      "patient": [
+        38,
+        55
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-in"
+  },
+  {
+    "id": "train-front-in-2",
+    "source": "In 1953, Linden Research Society refurbished the stone observatory.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        44
+      ],
+      "patient": [
+        45,
+        66
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-in"
+  },
+  {
+    "id": "train-front-during-0",
+    "source": "During 1931, Aster Civic Trust restored the east gallery.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "time": [
+        7,
+        11
+      ],
+      "actor": [
+        13,
+        30
+      ],
+      "predicate": [
+        31,
+        39
+      ],
+      "patient": [
+        40,
+        56
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-during"
+  },
+  {
+    "id": "train-front-during-1",
+    "source": "During 1942, Kiva Works Council renovated the river archive.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "time": [
+        7,
+        11
+      ],
+      "actor": [
+        13,
+        31
+      ],
+      "predicate": [
+        32,
+        41
+      ],
+      "patient": [
+        42,
+        59
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-during"
+  },
+  {
+    "id": "train-front-during-2",
+    "source": "During 1953, Linden Research Society refurbished the stone observatory.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "time": [
+        7,
+        11
+      ],
+      "actor": [
+        13,
+        36
+      ],
+      "predicate": [
+        37,
+        48
+      ],
+      "patient": [
+        49,
+        70
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-during"
+  },
+  {
+    "id": "train-front-had-0",
+    "source": "In 1931, Aster Civic Trust had restored the east gallery.",
+    "question": "When did Aster Civic Trust restore the east gallery?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        31,
+        39
+      ],
+      "patient": [
+        40,
+        56
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        34
+      ],
+      "patient": [
+        35,
+        51
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-had"
+  },
+  {
+    "id": "train-front-had-1",
+    "source": "In 1942, Kiva Works Council had renovated the river archive.",
+    "question": "When did Kiva Works Council renovate the river archive?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        32,
+        41
+      ],
+      "patient": [
+        42,
+        59
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "patient": [
+        37,
+        54
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-had"
+  },
+  {
+    "id": "train-front-had-2",
+    "source": "In 1953, Linden Research Society had refurbished the stone observatory.",
+    "question": "When did Linden Research Society refurbish the stone observatory?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        37,
+        48
+      ],
+      "patient": [
+        49,
+        70
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "patient": [
+        43,
+        64
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "front-had"
+  },
+  {
+    "id": "train-passive-by-0",
+    "source": "the east gallery was restored by Aster Civic Trust in 1931.",
+    "question": "When was the east gallery restored by Aster Civic Trust?",
+    "source_roles": {
+      "patient": [
+        0,
+        16
+      ],
+      "predicate": [
+        21,
+        29
+      ],
+      "actor": [
+        33,
+        50
+      ],
+      "time": [
+        54,
+        58
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        25
+      ],
+      "predicate": [
+        26,
+        34
+      ],
+      "actor": [
+        38,
+        55
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by"
+  },
+  {
+    "id": "train-passive-by-1",
+    "source": "the river archive was renovated by Kiva Works Council in 1942.",
+    "question": "When was the river archive renovated by Kiva Works Council?",
+    "source_roles": {
+      "patient": [
+        0,
+        17
+      ],
+      "predicate": [
+        22,
+        31
+      ],
+      "actor": [
+        35,
+        53
+      ],
+      "time": [
+        57,
+        61
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        36
+      ],
+      "actor": [
+        40,
+        58
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by"
+  },
+  {
+    "id": "train-passive-by-2",
+    "source": "the stone observatory was refurbished by Linden Research Society in 1953.",
+    "question": "When was the stone observatory refurbished by Linden Research Society?",
+    "source_roles": {
+      "patient": [
+        0,
+        21
+      ],
+      "predicate": [
+        26,
+        37
+      ],
+      "actor": [
+        41,
+        64
+      ],
+      "time": [
+        68,
+        72
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        30
+      ],
+      "predicate": [
+        31,
+        42
+      ],
+      "actor": [
+        46,
+        69
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by"
+  },
+  {
+    "id": "train-passive-by-had-0",
+    "source": "the east gallery had been restored by Aster Civic Trust in 1931.",
+    "question": "When was the east gallery restored by Aster Civic Trust?",
+    "source_roles": {
+      "patient": [
+        0,
+        16
+      ],
+      "predicate": [
+        26,
+        34
+      ],
+      "actor": [
+        38,
+        55
+      ],
+      "time": [
+        59,
+        63
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        25
+      ],
+      "predicate": [
+        26,
+        34
+      ],
+      "actor": [
+        38,
+        55
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by-had"
+  },
+  {
+    "id": "train-passive-by-had-1",
+    "source": "the river archive had been renovated by Kiva Works Council in 1942.",
+    "question": "When was the river archive renovated by Kiva Works Council?",
+    "source_roles": {
+      "patient": [
+        0,
+        17
+      ],
+      "predicate": [
+        27,
+        36
+      ],
+      "actor": [
+        40,
+        58
+      ],
+      "time": [
+        62,
+        66
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        36
+      ],
+      "actor": [
+        40,
+        58
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by-had"
+  },
+  {
+    "id": "train-passive-by-had-2",
+    "source": "the stone observatory had been refurbished by Linden Research Society in 1953.",
+    "question": "When was the stone observatory refurbished by Linden Research Society?",
+    "source_roles": {
+      "patient": [
+        0,
+        21
+      ],
+      "predicate": [
+        31,
+        42
+      ],
+      "actor": [
+        46,
+        69
+      ],
+      "time": [
+        73,
+        77
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        30
+      ],
+      "predicate": [
+        31,
+        42
+      ],
+      "actor": [
+        46,
+        69
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by-had"
+  },
+  {
+    "id": "train-passive-by-official-0",
+    "source": "the east gallery was officially restored by Aster Civic Trust in 1931.",
+    "question": "When was the east gallery restored by Aster Civic Trust?",
+    "source_roles": {
+      "patient": [
+        0,
+        16
+      ],
+      "predicate": [
+        32,
+        40
+      ],
+      "actor": [
+        44,
+        61
+      ],
+      "time": [
+        65,
+        69
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        25
+      ],
+      "predicate": [
+        26,
+        34
+      ],
+      "actor": [
+        38,
+        55
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by-official"
+  },
+  {
+    "id": "train-passive-by-official-1",
+    "source": "the river archive was officially renovated by Kiva Works Council in 1942.",
+    "question": "When was the river archive renovated by Kiva Works Council?",
+    "source_roles": {
+      "patient": [
+        0,
+        17
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "actor": [
+        46,
+        64
+      ],
+      "time": [
+        68,
+        72
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        36
+      ],
+      "actor": [
+        40,
+        58
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by-official"
+  },
+  {
+    "id": "train-passive-by-official-2",
+    "source": "the stone observatory was officially refurbished by Linden Research Society in 1953.",
+    "question": "When was the stone observatory refurbished by Linden Research Society?",
+    "source_roles": {
+      "patient": [
+        0,
+        21
+      ],
+      "predicate": [
+        37,
+        48
+      ],
+      "actor": [
+        52,
+        75
+      ],
+      "time": [
+        79,
+        83
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        30
+      ],
+      "predicate": [
+        31,
+        42
+      ],
+      "actor": [
+        46,
+        69
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-by-official"
+  },
+  {
+    "id": "train-passive-0",
+    "source": "the east gallery was restored in 1931.",
+    "question": "When was the east gallery restored?",
+    "source_roles": {
+      "patient": [
+        0,
+        16
+      ],
+      "predicate": [
+        21,
+        29
+      ],
+      "time": [
+        33,
+        37
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        25
+      ],
+      "predicate": [
+        26,
+        34
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive"
+  },
+  {
+    "id": "train-passive-1",
+    "source": "the river archive was renovated in 1942.",
+    "question": "When was the river archive renovated?",
+    "source_roles": {
+      "patient": [
+        0,
+        17
+      ],
+      "predicate": [
+        22,
+        31
+      ],
+      "time": [
+        35,
+        39
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        36
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive"
+  },
+  {
+    "id": "train-passive-2",
+    "source": "the stone observatory was refurbished in 1953.",
+    "question": "When was the stone observatory refurbished?",
+    "source_roles": {
+      "patient": [
+        0,
+        21
+      ],
+      "predicate": [
+        26,
+        37
+      ],
+      "time": [
+        41,
+        45
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        30
+      ],
+      "predicate": [
+        31,
+        42
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive"
+  },
+  {
+    "id": "train-passive-front-0",
+    "source": "In 1931, the east gallery was restored.",
+    "question": "When was the east gallery restored?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "patient": [
+        9,
+        25
+      ],
+      "predicate": [
+        30,
+        38
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        25
+      ],
+      "predicate": [
+        26,
+        34
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-front"
+  },
+  {
+    "id": "train-passive-front-1",
+    "source": "In 1942, the river archive was renovated.",
+    "question": "When was the river archive renovated?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "patient": [
+        9,
+        26
+      ],
+      "predicate": [
+        31,
+        40
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        36
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-front"
+  },
+  {
+    "id": "train-passive-front-2",
+    "source": "In 1953, the stone observatory was refurbished.",
+    "question": "When was the stone observatory refurbished?",
+    "source_roles": {
+      "time": [
+        3,
+        7
+      ],
+      "patient": [
+        9,
+        30
+      ],
+      "predicate": [
+        35,
+        46
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        30
+      ],
+      "predicate": [
+        31,
+        42
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-front"
+  },
+  {
+    "id": "train-passive-had-0",
+    "source": "the east gallery had been restored in 1931.",
+    "question": "When was the east gallery restored?",
+    "source_roles": {
+      "patient": [
+        0,
+        16
+      ],
+      "predicate": [
+        26,
+        34
+      ],
+      "time": [
+        38,
+        42
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        25
+      ],
+      "predicate": [
+        26,
+        34
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-had"
+  },
+  {
+    "id": "train-passive-had-1",
+    "source": "the river archive had been renovated in 1942.",
+    "question": "When was the river archive renovated?",
+    "source_roles": {
+      "patient": [
+        0,
+        17
+      ],
+      "predicate": [
+        27,
+        36
+      ],
+      "time": [
+        40,
+        44
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        36
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-had"
+  },
+  {
+    "id": "train-passive-had-2",
+    "source": "the stone observatory had been refurbished in 1953.",
+    "question": "When was the stone observatory refurbished?",
+    "source_roles": {
+      "patient": [
+        0,
+        21
+      ],
+      "predicate": [
+        31,
+        42
+      ],
+      "time": [
+        46,
+        50
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        30
+      ],
+      "predicate": [
+        31,
+        42
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-had"
+  },
+  {
+    "id": "train-passive-ultimate-0",
+    "source": "the east gallery was ultimately restored in 1931.",
+    "question": "When was the east gallery restored?",
+    "source_roles": {
+      "patient": [
+        0,
+        16
+      ],
+      "predicate": [
+        32,
+        40
+      ],
+      "time": [
+        44,
+        48
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        25
+      ],
+      "predicate": [
+        26,
+        34
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-ultimate"
+  },
+  {
+    "id": "train-passive-ultimate-1",
+    "source": "the river archive was ultimately renovated in 1942.",
+    "question": "When was the river archive renovated?",
+    "source_roles": {
+      "patient": [
+        0,
+        17
+      ],
+      "predicate": [
+        33,
+        42
+      ],
+      "time": [
+        46,
+        50
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        36
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-ultimate"
+  },
+  {
+    "id": "train-passive-ultimate-2",
+    "source": "the stone observatory was ultimately refurbished in 1953.",
+    "question": "When was the stone observatory refurbished?",
+    "source_roles": {
+      "patient": [
+        0,
+        21
+      ],
+      "predicate": [
+        37,
+        48
+      ],
+      "time": [
+        52,
+        56
+      ]
+    },
+    "question_roles": {
+      "patient": [
+        9,
+        30
+      ],
+      "predicate": [
+        31,
+        42
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "passive-ultimate"
+  },
+  {
+    "id": "train-intransitive-0",
+    "source": "Aster Civic Trust arrived in 1931.",
+    "question": "When did Aster Civic Trust arrive?",
+    "source_roles": {
+      "actor": [
+        0,
+        17
+      ],
+      "predicate": [
+        18,
+        25
+      ],
+      "time": [
+        29,
+        33
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        33
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "intransitive"
+  },
+  {
+    "id": "train-intransitive-1",
+    "source": "Kiva Works Council docked in 1942.",
+    "question": "When did Kiva Works Council dock?",
+    "source_roles": {
+      "actor": [
+        0,
+        18
+      ],
+      "predicate": [
+        19,
+        25
+      ],
+      "time": [
+        29,
+        33
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        32
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "intransitive"
+  },
+  {
+    "id": "train-intransitive-2",
+    "source": "Linden Research Society returned in 1953.",
+    "question": "When did Linden Research Society return?",
+    "source_roles": {
+      "actor": [
+        0,
+        23
+      ],
+      "predicate": [
+        24,
+        32
+      ],
+      "time": [
+        36,
+        40
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        39
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "intransitive"
+  },
+  {
+    "id": "train-intransitive-had-0",
+    "source": "Aster Civic Trust had arrived in 1931.",
+    "question": "When did Aster Civic Trust arrive?",
+    "source_roles": {
+      "actor": [
+        0,
+        17
+      ],
+      "predicate": [
+        22,
+        29
+      ],
+      "time": [
+        33,
+        37
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        26
+      ],
+      "predicate": [
+        27,
+        33
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "intransitive-had"
+  },
+  {
+    "id": "train-intransitive-had-1",
+    "source": "Kiva Works Council had docked in 1942.",
+    "question": "When did Kiva Works Council dock?",
+    "source_roles": {
+      "actor": [
+        0,
+        18
+      ],
+      "predicate": [
+        23,
+        29
+      ],
+      "time": [
+        33,
+        37
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        27
+      ],
+      "predicate": [
+        28,
+        32
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "intransitive-had"
+  },
+  {
+    "id": "train-intransitive-had-2",
+    "source": "Linden Research Society had returned in 1953.",
+    "question": "When did Linden Research Society return?",
+    "source_roles": {
+      "actor": [
+        0,
+        23
+      ],
+      "predicate": [
+        28,
+        36
+      ],
+      "time": [
+        40,
+        44
+      ]
+    },
+    "question_roles": {
+      "actor": [
+        9,
+        32
+      ],
+      "predicate": [
+        33,
+        39
+      ]
+    },
+    "projection": "time",
+    "asserted": true,
+    "scope": "plain",
+    "origin": "constructed_supervised",
+    "construction": "intransitive-had"
+  }
+]

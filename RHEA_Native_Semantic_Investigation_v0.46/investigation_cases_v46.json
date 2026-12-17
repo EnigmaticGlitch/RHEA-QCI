@@ -1,0 +1,363 @@
+[
+  [
+    "event-direct",
+    [
+      "Following the merger of Arden and Willow in 1998, enrollment grew."
+    ],
+    "In what year did Arden and Willow merge?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "event-conflict",
+    [
+      "Following the merger of Arden and Willow in 1998, enrollment grew.",
+      "Following the merger of Arden and Willow in 2001, enrollment grew."
+    ],
+    "In what year did Arden and Willow merge?",
+    null,
+    null
+  ],
+  [
+    "event-quoted",
+    [
+      "Iris said \u201cFollowing the merger of Arden and Willow in 1998, enrollment grew.\u201d"
+    ],
+    "According to Iris, In what year did Arden and Willow merge?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "event-leak",
+    [
+      "Iris said \u201cFollowing the merger of Arden and Willow in 1998, enrollment grew.\u201d"
+    ],
+    "In what year did Arden and Willow merge?",
+    null,
+    null
+  ],
+  [
+    "event-alternative",
+    [
+      "Following the merger of Arden and Willow in 1998, enrollment grew.",
+      "An alternative account gives a different value instead."
+    ],
+    "In what year did Arden and Willow merge?",
+    null,
+    null
+  ],
+  [
+    "event-duplicate",
+    [
+      "Following the merger of Arden and Willow in 1998, enrollment grew.",
+      "Following the merger of Arden and Willow in 1998, enrollment grew."
+    ],
+    "In what year did Arden and Willow merge?",
+    "1998",
+    [
+      0
+    ]
+  ],
+  [
+    "agent-direct",
+    [
+      "The manuscripts were catalogued by Ava Lane in 1981."
+    ],
+    "Who catalogued the manuscripts?",
+    "Ava Lane",
+    [
+      0
+    ]
+  ],
+  [
+    "agent-conflict",
+    [
+      "The manuscripts were catalogued by Ava Lane in 1981.",
+      "The manuscripts were catalogued by Nora Vale in 1981."
+    ],
+    "Who catalogued the manuscripts?",
+    null,
+    null
+  ],
+  [
+    "agent-quoted",
+    [
+      "Iris said \u201cThe manuscripts were catalogued by Ava Lane in 1981.\u201d"
+    ],
+    "According to Iris, Who catalogued the manuscripts?",
+    "Ava Lane",
+    [
+      0
+    ]
+  ],
+  [
+    "agent-leak",
+    [
+      "Iris said \u201cThe manuscripts were catalogued by Ava Lane in 1981.\u201d"
+    ],
+    "Who catalogued the manuscripts?",
+    null,
+    null
+  ],
+  [
+    "agent-alternative",
+    [
+      "The manuscripts were catalogued by Ava Lane in 1981.",
+      "An alternative account gives a different value instead."
+    ],
+    "Who catalogued the manuscripts?",
+    null,
+    null
+  ],
+  [
+    "agent-duplicate",
+    [
+      "The manuscripts were catalogued by Ava Lane in 1981.",
+      "The manuscripts were catalogued by Ava Lane in 1981."
+    ],
+    "Who catalogued the manuscripts?",
+    "Ava Lane",
+    [
+      0
+    ]
+  ],
+  [
+    "count-direct",
+    [
+      "Alder Gallery has twelve sculptures, each made of clay."
+    ],
+    "How many sculptures does Alder Gallery contain?",
+    "twelve",
+    [
+      0
+    ]
+  ],
+  [
+    "count-conflict",
+    [
+      "Alder Gallery has twelve sculptures, each made of clay.",
+      "Alder Gallery has six sculptures, each made of clay."
+    ],
+    "How many sculptures does Alder Gallery contain?",
+    null,
+    null
+  ],
+  [
+    "count-quoted",
+    [
+      "Iris said \u201cAlder Gallery has twelve sculptures, each made of clay.\u201d"
+    ],
+    "According to Iris, How many sculptures does Alder Gallery contain?",
+    "twelve",
+    [
+      0
+    ]
+  ],
+  [
+    "count-leak",
+    [
+      "Iris said \u201cAlder Gallery has twelve sculptures, each made of clay.\u201d"
+    ],
+    "How many sculptures does Alder Gallery contain?",
+    null,
+    null
+  ],
+  [
+    "count-alternative",
+    [
+      "Alder Gallery has twelve sculptures, each made of clay.",
+      "An alternative account gives a different value instead."
+    ],
+    "How many sculptures does Alder Gallery contain?",
+    null,
+    null
+  ],
+  [
+    "count-duplicate",
+    [
+      "Alder Gallery has twelve sculptures, each made of clay.",
+      "Alder Gallery has twelve sculptures, each made of clay."
+    ],
+    "How many sculptures does Alder Gallery contain?",
+    "twelve",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-direct",
+    [
+      "The exhibition was postponed because the roof collapsed."
+    ],
+    "Why was the exhibition postponed?",
+    "the roof collapsed",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-conflict",
+    [
+      "The exhibition was postponed because the roof collapsed.",
+      "The exhibition was postponed because the bridge closed."
+    ],
+    "Why was the exhibition postponed?",
+    null,
+    null
+  ],
+  [
+    "cause-quoted",
+    [
+      "Iris said \u201cThe exhibition was postponed because the roof collapsed.\u201d"
+    ],
+    "According to Iris, Why was the exhibition postponed?",
+    "the roof collapsed",
+    [
+      0
+    ]
+  ],
+  [
+    "cause-leak",
+    [
+      "Iris said \u201cThe exhibition was postponed because the roof collapsed.\u201d"
+    ],
+    "Why was the exhibition postponed?",
+    null,
+    null
+  ],
+  [
+    "cause-alternative",
+    [
+      "The exhibition was postponed because the roof collapsed.",
+      "An alternative account gives a different value instead."
+    ],
+    "Why was the exhibition postponed?",
+    null,
+    null
+  ],
+  [
+    "cause-duplicate",
+    [
+      "The exhibition was postponed because the roof collapsed.",
+      "The exhibition was postponed because the roof collapsed."
+    ],
+    "Why was the exhibition postponed?",
+    "the roof collapsed",
+    [
+      0
+    ]
+  ],
+  [
+    "chain",
+    [
+      "Mara catalogued Birch Archive.",
+      "Birch Archive is situated in Dover."
+    ],
+    "Where is the archive that Mara catalogued?",
+    "Dover",
+    [
+      1
+    ]
+  ],
+  [
+    "missing",
+    [
+      "Mara catalogued Birch Archive."
+    ],
+    "Where is the archive that Mara catalogued?",
+    null,
+    null
+  ],
+  [
+    "role",
+    [
+      "Mara catalogued Birch Archive.",
+      "Birch Archive is situated in Dover."
+    ],
+    "Where is the archive that Ada catalogued?",
+    null,
+    null
+  ],
+  [
+    "type",
+    [
+      "Mara catalogued Birch Archive.",
+      "Birch Archive is situated in Dover."
+    ],
+    "Where is the museum that Mara catalogued?",
+    null,
+    null
+  ],
+  [
+    "fork",
+    [
+      "Mara catalogued Birch Archive.",
+      "Birch Archive is situated in Dover.",
+      "Mara catalogued Cedar Archive."
+    ],
+    "Where is the archive that Mara catalogued?",
+    null,
+    null
+  ],
+  [
+    "late",
+    [
+      "Mara catalogued Birch Archive.",
+      "Birch Archive is situated in Dover.",
+      "Birch Archive is located in Rome."
+    ],
+    "Where is the archive that Mara catalogued?",
+    null,
+    null
+  ],
+  [
+    "past",
+    [
+      "Mara catalogued Birch Archive.",
+      "Birch Archive is situated in Dover.",
+      "Birch Archive is located in Rome."
+    ],
+    "As of sentence 2, Where is the archive that Mara catalogued?",
+    "Dover",
+    [
+      1
+    ]
+  ],
+  [
+    "cross",
+    [
+      "Mara catalogued Birch Archive.",
+      "Iris said \u201cBirch Archive is situated in Dover.\u201d"
+    ],
+    "Where is the archive that Mara catalogued?",
+    null,
+    null
+  ],
+  [
+    "negation",
+    [
+      "Mara catalogued Birch Archive.",
+      "Birch Archive is situated in Dover.",
+      "Mara did not catalogue Birch Archive."
+    ],
+    "Where is the archive that Mara catalogued?",
+    null,
+    null
+  ],
+  [
+    "nested",
+    [
+      "Iris said \u201cNora said \u2018Mara catalogued Birch Archive.\u2019\u201d",
+      "Iris said \u201cNora said \u2018Birch Archive is situated in Dover.\u2019\u201d"
+    ],
+    "According to Iris, according to Nora, Where is the archive that Mara catalogued?",
+    "Dover",
+    [
+      1
+    ]
+  ]
+]

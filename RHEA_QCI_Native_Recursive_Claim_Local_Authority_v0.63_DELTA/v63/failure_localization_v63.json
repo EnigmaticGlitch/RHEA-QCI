@@ -1,0 +1,952 @@
+{
+  "stats": {
+    "new": {
+      "misses": 12,
+      "selected_states": {
+        "OPAQUE_SCOPE": 3,
+        "NO_REPRESENTATION": 6,
+        "NO_QUERY_LAYOUT": 1,
+        "INHERITED_OR_PROTECTED": 2
+      },
+      "shadow_states": {
+        "OPAQUE_SCOPE": 3,
+        "NO_REPRESENTATION": 8,
+        "NO_QUERY_LAYOUT": 1
+      },
+      "zero_parsed": 9
+    },
+    "exposed": {
+      "misses": 23,
+      "selected_states": {
+        "NO_REPRESENTATION": 18,
+        "INHERITED_OR_PROTECTED": 2,
+        "NO_QUERY_LAYOUT": 2,
+        "UNRESOLVED_CONTEXT": 1
+      },
+      "shadow_states": {
+        "NO_REPRESENTATION": 19,
+        "NO_QUERY_LAYOUT": 2,
+        "UNRESOLVED_CONTEXT": 1,
+        "PROOF_CANDIDATE": 1
+      },
+      "zero_parsed": 18
+    }
+  },
+  "records": [
+    {
+      "corpus": "new",
+      "id": "navy_constitution-0-p",
+      "question": "When was USS Constitution launched?",
+      "expected": "October 21, 1797",
+      "prior_state": "NO_REPRESENTATION",
+      "prior_allowed": true,
+      "selected_state": "OPAQUE_SCOPE",
+      "shadow_state": "OPAQUE_SCOPE",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              142
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "navy_constitution-1-p",
+      "question": "When did USS Constitution first sail?",
+      "expected": "July 22, 1798",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "OPAQUE_SCOPE",
+      "shadow_state": "OPAQUE_SCOPE",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              142
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "loc_timeline-0-p",
+      "question": "In what year did the second Library building open?",
+      "expected": "1939",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 1,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "loc_timeline-1-p",
+      "question": "When were the two documents sent to their permanent home in the National Archives?",
+      "expected": "1952",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_QUERY_LAYOUT",
+      "shadow_state": "NO_QUERY_LAYOUT",
+      "parsed_proposition_count": 1,
+      "shadow": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "loc_building-0-p",
+      "question": "When was the law creating the Library of Congress approved?",
+      "expected": "April 24, 1800",
+      "prior_state": "NO_REPRESENTATION",
+      "prior_allowed": true,
+      "selected_state": "OPAQUE_SCOPE",
+      "shadow_state": "OPAQUE_SCOPE",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "span": [
+              0,
+              157
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "navy_art-0-p",
+      "question": "When was the ship launched?",
+      "expected": "1797",
+      "prior_state": "AUTHORITY_UNRESOLVED",
+      "prior_allowed": true,
+      "selected_state": "INHERITED_OR_PROTECTED",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "navy_art-2-p",
+      "question": "When was Constitution designated a museum ship?",
+      "expected": "1907",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "blm_grazing-0-p",
+      "question": "In what year did Congress pass the Taylor Grazing Act?",
+      "expected": "1934",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "fdic_charter-0-p",
+      "question": "In what year was the FDIC chartered by Congress?",
+      "expected": "1933",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "usgs_history-0-p",
+      "question": "When was the United States Geological Survey established?",
+      "expected": "March 3, 1879",
+      "prior_state": "AUTHORITY_UNRESOLVED",
+      "prior_allowed": true,
+      "selected_state": "INHERITED_OR_PROTECTED",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "usgs_bulletin-0-p",
+      "question": "When was the act of Congress creating the United States Geological Survey approved?",
+      "expected": "March 3, 1879",
+      "prior_state": "NO_REPRESENTATION",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "new",
+      "id": "doe_ebr-0-p",
+      "question": "When did EBR-I become the first power plant to produce usable electricity through atomic fission?",
+      "expected": "December 20, 1951",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 1,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-01-p1",
+      "question": "When did President Ulysses S. Grant sign the joint resolution authorizing a national weather service?",
+      "expected": "February 9, 1870",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-01-p2",
+      "question": "In what year was the weather service first identified as a civilian agency?",
+      "expected": "1890",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-01-p3",
+      "question": "When was the Weather Bureau transferred to the Department of Commerce?",
+      "expected": "1940",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-02-p1",
+      "question": "On what date did the strong earthquake shake the slopes of Mount St. Helens?",
+      "expected": "March 20, 1980",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-02-p2",
+      "question": "When did the bulging north flank of Mount St. Helens slide away in a massive landslide?",
+      "expected": "May 18, 1980",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-02-p3",
+      "question": "In what year was the hazards report about Mount St. Helens prepared?",
+      "expected": "1978",
+      "prior_state": "AUTHORITY_UNRESOLVED",
+      "prior_allowed": true,
+      "selected_state": "INHERITED_OR_PROTECTED",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-03-p1",
+      "question": "When did President Hayes send Clarence King's nomination to the Senate?",
+      "expected": "March 20, 1879",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-03-p2",
+      "question": "On which month and day did the Senate confirm the nomination?",
+      "expected": "April 3",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_QUERY_LAYOUT",
+      "shadow_state": "NO_QUERY_LAYOUT",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-03-p3",
+      "question": "On which month and day did King take the oath of office?",
+      "expected": "May 24",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_QUERY_LAYOUT",
+      "shadow_state": "NO_QUERY_LAYOUT",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_QUERY_LAYOUT",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-04-p2",
+      "question": "When was the Statue presented to Levi P Morton in Paris?",
+      "expected": "July 4, 1884",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 2,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-04-p3",
+      "question": "On what date did the Statue arrive in New York Harbor?",
+      "expected": "June 17, 1885",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "UNRESOLVED_CONTEXT",
+      "shadow_state": "UNRESOLVED_CONTEXT",
+      "parsed_proposition_count": 2,
+      "shadow": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 4,
+            "claim": [
+              0,
+              54
+            ],
+            "node": 4,
+            "roles": {
+              "actor": {
+                "text": "The Statue",
+                "span": [
+                  0,
+                  10
+                ]
+              },
+              "predicate": {
+                "text": "arrived",
+                "span": [
+                  11,
+                  18
+                ]
+              },
+              "patient": {
+                "text": "in New York Harbor",
+                "span": [
+                  19,
+                  37
+                ]
+              },
+              "time": {
+                "text": "June 17, 1885",
+                "span": [
+                  41,
+                  54
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "the Statue",
+                "span": [
+                  9,
+                  19
+                ]
+              },
+              "predicate": {
+                "text": "arrive",
+                "span": [
+                  20,
+                  26
+                ]
+              },
+              "patient": {
+                "text": "in New York Harbor",
+                "span": [
+                  27,
+                  45
+                ]
+              }
+            },
+            "value": "June 17, 1885",
+            "value_span": [
+              41,
+              54
+            ],
+            "scope": [],
+            "rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "query_rule_id": "047988116ef805a4af5c8abb6f68b43d2db6456e3e8ce160450862557068cac7",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "3821570b73e3ad4856386be2e2fa5919c944f6a52332206622a11996a1686f23",
+            "dependencies": [
+              4
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "span": [
+              0,
+              106
+            ],
+            "kind": "distinct-typed-proposition",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 1,
+            "span": [
+              0,
+              102
+            ],
+            "kind": "no-identified-dependency",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              93
+            ],
+            "kind": "no-identified-dependency",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              191
+            ],
+            "kind": "related-unresolved",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 4,
+            "span": [
+              60,
+              86
+            ],
+            "kind": "unresolved-sibling",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 3,
+            "span": [
+              0,
+              191
+            ],
+            "kind": "related-unresolved",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          },
+          {
+            "source": 4,
+            "span": [
+              60,
+              86
+            ],
+            "kind": "unresolved-sibling",
+            "claim": [
+              0,
+              54
+            ],
+            "target_source": 4
+          }
+        ]
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-05-p1",
+      "question": "When was Frederick Augustus Washington Bailey born?",
+      "expected": "February 1818",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-05-p2",
+      "question": "When did Frederick board the northbound train disguised as a sailor?",
+      "expected": "September 3, 1838",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-05-p3",
+      "question": "In what year did Douglass publish his first autobiography?",
+      "expected": "1845",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-06-p1",
+      "question": "In what year was the Perkin-Elmer mirror completed?",
+      "expected": "1981",
+      "prior_state": "AUTHORITY_UNRESOLVED",
+      "prior_allowed": true,
+      "selected_state": "INHERITED_OR_PROTECTED",
+      "shadow_state": "PROOF_CANDIDATE",
+      "parsed_proposition_count": 1,
+      "shadow": {
+        "state": "PROOF_CANDIDATE",
+        "hypotheses": [
+          {
+            "source": 1,
+            "claim": [
+              0,
+              45
+            ],
+            "node": 2,
+            "roles": {
+              "patient": {
+                "text": "The Perkin-Elmer mirror",
+                "span": [
+                  0,
+                  23
+                ]
+              },
+              "predicate": {
+                "text": "completed",
+                "span": [
+                  28,
+                  37
+                ]
+              },
+              "time": {
+                "text": "1981",
+                "span": [
+                  41,
+                  45
+                ]
+              }
+            },
+            "query_roles": {
+              "patient": {
+                "text": "the Perkin-Elmer mirror",
+                "span": [
+                  9,
+                  32
+                ]
+              },
+              "predicate": {
+                "text": "completed",
+                "span": [
+                  33,
+                  42
+                ]
+              }
+            },
+            "value": "1981",
+            "value_span": [
+              41,
+              45
+            ],
+            "scope": [],
+            "rule_id": "b1a0fd3792d638732e852d5b1a731ca887a5332a63e258b1ed950f7331657b38",
+            "query_rule_id": "4550cf60dcaf480222e3f720b4e1935ddc2c55d97fb903415b9000faad270e31",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "051eb3f3e9073b6130b08df0abe9878c2809e62c05034bfddc55bbd8054ef721",
+            "dependencies": [
+              1
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source": 0,
+            "span": [
+              0,
+              41
+            ],
+            "kind": "no-identified-dependency",
+            "claim": [
+              0,
+              45
+            ],
+            "target_source": 1
+          },
+          {
+            "source": 0,
+            "span": [
+              47,
+              91
+            ],
+            "kind": "no-identified-dependency",
+            "claim": [
+              0,
+              45
+            ],
+            "target_source": 1
+          },
+          {
+            "source": 1,
+            "span": [
+              51,
+              110
+            ],
+            "kind": "separate-explicit-clause",
+            "claim": [
+              0,
+              45
+            ],
+            "target_source": 1
+          },
+          {
+            "source": 2,
+            "span": [
+              0,
+              73
+            ],
+            "kind": "no-identified-dependency",
+            "claim": [
+              0,
+              45
+            ],
+            "target_source": 1
+          },
+          {
+            "source": 3,
+            "span": [
+              0,
+              100
+            ],
+            "kind": "no-identified-dependency",
+            "claim": [
+              0,
+              45
+            ],
+            "target_source": 1
+          }
+        ],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-06-p2",
+      "question": "When was the entire optical assembly put together?",
+      "expected": "1984",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 1,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-06-p3",
+      "question": "When was Hubble actually launched aboard Discovery?",
+      "expected": "April 24, 1990",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 1,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-07-p1",
+      "question": "When did Alexei Leonov perform the first spacewalk during the Voskhod 2 mission?",
+      "expected": "March 18, 1965",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-07-p2",
+      "question": "When did Gemini 4 lift off from Launch Pad 19 at Cape Kennedy?",
+      "expected": "June 3, 1965",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-07-p3",
+      "question": "When did re-entry take place?",
+      "expected": "June 7, 1965",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-08-p1",
+      "question": "When was ground broken for the building designed by John Russell Pope?",
+      "expected": "September 5, 1931",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-08-p2",
+      "question": "When did President Herbert Hoover lay the building's cornerstone?",
+      "expected": "February 20, 1933",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    {
+      "corpus": "exposed",
+      "id": "prospective-08-p3",
+      "question": "When did President Franklin D. Roosevelt sign legislation creating the National Archives?",
+      "expected": "June 19, 1934",
+      "prior_state": "NO_ADMISSIBLE_QUERY_PLAN",
+      "prior_allowed": true,
+      "selected_state": "NO_REPRESENTATION",
+      "shadow_state": "NO_REPRESENTATION",
+      "parsed_proposition_count": 0,
+      "shadow": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    }
+  ],
+  "scope": "post-freeze shadow only; no code changes and no authority bypass"
+}

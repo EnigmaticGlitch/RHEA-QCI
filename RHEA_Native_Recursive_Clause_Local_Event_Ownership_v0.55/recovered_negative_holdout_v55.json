@@ -1,0 +1,374 @@
+[
+  {
+    "id": "mismatch-572685d1f1498d1400e8e2a2",
+    "title": "American_Broadcasting_Company",
+    "question": "When did Mark Woods leave ABC?",
+    "sentences": [
+      "ABC originally launched on October 12, 1943 as a radio network, separated from and serving as the successor to the NBC Blue Network, which had been purchased by Edward J.",
+      "Noble.",
+      "It extended its operations to television in 1948, following in the footsteps of established broadcast networks CBS and NBC.",
+      "In the mid-1950s, ABC merged with United Paramount Theatres, a chain of movie theaters that formerly operated as a subsidiary of Paramount Pictures.",
+      "Leonard Goldenson, who had been the head of UPT, made the new television network profitable by helping develop and greenlight many successful series.",
+      "In the 1980s, after purchasing an 80% interest in cable sports channel ESPN, the network's parent merged with Capital Cities Communications, owner of several print publications, and television and radio stations.",
+      "In 1996, most of Capital Cities/ABC's assets were purchased by The Walt Disney Company."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "572685d1f1498d1400e8e2a2",
+    "context_source": "57267ca75951b619008f746b"
+  },
+  {
+    "id": "mismatch-5726ed12708984140094d645",
+    "title": "American_Broadcasting_Company",
+    "question": "When was the FCC's sixth report and order released?",
+    "sentences": [
+      "The network began running into some trouble in the ratings by 2010.",
+      "That year, the sixth and final season of Lost became the drama's lowest-rated season since its debut in 2004.",
+      "Ratings for the once-instant hit Ugly Betty collapsed dramatically after it was moved to Fridays at the start of its fourth season in the fall of 2009; an attempt to boost ratings by moving the dramedy to Wednesdays failed, with its ultimate cancellation by the network eliciting negative reaction from the public, and particularly the show's fanbase.",
+      "With the network's two former hit shows now out of the picture, the network's remaining top veteran shows Desperate Housewives and Grey's Anatomy, and another hit drama Brothers & Sisters, all ended the 2009–10 season recorded their lowest ratings ever."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "5726ed12708984140094d645",
+    "context_source": "57274f07708984140094dbed"
+  },
+  {
+    "id": "mismatch-57274633dd62a815002e9a4f",
+    "title": "American_Broadcasting_Company",
+    "question": "What year did the Financial Interest and Syndication rules result in ABC's decision to split ABC Films into two companies?",
+    "sentences": [
+      "In addition to Who Wants to Be a Millionaire, the network entered the 2000s with hits held over from the previous decade such as The Practice, NYPD Blue and The Wonderful World of Disney and new series such as My Wife and Kids and According to Jim, all of which managed to help ABC stay ahead of the competition in the ratings in spite of the later departure of Millionaire.",
+      "2000 saw the end of \"TGIF\", which was struggling to find new hits (with Boy Meets World and Sabrina, the Teenage Witch, the latter of which moved to The WB in September 2000, beginning to wane as well by this point) following the loss of Family Matters and Step by Step to CBS as part of its own failed attempt at a family-oriented Friday comedy block in the 1997–98 season.",
+      "Outside of Friday stalwart 20/20, Friday nights remained a weak spot for ABC for the next 11 years."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "57274633dd62a815002e9a4f",
+    "context_source": "57273b69dd62a815002e99d6"
+  },
+  {
+    "id": "mismatch-572838323acd2414000df737",
+    "title": "Doctor_Who",
+    "question": "When did Doctor Who win an award for Best Drama Series?",
+    "sentences": [
+      "The Sarah Jane Adventures, starring Elisabeth Sladen who reprised her role as investigative journalist Sarah Jane Smith, was developed by CBBC; a special aired on New Year's Day 2007 and a full series began on 24 September 2007.",
+      "A second series followed in 2008, notable for (as noted above) featuring the return of Brigadier Lethbridge-Stewart.",
+      "A third in 2009 featured a crossover appearance from the main show by David Tennant as the Tenth Doctor.",
+      "In 2010, a further such appearance featured Matt Smith as the Eleventh Doctor alongside former companion actress Katy Manning reprising her role as Jo Grant.",
+      "A final, three-story fifth series was transmitted in autumn 2011 – uncompleted due to the death of Elisabeth Sladen in early 2011."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "572838323acd2414000df737",
+    "context_source": "57282f204b864d190016468c"
+  },
+  {
+    "id": "mismatch-572746d3dd62a815002e9a67",
+    "title": "American_Broadcasting_Company",
+    "question": "When did the ban on cigarette advertising take effect for television networks?",
+    "sentences": [
+      "Since 1974, ABC has generally aired Dick Clark's New Year's Rockin' Eve on New Year's Eve (hosted first by its creator Dick Clark, and later by his successor Ryan Seacrest); the only exception was in 1999, when ABC put it on a one-year hiatus to provide coverage of the international millennium festivities, though Clark's traditional countdown from Times Square was still featured within the coverage.",
+      "ABC has also aired the Miss America pageant from 1954 to 1956, 1997 to 2005 (with the television rights being assumed by cable channel TLC in 2006, when the pageant moved from its longtime homebase in Atlantic City to Las Vegas, before returning to Atlantic City in 2013) and since 2011.",
+      "Under its current contract with the Miss America Organization, ABC will continue to broadcast the pageant through 2016."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "572746d3dd62a815002e9a67",
+    "context_source": "5726e5b1f1498d1400e8ef32"
+  },
+  {
+    "id": "mismatch-56f86680a6d7ea1400e175ce",
+    "title": "Martin_Luther",
+    "question": "When did Luther write the Large Catechism?",
+    "sentences": [
+      "He later attributed his decision to an event: on 2 July 1505, he was returning to university on horseback after a trip home.",
+      "During a thunderstorm, a lightning bolt struck near him.",
+      "Later telling his father he was terrified of death and divine judgment, he cried out, \"Help!",
+      "Saint Anna, I will become a monk!\" He came to view his cry for help as a vow he could never break.",
+      "He left law school, sold his books, and entered a closed Augustinian cloister in Erfurt on 17 July 1505.",
+      "One friend blamed the decision on Luther's sadness over the deaths of two friends.",
+      "Luther himself seemed saddened by the move.",
+      "Those who attended a farewell supper walked him to the door of the Black Cloister.",
+      "\"This day you see me, and then, not ever again,\" he said.",
+      "His father was furious over what he saw as a waste of Luther's education."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "56f86680a6d7ea1400e175ce",
+    "context_source": "56f7eddca6d7ea1400e172d8"
+  },
+  {
+    "id": "mismatch-5726f0865951b619008f82e7",
+    "title": "American_Broadcasting_Company",
+    "question": "When did ABC and Disney's television relationship lapse?",
+    "sentences": [
+      "The most recent episodes of the network's shows are usually made available on WATCH ABC, Hulu and ABC on Demand the day after their original broadcast.",
+      "In addition, ABC on Demand (like the video-on-demand television services provided by the other U.S. broadcast networks) disallows fast forwarding of accessed content.",
+      "Restrictions implemented by Disney–ABC Television Group on January 7, 2014 restrict streaming of the most recent episode of any ABC program on Hulu and WATCH ABC until eight days after their initial broadcast, in order to encourage live or same-week (via both DVR and cable on demand) viewing, with day-after-air streaming on either service limited to subscribers of participating pay television providers (such as Comcast, Verizon FiOS and Time Warner Cable) using an ISP account via an authenticated user login."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "5726f0865951b619008f82e7",
+    "context_source": "572769e85951b619008f8988"
+  },
+  {
+    "id": "mismatch-5727fc7f4b864d1900164160",
+    "title": "Doctor_Who",
+    "question": "When did the BBC rebroadcast the first episode of Doctor Who?",
+    "sentences": [
+      "The serials The Deadly Assassin and Mawdryn Undead and the 1996 TV film would later establish that a Time Lord can only regenerate 12 times, for a total of 13 incarnations.",
+      "This line became stuck in the public consciousness despite not often being repeated, and was recognised by producers of the show as a plot obstacle for when the show finally had to regenerate the Doctor a thirteenth time.",
+      "The episode \"The Time of the Doctor\" depicted the Doctor acquiring a new cycle of regenerations, starting from the Twelfth Doctor, due to the Eleventh Doctor being the product of the Doctor's twelfth regeneration from his original set."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "5727fc7f4b864d1900164160",
+    "context_source": "572808bf4b864d190016429e"
+  },
+  {
+    "id": "mismatch-56e10f14e3433e1400422b5c",
+    "title": "Nikola_Tesla",
+    "question": "When did Tesla claim to have built the weapon?",
+    "sentences": [
+      "In late 1886 Tesla met Alfred S.",
+      "Brown, a Western Union superintendent, and New York attorney Charles F.",
+      "Peck.",
+      "The two men were experienced in setting up companies and promoting inventions and patents for financial gain.",
+      "Based on Tesla's patents and other ideas they agreed to back him financially and handle his patents.",
+      "Together in April 1887 they formed the Tesla Electric Company with an agreement that profits from generated patents would go ⅓ to Tesla, ⅓ to Peck and Brown, and ⅓ to fund development.",
+      "They set up a laboratory for Tesla at 89 Liberty Street in Manhattan where he worked on improving and developing new types of electric motors, generators and other devices."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "56e10f14e3433e1400422b5c",
+    "context_source": "56e0d810231d4119001ac432"
+  },
+  {
+    "id": "mismatch-56f8094aa6d7ea1400e17394",
+    "title": "Martin_Luther",
+    "question": "When were some of Luther's best-known works published?",
+    "sentences": [
+      "Luther and his colleagues introduced the new order of worship during their visitation of the Electorate of Saxony, which began in 1527.",
+      "They also assessed the standard of pastoral care and Christian education in the territory.",
+      "\"Merciful God, what misery I have seen,\" Luther wrote, \"the common people knowing nothing at all of Christian doctrine ... and unfortunately many pastors are well-nigh unskilled and incapable of teaching.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "56f8094aa6d7ea1400e17394",
+    "context_source": "56f85e71a6d7ea1400e175c3"
+  },
+  {
+    "id": "mismatch-5725d0e3271a42140099d236",
+    "title": "Apollo_program",
+    "question": "When did the launches of boilerplate CSMs occur in orbit?",
+    "sentences": [
+      "About the time of the first landing in 1969, it was decided to use an existing Saturn V to launch the Skylab orbital laboratory pre-built on the ground, replacing the original plan to construct it in orbit from several Saturn IB launches; this eliminated Apollo 20.",
+      "NASA's yearly budget also began to shrink in light of the successful landing, and NASA also had to make funds available for the development of the upcoming Space Shuttle.",
+      "By 1971, the decision was made to also cancel missions 18 and 19.",
+      "The two unused Saturn Vs became museum exhibits at the John F.",
+      "Kennedy Space Center on Merritt Island, Florida, George C.",
+      "Marshall Space Center in Huntsville, Alabama, Michoud Assembly Facility in New Orleans, Louisiana, and Lyndon B.",
+      "Johnson Space Center in Houston, Texas."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "5725d0e3271a42140099d236",
+    "context_source": "5725e95f89a1e219009ac089"
+  },
+  {
+    "id": "mismatch-56f84485aef2371900625f71",
+    "title": "Martin_Luther",
+    "question": "When did Luther broaden his attacks to include core Church doctrines?",
+    "sentences": [
+      "Luther's Commentary on Genesis contains a passage which concludes that \"the soul does not sleep (anima non sic dormit), but wakes (sed vigilat) and experiences visions\".",
+      "Francis Blackburne in 1765 argued that John Jortin misread this and other passages from Luther, while Gottfried Fritschel pointed out in 1867 that it actually refers to the soul of a man \"in this life\" (homo enim in hac vita) tired from his daily labour (defatigus diurno labore) who at night enters his bedchamber (sub noctem intrat in cubiculum suum) and whose sleep is interrupted by dreams."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "56f84485aef2371900625f71",
+    "context_source": "56f88690a6d7ea1400e17725"
+  },
+  {
+    "id": "mismatch-572698d7dd62a815002e8a9b",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "In which year were the North and South Courts opened?",
+    "sentences": [
+      "The main gallery was redesigned in 1994, the glass balustrade on the staircase and mezzanine are the work of Danny Lane, the gallery covering contemporary glass opened in 2004 and the sacred silver and stained-glass gallery in 2005.",
+      "In this latter gallery stained glass is displayed alongside silverware starting in the 12th century and continuing to the present.",
+      "Some of the most outstanding stained glass, dated 1243–48 comes from the Sainte-Chapelle, is displayed along with other examples in the new Medieval & Renaissance galleries.",
+      "The important 13th-century glass beaker known as the Luck of Edenhall is also displayed in these galleries.",
+      "Examples of British stained glass are displayed in the British Galleries.",
+      "One of the most spectacular items in the collection is the chandelier by Dale Chihuly in the rotunda at the Museum's main entrance."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "572698d7dd62a815002e8a9b",
+    "context_source": "5726e06df1498d1400e8ee52"
+  },
+  {
+    "id": "mismatch-57309d31396df91900096210",
+    "title": "United_Methodist_Church",
+    "question": "When did the Methodist Protestant Church split from the Methodist Episcopal Church?",
+    "sentences": [
+      "In 1735, John and Charles Wesley went to America to teach the gospel to the American Indians in the colony of Georgia.",
+      "In less than two years, the \"Holy Club\" disbanded.",
+      "John Wesley returned to England and met with a group of clergy he respected.",
+      "He said \"they appeared to be of one heart, as well as of one judgment, resolved to be Bible-Christians at all events; and, wherever they were, to preach with all their might plain, old, Bible Christianity\".",
+      "The ministers retained their membership in the Church of England.",
+      "Though not always emphasized or appreciated in the Anglican churches of their day, their teaching emphasized salvation by God's grace, acquired through faith in Christ.",
+      "Three teachings they saw as the foundation of Christian faith were:"
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "57309d31396df91900096210",
+    "context_source": "573099f42461fd1900a9cef7"
+  },
+  {
+    "id": "mismatch-56f86b44a6d7ea1400e175f6",
+    "title": "Martin_Luther",
+    "question": "When was the Old Testament translation finished?",
+    "sentences": [
+      "In 1523, Luther wrote that Jesus Christ was born a Jew which discouraged mistreatment of the Jews and advocated their conversion by proving that the Old Testament could be shown to speak of Jesus Christ.",
+      "However, as the Reformation continued, Luther began to lose hope in large-scale Jewish conversion to Christianity.",
+      "In his later years, Luther grew more hostile toward the Jews, writing against them with the kind of venom he had already unleashed on the Anabaptists, Zwinglianism, and the papacy.",
+      "His 1543 treatise Von den Juden und ihren Lügen (On the Jews and Their Lies) took its place among other anti-Jewish literature of the times, although historians acknowledge that this treatise was particularly extreme, even by the standards of sixteenth century Europe.",
+      "In it, he takes a hardline against Judaism, writing that synagogues and Jewish homes should be destroyed, their money confiscated, and liberty curtailed.",
+      "These statements and their influence on antisemitism have contributed to his controversial status."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "56f86b44a6d7ea1400e175f6",
+    "context_source": "56f897059b226e1400dd0c61"
+  },
+  {
+    "id": "mismatch-57268d02f1498d1400e8e37c",
+    "title": "Victoria_and_Albert_Museum",
+    "question": "In which year did the Royal College of Art gained full independence from the V&A?",
+    "sentences": [
+      "The Museum's collections of South and South-East Asian art are the most comprehensive and important in the West comprising nearly 60,000 objects, including about 10,000 textiles and 6000 paintings, the range of the collection is immense.",
+      "The Jawaharlal Nehru gallery of Indian art, opened in 1991, contains art from about 500 BC to the 19th century.",
+      "There is an extensive collection of sculpture, mainly of a religious nature, Hindu, Buddhist and Jain.",
+      "The gallery is richly endowed with art of the Mughal Empire and the Marathas, including fine portraits of the emperors and other paintings and drawings, jade wine cups and gold spoons inset with emeralds, diamonds and rubies, also from this period are parts of buildings such as a jaali and pillars.",
+      "India was a large producer of textiles, from dyed cotton chintz, muslin to rich embroidery work using gold and silver thread, coloured sequins and beads is displayed, as are carpets from Agra and Lahore.",
+      "Examples of clothing are also displayed."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "57268d02f1498d1400e8e37c",
+    "context_source": "5726bdc6f1498d1400e8e9c4"
+  },
+  {
+    "id": "mismatch-572805363acd2414000df26f",
+    "title": "Doctor_Who",
+    "question": "What year was The Invasion originally shown?",
+    "sentences": [
+      "All the incidental music for the 2005 revived series has been composed by Murray Gold and Ben Foster and has been performed by the BBC National Orchestra of Wales from the 2005 Christmas episode \"The Christmas Invasion\" onwards.",
+      "A concert featuring the orchestra performing music from the first two series took place on 19 November 2006 to raise money for Children in Need.",
+      "David Tennant hosted the event, introducing the different sections of the concert.",
+      "Murray Gold and Russell T Davies answered questions during the interval and Daleks and Cybermen appeared whilst music from their stories was played.",
+      "The concert aired on BBCi on Christmas Day 2006.",
+      "A Doctor Who Prom was celebrated on 27 July 2008 in the Royal Albert Hall as part of the annual BBC Proms.",
+      "The BBC Philharmonic and the London Philharmonic Choir performed Murray Gold's compositions for the series, conducted by Ben Foster, as well as a selection of classics based on the theme of space and time.",
+      "The event was presented by Freema Agyeman and guest-presented by various other stars of the show with numerous monsters participating in the proceedings.",
+      "It also featured the specially filmed mini-episode \"Music of the Spheres\", written by Russell T Davies and starring David Tennant."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "572805363acd2414000df26f",
+    "context_source": "57281bbc2ca10214002d9dfc"
+  },
+  {
+    "id": "mismatch-56f7cdc2a6d7ea1400e1728e",
+    "title": "Martin_Luther",
+    "question": "When was Martin Luther born?",
+    "sentences": [
+      "Luther's other major works on the Jews were his 60,000-word treatise Von den Juden und Ihren Lügen (On the Jews and Their Lies), and Vom Schem Hamphoras und vom Geschlecht Christi (On the Holy Name and the Lineage of Christ), both published in 1543, three years before his death.",
+      "Luther argued that the Jews were no longer the chosen people but \"the devil's people\", and referred to them with violent, vile language.",
+      "Citing Deuteronomy 13, wherein Moses commands the killing of idolaters and the burning of their cities and property as an offering to God, Luther called for a \"scharfe Barmherzigkeit\" (\"sharp mercy\") against the Jews \"to see whether we might save at least a few from the glowing flames.\" Luther advocated setting synagogues on fire, destroying Jewish prayerbooks, forbidding rabbis from preaching, seizing Jews' property and money, and smashing up their homes, so that these \"envenomed worms\" would be forced into labour or expelled \"for all time\".",
+      "In Robert Michael's view, Luther's words \"We are at fault in not slaying them\" amounted to a sanction for murder.",
+      "\"God's anger with them is so intense,\" Luther concluded, \"that gentle mercy will only tend to make them worse, while sharp mercy will reform them but little.",
+      "Therefore, in any case, away with them!\""
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "56f7cdc2a6d7ea1400e1728e",
+    "context_source": "56f8afbc9b226e1400dd0e06"
+  },
+  {
+    "id": "mismatch-5726a21bf1498d1400e8e57a",
+    "title": "Genghis_Khan",
+    "question": "What year was Temüjin, who became Genghis Khan, likely born?",
+    "sentences": [
+      "Börte had three more sons, Chagatai (1187—1241), Ögedei (1189—1241), and Tolui (1190–1232).",
+      "Genghis Khan also had many other children with his other wives, but they were excluded from the succession.",
+      "While the names of sons were documented, daughters were not.",
+      "The names of at least six daughters are known, and while they played significant roles behind the scenes during his lifetime, no documents have survived that definitively provide the number or names of daughters born to the consorts of Genghis Khan."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "5726a21bf1498d1400e8e57a",
+    "context_source": "5726a9ed5951b619008f796b"
+  },
+  {
+    "id": "mismatch-572825714b864d1900164590",
+    "title": "Doctor_Who",
+    "question": "What year did TVOntario start showing Doctor Who episodes?",
+    "sentences": [
+      "826 Doctor Who instalments have been televised since 1963, ranging between 25-minute episodes (the most common format), 45-minute episodes (for Resurrection of the Daleks in the 1984 series, a single season in 1985, and the revival), two feature-length productions (1983's The Five Doctors and the 1996 television film), eight Christmas specials (most of 60 minutes' duration, one of 72 minutes), and four additional specials ranging from 60 to 75 minutes in 2009, 2010 and 2013.",
+      "Four mini-episodes, running about eight minutes each, were also produced for the 1993, 2005 and 2007 Children in Need charity appeals, while another mini-episode was produced in 2008 for a Doctor Who-themed edition of The Proms.",
+      "The 1993 2-part story, entitled Dimensions in Time, was made in collaboration with the cast of the BBC soap-opera EastEnders and was filmed partly on the EastEnders set.",
+      "A two-part mini-episode was also produced for the 2011 edition of Comic Relief.",
+      "Starting with the 2009 special \"Planet of the Dead\", the series was filmed in 1080i for HDTV, and broadcast simultaneously on BBC One and BBC HD."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "572825714b864d1900164590",
+    "context_source": "5728023a4b864d19001641f8"
+  },
+  {
+    "id": "mismatch-5725dc1638643c19005ace02",
+    "title": "Apollo_program",
+    "question": "When did the very first plugs-out test occur?",
+    "sentences": [
+      "The Apollo program, also known as Project Apollo, was the third United States human spaceflight program carried out by the National Aeronautics and Space Administration (NASA), which accomplished landing the first humans on the Moon from 1969 to 1972.",
+      "First conceived during Dwight D.",
+      "Eisenhower's administration as a three-man spacecraft to follow the one-man Project Mercury which put the first Americans in space, Apollo was later dedicated to President John F.",
+      "Kennedy's national goal of \"landing a man on the Moon and returning him safely to the Earth\" by the end of the 1960s, which he proposed in a May 25, 1961, address to Congress.",
+      "Project Mercury was followed by the two-man Project Gemini (1962–66).",
+      "The first manned flight of Apollo was in 1968."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "5725dc1638643c19005ace02",
+    "context_source": "5725b41838643c19005acb81"
+  },
+  {
+    "id": "mismatch-5730b776069b5314008322be",
+    "title": "United_Methodist_Church",
+    "question": "In what year was Irene Elizabeth Stroud convicted in a church trial?",
+    "sentences": [
+      "The United Methodist Church has since 1985 been exploring a possible merger with three historically African-American Methodist denominations: the African Methodist Episcopal Church, the African Methodist Episcopal Zion Church, and the Christian Methodist Episcopal Church.",
+      "A Commission on Pan Methodist Cooperation and Union formed in 2000 to carry out work on such a merger.",
+      "In May 2012, The United Methodist Church entered into full communion with the African Methodist Episcopal Church, African Methodist Episcopal Zion Church, African Union Methodist Protestant Church, Christian Methodist Episcopal Church, and Union American Methodist Episcopal Church, in which these Churches agreed to \"recognize each other's churches, share sacraments, and affirm their clergy and ministries.\""
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "5730b776069b5314008322be",
+    "context_source": "5730ea71b54a4f140068cce4"
+  },
+  {
+    "id": "mismatch-57283ce72ca10214002da14f",
+    "title": "Doctor_Who",
+    "question": "In what year was Doctor Who rated the third greatest show of the 2000's?",
+    "sentences": [
+      "During the ITV network strike of 1979, viewership peaked at 16 million.[citation needed] Figures remained respectable into the 1980s, but fell noticeably after the programme's 23rd series was postponed in 1985 and the show was off the air for 18 months.",
+      "Its late 1980s performance of three to five million viewers was seen as poor at the time and was, according to the BBC Board of Control, a leading cause of the programme's 1989 suspension.",
+      "Some fans considered this disingenuous, since the programme was scheduled against the soap opera Coronation Street, the most popular show at the time.",
+      "After the series' revival in 2005 (the third notable period of high ratings), it has consistently had high viewership levels for the evening on which the episode is broadcast."
+    ],
+    "accepted": [],
+    "origin": "constructed-same-topic-cross-passage-mismatch",
+    "question_source": "57283ce72ca10214002da14f",
+    "context_source": "572821ceff5b5019007d9db2"
+  }
+]

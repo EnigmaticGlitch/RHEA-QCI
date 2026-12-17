@@ -1,0 +1,28 @@
+{
+  "mode": "exhausted",
+  "start": 0,
+  "stop": 40,
+  "code_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 40,
+  "families": {
+    "exhausted-fresh-human": {
+      "total": 40,
+      "correct_parent": 1,
+      "correct_v58": 1,
+      "changes": 0,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 58.606,
+      "p95_ms": 126.952
+    }
+  },
+  "correct_before": 1,
+  "correct_after": 1,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_false_positives": [],
+  "new_wrong_answers": [],
+  "peak_rss_kib": 1069844
+}

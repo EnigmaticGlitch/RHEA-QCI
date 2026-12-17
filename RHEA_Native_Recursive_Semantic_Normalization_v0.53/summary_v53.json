@@ -1,0 +1,522 @@
+{
+  "all": {
+    "total": 3716,
+    "correct": 2834,
+    "answerable": 1844,
+    "correct_cited": 962,
+    "incorrect_answerable": 2,
+    "unanswerable": 1872,
+    "unsupported": 0,
+    "normalized_proofs": 34,
+    "normalized_revocations": 9,
+    "mean_ms": 12.2274,
+    "p95_ms": 43.7312
+  },
+  "prior": {
+    "total": 3477,
+    "correct": 2654,
+    "answerable": 1736,
+    "correct_cited": 913,
+    "incorrect_answerable": 2,
+    "unanswerable": 1741,
+    "unsupported": 0,
+    "normalized_proofs": 0,
+    "normalized_revocations": 0,
+    "mean_ms": 10.5128,
+    "p95_ms": 38.6299
+  },
+  "inherited": {
+    "total": 3477,
+    "correct": 2655,
+    "answerable": 1736,
+    "correct_cited": 914,
+    "incorrect_answerable": 2,
+    "unanswerable": 1741,
+    "unsupported": 0,
+    "normalized_proofs": 1,
+    "normalized_revocations": 0,
+    "mean_ms": 12.5387,
+    "p95_ms": 44.9778
+  },
+  "controls": {
+    "total": 120,
+    "correct": 120,
+    "answerable": 48,
+    "correct_cited": 48,
+    "incorrect_answerable": 0,
+    "unanswerable": 72,
+    "unsupported": 0,
+    "normalized_proofs": 33,
+    "normalized_revocations": 9,
+    "mean_ms": 6.12,
+    "p95_ms": 14.1874,
+    "parent_comparator": {
+      "total": 120,
+      "correct": 87,
+      "correct_cited": 15,
+      "unsupported": 0,
+      "wrong_positive": 0
+    }
+  },
+  "opec": {
+    "total": 2,
+    "correct": 2,
+    "answerable": 1,
+    "correct_cited": 1,
+    "incorrect_answerable": 0,
+    "unanswerable": 1,
+    "unsupported": 0,
+    "normalized_proofs": 0,
+    "normalized_revocations": 0,
+    "mean_ms": 7.5026,
+    "p95_ms": 7.5187
+  },
+  "role_swaps": {
+    "total": 192,
+    "correct": 192,
+    "answerable": 96,
+    "correct_cited": 96,
+    "incorrect_answerable": 0,
+    "unanswerable": 96,
+    "unsupported": 0,
+    "normalized_proofs": 0,
+    "normalized_revocations": 0,
+    "mean_ms": 12.5252,
+    "p95_ms": 21.5372
+  },
+  "v52_development": {
+    "total": 120,
+    "correct": 61,
+    "answerable": 60,
+    "correct_cited": 1,
+    "incorrect_answerable": 0,
+    "unanswerable": 60,
+    "unsupported": 0,
+    "normalized_proofs": 1,
+    "normalized_revocations": 0,
+    "mean_ms": 11.7023,
+    "p95_ms": 36.7656
+  },
+  "fresh": {
+    "total": 119,
+    "correct": 59,
+    "answerable": 60,
+    "correct_cited": 0,
+    "incorrect_answerable": 0,
+    "unanswerable": 59,
+    "unsupported": 0,
+    "normalized_proofs": 0,
+    "normalized_revocations": 0,
+    "mean_ms": 9.2901,
+    "p95_ms": 35.4948,
+    "parent_comparator": {
+      "total": 119,
+      "correct": 59,
+      "correct_cited": 0,
+      "unsupported": 0,
+      "wrong_positive": 0
+    }
+  },
+  "inherited_lost": [],
+  "inherited_gained": [
+    {
+      "family": "external-v52-frozen-prose",
+      "id": "5726e37ef1498d1400e8eedb",
+      "q": "In which year did the V&A received the Talbot Hughes collection?",
+      "old": null,
+      "new": "1913"
+    }
+  ],
+  "fresh_stage": {
+    "52": {
+      "total": 60,
+      "literal_visible": 60,
+      "clause_planned": 16,
+      "operator_planned": 6,
+      "prior_planned": 22,
+      "normalization_planned": 22,
+      "union_planned": 30,
+      "normalization_matched": 1,
+      "normalization_gold": 1,
+      "normalization_admitted": 1
+    },
+    "53": {
+      "total": 60,
+      "literal_visible": 60,
+      "clause_planned": 17,
+      "operator_planned": 3,
+      "prior_planned": 18,
+      "normalization_planned": 15,
+      "union_planned": 21,
+      "normalization_matched": 0,
+      "normalization_gold": 0,
+      "normalization_admitted": 0
+    }
+  },
+  "invariants": {
+    "total": 197,
+    "passed": 197,
+    "failed": []
+  },
+  "learning": {
+    "examples": 4364,
+    "planned": 1225,
+    "candidate_matched": 95,
+    "proposed": 19,
+    "counterexample_keys": 5,
+    "admitted": 13,
+    "quarantined": 0,
+    "insufficient": 6,
+    "natural_only": 0,
+    "lexical_admitted": 0
+  },
+  "rulebook": [
+    {
+      "key": [
+        "acronym",
+        "parenthetical",
+        "literal",
+        "structural"
+      ],
+      "id": "85c8231f4bbc858e0d7098135d7a05ec5e6678bf4acb0304ac2a38a2eeb26fdd",
+      "supports": [
+        "5728683b3acd2414000df9b1",
+        "57060a6e52bb8914006897f9",
+        "derived-f9f085f4b1829cad61a6",
+        "derived-945f1058064519423979",
+        "derived-6e5d271f7a849ce9e849",
+        "derived-9f21afd8067193c28877",
+        "derived-22df3d4b201f411442f9",
+        "derived-1a89db2dbd5220ef4bc8",
+        "derived-426d48c7aaf2cceb256a",
+        "derived-c9bb9bfa54c06d7ae582",
+        "derived-a1cf899bf3c5ccc3f85a",
+        "derived-746402de8a850cd77bd4",
+        "derived-47438180a4743130c250",
+        "derived-21c02c806747b2305ade",
+        "derived-5c38e5f5f89ec0b606ea",
+        "derived-1b49bddbf737f90ec799",
+        "acronym-0",
+        "acronym-1",
+        "acronym-2",
+        "acronym-3"
+      ],
+      "subjects": 17,
+      "topics": 8,
+      "natural_support": 2
+    },
+    {
+      "key": [
+        "agent",
+        "agent-passive",
+        "literal",
+        "morph"
+      ],
+      "id": "2a696ab701ce44804b5ddc092bb744a0ad7b791f43526843fea60059433ffbc4",
+      "supports": [
+        "voice-agent-0",
+        "voice-agent-1",
+        "voice-agent-2",
+        "voice-agent-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "count",
+        "count",
+        "literal",
+        "morph"
+      ],
+      "id": "608659ac0685e83cb0f58794ffc3d43424ff8dab1b2984d14b2f4a754906ec99",
+      "supports": [
+        "5726a3c6f1498d1400e8e5b1",
+        "count-0",
+        "count-2",
+        "count-3"
+      ],
+      "subjects": 4,
+      "topics": 2,
+      "natural_support": 1
+    },
+    {
+      "key": [
+        "definition",
+        "classification",
+        "literal",
+        "structural"
+      ],
+      "id": "6045978cf653f0df6fd2893370640176a3a449ca76ae60dfa92f7f96f940ddf7",
+      "supports": [
+        "57264228ec44d21400f3dcf5",
+        "5726446a89cfff1900a8404d",
+        "derived-9190f71831a4906ea922",
+        "derived-184d467a2ec28e228834",
+        "derived-9f8a42509270ceddda47",
+        "derived-f803d943e14c6b8ecd47",
+        "derived-532cc09b18dc373b1641",
+        "derived-f8c36b80399dbd53e86c",
+        "derived-7a0aed6495d1483602ee",
+        "derived-d6fed89db8b334f7b595",
+        "derived-970e2a8334fa20274362"
+      ],
+      "subjects": 11,
+      "topics": 8,
+      "natural_support": 2
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "anaphora",
+        "morph"
+      ],
+      "id": "4d9ebed79cbce280f6b3aa372083f54227b3a10ba6ee2b07c68e8ec044fe06a2",
+      "supports": [
+        "pronoun-object-0",
+        "pronoun-object-2",
+        "pronoun-object-3"
+      ],
+      "subjects": 3,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "literal",
+        "morph"
+      ],
+      "id": "6b06b4b03b8cfdec099fbe6120b7c12fb6b643aa7d727e5150aae3d215635be2",
+      "supports": [
+        "title-object-0",
+        "title-object-2",
+        "title-object-3"
+      ],
+      "subjects": 3,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "patient",
+        "patient-active",
+        "literal",
+        "morph"
+      ],
+      "id": "bfc14176e08f737ade3e206e4acaa6c3609d0a240ff604e9b58224f00634c0d5",
+      "supports": [
+        "voice-patient-0",
+        "voice-patient-1",
+        "voice-patient-2",
+        "voice-patient-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "property",
+        "of",
+        "literal",
+        "structural"
+      ],
+      "id": "424ad59bcba28cdac1d4f65e37d506a479879a26f31c7a41cb2a0e778a5a402b",
+      "supports": [
+        "57268b43dd62a815002e88f1",
+        "of-to-poss-0",
+        "of-to-poss-1",
+        "of-to-poss-2",
+        "of-to-poss-3"
+      ],
+      "subjects": 5,
+      "topics": 2,
+      "natural_support": 1
+    },
+    {
+      "key": [
+        "property",
+        "possessive",
+        "literal",
+        "structural"
+      ],
+      "id": "fe2f07136e5599bb7f03947a29f1fb05693e706da545c4f32c9a05da61fe9c38",
+      "supports": [
+        "derived-7764676d41f96e557ba6",
+        "derived-5c6842fb53344198c818",
+        "derived-cd290bcf503005cace0c",
+        "poss-to-of-0",
+        "poss-to-of-1",
+        "poss-to-of-2",
+        "poss-to-of-3"
+      ],
+      "subjects": 7,
+      "topics": 4,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "quantified-subject",
+        "quantified-subject",
+        "literal",
+        "structural"
+      ],
+      "id": "1c6d9b260ce2e8985ded07b173f368631c8ca961a79764f5af5ac8079965bd35",
+      "supports": [
+        "quantified-0",
+        "quantified-1",
+        "quantified-2",
+        "quantified-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "time",
+        "time-tail",
+        "anaphora",
+        "morph"
+      ],
+      "id": "c33ee87842172566d83004caee8c415e28ef3bf9b9a19490e31d351634744291",
+      "supports": [
+        "pronoun-time-0",
+        "pronoun-time-2",
+        "pronoun-time-3"
+      ],
+      "subjects": 3,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "time",
+        "time-when",
+        "literal",
+        "morph"
+      ],
+      "id": "22391b097bcd858c2cada2e6cdfaab165c076174b42b609a9b09ea69227d500c",
+      "supports": [
+        "when-0",
+        "when-1",
+        "when-2",
+        "when-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    },
+    {
+      "key": [
+        "time",
+        "time-when-modified",
+        "literal",
+        "morph"
+      ],
+      "id": "8e4cb0b817d6b4e0d6fc8e4b473afb0f5be24006900c275da512ac3f520ae99c",
+      "supports": [
+        "when-modified-0",
+        "when-modified-1",
+        "when-modified-2",
+        "when-modified-3"
+      ],
+      "subjects": 4,
+      "topics": 1,
+      "natural_support": 0
+    }
+  ],
+  "quarantine": [],
+  "insufficient": [
+    {
+      "key": [
+        "count",
+        "count",
+        "literal",
+        "lexical",
+        "open",
+        "opened"
+      ],
+      "supports": 1,
+      "natural": 0
+    },
+    {
+      "key": [
+        "definition",
+        "numeric-definition",
+        "literal",
+        "structural"
+      ],
+      "supports": 2,
+      "natural": 2
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "anaphora",
+        "lexical",
+        "open",
+        "opened"
+      ],
+      "supports": 1,
+      "natural": 0
+    },
+    {
+      "key": [
+        "object",
+        "active-object",
+        "literal",
+        "lexical",
+        "open",
+        "opened"
+      ],
+      "supports": 1,
+      "natural": 0
+    },
+    {
+      "key": [
+        "time",
+        "time-front",
+        "literal",
+        "morph"
+      ],
+      "supports": 1,
+      "natural": 1
+    },
+    {
+      "key": [
+        "time",
+        "time-tail",
+        "anaphora",
+        "lexical",
+        "open",
+        "opened"
+      ],
+      "supports": 1,
+      "natural": 0
+    }
+  ],
+  "support_origins": {
+    "human": 6,
+    "natural-structural-derived": 26,
+    "normalization-seed": 44
+  },
+  "runtime": {
+    "peak_rss_kib": 724880
+  },
+  "fresh_positive_answers": [],
+  "gate": {
+    "literal_recall": true,
+    "correct_cited": false,
+    "net_improvement": false,
+    "zero_unsupported": true,
+    "zero_inherited_losses": true,
+    "controls": true,
+    "invariants": true
+  }
+}

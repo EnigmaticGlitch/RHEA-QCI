@@ -1,0 +1,137 @@
+[
+  {
+    "id": "5ad3a076604f3c001a3fe9a7",
+    "title": "French_and_Indian_War",
+    "question": "Where wasn't war fought?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9a9",
+    "title": "French_and_Indian_War",
+    "question": "How did peace start?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9a8",
+    "title": "French_and_Indian_War",
+    "question": "How didn't war start?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733cff84776f419006612b5",
+    "title": "French_and_Indian_War",
+    "question": "How did war start?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [
+      [
+        "dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio",
+        1
+      ],
+      [
+        "dispute over control of the confluence of the Allegheny and Monongahela rivers",
+        1
+      ],
+      [
+        "dispute over control",
+        1
+      ],
+      [
+        "a dispute over control of the confluence of the Allegheny and Monongahela rivers",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9aa",
+    "title": "French_and_Indian_War",
+    "question": "When did violence end in war?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733cff84776f419006612b4",
+    "title": "French_and_Indian_War",
+    "question": "Where was war fought?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [
+      [
+        "primarily along the frontiers between New France and the British colonies",
+        0
+      ],
+      [
+        "between New France and the British colonies",
+        0
+      ],
+      [
+        "frontiers between New France and the British colonies",
+        0
+      ],
+      [
+        "along the frontiers",
+        0
+      ],
+      [
+        "Virginia in the South to Nova Scotia in the North",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5ad3a076604f3c001a3fe9ab",
+    "title": "French_and_Indian_War",
+    "question": "When didn't violence start in war?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5733cff84776f419006612b6",
+    "title": "French_and_Indian_War",
+    "question": "When did violence start in war?",
+    "sentences": [
+      "The war was fought primarily along the frontiers between New France and the British colonies, from Virginia in the South to Nova Scotia in the North.",
+      "It began with a dispute over control of the confluence of the Allegheny and Monongahela rivers, called the Forks of the Ohio, and the site of the French Fort Duquesne and present-day Pittsburgh, Pennsylvania.",
+      "The dispute erupted into violence in the Battle of Jumonville Glen in May 1754, during which Virginia militiamen under the command of 22-year-old George Washington ambushed a French patrol."
+    ],
+    "accepted": [
+      [
+        "Battle of Jumonville Glen in May 1754,",
+        2
+      ],
+      [
+        "May 1754",
+        2
+      ]
+    ]
+  }
+]

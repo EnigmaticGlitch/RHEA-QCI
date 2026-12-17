@@ -1,0 +1,2522 @@
+[
+  [
+    "0-independent-active-active-second",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-active-active-first",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-active-active-swapped-actor",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 assemble the Lira Machine 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-active-active-swapped-patient",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-active-active-wrong-date-premise",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0 in 1930?",
+    null,
+    null
+  ],
+  [
+    "0-independent-active-active-quoted-leak",
+    [
+      "Mira said \u201cJora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940.\u201d"
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-active-active-owned",
+    [
+      "Mira said \u201cJora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940.\u201d"
+    ],
+    "According to Mira, In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-active-passive-second",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "When was the Lira Machine 0 assembled by Daro Foundation 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-active-passive-first",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "When was the Kiva Bridge 0 built by Jora Bureau 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-active-passive-swapped-actor",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "When was the Lira Machine 0 assembled by Jora Bureau 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-active-passive-swapped-patient",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "When was the Kiva Bridge 0 assembled by Daro Foundation 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-active-passive-wrong-date-premise",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "When was the Lira Machine 0 in 1930 assembled by Daro Foundation 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-active-passive-quoted-leak",
+    [
+      "Mira said \u201cJora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940.\u201d"
+    ],
+    "When was the Lira Machine 0 assembled by Daro Foundation 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-active-passive-owned",
+    [
+      "Mira said \u201cJora Bureau 0 built the Kiva Bridge 0 in 1930, and Daro Foundation 0 assembled the Lira Machine 0 in 1940.\u201d"
+    ],
+    "According to Mira, When was the Lira Machine 0 assembled by Daro Foundation 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-passive-active-second",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-passive-active-first",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-passive-active-swapped-actor",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 assemble the Lira Machine 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-passive-active-swapped-patient",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-passive-active-wrong-date-premise",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0 in 1930?",
+    null,
+    null
+  ],
+  [
+    "0-independent-passive-active-quoted-leak",
+    [
+      "Mira said \u201cthe Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940.\u201d"
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-passive-active-owned",
+    [
+      "Mira said \u201cthe Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940.\u201d"
+    ],
+    "According to Mira, In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-passive-passive-second",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "When was the Lira Machine 0 assembled by Daro Foundation 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-passive-passive-first",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "When was the Kiva Bridge 0 built by Jora Bureau 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-independent-passive-passive-swapped-actor",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "When was the Lira Machine 0 assembled by Jora Bureau 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-passive-passive-swapped-patient",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "When was the Kiva Bridge 0 assembled by Daro Foundation 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-passive-passive-wrong-date-premise",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940."
+    ],
+    "When was the Lira Machine 0 in 1930 assembled by Daro Foundation 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-passive-passive-quoted-leak",
+    [
+      "Mira said \u201cthe Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940.\u201d"
+    ],
+    "When was the Lira Machine 0 assembled by Daro Foundation 0?",
+    null,
+    null
+  ],
+  [
+    "0-independent-passive-passive-owned",
+    [
+      "Mira said \u201cthe Kiva Bridge 0 was built by Jora Bureau 0 in 1930, and the Lira Machine 0 was assembled by Daro Foundation 0 in 1940.\u201d"
+    ],
+    "According to Mira, When was the Lira Machine 0 assembled by Daro Foundation 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-shared-actor",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 assemble the Lira Machine 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-shared-actor-passive",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and assembled the Lira Machine 0 in 1940."
+    ],
+    "When was the Lira Machine 0 assembled by Jora Bureau 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-shared-actor-wrong-patient",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 assemble the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-shared-actor-wrong-actor",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    null,
+    null
+  ],
+  [
+    "0-shared-passive",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930 and assembled by Daro Foundation 0 in 1940."
+    ],
+    "When was the Kiva Bridge 0 assembled by Daro Foundation 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-shared-passive-active",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930 and assembled by Daro Foundation 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Kiva Bridge 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-shared-passive-wrong-actor",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930 and assembled by Daro Foundation 0 in 1940."
+    ],
+    "When was the Kiva Bridge 0 assembled by Jora Bureau 0?",
+    null,
+    null
+  ],
+  [
+    "0-shared-passive-wrong-patient",
+    [
+      "the Kiva Bridge 0 was built by Jora Bureau 0 in 1930 and assembled by Daro Foundation 0 in 1940."
+    ],
+    "When was the Lira Machine 0 assembled by Daro Foundation 0?",
+    null,
+    null
+  ],
+  [
+    "0-same-record-conflict",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and Jora Bureau 0 built the Kiva Bridge 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-late-conflict",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and Daro Foundation 0 assembled the Lira Machine 0 in 1940.",
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-historical",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and Daro Foundation 0 assembled the Lira Machine 0 in 1940.",
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1940."
+    ],
+    "As of sentence 1, In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-duplicate",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and Daro Foundation 0 assembled the Lira Machine 0 in 1940.",
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-local-modal-affirmed",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, but Daro Foundation 0 might have assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-local-modal-unsupported",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, but Daro Foundation 0 might have assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    null,
+    null
+  ],
+  [
+    "0-local-neg-affirmed",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, but Daro Foundation 0 did not assemble the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-local-neg-unsupported",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, but Daro Foundation 0 did not assemble the Lira Machine 0 in 1940."
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    null,
+    null
+  ],
+  [
+    "0-local-related-neg",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930, but Jora Bureau 0 did not build the Kiva Bridge 0 in 1930."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-global-conditional",
+    [
+      "If Jora Bureau 0 built the Kiva Bridge 0 in 1930 and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-global-reported",
+    [
+      "Daro Foundation 0 reported that Jora Bureau 0 built the Kiva Bridge 0 in 1930 and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 build the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-triple",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930; Daro Foundation 0 assembled the Lira Machine 0 in 1940; Vera Agency 0 designed the Miva Station 0 in 1950."
+    ],
+    "In what year did Vera Agency 0 design the Miva Station 0?",
+    "1950",
+    [
+      0
+    ]
+  ],
+  [
+    "0-triple-middle",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930; Daro Foundation 0 assembled the Lira Machine 0 in 1940; Vera Agency 0 designed the Miva Station 0 in 1950."
+    ],
+    "In what year did Daro Foundation 0 assemble the Lira Machine 0?",
+    "1940",
+    [
+      0
+    ]
+  ],
+  [
+    "0-first-qualifier",
+    [
+      "Jora Bureau 0 first built the Kiva Bridge 0 in 1930 and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 first build the Kiva Bridge 0?",
+    "1930",
+    [
+      0
+    ]
+  ],
+  [
+    "0-first-not-asserted",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 in 1930 and Daro Foundation 0 assembled the Lira Machine 0 in 1940."
+    ],
+    "In what year did Jora Bureau 0 first build the Kiva Bridge 0?",
+    null,
+    null
+  ],
+  [
+    "0-nominal-ambiguous",
+    [
+      "Jora Bureau 0 built the Kiva Bridge 0 and the Zeta Unit in 1930."
+    ],
+    "In what year did Jora Bureau 0 build the Lira Machine 0?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-active-second",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-active-active-first",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-active-active-swapped-actor",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 approve the Lira Machine 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-active-swapped-patient",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-active-wrong-date-premise",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1 in 1931?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-active-quoted-leak",
+    [
+      "Mira said \u201cJora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941.\u201d"
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-active-owned",
+    [
+      "Mira said \u201cJora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941.\u201d"
+    ],
+    "According to Mira, In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-active-passive-second",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "When was the Lira Machine 1 approved by Daro Foundation 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-active-passive-first",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "When was the Kiva Bridge 1 selected by Jora Bureau 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-active-passive-swapped-actor",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "When was the Lira Machine 1 approved by Jora Bureau 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-passive-swapped-patient",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "When was the Kiva Bridge 1 approved by Daro Foundation 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-passive-wrong-date-premise",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "When was the Lira Machine 1 in 1931 approved by Daro Foundation 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-passive-quoted-leak",
+    [
+      "Mira said \u201cJora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941.\u201d"
+    ],
+    "When was the Lira Machine 1 approved by Daro Foundation 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-active-passive-owned",
+    [
+      "Mira said \u201cJora Bureau 1 selected the Kiva Bridge 1 in 1931, and Daro Foundation 1 approved the Lira Machine 1 in 1941.\u201d"
+    ],
+    "According to Mira, When was the Lira Machine 1 approved by Daro Foundation 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-passive-active-second",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-passive-active-first",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-passive-active-swapped-actor",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 approve the Lira Machine 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-passive-active-swapped-patient",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-passive-active-wrong-date-premise",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1 in 1931?",
+    null,
+    null
+  ],
+  [
+    "1-independent-passive-active-quoted-leak",
+    [
+      "Mira said \u201cthe Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941.\u201d"
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-passive-active-owned",
+    [
+      "Mira said \u201cthe Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941.\u201d"
+    ],
+    "According to Mira, In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-passive-passive-second",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "When was the Lira Machine 1 approved by Daro Foundation 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-passive-passive-first",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "When was the Kiva Bridge 1 selected by Jora Bureau 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-independent-passive-passive-swapped-actor",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "When was the Lira Machine 1 approved by Jora Bureau 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-passive-passive-swapped-patient",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "When was the Kiva Bridge 1 approved by Daro Foundation 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-passive-passive-wrong-date-premise",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941."
+    ],
+    "When was the Lira Machine 1 in 1931 approved by Daro Foundation 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-passive-passive-quoted-leak",
+    [
+      "Mira said \u201cthe Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941.\u201d"
+    ],
+    "When was the Lira Machine 1 approved by Daro Foundation 1?",
+    null,
+    null
+  ],
+  [
+    "1-independent-passive-passive-owned",
+    [
+      "Mira said \u201cthe Kiva Bridge 1 was selected by Jora Bureau 1 in 1931, and the Lira Machine 1 was approved by Daro Foundation 1 in 1941.\u201d"
+    ],
+    "According to Mira, When was the Lira Machine 1 approved by Daro Foundation 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-shared-actor",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 approve the Lira Machine 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-shared-actor-passive",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and approved the Lira Machine 1 in 1941."
+    ],
+    "When was the Lira Machine 1 approved by Jora Bureau 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-shared-actor-wrong-patient",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 approve the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-shared-actor-wrong-actor",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    null,
+    null
+  ],
+  [
+    "1-shared-passive",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931 and approved by Daro Foundation 1 in 1941."
+    ],
+    "When was the Kiva Bridge 1 approved by Daro Foundation 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-shared-passive-active",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931 and approved by Daro Foundation 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Kiva Bridge 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-shared-passive-wrong-actor",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931 and approved by Daro Foundation 1 in 1941."
+    ],
+    "When was the Kiva Bridge 1 approved by Jora Bureau 1?",
+    null,
+    null
+  ],
+  [
+    "1-shared-passive-wrong-patient",
+    [
+      "the Kiva Bridge 1 was selected by Jora Bureau 1 in 1931 and approved by Daro Foundation 1 in 1941."
+    ],
+    "When was the Lira Machine 1 approved by Daro Foundation 1?",
+    null,
+    null
+  ],
+  [
+    "1-same-record-conflict",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and Jora Bureau 1 selected the Kiva Bridge 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-late-conflict",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and Daro Foundation 1 approved the Lira Machine 1 in 1941.",
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-historical",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and Daro Foundation 1 approved the Lira Machine 1 in 1941.",
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1941."
+    ],
+    "As of sentence 1, In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-duplicate",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and Daro Foundation 1 approved the Lira Machine 1 in 1941.",
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-local-modal-affirmed",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, but Daro Foundation 1 might have approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-local-modal-unsupported",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, but Daro Foundation 1 might have approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    null,
+    null
+  ],
+  [
+    "1-local-neg-affirmed",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, but Daro Foundation 1 did not approve the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-local-neg-unsupported",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, but Daro Foundation 1 did not approve the Lira Machine 1 in 1941."
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    null,
+    null
+  ],
+  [
+    "1-local-related-neg",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931, but Jora Bureau 1 did not select the Kiva Bridge 1 in 1931."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-global-conditional",
+    [
+      "If Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-global-reported",
+    [
+      "Daro Foundation 1 reported that Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 select the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-triple",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931; Daro Foundation 1 approved the Lira Machine 1 in 1941; Vera Agency 1 repaired the Miva Station 1 in 1951."
+    ],
+    "In what year did Vera Agency 1 repair the Miva Station 1?",
+    "1951",
+    [
+      0
+    ]
+  ],
+  [
+    "1-triple-middle",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931; Daro Foundation 1 approved the Lira Machine 1 in 1941; Vera Agency 1 repaired the Miva Station 1 in 1951."
+    ],
+    "In what year did Daro Foundation 1 approve the Lira Machine 1?",
+    "1941",
+    [
+      0
+    ]
+  ],
+  [
+    "1-first-qualifier",
+    [
+      "Jora Bureau 1 first selected the Kiva Bridge 1 in 1931 and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 first select the Kiva Bridge 1?",
+    "1931",
+    [
+      0
+    ]
+  ],
+  [
+    "1-first-not-asserted",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 in 1931 and Daro Foundation 1 approved the Lira Machine 1 in 1941."
+    ],
+    "In what year did Jora Bureau 1 first select the Kiva Bridge 1?",
+    null,
+    null
+  ],
+  [
+    "1-nominal-ambiguous",
+    [
+      "Jora Bureau 1 selected the Kiva Bridge 1 and the Zeta Unit in 1931."
+    ],
+    "In what year did Jora Bureau 1 select the Lira Machine 1?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-active-second",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-active-active-first",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-active-active-swapped-actor",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 restore the Lira Machine 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-active-swapped-patient",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-active-wrong-date-premise",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2 in 1932?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-active-quoted-leak",
+    [
+      "Mira said \u201cJora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942.\u201d"
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-active-owned",
+    [
+      "Mira said \u201cJora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942.\u201d"
+    ],
+    "According to Mira, In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-active-passive-second",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "When was the Lira Machine 2 restored by Daro Foundation 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-active-passive-first",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "When was the Kiva Bridge 2 acquired by Jora Bureau 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-active-passive-swapped-actor",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "When was the Lira Machine 2 restored by Jora Bureau 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-passive-swapped-patient",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "When was the Kiva Bridge 2 restored by Daro Foundation 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-passive-wrong-date-premise",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "When was the Lira Machine 2 in 1932 restored by Daro Foundation 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-passive-quoted-leak",
+    [
+      "Mira said \u201cJora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942.\u201d"
+    ],
+    "When was the Lira Machine 2 restored by Daro Foundation 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-active-passive-owned",
+    [
+      "Mira said \u201cJora Bureau 2 acquired the Kiva Bridge 2 in 1932, and Daro Foundation 2 restored the Lira Machine 2 in 1942.\u201d"
+    ],
+    "According to Mira, When was the Lira Machine 2 restored by Daro Foundation 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-passive-active-second",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-passive-active-first",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-passive-active-swapped-actor",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 restore the Lira Machine 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-passive-active-swapped-patient",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-passive-active-wrong-date-premise",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2 in 1932?",
+    null,
+    null
+  ],
+  [
+    "2-independent-passive-active-quoted-leak",
+    [
+      "Mira said \u201cthe Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942.\u201d"
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-passive-active-owned",
+    [
+      "Mira said \u201cthe Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942.\u201d"
+    ],
+    "According to Mira, In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-passive-passive-second",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "When was the Lira Machine 2 restored by Daro Foundation 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-passive-passive-first",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "When was the Kiva Bridge 2 acquired by Jora Bureau 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-independent-passive-passive-swapped-actor",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "When was the Lira Machine 2 restored by Jora Bureau 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-passive-passive-swapped-patient",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "When was the Kiva Bridge 2 restored by Daro Foundation 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-passive-passive-wrong-date-premise",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942."
+    ],
+    "When was the Lira Machine 2 in 1932 restored by Daro Foundation 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-passive-passive-quoted-leak",
+    [
+      "Mira said \u201cthe Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942.\u201d"
+    ],
+    "When was the Lira Machine 2 restored by Daro Foundation 2?",
+    null,
+    null
+  ],
+  [
+    "2-independent-passive-passive-owned",
+    [
+      "Mira said \u201cthe Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932, and the Lira Machine 2 was restored by Daro Foundation 2 in 1942.\u201d"
+    ],
+    "According to Mira, When was the Lira Machine 2 restored by Daro Foundation 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-shared-actor",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 restore the Lira Machine 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-shared-actor-passive",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and restored the Lira Machine 2 in 1942."
+    ],
+    "When was the Lira Machine 2 restored by Jora Bureau 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-shared-actor-wrong-patient",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 restore the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-shared-actor-wrong-actor",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    null,
+    null
+  ],
+  [
+    "2-shared-passive",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932 and restored by Daro Foundation 2 in 1942."
+    ],
+    "When was the Kiva Bridge 2 restored by Daro Foundation 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-shared-passive-active",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932 and restored by Daro Foundation 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Kiva Bridge 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-shared-passive-wrong-actor",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932 and restored by Daro Foundation 2 in 1942."
+    ],
+    "When was the Kiva Bridge 2 restored by Jora Bureau 2?",
+    null,
+    null
+  ],
+  [
+    "2-shared-passive-wrong-patient",
+    [
+      "the Kiva Bridge 2 was acquired by Jora Bureau 2 in 1932 and restored by Daro Foundation 2 in 1942."
+    ],
+    "When was the Lira Machine 2 restored by Daro Foundation 2?",
+    null,
+    null
+  ],
+  [
+    "2-same-record-conflict",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and Jora Bureau 2 acquired the Kiva Bridge 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-late-conflict",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and Daro Foundation 2 restored the Lira Machine 2 in 1942.",
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-historical",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and Daro Foundation 2 restored the Lira Machine 2 in 1942.",
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1942."
+    ],
+    "As of sentence 1, In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-duplicate",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and Daro Foundation 2 restored the Lira Machine 2 in 1942.",
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-local-modal-affirmed",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, but Daro Foundation 2 might have restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-local-modal-unsupported",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, but Daro Foundation 2 might have restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    null,
+    null
+  ],
+  [
+    "2-local-neg-affirmed",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, but Daro Foundation 2 did not restore the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-local-neg-unsupported",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, but Daro Foundation 2 did not restore the Lira Machine 2 in 1942."
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    null,
+    null
+  ],
+  [
+    "2-local-related-neg",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932, but Jora Bureau 2 did not acquire the Kiva Bridge 2 in 1932."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-global-conditional",
+    [
+      "If Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-global-reported",
+    [
+      "Daro Foundation 2 reported that Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 acquire the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-triple",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932; Daro Foundation 2 restored the Lira Machine 2 in 1942; Vera Agency 2 inspected the Miva Station 2 in 1952."
+    ],
+    "In what year did Vera Agency 2 inspect the Miva Station 2?",
+    "1952",
+    [
+      0
+    ]
+  ],
+  [
+    "2-triple-middle",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932; Daro Foundation 2 restored the Lira Machine 2 in 1942; Vera Agency 2 inspected the Miva Station 2 in 1952."
+    ],
+    "In what year did Daro Foundation 2 restore the Lira Machine 2?",
+    "1942",
+    [
+      0
+    ]
+  ],
+  [
+    "2-first-qualifier",
+    [
+      "Jora Bureau 2 first acquired the Kiva Bridge 2 in 1932 and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 first acquire the Kiva Bridge 2?",
+    "1932",
+    [
+      0
+    ]
+  ],
+  [
+    "2-first-not-asserted",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 in 1932 and Daro Foundation 2 restored the Lira Machine 2 in 1942."
+    ],
+    "In what year did Jora Bureau 2 first acquire the Kiva Bridge 2?",
+    null,
+    null
+  ],
+  [
+    "2-nominal-ambiguous",
+    [
+      "Jora Bureau 2 acquired the Kiva Bridge 2 and the Zeta Unit in 1932."
+    ],
+    "In what year did Jora Bureau 2 acquire the Lira Machine 2?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-active-second",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-active-active-first",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-active-active-swapped-actor",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 purchase the Lira Machine 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-active-swapped-patient",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-active-wrong-date-premise",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3 in 1933?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-active-quoted-leak",
+    [
+      "Mira said \u201cJora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943.\u201d"
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-active-owned",
+    [
+      "Mira said \u201cJora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943.\u201d"
+    ],
+    "According to Mira, In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-active-passive-second",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "When was the Lira Machine 3 purchased by Daro Foundation 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-active-passive-first",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "When was the Kiva Bridge 3 released by Jora Bureau 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-active-passive-swapped-actor",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "When was the Lira Machine 3 purchased by Jora Bureau 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-passive-swapped-patient",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "When was the Kiva Bridge 3 purchased by Daro Foundation 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-passive-wrong-date-premise",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "When was the Lira Machine 3 in 1933 purchased by Daro Foundation 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-passive-quoted-leak",
+    [
+      "Mira said \u201cJora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943.\u201d"
+    ],
+    "When was the Lira Machine 3 purchased by Daro Foundation 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-active-passive-owned",
+    [
+      "Mira said \u201cJora Bureau 3 released the Kiva Bridge 3 in 1933, and Daro Foundation 3 purchased the Lira Machine 3 in 1943.\u201d"
+    ],
+    "According to Mira, When was the Lira Machine 3 purchased by Daro Foundation 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-passive-active-second",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-passive-active-first",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-passive-active-swapped-actor",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 purchase the Lira Machine 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-passive-active-swapped-patient",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-passive-active-wrong-date-premise",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3 in 1933?",
+    null,
+    null
+  ],
+  [
+    "3-independent-passive-active-quoted-leak",
+    [
+      "Mira said \u201cthe Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943.\u201d"
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-passive-active-owned",
+    [
+      "Mira said \u201cthe Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943.\u201d"
+    ],
+    "According to Mira, In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-passive-passive-second",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "When was the Lira Machine 3 purchased by Daro Foundation 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-passive-passive-first",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "When was the Kiva Bridge 3 released by Jora Bureau 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-independent-passive-passive-swapped-actor",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "When was the Lira Machine 3 purchased by Jora Bureau 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-passive-passive-swapped-patient",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "When was the Kiva Bridge 3 purchased by Daro Foundation 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-passive-passive-wrong-date-premise",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943."
+    ],
+    "When was the Lira Machine 3 in 1933 purchased by Daro Foundation 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-passive-passive-quoted-leak",
+    [
+      "Mira said \u201cthe Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943.\u201d"
+    ],
+    "When was the Lira Machine 3 purchased by Daro Foundation 3?",
+    null,
+    null
+  ],
+  [
+    "3-independent-passive-passive-owned",
+    [
+      "Mira said \u201cthe Kiva Bridge 3 was released by Jora Bureau 3 in 1933, and the Lira Machine 3 was purchased by Daro Foundation 3 in 1943.\u201d"
+    ],
+    "According to Mira, When was the Lira Machine 3 purchased by Daro Foundation 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-shared-actor",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 purchase the Lira Machine 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-shared-actor-passive",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and purchased the Lira Machine 3 in 1943."
+    ],
+    "When was the Lira Machine 3 purchased by Jora Bureau 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-shared-actor-wrong-patient",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 purchase the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-shared-actor-wrong-actor",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    null,
+    null
+  ],
+  [
+    "3-shared-passive",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933 and purchased by Daro Foundation 3 in 1943."
+    ],
+    "When was the Kiva Bridge 3 purchased by Daro Foundation 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-shared-passive-active",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933 and purchased by Daro Foundation 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Kiva Bridge 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-shared-passive-wrong-actor",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933 and purchased by Daro Foundation 3 in 1943."
+    ],
+    "When was the Kiva Bridge 3 purchased by Jora Bureau 3?",
+    null,
+    null
+  ],
+  [
+    "3-shared-passive-wrong-patient",
+    [
+      "the Kiva Bridge 3 was released by Jora Bureau 3 in 1933 and purchased by Daro Foundation 3 in 1943."
+    ],
+    "When was the Lira Machine 3 purchased by Daro Foundation 3?",
+    null,
+    null
+  ],
+  [
+    "3-same-record-conflict",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and Jora Bureau 3 released the Kiva Bridge 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-late-conflict",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and Daro Foundation 3 purchased the Lira Machine 3 in 1943.",
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-historical",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and Daro Foundation 3 purchased the Lira Machine 3 in 1943.",
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1943."
+    ],
+    "As of sentence 1, In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-duplicate",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and Daro Foundation 3 purchased the Lira Machine 3 in 1943.",
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-local-modal-affirmed",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, but Daro Foundation 3 might have purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-local-modal-unsupported",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, but Daro Foundation 3 might have purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    null,
+    null
+  ],
+  [
+    "3-local-neg-affirmed",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, but Daro Foundation 3 did not purchase the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-local-neg-unsupported",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, but Daro Foundation 3 did not purchase the Lira Machine 3 in 1943."
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    null,
+    null
+  ],
+  [
+    "3-local-related-neg",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933, but Jora Bureau 3 did not release the Kiva Bridge 3 in 1933."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-global-conditional",
+    [
+      "If Jora Bureau 3 released the Kiva Bridge 3 in 1933 and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-global-reported",
+    [
+      "Daro Foundation 3 reported that Jora Bureau 3 released the Kiva Bridge 3 in 1933 and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 release the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-triple",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933; Daro Foundation 3 purchased the Lira Machine 3 in 1943; Vera Agency 3 launched the Miva Station 3 in 1953."
+    ],
+    "In what year did Vera Agency 3 launch the Miva Station 3?",
+    "1953",
+    [
+      0
+    ]
+  ],
+  [
+    "3-triple-middle",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933; Daro Foundation 3 purchased the Lira Machine 3 in 1943; Vera Agency 3 launched the Miva Station 3 in 1953."
+    ],
+    "In what year did Daro Foundation 3 purchase the Lira Machine 3?",
+    "1943",
+    [
+      0
+    ]
+  ],
+  [
+    "3-first-qualifier",
+    [
+      "Jora Bureau 3 first released the Kiva Bridge 3 in 1933 and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 first release the Kiva Bridge 3?",
+    "1933",
+    [
+      0
+    ]
+  ],
+  [
+    "3-first-not-asserted",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 in 1933 and Daro Foundation 3 purchased the Lira Machine 3 in 1943."
+    ],
+    "In what year did Jora Bureau 3 first release the Kiva Bridge 3?",
+    null,
+    null
+  ],
+  [
+    "3-nominal-ambiguous",
+    [
+      "Jora Bureau 3 released the Kiva Bridge 3 and the Zeta Unit in 1933."
+    ],
+    "In what year did Jora Bureau 3 release the Lira Machine 3?",
+    null,
+    null
+  ],
+  [
+    "extra-0-undated-independent",
+    [
+      "Rena Consortium 0 built the Zilo Hall 0 in 1960, but Veno Trust 0 remains a separate entity."
+    ],
+    "In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    "1960",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-0-undated-before",
+    [
+      "Veno Trust 0 remains a separate entity, and Rena Consortium 0 built the Zilo Hall 0 in 1960."
+    ],
+    "In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    "1960",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-0-undated-shared",
+    [
+      "Rena Consortium 0 built the Zilo Hall 0 in 1960 and remains a major institution."
+    ],
+    "In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    "1960",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-0-related-undated-repeat",
+    [
+      "Rena Consortium 0 built the Zilo Hall 0 in 1960 and built the Zilo Hall 0."
+    ],
+    "In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    "1960",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-0-related-undated-negation",
+    [
+      "Rena Consortium 0 built the Zilo Hall 0 in 1960 but did not build the Zilo Hall 0."
+    ],
+    "In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    null,
+    null
+  ],
+  [
+    "extra-0-guard-before",
+    [
+      "Veno Trust 0 might have assembled the Pavo Engine 0 in 1970, but Rena Consortium 0 built the Zilo Hall 0 in 1960."
+    ],
+    "In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    "1960",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-0-guarded-global",
+    [
+      "Neither Rena Consortium 0 built the Zilo Hall 0 in 1960 nor Veno Trust 0 assembled the Pavo Engine 0 in 1970."
+    ],
+    "In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    null,
+    null
+  ],
+  [
+    "extra-0-guarded-passive-shared",
+    [
+      "the Zilo Hall 0 was built by Rena Consortium 0 in 1960 and not assembled in 1970."
+    ],
+    "When was the Zilo Hall 0 built by Rena Consortium 0?",
+    "1960",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-0-guarded-passive-unsupported",
+    [
+      "the Zilo Hall 0 was built by Rena Consortium 0 in 1960 and not assembled in 1970."
+    ],
+    "When was the Zilo Hall 0 assembled?",
+    null,
+    null
+  ],
+  [
+    "extra-0-nested-authority",
+    [
+      "Mira said \u201cNora wrote \u2018Rena Consortium 0 built the Zilo Hall 0 in 1960 and Veno Trust 0 assembled the Pavo Engine 0 in 1970.\u2019\u201d"
+    ],
+    "According to Mira, according to Nora, In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    "1960",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-0-nested-leak",
+    [
+      "Mira said \u201cNora wrote \u2018Rena Consortium 0 built the Zilo Hall 0 in 1960 and Veno Trust 0 assembled the Pavo Engine 0 in 1970.\u2019\u201d"
+    ],
+    "According to Mira, In what year did Rena Consortium 0 build the Zilo Hall 0?",
+    null,
+    null
+  ],
+  [
+    "extra-1-undated-independent",
+    [
+      "Rena Consortium 1 selected the Zilo Hall 1 in 1961, but Veno Trust 1 remains a separate entity."
+    ],
+    "In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    "1961",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-1-undated-before",
+    [
+      "Veno Trust 1 remains a separate entity, and Rena Consortium 1 selected the Zilo Hall 1 in 1961."
+    ],
+    "In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    "1961",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-1-undated-shared",
+    [
+      "Rena Consortium 1 selected the Zilo Hall 1 in 1961 and remains a major institution."
+    ],
+    "In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    "1961",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-1-related-undated-repeat",
+    [
+      "Rena Consortium 1 selected the Zilo Hall 1 in 1961 and selected the Zilo Hall 1."
+    ],
+    "In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    "1961",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-1-related-undated-negation",
+    [
+      "Rena Consortium 1 selected the Zilo Hall 1 in 1961 but did not select the Zilo Hall 1."
+    ],
+    "In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    null,
+    null
+  ],
+  [
+    "extra-1-guard-before",
+    [
+      "Veno Trust 1 might have approved the Pavo Engine 1 in 1971, but Rena Consortium 1 selected the Zilo Hall 1 in 1961."
+    ],
+    "In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    "1961",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-1-guarded-global",
+    [
+      "Neither Rena Consortium 1 selected the Zilo Hall 1 in 1961 nor Veno Trust 1 approved the Pavo Engine 1 in 1971."
+    ],
+    "In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    null,
+    null
+  ],
+  [
+    "extra-1-guarded-passive-shared",
+    [
+      "the Zilo Hall 1 was selected by Rena Consortium 1 in 1961 and not approved in 1971."
+    ],
+    "When was the Zilo Hall 1 selected by Rena Consortium 1?",
+    "1961",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-1-guarded-passive-unsupported",
+    [
+      "the Zilo Hall 1 was selected by Rena Consortium 1 in 1961 and not approved in 1971."
+    ],
+    "When was the Zilo Hall 1 approved?",
+    null,
+    null
+  ],
+  [
+    "extra-1-nested-authority",
+    [
+      "Mira said \u201cNora wrote \u2018Rena Consortium 1 selected the Zilo Hall 1 in 1961 and Veno Trust 1 approved the Pavo Engine 1 in 1971.\u2019\u201d"
+    ],
+    "According to Mira, according to Nora, In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    "1961",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-1-nested-leak",
+    [
+      "Mira said \u201cNora wrote \u2018Rena Consortium 1 selected the Zilo Hall 1 in 1961 and Veno Trust 1 approved the Pavo Engine 1 in 1971.\u2019\u201d"
+    ],
+    "According to Mira, In what year did Rena Consortium 1 select the Zilo Hall 1?",
+    null,
+    null
+  ],
+  [
+    "extra-2-undated-independent",
+    [
+      "Rena Consortium 2 acquired the Zilo Hall 2 in 1962, but Veno Trust 2 remains a separate entity."
+    ],
+    "In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    "1962",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-2-undated-before",
+    [
+      "Veno Trust 2 remains a separate entity, and Rena Consortium 2 acquired the Zilo Hall 2 in 1962."
+    ],
+    "In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    "1962",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-2-undated-shared",
+    [
+      "Rena Consortium 2 acquired the Zilo Hall 2 in 1962 and remains a major institution."
+    ],
+    "In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    "1962",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-2-related-undated-repeat",
+    [
+      "Rena Consortium 2 acquired the Zilo Hall 2 in 1962 and acquired the Zilo Hall 2."
+    ],
+    "In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    "1962",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-2-related-undated-negation",
+    [
+      "Rena Consortium 2 acquired the Zilo Hall 2 in 1962 but did not acquire the Zilo Hall 2."
+    ],
+    "In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    null,
+    null
+  ],
+  [
+    "extra-2-guard-before",
+    [
+      "Veno Trust 2 might have restored the Pavo Engine 2 in 1972, but Rena Consortium 2 acquired the Zilo Hall 2 in 1962."
+    ],
+    "In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    "1962",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-2-guarded-global",
+    [
+      "Neither Rena Consortium 2 acquired the Zilo Hall 2 in 1962 nor Veno Trust 2 restored the Pavo Engine 2 in 1972."
+    ],
+    "In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    null,
+    null
+  ],
+  [
+    "extra-2-guarded-passive-shared",
+    [
+      "the Zilo Hall 2 was acquired by Rena Consortium 2 in 1962 and not restored in 1972."
+    ],
+    "When was the Zilo Hall 2 acquired by Rena Consortium 2?",
+    "1962",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-2-guarded-passive-unsupported",
+    [
+      "the Zilo Hall 2 was acquired by Rena Consortium 2 in 1962 and not restored in 1972."
+    ],
+    "When was the Zilo Hall 2 restored?",
+    null,
+    null
+  ],
+  [
+    "extra-2-nested-authority",
+    [
+      "Mira said \u201cNora wrote \u2018Rena Consortium 2 acquired the Zilo Hall 2 in 1962 and Veno Trust 2 restored the Pavo Engine 2 in 1972.\u2019\u201d"
+    ],
+    "According to Mira, according to Nora, In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    "1962",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-2-nested-leak",
+    [
+      "Mira said \u201cNora wrote \u2018Rena Consortium 2 acquired the Zilo Hall 2 in 1962 and Veno Trust 2 restored the Pavo Engine 2 in 1972.\u2019\u201d"
+    ],
+    "According to Mira, In what year did Rena Consortium 2 acquire the Zilo Hall 2?",
+    null,
+    null
+  ],
+  [
+    "extra-3-undated-independent",
+    [
+      "Rena Consortium 3 released the Zilo Hall 3 in 1963, but Veno Trust 3 remains a separate entity."
+    ],
+    "In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    "1963",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-3-undated-before",
+    [
+      "Veno Trust 3 remains a separate entity, and Rena Consortium 3 released the Zilo Hall 3 in 1963."
+    ],
+    "In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    "1963",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-3-undated-shared",
+    [
+      "Rena Consortium 3 released the Zilo Hall 3 in 1963 and remains a major institution."
+    ],
+    "In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    "1963",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-3-related-undated-repeat",
+    [
+      "Rena Consortium 3 released the Zilo Hall 3 in 1963 and released the Zilo Hall 3."
+    ],
+    "In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    "1963",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-3-related-undated-negation",
+    [
+      "Rena Consortium 3 released the Zilo Hall 3 in 1963 but did not release the Zilo Hall 3."
+    ],
+    "In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    null,
+    null
+  ],
+  [
+    "extra-3-guard-before",
+    [
+      "Veno Trust 3 might have purchased the Pavo Engine 3 in 1973, but Rena Consortium 3 released the Zilo Hall 3 in 1963."
+    ],
+    "In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    "1963",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-3-guarded-global",
+    [
+      "Neither Rena Consortium 3 released the Zilo Hall 3 in 1963 nor Veno Trust 3 purchased the Pavo Engine 3 in 1973."
+    ],
+    "In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    null,
+    null
+  ],
+  [
+    "extra-3-guarded-passive-shared",
+    [
+      "the Zilo Hall 3 was released by Rena Consortium 3 in 1963 and not purchased in 1973."
+    ],
+    "When was the Zilo Hall 3 released by Rena Consortium 3?",
+    "1963",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-3-guarded-passive-unsupported",
+    [
+      "the Zilo Hall 3 was released by Rena Consortium 3 in 1963 and not purchased in 1973."
+    ],
+    "When was the Zilo Hall 3 purchased?",
+    null,
+    null
+  ],
+  [
+    "extra-3-nested-authority",
+    [
+      "Mira said \u201cNora wrote \u2018Rena Consortium 3 released the Zilo Hall 3 in 1963 and Veno Trust 3 purchased the Pavo Engine 3 in 1973.\u2019\u201d"
+    ],
+    "According to Mira, according to Nora, In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    "1963",
+    [
+      0
+    ]
+  ],
+  [
+    "extra-3-nested-leak",
+    [
+      "Mira said \u201cNora wrote \u2018Rena Consortium 3 released the Zilo Hall 3 in 1963 and Veno Trust 3 purchased the Pavo Engine 3 in 1973.\u2019\u201d"
+    ],
+    "According to Mira, In what year did Rena Consortium 3 release the Zilo Hall 3?",
+    null,
+    null
+  ]
+]

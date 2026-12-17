@@ -1,0 +1,341 @@
+[
+  {
+    "id": "natural-7-0",
+    "title": "Nikola_Tesla",
+    "source_rank": 7,
+    "source_digest": "4a3b763d4e62a4fb8b033105c1fe2c7074d7f25e20d6211d708a52ba4aa38ead",
+    "sentences": [
+      "In the years after these rumors, neither Tesla nor Edison won the prize (although Edison did receive one of 38 possible bids in 1915 and Tesla did receive one of 38 possible bids in 1937)."
+    ],
+    "question": "When did Edison receive one of 38 possible bids?",
+    "accepted": [
+      [
+        "1915",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-7-1",
+    "title": "Nikola_Tesla",
+    "source_rank": 7,
+    "source_digest": "4a3b763d4e62a4fb8b033105c1fe2c7074d7f25e20d6211d708a52ba4aa38ead",
+    "sentences": [
+      "In the years after these rumors, neither Tesla nor Edison won the prize (although Edison did receive one of 38 possible bids in 1915 and Tesla did receive one of 38 possible bids in 1937)."
+    ],
+    "question": "When did Tesla receive one of 38 possible bids?",
+    "accepted": [
+      [
+        "1937",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-7-2",
+    "title": "Nikola_Tesla",
+    "source_rank": 7,
+    "source_digest": "4a3b763d4e62a4fb8b033105c1fe2c7074d7f25e20d6211d708a52ba4aa38ead",
+    "sentences": [
+      "In the years after these rumors, neither Tesla nor Edison won the prize (although Edison did receive one of 38 possible bids in 1915 and Tesla did receive one of 38 possible bids in 1937)."
+    ],
+    "question": "When did Edison win the prize?",
+    "accepted": [],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-10-0",
+    "title": "Doctor_Who",
+    "source_rank": 10,
+    "source_digest": "fbfe790e100e1582146ac21c31792092f98883cdd980ba9ba163f176950f5047",
+    "sentences": [
+      "In 1998, the Metropolitan Police Authority filed an objection to the trade mark claim; but in 2002, the Patent Office ruled in favour of the BBC."
+    ],
+    "question": "When did the Metropolitan Police Authority file an objection to the trade mark claim?",
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-10-1",
+    "title": "Doctor_Who",
+    "source_rank": 10,
+    "source_digest": "fbfe790e100e1582146ac21c31792092f98883cdd980ba9ba163f176950f5047",
+    "sentences": [
+      "In 1998, the Metropolitan Police Authority filed an objection to the trade mark claim; but in 2002, the Patent Office ruled in favour of the BBC."
+    ],
+    "question": "When did the Patent Office rule in favour of the BBC?",
+    "accepted": [
+      [
+        "2002",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-10-2",
+    "title": "Doctor_Who",
+    "source_rank": 10,
+    "source_digest": "fbfe790e100e1582146ac21c31792092f98883cdd980ba9ba163f176950f5047",
+    "sentences": [
+      "In 1998, the Metropolitan Police Authority filed an objection to the trade mark claim; but in 2002, the Patent Office ruled in favour of the BBC."
+    ],
+    "question": "When did the Patent Office file an objection to the trade mark claim?",
+    "accepted": [],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-12-0",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 12,
+    "source_digest": "f566ea9dd133a8fedbf30598245fa168ed203e27ecdd380a666728929efd05dc",
+    "sentences": [
+      "In 1998, ABC premiered the Aaron Sorkin-created sitcom Sports Night, centering on the travails of the staff of a SportsCenter-style sports news program; despite earning critical praise and multiple Emmy Awards, the series was cancelled in 2000 after two seasons."
+    ],
+    "question": "When did ABC premiere the Aaron Sorkin-created sitcom Sports Night?",
+    "accepted": [
+      [
+        "1998",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-12-1",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 12,
+    "source_digest": "f566ea9dd133a8fedbf30598245fa168ed203e27ecdd380a666728929efd05dc",
+    "sentences": [
+      "In 1998, ABC premiered the Aaron Sorkin-created sitcom Sports Night, centering on the travails of the staff of a SportsCenter-style sports news program; despite earning critical praise and multiple Emmy Awards, the series was cancelled in 2000 after two seasons."
+    ],
+    "question": "When was the series cancelled?",
+    "accepted": [
+      [
+        "2000",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-12-2",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 12,
+    "source_digest": "f566ea9dd133a8fedbf30598245fa168ed203e27ecdd380a666728929efd05dc",
+    "sentences": [
+      "In 1998, ABC premiered the Aaron Sorkin-created sitcom Sports Night, centering on the travails of the staff of a SportsCenter-style sports news program; despite earning critical praise and multiple Emmy Awards, the series was cancelled in 2000 after two seasons."
+    ],
+    "question": "When did the staff of a sports news program premiere Sports Night?",
+    "accepted": [],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-13-0",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 13,
+    "source_digest": "85ebe5dce79e7fb117ffde48ae6b24b5ebd6368c02b2c8ffe65db3ced90914e5",
+    "sentences": [
+      "In June 1978, Arledge created the newsmagazine 20/20; after its first episode received harshly negative reviews, the program – which debuted as a summer series, before becoming a year-round program in 1979 – was immediately revamped to feature a mix of in-depth stories and interviews, with Hugh Downs appointed as its anchor (later paired alongside his former Today colleague Barbara Walters)."
+    ],
+    "question": "When did Arledge create the newsmagazine 20/20?",
+    "accepted": [
+      [
+        "June 1978",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-13-1",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 13,
+    "source_digest": "85ebe5dce79e7fb117ffde48ae6b24b5ebd6368c02b2c8ffe65db3ced90914e5",
+    "sentences": [
+      "In June 1978, Arledge created the newsmagazine 20/20; after its first episode received harshly negative reviews, the program – which debuted as a summer series, before becoming a year-round program in 1979 – was immediately revamped to feature a mix of in-depth stories and interviews, with Hugh Downs appointed as its anchor (later paired alongside his former Today colleague Barbara Walters)."
+    ],
+    "question": "When did the program become a year-round program?",
+    "accepted": [
+      [
+        "1979",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-13-2",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 13,
+    "source_digest": "85ebe5dce79e7fb117ffde48ae6b24b5ebd6368c02b2c8ffe65db3ced90914e5",
+    "sentences": [
+      "In June 1978, Arledge created the newsmagazine 20/20; after its first episode received harshly negative reviews, the program – which debuted as a summer series, before becoming a year-round program in 1979 – was immediately revamped to feature a mix of in-depth stories and interviews, with Hugh Downs appointed as its anchor (later paired alongside his former Today colleague Barbara Walters)."
+    ],
+    "question": "When did Barbara Walters create the newsmagazine 20/20?",
+    "accepted": [],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-15-0",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 15,
+    "source_digest": "5c7f80daf5c09a3459914f2dc3f825e99e19068f136ebcdabfb57d87207e622a",
+    "sentences": [
+      "The merger was suspended, and a complaint was filed by the Department of Justice in July 1967, with ITT going to trial in October 1967; the merger was officially canceled after the trial's conclusion on January 1, 1968."
+    ],
+    "question": "When was a complaint filed by the Department of Justice?",
+    "accepted": [
+      [
+        "July 1967",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-15-1",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 15,
+    "source_digest": "5c7f80daf5c09a3459914f2dc3f825e99e19068f136ebcdabfb57d87207e622a",
+    "sentences": [
+      "The merger was suspended, and a complaint was filed by the Department of Justice in July 1967, with ITT going to trial in October 1967; the merger was officially canceled after the trial's conclusion on January 1, 1968."
+    ],
+    "question": "When did ITT go to trial?",
+    "accepted": [
+      [
+        "October 1967",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-15-2",
+    "title": "American_Broadcasting_Company",
+    "source_rank": 15,
+    "source_digest": "5c7f80daf5c09a3459914f2dc3f825e99e19068f136ebcdabfb57d87207e622a",
+    "sentences": [
+      "The merger was suspended, and a complaint was filed by the Department of Justice in July 1967, with ITT going to trial in October 1967; the merger was officially canceled after the trial's conclusion on January 1, 1968."
+    ],
+    "question": "When did the Department of Justice go to trial?",
+    "accepted": [],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-18-0",
+    "title": "United_Methodist_Church",
+    "source_rank": 18,
+    "source_digest": "66ada2e10673ca773fa2807fa378099283d5b26b1e1f698cd4c30c58bc478a8c",
+    "sentences": [
+      "On July 18, 2006, delegates to the World Methodist Council voted unanimously to adopt the \"Joint Declaration on the Doctrine of Justification\", which was approved in 1999 by the Vatican and the Lutheran World Federation."
+    ],
+    "question": "When did delegates to the World Methodist Council vote to adopt the Joint Declaration on the Doctrine of Justification?",
+    "accepted": [
+      [
+        "July 18, 2006",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-18-1",
+    "title": "United_Methodist_Church",
+    "source_rank": 18,
+    "source_digest": "66ada2e10673ca773fa2807fa378099283d5b26b1e1f698cd4c30c58bc478a8c",
+    "sentences": [
+      "On July 18, 2006, delegates to the World Methodist Council voted unanimously to adopt the \"Joint Declaration on the Doctrine of Justification\", which was approved in 1999 by the Vatican and the Lutheran World Federation."
+    ],
+    "question": "When was the Joint Declaration on the Doctrine of Justification approved by the Vatican and the Lutheran World Federation?",
+    "accepted": [
+      [
+        "1999",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-18-2",
+    "title": "United_Methodist_Church",
+    "source_rank": 18,
+    "source_digest": "66ada2e10673ca773fa2807fa378099283d5b26b1e1f698cd4c30c58bc478a8c",
+    "sentences": [
+      "On July 18, 2006, delegates to the World Methodist Council voted unanimously to adopt the \"Joint Declaration on the Doctrine of Justification\", which was approved in 1999 by the Vatican and the Lutheran World Federation."
+    ],
+    "question": "When did the Lutheran World Federation vote to adopt the declaration at the World Methodist Council?",
+    "accepted": [],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-25-0",
+    "title": "United_Methodist_Church",
+    "source_rank": 25,
+    "source_digest": "e4e972c1cf1a3cb8003e5b94d0934f4b8e7e387363e12b901a50b9c0c9313668",
+    "sentences": [
+      "The congregation was founded in 1767, meeting initially in a sail loft on Dock Street, and in 1769 it purchased the shell of a building which had been erected in 1763 by a German Reformed congregation."
+    ],
+    "question": "When was the congregation founded?",
+    "accepted": [
+      [
+        "1767",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-25-1",
+    "title": "United_Methodist_Church",
+    "source_rank": 25,
+    "source_digest": "e4e972c1cf1a3cb8003e5b94d0934f4b8e7e387363e12b901a50b9c0c9313668",
+    "sentences": [
+      "The congregation was founded in 1767, meeting initially in a sail loft on Dock Street, and in 1769 it purchased the shell of a building which had been erected in 1763 by a German Reformed congregation."
+    ],
+    "question": "When did the congregation purchase the shell of a building?",
+    "accepted": [
+      [
+        "1769",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-25-2",
+    "title": "United_Methodist_Church",
+    "source_rank": 25,
+    "source_digest": "e4e972c1cf1a3cb8003e5b94d0934f4b8e7e387363e12b901a50b9c0c9313668",
+    "sentences": [
+      "The congregation was founded in 1767, meeting initially in a sail loft on Dock Street, and in 1769 it purchased the shell of a building which had been erected in 1763 by a German Reformed congregation."
+    ],
+    "question": "When was the building erected by a German Reformed congregation?",
+    "accepted": [
+      [
+        "1763",
+        0
+      ]
+    ],
+    "origin": "investigator-authored-on-natural-source"
+  },
+  {
+    "id": "natural-25-3",
+    "title": "United_Methodist_Church",
+    "source_rank": 25,
+    "source_digest": "e4e972c1cf1a3cb8003e5b94d0934f4b8e7e387363e12b901a50b9c0c9313668",
+    "sentences": [
+      "The congregation was founded in 1767, meeting initially in a sail loft on Dock Street, and in 1769 it purchased the shell of a building which had been erected in 1763 by a German Reformed congregation."
+    ],
+    "question": "When did the German Reformed congregation purchase the shell of a building?",
+    "accepted": [],
+    "origin": "investigator-authored-on-natural-source"
+  }
+]

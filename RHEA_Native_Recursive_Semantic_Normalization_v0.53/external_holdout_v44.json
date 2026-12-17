@@ -1,0 +1,2024 @@
+[
+  {
+    "id": "572fdc34a23a5019007fca97",
+    "title": "Scottish_Parliament",
+    "question": "Who congratulated the SNP while vowing to campaign against their referendum?",
+    "sentences": [
+      "For the Conservatives, the main disappointment was the loss of Edinburgh Pentlands, the seat of former party leader David McLetchie, to the SNP.",
+      "McLetchie was elected on the Lothian regional list and the Conservatives suffered a net loss of five seats, with leader Annabel Goldie claiming that their support had held firm.",
+      "Nevertheless, she too announced she would step down as leader of the party.",
+      "Cameron congratulated the SNP on their victory but vowed to campaign for the Union in the independence referendum."
+    ],
+    "accepted": [
+      [
+        "Cameron",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5727cebc2ca10214002d96f1",
+    "title": "Harvard_University",
+    "question": "What is the enrollment of undergraduates at Harvard?",
+    "sentences": [
+      "Harvard's 2,400 professors, lecturers, and instructors instruct 7,200 undergraduates and 14,000 graduate students.",
+      "The school color is crimson, which is also the name of the Harvard sports teams and the daily newspaper, The Harvard Crimson.",
+      "The color was unofficially adopted (in preference to magenta) by an 1875 vote of the student body, although the association with some form of red can be traced back to 1858, when Charles William Eliot, a young graduate student who would later become Harvard's 21st and longest-serving president (1869–1909), bought red bandanas for his crew so they could more easily be distinguished by spectators at a regatta."
+    ],
+    "accepted": [
+      [
+        "7,200",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5727478cf1498d1400e8f59d",
+    "title": "Private_school",
+    "question": "Along with location, endowment and the willingness of parents to pay, what factor influences private school tuition?",
+    "sentences": [
+      "The secondary level includes schools offering years 7 through 12 (year twelve is known as lower sixth) and year 13 (upper sixth).",
+      "This category includes university-preparatory schools or \"prep schools\", boarding schools and day schools.",
+      "Tuition at private secondary schools varies from school to school and depends on many factors, including the location of the school, the willingness of parents to pay, peer tuitions and the school's financial endowment.",
+      "High tuition, schools claim, is used to pay higher salaries for the best teachers and also used to provide enriched learning environments, including a low student to teacher ratio, small class sizes and services, such as libraries, science laboratories and computers.",
+      "Some private schools are boarding schools and many military academies are privately owned or operated as well."
+    ],
+    "accepted": [
+      [
+        "peer tuitions",
+        2
+      ],
+      [
+        "peer tuitions and the school's financial endowment",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57337ea24776f41900660bd1",
+    "title": "Warsaw",
+    "question": "What was there a significant minority of in Warsaw?",
+    "sentences": [
+      "Demographically, it was the most diverse city in Poland, with significant numbers of foreign-born inhabitants.",
+      "In addition to the Polish majority, there was a significant Jewish minority in Warsaw.",
+      "According to Russian census of 1897, out of the total population of 638,000, Jews constituted 219,000 (around 34% percent).",
+      "Warsaw's prewar Jewish population of more than 350,000 constituted about 30 percent of the city's total population.",
+      "In 1933, out of 1,178,914 inhabitants 833,500 were of Polish mother tongue.",
+      "World War II changed the demographics of the city, and to this day there is much less ethnic diversity than in the previous 300 years of Warsaw's history.",
+      "Most of the modern day population growth is based on internal migration and urbanisation."
+    ],
+    "accepted": [
+      [
+        "Jewish",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572fcd86947a6a140053ccde",
+    "title": "Scottish_Parliament",
+    "question": "How do bills pass through Parliament?",
+    "sentences": [
+      "Bills can be introduced to Parliament in a number of ways; the Scottish Government can introduce new laws or amendments to existing laws as a bill; a committee of the Parliament can present a bill in one of the areas under its remit; a member of the Scottish Parliament can introduce a bill as a private member; or a private bill can be submitted to Parliament by an outside proposer.",
+      "Most draft laws are government bills introduced by ministers in the governing party.",
+      "Bills pass through Parliament in a number of stages:"
+    ],
+    "accepted": [
+      [
+        "in a number of stages",
+        2
+      ],
+      [
+        "a number of stages",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5733fd66d058e614000b6735",
+    "title": "French_and_Indian_War",
+    "question": "Who refused to act until Loudoun approved plans?",
+    "sentences": [
+      "The new British command was not in place until July.",
+      "When he arrived in Albany, Abercrombie refused to take any significant actions until Loudoun approved them.",
+      "Montcalm took bold action against his inertia.",
+      "Building on Vaudreuil's work harassing the Oswego garrison, Montcalm executed a strategic feint by moving his headquarters to Ticonderoga, as if to presage another attack along Lake George.",
+      "With Abercrombie pinned down at Albany, Montcalm slipped away and led the successful attack on Oswego in August.",
+      "In the aftermath, Montcalm and the Indians under his command disagreed about the disposition of prisoners' personal effects.",
+      "The Europeans did not consider them prizes and prevented the Indians from stripping the prisoners of their valuables, which angered the Indians."
+    ],
+    "accepted": [
+      [
+        "Abercrombie",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572fdc34a23a5019007fca96",
+    "title": "Scottish_Parliament",
+    "question": "Who announced she would step down as leader of the Conservatives? ",
+    "sentences": [
+      "For the Conservatives, the main disappointment was the loss of Edinburgh Pentlands, the seat of former party leader David McLetchie, to the SNP.",
+      "McLetchie was elected on the Lothian regional list and the Conservatives suffered a net loss of five seats, with leader Annabel Goldie claiming that their support had held firm.",
+      "Nevertheless, she too announced she would step down as leader of the party.",
+      "Cameron congratulated the SNP on their victory but vowed to campaign for the Union in the independence referendum."
+    ],
+    "accepted": [
+      [
+        "Annabel Goldie",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5727cebc2ca10214002d96f2",
+    "title": "Harvard_University",
+    "question": "How many graduate students does Harvard have?",
+    "sentences": [
+      "Harvard's 2,400 professors, lecturers, and instructors instruct 7,200 undergraduates and 14,000 graduate students.",
+      "The school color is crimson, which is also the name of the Harvard sports teams and the daily newspaper, The Harvard Crimson.",
+      "The color was unofficially adopted (in preference to magenta) by an 1875 vote of the student body, although the association with some form of red can be traced back to 1858, when Charles William Eliot, a young graduate student who would later become Harvard's 21st and longest-serving president (1869–1909), bought red bandanas for his crew so they could more easily be distinguished by spectators at a regatta."
+    ],
+    "accepted": [
+      [
+        "14,000",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5727afa82ca10214002d93c5",
+    "title": "Harvard_University",
+    "question": "In what year was the school renamed as Harvard College?",
+    "sentences": [
+      "Harvard was formed in 1636 by vote of the Great and General Court of the Massachusetts Bay Colony.",
+      "It was initially called \"New College\" or \"the college at New Towne\".",
+      "In 1638, the college became home for North America's first known printing press, carried by the ship John of London.",
+      "In 1639, the college was renamed Harvard College after deceased clergyman John Harvard, who was an alumnus of the University of Cambridge.",
+      "He had left the school £779 and his library of some 400 books.",
+      "The charter creating the Harvard Corporation was granted in 1650."
+    ],
+    "accepted": [
+      [
+        "1639",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5727478cf1498d1400e8f59e",
+    "title": "Private_school",
+    "question": "Who receives higher salaries at private schools that charge higher tuition?",
+    "sentences": [
+      "The secondary level includes schools offering years 7 through 12 (year twelve is known as lower sixth) and year 13 (upper sixth).",
+      "This category includes university-preparatory schools or \"prep schools\", boarding schools and day schools.",
+      "Tuition at private secondary schools varies from school to school and depends on many factors, including the location of the school, the willingness of parents to pay, peer tuitions and the school's financial endowment.",
+      "High tuition, schools claim, is used to pay higher salaries for the best teachers and also used to provide enriched learning environments, including a low student to teacher ratio, small class sizes and services, such as libraries, science laboratories and computers.",
+      "Some private schools are boarding schools and many military academies are privately owned or operated as well."
+    ],
+    "accepted": [
+      [
+        "teachers",
+        3
+      ],
+      [
+        "best teachers",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "57268527708984140094c8bf",
+    "title": "Geology",
+    "question": "Who is viewed as the first modern geologist?",
+    "sentences": [
+      "James Hutton is often viewed as the first modern geologist.",
+      "In 1785 he presented a paper entitled Theory of the Earth to the Royal Society of Edinburgh.",
+      "In his paper, he explained his theory that the Earth must be much older than had previously been supposed in order to allow enough time for mountains to be eroded and for sediments to form new rocks at the bottom of the sea, which in turn were raised up to become dry land.",
+      "Hutton published a two-volume version of his ideas in 1795 (Vol.",
+      "1, Vol.",
+      "2)."
+    ],
+    "accepted": [
+      [
+        "James Hutton",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572fcd86947a6a140053ccdd",
+    "title": "Scottish_Parliament",
+    "question": "Who may also submit private bills to Parliament?",
+    "sentences": [
+      "Bills can be introduced to Parliament in a number of ways; the Scottish Government can introduce new laws or amendments to existing laws as a bill; a committee of the Parliament can present a bill in one of the areas under its remit; a member of the Scottish Parliament can introduce a bill as a private member; or a private bill can be submitted to Parliament by an outside proposer.",
+      "Most draft laws are government bills introduced by ministers in the governing party.",
+      "Bills pass through Parliament in a number of stages:"
+    ],
+    "accepted": [
+      [
+        "an outside proposer",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5733fd66d058e614000b6736",
+    "title": "French_and_Indian_War",
+    "question": "Where did Montcalm move his heaquarter to show strategic advancement?",
+    "sentences": [
+      "The new British command was not in place until July.",
+      "When he arrived in Albany, Abercrombie refused to take any significant actions until Loudoun approved them.",
+      "Montcalm took bold action against his inertia.",
+      "Building on Vaudreuil's work harassing the Oswego garrison, Montcalm executed a strategic feint by moving his headquarters to Ticonderoga, as if to presage another attack along Lake George.",
+      "With Abercrombie pinned down at Albany, Montcalm slipped away and led the successful attack on Oswego in August.",
+      "In the aftermath, Montcalm and the Indians under his command disagreed about the disposition of prisoners' personal effects.",
+      "The Europeans did not consider them prizes and prevented the Indians from stripping the prisoners of their valuables, which angered the Indians."
+    ],
+    "accepted": [
+      [
+        "Ticonderoga",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572fe288a23a5019007fcad9",
+    "title": "Rhine",
+    "question": "What is the Proto-Germanic adoption of the Gaulish name of the Rhine?",
+    "sentences": [
+      "The variant forms of the name of the Rhine in modern languages are all derived from the Gaulish name Rēnos, which was adapted in Roman-era geography (1st century BC) as Greek Ῥῆνος (Rhēnos), Latin Rhenus.[note 3] The spelling with Rh- in English Rhine as well as in German Rhein and French Rhin is due to the influence of Greek orthography, while the vocalisation -i- is due to the Proto-Germanic adoption of the Gaulish name as *Rīnaz, via Old Frankish giving Old English Rín, Old High German Rīn, Dutch Rijn (formerly also spelled Rhijn)).",
+      "The diphthong in modern German Rhein (also adopted in Romansh Rein, Rain) is a Central German development of the early modern period, the Alemannic name Rī(n) retaining the older vocalism,[note 4] as does Ripuarian Rhing, while Palatine has diphthongized Rhei, Rhoi.",
+      "Spanish is with French in adopting the Germanic vocalism Rin-, while Italian, Occitan and Portuguese retain the Latin Ren-."
+    ],
+    "accepted": [
+      [
+        "Rīnaz",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57265d08708984140094c397",
+    "title": "Geology",
+    "question": "What was the most important discovery that led to the understanding that Earth's lithosphere is separated into tectonic plates?",
+    "sentences": [
+      "In the 1960s, a series of discoveries, the most important of which was seafloor spreading, showed that the Earth's lithosphere, which includes the crust and rigid uppermost portion of the upper mantle, is separated into a number of tectonic plates that move across the plastically deforming, solid, upper mantle, which is called the asthenosphere.",
+      "There is an intimate coupling between the movement of the plates on the surface and the convection of the mantle: oceanic plate motions and mantle convection currents always move in the same direction, because the oceanic lithosphere is the rigid upper thermal boundary layer of the convecting mantle.",
+      "This coupling between rigid plates moving on the surface of the Earth and the convecting mantle is called plate tectonics."
+    ],
+    "accepted": [
+      [
+        "seafloor spreading",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5727cebc2ca10214002d96f3",
+    "title": "Harvard_University",
+    "question": "When was the color crimson adopted at Harvard as official color?",
+    "sentences": [
+      "Harvard's 2,400 professors, lecturers, and instructors instruct 7,200 undergraduates and 14,000 graduate students.",
+      "The school color is crimson, which is also the name of the Harvard sports teams and the daily newspaper, The Harvard Crimson.",
+      "The color was unofficially adopted (in preference to magenta) by an 1875 vote of the student body, although the association with some form of red can be traced back to 1858, when Charles William Eliot, a young graduate student who would later become Harvard's 21st and longest-serving president (1869–1909), bought red bandanas for his crew so they could more easily be distinguished by spectators at a regatta."
+    ],
+    "accepted": [
+      [
+        "1875",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57286dfa2ca10214002da333",
+    "title": "Yuan_dynasty",
+    "question": "What interfered with Kublai's second invasion of Japan?",
+    "sentences": [
+      "Kublai's government faced financial difficulties after 1279.",
+      "Wars and construction projects had drained the Mongol treasury.",
+      "Efforts to raise and collect tax revenues were plagued by corruption and political scandals.",
+      "Mishandled military expeditions followed the financial problems.",
+      "Kublai's second invasion of Japan in 1281 failed because of an inauspicious typhoon.",
+      "Kublai botched his campaigns against Annam, Champa, and Java, but won a Pyrrhic victory against Burma.",
+      "The expeditions were hampered by disease, an inhospitable climate, and a tropical terrain unsuitable for the mounted warfare of the Mongols.",
+      "The Tran dynasty which ruled Annam (Dai Viet) crushed and defeated the Mongols at the Battle of Bạch Đằng (1288).",
+      "The Chinese region of Fujian was the original home of the Chinese Tran (Chen) clan before they migrated under Trần Kinh (陳京, Chén Jīng) to Dai Viet and whose descendants established the Trần dynasty which ruled Vietnam Đại Việt, and certain members of the clan could still speak Chinese such as when a Yuan dynasty envoy had a meeting with the Chinese-speaking Trần prince Trần Quốc Tuấn (later King Trần Hưng Đạo) in 1282.",
+      "Professor Liam Kelley noted that people from Song dynasty China like Zhao Zhong and Xu Zongdao fled to Tran dynasty ruled Vietnam after the Mongol invasion of the Song and they helped the Tran fight against the Mongol invasion.",
+      "The Tran dynasty originated from the Fujian region of China as did the Daoist cleric Xu Zongdao who recorded the Mongol invasion and referred to them as \"Northern bandits\".",
+      "Annam, Burma, and Champa recognized Mongol hegemony and established tributary relations with the Yuan dynasty."
+    ],
+    "accepted": [
+      [
+        "an inauspicious typhoon",
+        4
+      ],
+      [
+        "inauspicious typhoon",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5727afa82ca10214002d93c4",
+    "title": "Harvard_University",
+    "question": "What year was North America's first printing press started?",
+    "sentences": [
+      "Harvard was formed in 1636 by vote of the Great and General Court of the Massachusetts Bay Colony.",
+      "It was initially called \"New College\" or \"the college at New Towne\".",
+      "In 1638, the college became home for North America's first known printing press, carried by the ship John of London.",
+      "In 1639, the college was renamed Harvard College after deceased clergyman John Harvard, who was an alumnus of the University of Cambridge.",
+      "He had left the school £779 and his library of some 400 books.",
+      "The charter creating the Harvard Corporation was granted in 1650."
+    ],
+    "accepted": [
+      [
+        "1638",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57340b1bd058e614000b6869",
+    "title": "French_and_Indian_War",
+    "question": "Who issued the Royal Proclamation of 1763?",
+    "sentences": [
+      "Following the treaty, King George III issued the Royal Proclamation of 1763 on October 7, 1763, which outlined the division and administration of the newly conquered territory, and to some extent continues to govern relations between the government of modern Canada and the First Nations.",
+      "Included in its provisions was the reservation of lands west of the Appalachian Mountains to its Indian population, a demarcation that was at best a temporary impediment to a rising tide of westward-bound settlers.",
+      "The proclamation also contained provisions that prevented civic participation by the Roman Catholic Canadians.",
+      "When accommodations were made in the Quebec Act in 1774 to address this and other issues, religious concerns were raised in the largely Protestant Thirteen Colonies over the advance of \"popery\"; the Act maintained French Civil law, including the seigneurial system, a medieval code soon to be removed from France within a generation by the French Revolution."
+    ],
+    "accepted": [
+      [
+        "King George III",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5733fd66d058e614000b6737",
+    "title": "French_and_Indian_War",
+    "question": "Where did Moncalm slip away to attack, left largely unprotected?",
+    "sentences": [
+      "The new British command was not in place until July.",
+      "When he arrived in Albany, Abercrombie refused to take any significant actions until Loudoun approved them.",
+      "Montcalm took bold action against his inertia.",
+      "Building on Vaudreuil's work harassing the Oswego garrison, Montcalm executed a strategic feint by moving his headquarters to Ticonderoga, as if to presage another attack along Lake George.",
+      "With Abercrombie pinned down at Albany, Montcalm slipped away and led the successful attack on Oswego in August.",
+      "In the aftermath, Montcalm and the Indians under his command disagreed about the disposition of prisoners' personal effects.",
+      "The Europeans did not consider them prizes and prevented the Indians from stripping the prisoners of their valuables, which angered the Indians."
+    ],
+    "accepted": [
+      [
+        "Oswego",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "57287ee3ff5b5019007da274",
+    "title": "Yuan_dynasty",
+    "question": "By what year was selling children into slavery common among the Mongols?",
+    "sentences": [
+      "The average Mongol garrison family of the Yuan dynasty seems to have lived a life of decaying rural leisure, with income from the harvests of their Chinese tenants eaten up by costs of equipping and dispatching men for their tours of duty.",
+      "The Mongols practiced debt slavery, and by 1290 in all parts of the Mongol Empire commoners were selling their children into slavery.",
+      "Seeing this as damaging to the Mongol nation, Kublai in 1291 forbade the sale abroad of Mongols.",
+      "Kublai wished to persuade the Chinese that he was becoming increasingly sinicized while maintaining his Mongolian credentials with his own people.",
+      "He set up a civilian administration to rule, built a capital within China, supported Chinese religions and culture, and devised suitable economic and political institutions for the court.",
+      "But at the same time he never abandoned his Mongolian heritage."
+    ],
+    "accepted": [
+      [
+        "1290",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "572fe288a23a5019007fcad8",
+    "title": "Rhine",
+    "question": "What is the Rhine called in French?",
+    "sentences": [
+      "The variant forms of the name of the Rhine in modern languages are all derived from the Gaulish name Rēnos, which was adapted in Roman-era geography (1st century BC) as Greek Ῥῆνος (Rhēnos), Latin Rhenus.[note 3] The spelling with Rh- in English Rhine as well as in German Rhein and French Rhin is due to the influence of Greek orthography, while the vocalisation -i- is due to the Proto-Germanic adoption of the Gaulish name as *Rīnaz, via Old Frankish giving Old English Rín, Old High German Rīn, Dutch Rijn (formerly also spelled Rhijn)).",
+      "The diphthong in modern German Rhein (also adopted in Romansh Rein, Rain) is a Central German development of the early modern period, the Alemannic name Rī(n) retaining the older vocalism,[note 4] as does Ripuarian Rhing, while Palatine has diphthongized Rhei, Rhoi.",
+      "Spanish is with French in adopting the Germanic vocalism Rin-, while Italian, Occitan and Portuguese retain the Latin Ren-."
+    ],
+    "accepted": [
+      [
+        "Rhin",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57286dfa2ca10214002da332",
+    "title": "Yuan_dynasty",
+    "question": "When was Kublai's administration running out of money?",
+    "sentences": [
+      "Kublai's government faced financial difficulties after 1279.",
+      "Wars and construction projects had drained the Mongol treasury.",
+      "Efforts to raise and collect tax revenues were plagued by corruption and political scandals.",
+      "Mishandled military expeditions followed the financial problems.",
+      "Kublai's second invasion of Japan in 1281 failed because of an inauspicious typhoon.",
+      "Kublai botched his campaigns against Annam, Champa, and Java, but won a Pyrrhic victory against Burma.",
+      "The expeditions were hampered by disease, an inhospitable climate, and a tropical terrain unsuitable for the mounted warfare of the Mongols.",
+      "The Tran dynasty which ruled Annam (Dai Viet) crushed and defeated the Mongols at the Battle of Bạch Đằng (1288).",
+      "The Chinese region of Fujian was the original home of the Chinese Tran (Chen) clan before they migrated under Trần Kinh (陳京, Chén Jīng) to Dai Viet and whose descendants established the Trần dynasty which ruled Vietnam Đại Việt, and certain members of the clan could still speak Chinese such as when a Yuan dynasty envoy had a meeting with the Chinese-speaking Trần prince Trần Quốc Tuấn (later King Trần Hưng Đạo) in 1282.",
+      "Professor Liam Kelley noted that people from Song dynasty China like Zhao Zhong and Xu Zongdao fled to Tran dynasty ruled Vietnam after the Mongol invasion of the Song and they helped the Tran fight against the Mongol invasion.",
+      "The Tran dynasty originated from the Fujian region of China as did the Daoist cleric Xu Zongdao who recorded the Mongol invasion and referred to them as \"Northern bandits\".",
+      "Annam, Burma, and Champa recognized Mongol hegemony and established tributary relations with the Yuan dynasty."
+    ],
+    "accepted": [
+      [
+        "after 1279",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572f65e9b2c2fd14005680cb",
+    "title": "Rhine",
+    "question": "What is the longest river in Germany?",
+    "sentences": [
+      "The Rhine is the longest river in Germany.",
+      "It is here that the Rhine encounters some more of its main tributaries, such as the Neckar, the Main and, later, the Moselle, which contributes an average discharge of more than 300 m3/s (11,000 cu ft/s).",
+      "Northeastern France drains to the Rhine via the Moselle; smaller rivers drain the Vosges and Jura Mountains uplands.",
+      "Most of Luxembourg and a very small part of Belgium also drain to the Rhine via the Moselle.",
+      "As it approaches the Dutch border, the Rhine has an annual mean discharge of 2,290 m3/s (81,000 cu ft/s) and an average width of 400 m (1,300 ft)."
+    ],
+    "accepted": [
+      [
+        "Rhine",
+        0
+      ],
+      [
+        "The Rhine",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57300a9a04bcaa1900d77064",
+    "title": "Rhine",
+    "question": "When would the occupation of allies leave Rhineland?",
+    "sentences": [
+      "At the end of World War I, the Rhineland was subject to the Treaty of Versailles.",
+      "This decreed that it would be occupied by the allies, until 1935 and after that, it would be a demilitarised zone, with the German army forbidden to enter.",
+      "The Treaty of Versailles and this particular provision, in general, caused much resentment in Germany and is often cited as helping Adolf Hitler's rise to power.",
+      "The allies left the Rhineland, in 1930 and the German army re-occupied it in 1936, which was enormously popular in Germany.",
+      "Although the allies could probably have prevented the re-occupation, Britain and France were not inclined to do so, a feature of their policy of appeasement to Hitler."
+    ],
+    "accepted": [
+      [
+        "1935",
+        1
+      ],
+      [
+        "1930",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5726f0e35951b619008f82f7",
+    "title": "Pharmacy",
+    "question": "What is a reason for the movement to legalize importing medicines from other countries?",
+    "sentences": [
+      "In the United States, there has been a push to legalize importation of medications from Canada and other countries, in order to reduce consumer costs.",
+      "While in most cases importation of prescription medications violates Food and Drug Administration (FDA) regulations and federal laws, enforcement is generally targeted at international drug suppliers, rather than consumers.",
+      "There is no known case of any U.S. citizens buying Canadian drugs for personal use with a prescription, who has ever been charged by authorities."
+    ],
+    "accepted": [
+      [
+        "to reduce consumer costs",
+        0
+      ],
+      [
+        "reduce consumer costs",
+        0
+      ],
+      [
+        "in order to reduce consumer costs",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57287ee3ff5b5019007da275",
+    "title": "Yuan_dynasty",
+    "question": "When did Kublai ban the international Mongol slave trade?",
+    "sentences": [
+      "The average Mongol garrison family of the Yuan dynasty seems to have lived a life of decaying rural leisure, with income from the harvests of their Chinese tenants eaten up by costs of equipping and dispatching men for their tours of duty.",
+      "The Mongols practiced debt slavery, and by 1290 in all parts of the Mongol Empire commoners were selling their children into slavery.",
+      "Seeing this as damaging to the Mongol nation, Kublai in 1291 forbade the sale abroad of Mongols.",
+      "Kublai wished to persuade the Chinese that he was becoming increasingly sinicized while maintaining his Mongolian credentials with his own people.",
+      "He set up a civilian administration to rule, built a capital within China, supported Chinese religions and culture, and devised suitable economic and political institutions for the court.",
+      "But at the same time he never abandoned his Mongolian heritage."
+    ],
+    "accepted": [
+      [
+        "1291",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "572fdc34a23a5019007fca93",
+    "title": "Scottish_Parliament",
+    "question": "The loss of Edinburgh Pentlands really disappointed whom the most?",
+    "sentences": [
+      "For the Conservatives, the main disappointment was the loss of Edinburgh Pentlands, the seat of former party leader David McLetchie, to the SNP.",
+      "McLetchie was elected on the Lothian regional list and the Conservatives suffered a net loss of five seats, with leader Annabel Goldie claiming that their support had held firm.",
+      "Nevertheless, she too announced she would step down as leader of the party.",
+      "Cameron congratulated the SNP on their victory but vowed to campaign for the Union in the independence referendum."
+    ],
+    "accepted": [
+      [
+        "the Conservatives",
+        0
+      ],
+      [
+        "Conservatives",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572fc5a1947a6a140053cc8a",
+    "title": "Scottish_Parliament",
+    "question": "What can often be predicted beforehand?",
+    "sentences": [
+      "The outcome of most votes can be predicted beforehand since political parties normally instruct members which way to vote.",
+      "Parties entrust some MSPs, known as whips, with the task of ensuring that party members vote according to the party line.",
+      "MSPs do not tend to vote against such instructions, since those who do are unlikely to reach higher political ranks in their parties.",
+      "Errant members can be deselected as official party candidates during future elections, and, in serious cases, may be expelled from their parties outright.",
+      "Thus, as with many Parliaments, the independence of Members of the Scottish Parliament tends to be low, and backbench rebellions by members who are discontent with their party's policies are rare.",
+      "In some circumstances, however, parties announce \"free votes\", which allows Members to vote as they please.",
+      "This is typically done on moral issues."
+    ],
+    "accepted": [
+      [
+        "votes",
+        0
+      ],
+      [
+        "outcome of most votes",
+        0
+      ],
+      [
+        "outcome",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5727afa82ca10214002d93c6",
+    "title": "Harvard_University",
+    "question": "In what year was the charter granted for Harvard Corporation?",
+    "sentences": [
+      "Harvard was formed in 1636 by vote of the Great and General Court of the Massachusetts Bay Colony.",
+      "It was initially called \"New College\" or \"the college at New Towne\".",
+      "In 1638, the college became home for North America's first known printing press, carried by the ship John of London.",
+      "In 1639, the college was renamed Harvard College after deceased clergyman John Harvard, who was an alumnus of the University of Cambridge.",
+      "He had left the school £779 and his library of some 400 books.",
+      "The charter creating the Harvard Corporation was granted in 1650."
+    ],
+    "accepted": [
+      [
+        "1650",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "572f65e9b2c2fd14005680cc",
+    "title": "Rhine",
+    "question": "Where does the Rhine encounter it's tributary the Neckar? ",
+    "sentences": [
+      "The Rhine is the longest river in Germany.",
+      "It is here that the Rhine encounters some more of its main tributaries, such as the Neckar, the Main and, later, the Moselle, which contributes an average discharge of more than 300 m3/s (11,000 cu ft/s).",
+      "Northeastern France drains to the Rhine via the Moselle; smaller rivers drain the Vosges and Jura Mountains uplands.",
+      "Most of Luxembourg and a very small part of Belgium also drain to the Rhine via the Moselle.",
+      "As it approaches the Dutch border, the Rhine has an annual mean discharge of 2,290 m3/s (81,000 cu ft/s) and an average width of 400 m (1,300 ft)."
+    ],
+    "accepted": [
+      [
+        "Germany",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57300a9a04bcaa1900d77065",
+    "title": "Rhine",
+    "question": "After 1935, who would be forbidden to enter Rhineland?",
+    "sentences": [
+      "At the end of World War I, the Rhineland was subject to the Treaty of Versailles.",
+      "This decreed that it would be occupied by the allies, until 1935 and after that, it would be a demilitarised zone, with the German army forbidden to enter.",
+      "The Treaty of Versailles and this particular provision, in general, caused much resentment in Germany and is often cited as helping Adolf Hitler's rise to power.",
+      "The allies left the Rhineland, in 1930 and the German army re-occupied it in 1936, which was enormously popular in Germany.",
+      "Although the allies could probably have prevented the re-occupation, Britain and France were not inclined to do so, a feature of their policy of appeasement to Hitler."
+    ],
+    "accepted": [
+      [
+        "German army",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57339ad74776f41900660e87",
+    "title": "Warsaw",
+    "question": "What does Warsaw host many of?",
+    "sentences": [
+      "Thanks to numerous musical venues, including the Teatr Wielki, the Polish National Opera, the Chamber Opera, the National Philharmonic Hall and the National Theatre, as well as the Roma and Buffo music theatres and the Congress Hall in the Palace of Culture and Science, Warsaw hosts many events and festivals.",
+      "Among the events worth particular attention are: the International Frédéric Chopin Piano Competition, the International Contemporary Music Festival Warsaw Autumn, the Jazz Jamboree, Warsaw Summer Jazz Days, the International Stanisław Moniuszko Vocal Competition, the Mozart Festival, and the Festival of Old Music."
+    ],
+    "accepted": [
+      [
+        "events and festivals",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57287ee3ff5b5019007da276",
+    "title": "Yuan_dynasty",
+    "question": "How were the Mongol garrison families earning money?",
+    "sentences": [
+      "The average Mongol garrison family of the Yuan dynasty seems to have lived a life of decaying rural leisure, with income from the harvests of their Chinese tenants eaten up by costs of equipping and dispatching men for their tours of duty.",
+      "The Mongols practiced debt slavery, and by 1290 in all parts of the Mongol Empire commoners were selling their children into slavery.",
+      "Seeing this as damaging to the Mongol nation, Kublai in 1291 forbade the sale abroad of Mongols.",
+      "Kublai wished to persuade the Chinese that he was becoming increasingly sinicized while maintaining his Mongolian credentials with his own people.",
+      "He set up a civilian administration to rule, built a capital within China, supported Chinese religions and culture, and devised suitable economic and political institutions for the court.",
+      "But at the same time he never abandoned his Mongolian heritage."
+    ],
+    "accepted": [
+      [
+        "income from the harvests of their Chinese tenants",
+        0
+      ],
+      [
+        "harvests of their Chinese tenants",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57261f9f271a42140099d4aa",
+    "title": "1973_oil_crisis",
+    "question": "US is concerned about confrontation of the Middle East with which other country?",
+    "sentences": [
+      "In the United States, scholars argue that there already existed a negotiated settlement based on equality between both parties prior to 1973.",
+      "The possibility that the Middle East could become another superpower confrontation with the USSR was of more concern to the US than oil.",
+      "Further, interest groups and government agencies more worried about energy were no match for Kissinger's dominance.",
+      "In the US production, distribution and price disruptions \"have been held responsible for recessions, periods of excessive inflation, reduced productivity, and lower economic growth.\""
+    ],
+    "accepted": [
+      [
+        "USSR",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5726241189a1e219009ac2e1",
+    "title": "1973_oil_crisis",
+    "question": "The oil crisis caused oil companies to increase oil supplies in which area?",
+    "sentences": [
+      "The embargo had a negative influence on the US economy by causing immediate demands to address the threats to U.S. energy security.",
+      "On an international level, the price increases changed competitive positions in many industries, such as automobiles.",
+      "Macroeconomic problems consisted of both inflationary and deflationary impacts.",
+      "The embargo left oil companies searching for new ways to increase oil supplies, even in rugged terrain such as the Arctic.",
+      "Finding oil and developing new fields usually required five to ten years before significant production."
+    ],
+    "accepted": [
+      [
+        "Arctic",
+        3
+      ],
+      [
+        "the Arctic",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "5726edecdd62a815002e957f",
+    "title": "Pharmacy",
+    "question": "What conditions must be met for a prescription for a controlled substance to be valid?",
+    "sentences": [
+      "Of particular concern with Internet pharmacies is the ease with which people, youth in particular, can obtain controlled substances (e.g., Vicodin, generically known as hydrocodone) via the Internet without a prescription issued by a doctor/practitioner who has an established doctor-patient relationship.",
+      "There are many instances where a practitioner issues a prescription, brokered by an Internet server, for a controlled substance to a \"patient\" s/he has never met.[citation needed] In the United States, in order for a prescription for a controlled substance to be valid, it must be issued for a legitimate medical purpose by a licensed practitioner acting in the course of legitimate doctor-patient relationship.",
+      "The filling pharmacy has a corresponding responsibility to ensure that the prescription is valid.",
+      "Often, individual state laws outline what defines a valid patient-doctor relationship."
+    ],
+    "accepted": [
+      [
+        "it must be issued for a legitimate medical purpose by a licensed practitioner acting in the course of legitimate doctor-patient relationship",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57339ad74776f41900660e86",
+    "title": "Warsaw",
+    "question": "What type of venue is the Teatr Wielki?",
+    "sentences": [
+      "Thanks to numerous musical venues, including the Teatr Wielki, the Polish National Opera, the Chamber Opera, the National Philharmonic Hall and the National Theatre, as well as the Roma and Buffo music theatres and the Congress Hall in the Palace of Culture and Science, Warsaw hosts many events and festivals.",
+      "Among the events worth particular attention are: the International Frédéric Chopin Piano Competition, the International Contemporary Music Festival Warsaw Autumn, the Jazz Jamboree, Warsaw Summer Jazz Days, the International Stanisław Moniuszko Vocal Competition, the Mozart Festival, and the Festival of Old Music."
+    ],
+    "accepted": [
+      [
+        "musical",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "570d26efb3d812140066d492",
+    "title": "Victoria_(Australia)",
+    "question": "What is the term of office for each house member?",
+    "sentences": [
+      "In November 2006, the Victorian Legislative Council elections were held under a new multi-member proportional representation system.",
+      "The State of Victoria was divided into eight electorates with each electorate represented by five representatives elected by Single Transferable Vote.",
+      "The total number of upper house members was reduced from 44 to 40 and their term of office is now the same as the lower house members—four years.",
+      "Elections for the Victorian Parliament are now fixed and occur in November every four years.",
+      "Prior to the 2006 election, the Legislative Council consisted of 44 members elected to eight-year terms from 22 two-member electorates."
+    ],
+    "accepted": [
+      [
+        "four years",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5733f8dc4776f419006615fa",
+    "title": "French_and_Indian_War",
+    "question": "Where did Johnson stop?",
+    "sentences": [
+      "Johnson's expedition was better organized than Shirley's, which was noticed by New France's governor, the Marquis de Vaudreuil.",
+      "He had primarily been concerned about the extended supply line to the forts on the Ohio, and had sent Baron Dieskau to lead the defenses at Frontenac against Shirley's expected attack.",
+      "When Johnson was seen as the larger threat, Vaudreuil sent Dieskau to Fort St.",
+      "Frédéric to meet that threat.",
+      "Dieskau planned to attack the British encampment at Fort Edward at the upper end of navigation on the Hudson River, but Johnson had strongly fortified it, and Dieskau's Indian support was reluctant to attack.",
+      "The two forces finally met in the bloody Battle of Lake George between Fort Edward and Fort William Henry.",
+      "The battle ended inconclusively, with both sides withdrawing from the field.",
+      "Johnson's advance stopped at Fort William Henry, and the French withdrew to Ticonderoga Point, where they began the construction of Fort Carillon (later renamed Fort Ticonderoga after British capture in 1759)."
+    ],
+    "accepted": [
+      [
+        "Fort William Henry",
+        7
+      ]
+    ]
+  },
+  {
+    "id": "57261f9f271a42140099d4ab",
+    "title": "1973_oil_crisis",
+    "question": "Scholars stated that there was already an existing settlement between 2 parties prior to which date?",
+    "sentences": [
+      "In the United States, scholars argue that there already existed a negotiated settlement based on equality between both parties prior to 1973.",
+      "The possibility that the Middle East could become another superpower confrontation with the USSR was of more concern to the US than oil.",
+      "Further, interest groups and government agencies more worried about energy were no match for Kissinger's dominance.",
+      "In the US production, distribution and price disruptions \"have been held responsible for recessions, periods of excessive inflation, reduced productivity, and lower economic growth.\""
+    ],
+    "accepted": [
+      [
+        "1973",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5726241189a1e219009ac2e0",
+    "title": "1973_oil_crisis",
+    "question": "Which problem consists of both  inflationary and deflationary impacts?",
+    "sentences": [
+      "The embargo had a negative influence on the US economy by causing immediate demands to address the threats to U.S. energy security.",
+      "On an international level, the price increases changed competitive positions in many industries, such as automobiles.",
+      "Macroeconomic problems consisted of both inflationary and deflationary impacts.",
+      "The embargo left oil companies searching for new ways to increase oil supplies, even in rugged terrain such as the Arctic.",
+      "Finding oil and developing new fields usually required five to ten years before significant production."
+    ],
+    "accepted": [
+      [
+        "Macroeconomic problems",
+        2
+      ],
+      [
+        "Macroeconomic",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "570d26efb3d812140066d493",
+    "title": "Victoria_(Australia)",
+    "question": "How often are elections held for the Victorian Parliament?",
+    "sentences": [
+      "In November 2006, the Victorian Legislative Council elections were held under a new multi-member proportional representation system.",
+      "The State of Victoria was divided into eight electorates with each electorate represented by five representatives elected by Single Transferable Vote.",
+      "The total number of upper house members was reduced from 44 to 40 and their term of office is now the same as the lower house members—four years.",
+      "Elections for the Victorian Parliament are now fixed and occur in November every four years.",
+      "Prior to the 2006 election, the Legislative Council consisted of 44 members elected to eight-year terms from 22 two-member electorates."
+    ],
+    "accepted": [
+      [
+        "every four years",
+        3
+      ],
+      [
+        "four years",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "572a0bebaf94a219006aa76f",
+    "title": "Amazon_rainforest",
+    "question": "In what year did the Amazon experience a drought that may have been more extreme than in 2005?",
+    "sentences": [
+      "In 2010 the Amazon rainforest experienced another severe drought, in some ways more extreme than the 2005 drought.",
+      "The affected region was approximate 1,160,000 square miles (3,000,000 km2) of rainforest, compared to 734,000 square miles (1,900,000 km2) in 2005.",
+      "The 2010 drought had three epicenters where vegetation died off, whereas in 2005 the drought was focused on the southwestern part.",
+      "The findings were published in the journal Science.",
+      "In a typical year the Amazon absorbs 1.5 gigatons of carbon dioxide; during 2005 instead 5 gigatons were released and in 2010 8 gigatons were released."
+    ],
+    "accepted": [
+      [
+        "2010",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "5733f8dc4776f419006615fb",
+    "title": "French_and_Indian_War",
+    "question": "Where was French withdrawal to?",
+    "sentences": [
+      "Johnson's expedition was better organized than Shirley's, which was noticed by New France's governor, the Marquis de Vaudreuil.",
+      "He had primarily been concerned about the extended supply line to the forts on the Ohio, and had sent Baron Dieskau to lead the defenses at Frontenac against Shirley's expected attack.",
+      "When Johnson was seen as the larger threat, Vaudreuil sent Dieskau to Fort St.",
+      "Frédéric to meet that threat.",
+      "Dieskau planned to attack the British encampment at Fort Edward at the upper end of navigation on the Hudson River, but Johnson had strongly fortified it, and Dieskau's Indian support was reluctant to attack.",
+      "The two forces finally met in the bloody Battle of Lake George between Fort Edward and Fort William Henry.",
+      "The battle ended inconclusively, with both sides withdrawing from the field.",
+      "Johnson's advance stopped at Fort William Henry, and the French withdrew to Ticonderoga Point, where they began the construction of Fort Carillon (later renamed Fort Ticonderoga after British capture in 1759)."
+    ],
+    "accepted": [
+      [
+        "Ticonderoga Point,",
+        7
+      ],
+      [
+        "Ticonderoga Point",
+        7
+      ]
+    ]
+  },
+  {
+    "id": "57261f9f271a42140099d4ac",
+    "title": "1973_oil_crisis",
+    "question": "Interest groups and government agencies that were concerned with energy were no match for who?",
+    "sentences": [
+      "In the United States, scholars argue that there already existed a negotiated settlement based on equality between both parties prior to 1973.",
+      "The possibility that the Middle East could become another superpower confrontation with the USSR was of more concern to the US than oil.",
+      "Further, interest groups and government agencies more worried about energy were no match for Kissinger's dominance.",
+      "In the US production, distribution and price disruptions \"have been held responsible for recessions, periods of excessive inflation, reduced productivity, and lower economic growth.\""
+    ],
+    "accepted": [
+      [
+        "Kissinger",
+        2
+      ],
+      [
+        "Kissinger's",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "570d26efb3d812140066d490",
+    "title": "Victoria_(Australia)",
+    "question": "How many electorates does the State of Victoria have?",
+    "sentences": [
+      "In November 2006, the Victorian Legislative Council elections were held under a new multi-member proportional representation system.",
+      "The State of Victoria was divided into eight electorates with each electorate represented by five representatives elected by Single Transferable Vote.",
+      "The total number of upper house members was reduced from 44 to 40 and their term of office is now the same as the lower house members—four years.",
+      "Elections for the Victorian Parliament are now fixed and occur in November every four years.",
+      "Prior to the 2006 election, the Legislative Council consisted of 44 members elected to eight-year terms from 22 two-member electorates."
+    ],
+    "accepted": [
+      [
+        "eight",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57286fa83acd2414000df9e6",
+    "title": "Yuan_dynasty",
+    "question": "When was Geegen the emperor?",
+    "sentences": [
+      "Emperor Gegeen Khan, Ayurbarwada's son and successor, ruled for only two years, from 1321 to 1323.",
+      "He continued his father's policies to reform the government based on the Confucian principles, with the help of his newly appointed grand chancellor Baiju.",
+      "During his reign, the Da Yuan Tong Zhi (Chinese: 大元通制, \"the comprehensive institutions of the Great Yuan\"), a huge collection of codes and regulations of the Yuan dynasty begun by his father, was formally promulgated.",
+      "Gegeen was assassinated in a coup involving five princes from a rival faction, perhaps steppe elite opposed to Confucian reforms.",
+      "They placed Yesün Temür (or Taidingdi) on the throne, and, after an unsuccessful attempt to calm the princes, he also succumbed to regicide."
+    ],
+    "accepted": [
+      [
+        "1321 to 1323",
+        0
+      ],
+      [
+        "from 1321 to 1323",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57274a1edd62a815002e9a9b",
+    "title": "Private_school",
+    "question": "The prospect of what event compelled the protection of German private schools?",
+    "sentences": [
+      "The right to create private schools in Germany is in Article 7, Paragraph 4 of the Grundgesetz and cannot be suspended even in a state of emergency.",
+      "It is also not possible to abolish these rights.",
+      "This unusual protection of private schools was implemented to protect these schools from a second Gleichschaltung or similar event in the future.",
+      "Still, they are less common than in many other countries.",
+      "Overall, between 1992 and 2008 the percent of pupils in such schools in Germany increased from 6.1% to 7.8% (including rise from 0.5% to 6.1% in the former GDR).",
+      "Percent of students in private high schools reached 11.1%."
+    ],
+    "accepted": [
+      [
+        "second Gleichschaltung",
+        2
+      ],
+      [
+        "a second Gleichschaltung",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "57261dab38643c19005ad03a",
+    "title": "1973_oil_crisis",
+    "question": "What is one of the reason that underdeveloped nations received aid from the oil income?",
+    "sentences": [
+      "Some of the income was dispensed in the form of aid to other underdeveloped nations whose economies had been caught between higher oil prices and lower prices for their own export commodities, amid shrinking Western demand.",
+      "Much went for arms purchases that exacerbated political tensions, particularly in the Middle East.",
+      "Saudi Arabia spent over 100 billion dollars in the ensuing decades for helping spread its fundamentalist interpretation of Islam, known as Wahhabism, throughout the world, via religious charities such al-Haramain Foundation, which often also distributed funds to violent Sunni extremist groups such as Al-Qaeda and the Taliban."
+    ],
+    "accepted": [
+      [
+        "shrinking Western demand",
+        0
+      ],
+      [
+        "economies had been caught between higher oil prices and lower prices for their own export commodities",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "570d26efb3d812140066d491",
+    "title": "Victoria_(Australia)",
+    "question": "How many representatives does each electorate have?",
+    "sentences": [
+      "In November 2006, the Victorian Legislative Council elections were held under a new multi-member proportional representation system.",
+      "The State of Victoria was divided into eight electorates with each electorate represented by five representatives elected by Single Transferable Vote.",
+      "The total number of upper house members was reduced from 44 to 40 and their term of office is now the same as the lower house members—four years.",
+      "Elections for the Victorian Parliament are now fixed and occur in November every four years.",
+      "Prior to the 2006 election, the Legislative Council consisted of 44 members elected to eight-year terms from 22 two-member electorates."
+    ],
+    "accepted": [
+      [
+        "five",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "57274a1edd62a815002e9a9c",
+    "title": "Private_school",
+    "question": "What percentage of German students attended private schools in 2008?",
+    "sentences": [
+      "The right to create private schools in Germany is in Article 7, Paragraph 4 of the Grundgesetz and cannot be suspended even in a state of emergency.",
+      "It is also not possible to abolish these rights.",
+      "This unusual protection of private schools was implemented to protect these schools from a second Gleichschaltung or similar event in the future.",
+      "Still, they are less common than in many other countries.",
+      "Overall, between 1992 and 2008 the percent of pupils in such schools in Germany increased from 6.1% to 7.8% (including rise from 0.5% to 6.1% in the former GDR).",
+      "Percent of students in private high schools reached 11.1%."
+    ],
+    "accepted": [
+      [
+        "7.8",
+        4
+      ],
+      [
+        "7.8%",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "5726887e708984140094c91a",
+    "title": "Ctenophora",
+    "question": "What does the bolinopsis generally eat?",
+    "sentences": [
+      "Almost all ctenophores are predators – there are no vegetarians and only one genus that is partly parasitic.",
+      "If food is plentiful, they can eat 10 times their own weight per day.",
+      "While Beroe preys mainly on other ctenophores, other surface-water species prey on zooplankton (planktonic animals) ranging in size from the microscopic, including mollusc and fish larvae, to small adult crustaceans such as copepods, amphipods, and even krill.",
+      "Members of the genus Haeckelia prey on jellyfish and incorporate their prey's nematocysts (stinging cells) into their own tentacles instead of colloblasts.",
+      "Ctenophores have been compared to spiders in their wide range of techniques from capturing prey – some hang motionless in the water using their tentacles as \"webs\", some are ambush predators like Salticid jumping spiders, and some dangle a sticky droplet at the end of a fine thread, as bolas spiders do.",
+      "This variety explains the wide range of body forms in a phylum with rather few species.",
+      "The two-tentacled \"cydippid\" Lampea feeds exclusively on salps, close relatives of sea-squirts that form large chain-like floating colonies, and juveniles of Lampea attach themselves like parasites to salps that are too large for them to swallow.",
+      "Members of the cydippid genus Pleurobrachia and the lobate Bolinopsis often reach high population densities at the same place and time because they specialize in different types of prey: Pleurobrachia's long tentacles mainly capture relatively strong swimmers such as adult copepods, while Bolinopsis generally feeds on smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae."
+    ],
+    "accepted": [
+      [
+        "smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae.",
+        7
+      ],
+      [
+        "smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae",
+        7
+      ],
+      [
+        "rotifers and mollusc and crustacean larvae",
+        7
+      ]
+    ]
+  },
+  {
+    "id": "5726887e708984140094c91b",
+    "title": "Ctenophora",
+    "question": "What is the name of the two-tentacled cydippid that feedsentirely on salps called?",
+    "sentences": [
+      "Almost all ctenophores are predators – there are no vegetarians and only one genus that is partly parasitic.",
+      "If food is plentiful, they can eat 10 times their own weight per day.",
+      "While Beroe preys mainly on other ctenophores, other surface-water species prey on zooplankton (planktonic animals) ranging in size from the microscopic, including mollusc and fish larvae, to small adult crustaceans such as copepods, amphipods, and even krill.",
+      "Members of the genus Haeckelia prey on jellyfish and incorporate their prey's nematocysts (stinging cells) into their own tentacles instead of colloblasts.",
+      "Ctenophores have been compared to spiders in their wide range of techniques from capturing prey – some hang motionless in the water using their tentacles as \"webs\", some are ambush predators like Salticid jumping spiders, and some dangle a sticky droplet at the end of a fine thread, as bolas spiders do.",
+      "This variety explains the wide range of body forms in a phylum with rather few species.",
+      "The two-tentacled \"cydippid\" Lampea feeds exclusively on salps, close relatives of sea-squirts that form large chain-like floating colonies, and juveniles of Lampea attach themselves like parasites to salps that are too large for them to swallow.",
+      "Members of the cydippid genus Pleurobrachia and the lobate Bolinopsis often reach high population densities at the same place and time because they specialize in different types of prey: Pleurobrachia's long tentacles mainly capture relatively strong swimmers such as adult copepods, while Bolinopsis generally feeds on smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae."
+    ],
+    "accepted": [
+      [
+        "Lampea",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "5729f0db6aef051400155126",
+    "title": "Amazon_rainforest",
+    "question": "The Amazon region is home to how many species of insect?",
+    "sentences": [
+      "The region is home to about 2.5 million insect species, tens of thousands of plants, and some 2,000 birds and mammals.",
+      "To date, at least 40,000 plant species, 2,200 fishes, 1,294 birds, 427 mammals, 428 amphibians, and 378 reptiles have been scientifically classified in the region.",
+      "One in five of all the bird species in the world live in the rainforests of the Amazon, and one in five of the fish species live in Amazonian rivers and streams.",
+      "Scientists have described between 96,660 and 128,843 invertebrate species in Brazil alone."
+    ],
+    "accepted": [
+      [
+        "2.5 million",
+        0
+      ],
+      [
+        "about 2.5 million",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "57274a1edd62a815002e9a9a",
+    "title": "Private_school",
+    "question": "What article of the Grundgesetz grants the right to make private schools?",
+    "sentences": [
+      "The right to create private schools in Germany is in Article 7, Paragraph 4 of the Grundgesetz and cannot be suspended even in a state of emergency.",
+      "It is also not possible to abolish these rights.",
+      "This unusual protection of private schools was implemented to protect these schools from a second Gleichschaltung or similar event in the future.",
+      "Still, they are less common than in many other countries.",
+      "Overall, between 1992 and 2008 the percent of pupils in such schools in Germany increased from 6.1% to 7.8% (including rise from 0.5% to 6.1% in the former GDR).",
+      "Percent of students in private high schools reached 11.1%."
+    ],
+    "accepted": [
+      [
+        "7",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572a135daf94a219006aa79f",
+    "title": "Immune_system",
+    "question": "The immune systems of bacteria have enzymes that protect against infection by what kind of cells?",
+    "sentences": [
+      "Pathogens can rapidly evolve and adapt, and thereby avoid detection and neutralization by the immune system; however, multiple defense mechanisms have also evolved to recognize and neutralize pathogens.",
+      "Even simple unicellular organisms such as bacteria possess a rudimentary immune system, in the form of enzymes that protect against bacteriophage infections.",
+      "Other basic immune mechanisms evolved in ancient eukaryotes and remain in their modern descendants, such as plants and invertebrates.",
+      "These mechanisms include phagocytosis, antimicrobial peptides called defensins, and the complement system.",
+      "Jawed vertebrates, including humans, have even more sophisticated defense mechanisms, including the ability to adapt over time to recognize specific pathogens more efficiently.",
+      "Adaptive (or acquired) immunity creates immunological memory after an initial response to a specific pathogen, leading to an enhanced response to subsequent encounters with that same pathogen.",
+      "This process of acquired immunity is the basis of vaccination."
+    ],
+    "accepted": [
+      [
+        "bacteriophage",
+        1
+      ],
+      [
+        "bacteriophage infections",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "5729f0db6aef051400155127",
+    "title": "Amazon_rainforest",
+    "question": "How many species of bird and mammals are there in the Amazon region?",
+    "sentences": [
+      "The region is home to about 2.5 million insect species, tens of thousands of plants, and some 2,000 birds and mammals.",
+      "To date, at least 40,000 plant species, 2,200 fishes, 1,294 birds, 427 mammals, 428 amphibians, and 378 reptiles have been scientifically classified in the region.",
+      "One in five of all the bird species in the world live in the rainforests of the Amazon, and one in five of the fish species live in Amazonian rivers and streams.",
+      "Scientists have described between 96,660 and 128,843 invertebrate species in Brazil alone."
+    ],
+    "accepted": [
+      [
+        "2,000",
+        0
+      ],
+      [
+        "some 2,000",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "572a0f073f37b31900478682",
+    "title": "Immune_system",
+    "question": "What are cancerous tumors of the skin known as?",
+    "sentences": [
+      "Another important role of the immune system is to identify and eliminate tumors.",
+      "This is called immune surveillance.",
+      "The transformed cells of tumors express antigens that are not found on normal cells.",
+      "To the immune system, these antigens appear foreign, and their presence causes immune cells to attack the transformed tumor cells.",
+      "The antigens expressed by tumors have several sources; some are derived from oncogenic viruses like human papillomavirus, which causes cervical cancer, while others are the organism's own proteins that occur at low levels in normal cells but reach high levels in tumor cells.",
+      "One example is an enzyme called tyrosinase that, when expressed at high levels, transforms certain skin cells (e.g. melanocytes) into tumors called melanomas.",
+      "A third possible source of tumor antigens are proteins normally important for regulating cell growth and survival, that commonly mutate into cancer inducing molecules called oncogenes."
+    ],
+    "accepted": [
+      [
+        "melanomas",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "57332b66d058e614000b575a",
+    "title": "Warsaw",
+    "question": "Who set up what became the Second Polish Republic?",
+    "sentences": [
+      "Warsaw was occupied by Germany from 4 August 1915 until November 1918.",
+      "The Allied Armistice terms required in Article 12 that Germany withdraw from areas controlled by Russia in 1914, which included Warsaw.",
+      "Germany did so, and underground leader Piłsudski returned to Warsaw on 11 November and set up what became the Second Polish Republic, with Warsaw the capital.",
+      "In the course of the Polish-Bolshevik War of 1920, the huge Battle of Warsaw was fought on the eastern outskirts of the city in which the capital was successfully defended and the Red Army defeated.",
+      "Poland stopped by itself the full brunt of the Red Army and defeated an idea of the \"export of the revolution\"."
+    ],
+    "accepted": [
+      [
+        "underground leader Piłsudski",
+        2
+      ],
+      [
+        "Piłsudski",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "5a6cb7ce4eec6b001a80a63a",
+    "title": "Pharmacy",
+    "question": "What is a secondary duty of the GPhC?",
+    "sentences": [
+      "A Pharmacy Technician in the UK is considered a health care professional and often does not work under the direct supervision of a pharmacist (if employed in a hospital pharmacy) but instead is supervised and managed by other senior pharmacy technicians.",
+      "In the UK the role of a PhT has grown and responsibility has been passed on to them to manage the pharmacy department and specialised areas in pharmacy practice allowing pharmacists the time to specialise in their expert field as medication consultants spending more time working with patients and in research.",
+      "A pharmacy technician once qualified has to register as a professional on the General Pharmaceutical Council (GPhC) register.",
+      "The GPhC is the governing body for pharmacy health care professionals and this is who regulates the practice of pharmacists and pharmacy technicians."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3b826604f3c001a3fee4b",
+    "title": "French_and_Indian_War",
+    "question": "During withdrawal from Fort William Henry, what did some Indian enemies of French do?",
+    "sentences": [
+      "French irregular forces (Canadian scouts and Indians) harassed Fort William Henry throughout the first half of 1757.",
+      "In January they ambushed British rangers near Ticonderoga.",
+      "In February they launched a daring raid against the position across the frozen Lake George, destroying storehouses and buildings outside the main fortification.",
+      "In early August, Montcalm and 7,000 troops besieged the fort, which capitulated with an agreement to withdraw under parole.",
+      "When the withdrawal began, some of Montcalm's Indian allies, angered at the lost opportunity for loot, attacked the British column, killing and capturing several hundred men, women, children, and slaves.",
+      "The aftermath of the siege may have contributed to the transmission of smallpox into remote Indian populations; as some Indians were reported to have traveled from beyond the Mississippi to participate in the campaign and returned afterward having been exposed to European carriers."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a580ab1770dc0001aeeff7b",
+    "title": "Geology",
+    "question": "What properties are there in crystals?",
+    "sentences": [
+      "In addition to identifying rocks in the field, petrologists identify rock samples in the laboratory.",
+      "Two of the primary methods for identifying rocks in the laboratory are through optical microscopy and by using an electron microprobe.",
+      "In an optical mineralogy analysis, thin sections of rock samples are analyzed through a petrographic microscope, where the minerals can be identified through their different properties in plane-polarized and cross-polarized light, including their birefringence, pleochroism, twinning, and interference properties with a conoscopic lens.",
+      "In the electron microprobe, individual locations are analyzed for their exact chemical compositions and variation in composition within individual crystals.",
+      "Stable and radioactive isotope studies provide insight into the geochemical evolution of rock units."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a665549846392001a1e1ad8",
+    "title": "Civil_disobedience",
+    "question": "What two women refused to commit perjury in the Book of Exodus?",
+    "sentences": [
+      "It is usually recognized that lawbreaking, if it is not done publicly, at least must be publicly announced in order to constitute civil disobedience.",
+      "But Stephen Eilmann argues that if it is necessary to disobey rules that conflict with morality, we might ask why disobedience should take the form of public civil disobedience rather than simply covert lawbreaking.",
+      "If a lawyer wishes to help a client overcome legal obstacles to securing her or his natural rights, he might, for instance, find that assisting in fabricating evidence or committing perjury is more effective than open disobedience.",
+      "This assumes that common morality does not have a prohibition on deceit in such situations.",
+      "The Fully Informed Jury Association's publication \"A Primer for Prospective Jurors\" notes, \"Think of the dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house.\" By this definition, civil disobedience could be traced back to the Book of Exodus, where Shiphrah and Puah refused a direct order of Pharaoh but misrepresented how they did it.",
+      "(Exodus 1: 15-19)"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad28098d7d075001a4297b9",
+    "title": "Rhine",
+    "question": "What is located after Rüdesheim am Rhein and Koblenz?",
+    "sentences": [
+      "The dominant economic sectors in the Middle Rhine area are viniculture and tourism.",
+      "The Rhine Gorge between Rüdesheim am Rhein and Koblenz is listed as a UNESCO World Heritage Site.",
+      "Near Sankt Goarshausen, the Rhine flows around the famous rock Lorelei.",
+      "With its outstanding architectural monuments, the slopes full of vines, settlements crowded on the narrow river banks and scores of castles lined up along the top of the steep slopes, the Middle Rhine Valley can be considered the epitome of the Rhine romanticism."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a591a5f3e1742001a15cf8a",
+    "title": "Geology",
+    "question": "How do physical experiments explain fluid inclusion data?",
+    "sentences": [
+      "Petrologists can also use fluid inclusion data and perform high temperature and pressure physical experiments to understand the temperatures and pressures at which different mineral phases appear, and how they change through igneous and metamorphic processes.",
+      "This research can be extrapolated to the field to understand metamorphic processes and the conditions of crystallization of igneous rocks.",
+      "This work can also help to explain processes that occur within the Earth, such as subduction and magma chamber evolution."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a580ab1770dc0001aeeff7c",
+    "title": "Geology",
+    "question": "What is used to view the properties of crystals?",
+    "sentences": [
+      "In addition to identifying rocks in the field, petrologists identify rock samples in the laboratory.",
+      "Two of the primary methods for identifying rocks in the laboratory are through optical microscopy and by using an electron microprobe.",
+      "In an optical mineralogy analysis, thin sections of rock samples are analyzed through a petrographic microscope, where the minerals can be identified through their different properties in plane-polarized and cross-polarized light, including their birefringence, pleochroism, twinning, and interference properties with a conoscopic lens.",
+      "In the electron microprobe, individual locations are analyzed for their exact chemical compositions and variation in composition within individual crystals.",
+      "Stable and radioactive isotope studies provide insight into the geochemical evolution of rock units."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a665549846392001a1e1ad9",
+    "title": "Civil_disobedience",
+    "question": "What dilemma is a good example of perjury?",
+    "sentences": [
+      "It is usually recognized that lawbreaking, if it is not done publicly, at least must be publicly announced in order to constitute civil disobedience.",
+      "But Stephen Eilmann argues that if it is necessary to disobey rules that conflict with morality, we might ask why disobedience should take the form of public civil disobedience rather than simply covert lawbreaking.",
+      "If a lawyer wishes to help a client overcome legal obstacles to securing her or his natural rights, he might, for instance, find that assisting in fabricating evidence or committing perjury is more effective than open disobedience.",
+      "This assumes that common morality does not have a prohibition on deceit in such situations.",
+      "The Fully Informed Jury Association's publication \"A Primer for Prospective Jurors\" notes, \"Think of the dilemma faced by German citizens when Hitler's secret police demanded to know if they were hiding a Jew in their house.\" By this definition, civil disobedience could be traced back to the Book of Exodus, where Shiphrah and Puah refused a direct order of Pharaoh but misrepresented how they did it.",
+      "(Exodus 1: 15-19)"
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad28098d7d075001a4297b8",
+    "title": "Rhine",
+    "question": "What the least dominant economic sectors in the Middle Rhine area?",
+    "sentences": [
+      "The dominant economic sectors in the Middle Rhine area are viniculture and tourism.",
+      "The Rhine Gorge between Rüdesheim am Rhein and Koblenz is listed as a UNESCO World Heritage Site.",
+      "Near Sankt Goarshausen, the Rhine flows around the famous rock Lorelei.",
+      "With its outstanding architectural monuments, the slopes full of vines, settlements crowded on the narrow river banks and scores of castles lined up along the top of the steep slopes, the Middle Rhine Valley can be considered the epitome of the Rhine romanticism."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4cf8e5b96ef001a10a149",
+    "title": "Immune_system",
+    "question": "What do NK cells protect?",
+    "sentences": [
+      "Natural killer cells, or NK cells, are a component of the innate immune system which does not directly attack invading microbes.",
+      "Rather, NK cells destroy compromised host cells, such as tumor cells or virus-infected cells, recognizing such cells by a condition known as \"missing self.\" This term describes cells with low levels of a cell-surface marker called MHC I (major histocompatibility complex) – a situation that can arise in viral infections of host cells.",
+      "They were named \"natural killer\" because of the initial notion that they do not require activation in order to kill cells that are \"missing self.\" For many years it was unclear how NK cells recognize tumor cells and infected cells.",
+      "It is now known that the MHC makeup on the surface of those cells is altered and the NK cells become activated through recognition of \"missing self\".",
+      "Normal body cells are not recognized and attacked by NK cells because they express intact self MHC antigens.",
+      "Those MHC antigens are recognized by killer cell immunoglobulin receptors (KIR) which essentially put the brakes on NK cells."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a8235a931013a001a3352d7",
+    "title": "Harvard_University",
+    "question": "Where is the American Library Association located?",
+    "sentences": [
+      "The Harvard University Library System is centered in Widener Library in Harvard Yard and comprises nearly 80 individual libraries holding over 18 million volumes.",
+      "According to the American Library Association, this makes it the largest academic library in the United States, and one of the largest in the world.",
+      "Cabot Science Library, Lamont Library, and Widener Library are three of the most popular libraries for undergraduates to use, with easy access and central locations.",
+      "There are rare books, manuscripts and other special collections throughout Harvard's libraries; Houghton Library, the Arthur and Elizabeth Schlesinger Library on the History of Women in America, and the Harvard University Archives consist principally of rare and unique materials.",
+      "America's oldest collection of maps, gazetteers, and atlases both old and new is stored in Pusey Library and open to the public.",
+      "The largest collection of East-Asian language material outside of East Asia is held in the Harvard-Yenching Library."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad400f0604f3c001a3ffcf3",
+    "title": "Yuan_dynasty",
+    "question": " What was Kublai Khan's opposition to Ogedei Khan?",
+    "sentences": [
+      "Genghis Khan united the Mongol and Turkic tribes of the steppes and became Great Khan in 1206.",
+      "He and his successors expanded the Mongol empire across Asia.",
+      "Under the reign of Genghis' third son, Ögedei Khan, the Mongols destroyed the weakened Jin dynasty in 1234, conquering most of northern China. Ögedei offered his nephew Kublai a position in Xingzhou, Hebei.",
+      "Kublai was unable to read Chinese but had several Han Chinese teachers attached to him since his early years by his mother Sorghaghtani.",
+      "He sought the counsel of Chinese Buddhist and Confucian advisers.",
+      "Möngke Khan succeeded Ögedei's son, Güyük, as Great Khan in 1251.",
+      "He granted his brother Kublai control over Mongol held territories in China.",
+      "Kublai built schools for Confucian scholars, issued paper money, revived Chinese rituals, and endorsed policies that stimulated agricultural and commercial growth.",
+      "He adopted as his capital city Kaiping in Inner Mongolia, later renamed Shangdu."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a57cc97770dc0001aeefd88",
+    "title": "Geology",
+    "question": "What keeps the theory of transform boundaries going?",
+    "sentences": [
+      "The development of plate tectonics provided a physical basis for many observations of the solid Earth.",
+      "Long linear regions of geologic features could be explained as plate boundaries.",
+      "Mid-ocean ridges, high regions on the seafloor where hydrothermal vents and volcanoes exist, were explained as divergent boundaries, where two plates move apart.",
+      "Arcs of volcanoes and earthquakes were explained as convergent boundaries, where one plate subducts under another.",
+      "Transform boundaries, such as the San Andreas fault system, resulted in widespread powerful earthquakes.",
+      "Plate tectonics also provided a mechanism for Alfred Wegener's theory of continental drift, in which the continents move across the surface of the Earth over geologic time.",
+      "They also provided a driving force for crustal deformation, and a new setting for the observations of structural geology.",
+      "The power of the theory of plate tectonics lies in its ability to combine all of these observations into a single theory of how the lithosphere moves over the convecting mantle."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a679f83f038b7001ab0c364",
+    "title": "Private_school",
+    "question": "In what year did China institute English-medium schools?",
+    "sentences": [
+      "After Malaysia's independence in 1957, the government instructed all schools to surrender their properties and be assimilated into the National School system.",
+      "This caused an uproar among the Chinese and a compromise was achieved in that the schools would instead become \"National Type\" schools.",
+      "Under such a system, the government is only in charge of the school curriculum and teaching personnel while the lands still belonged to the schools.",
+      "While Chinese primary schools were allowed to retain Chinese as the medium of instruction, Chinese secondary schools are required to change into English-medium schools.",
+      "Over 60 schools converted to become National Type schools."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4cf8e5b96ef001a10a148",
+    "title": "Immune_system",
+    "question": "What part of the innate immune system directly attacks microbes?",
+    "sentences": [
+      "Natural killer cells, or NK cells, are a component of the innate immune system which does not directly attack invading microbes.",
+      "Rather, NK cells destroy compromised host cells, such as tumor cells or virus-infected cells, recognizing such cells by a condition known as \"missing self.\" This term describes cells with low levels of a cell-surface marker called MHC I (major histocompatibility complex) – a situation that can arise in viral infections of host cells.",
+      "They were named \"natural killer\" because of the initial notion that they do not require activation in order to kill cells that are \"missing self.\" For many years it was unclear how NK cells recognize tumor cells and infected cells.",
+      "It is now known that the MHC makeup on the surface of those cells is altered and the NK cells become activated through recognition of \"missing self\".",
+      "Normal body cells are not recognized and attacked by NK cells because they express intact self MHC antigens.",
+      "Those MHC antigens are recognized by killer cell immunoglobulin receptors (KIR) which essentially put the brakes on NK cells."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a7505e497ca42001a521de4",
+    "title": "1973_oil_crisis",
+    "question": "Prices remained stable until what?",
+    "sentences": [
+      "This contributed to the \"Oil Shock\".",
+      "After 1971, OPEC was slow to readjust prices to reflect this depreciation.",
+      "From 1947 to 1967, the dollar price of oil had risen by less than two percent per year.",
+      "Until the oil shock, the price had also remained fairly stable versus other currencies and commodities.",
+      "OPEC ministers had not developed institutional mechanisms to update prices in sync with changing market conditions, so their real incomes lagged.",
+      "The substantial price increases of 1973–1974 largely returned their prices and corresponding incomes to Bretton Woods levels in terms of commodities such as gold."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5489b5b96ef001a10ac2c",
+    "title": "Computational_complexity_theory",
+    "question": "What has a lot to do with how we physically want to compute algorithms?",
+    "sentences": [
+      "However, some computational problems are easier to analyze in terms of more unusual resources.",
+      "For example, a non-deterministic Turing machine is a computational model that is allowed to branch out to check many different possibilities at once.",
+      "The non-deterministic Turing machine has very little to do with how we physically want to compute algorithms, but its branching exactly captures many of the mathematical models we want to analyze, so that non-deterministic time is a very important resource in analyzing computational problems."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad400f0604f3c001a3ffcf2",
+    "title": "Yuan_dynasty",
+    "question": " When did Mongke Khan kill Great Khan?",
+    "sentences": [
+      "Genghis Khan united the Mongol and Turkic tribes of the steppes and became Great Khan in 1206.",
+      "He and his successors expanded the Mongol empire across Asia.",
+      "Under the reign of Genghis' third son, Ögedei Khan, the Mongols destroyed the weakened Jin dynasty in 1234, conquering most of northern China. Ögedei offered his nephew Kublai a position in Xingzhou, Hebei.",
+      "Kublai was unable to read Chinese but had several Han Chinese teachers attached to him since his early years by his mother Sorghaghtani.",
+      "He sought the counsel of Chinese Buddhist and Confucian advisers.",
+      "Möngke Khan succeeded Ögedei's son, Güyük, as Great Khan in 1251.",
+      "He granted his brother Kublai control over Mongol held territories in China.",
+      "Kublai built schools for Confucian scholars, issued paper money, revived Chinese rituals, and endorsed policies that stimulated agricultural and commercial growth.",
+      "He adopted as his capital city Kaiping in Inner Mongolia, later renamed Shangdu."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4bea25b96ef001a109ef7",
+    "title": "Warsaw",
+    "question": "When was the settlement which would become Boleslaw established?",
+    "sentences": [
+      "The first fortified settlements on the site of today's Warsaw were located in Bródno (9th/10th century) and Jazdów (12th/13th century).",
+      "After Jazdów was raided by nearby clans and dukes, a new similar settlement was established on the site of a small fishing village called Warszowa.",
+      "The Prince of Płock, Bolesław II of Masovia, established this settlement, the modern-day Warsaw, in about 1300.",
+      "In the beginning of the 14th century it became one of the seats of the Dukes of Masovia, becoming the official capital of Masovian Duchy in 1413.",
+      "14th-century Warsaw's economy rested on mostly crafts and trade.",
+      "Upon the extinction of the local ducal line, the duchy was reincorporated into the Polish Crown in 1526."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a8251c231013a001a3353f1",
+    "title": "Harvard_University",
+    "question": "Who is a player on the Tampa Bay Buccaneers?",
+    "sentences": [
+      "Other: Civil rights leader W.",
+      "E.",
+      "B.",
+      "Du Bois; philosopher Henry David Thoreau; authors Ralph Waldo Emerson and William S.",
+      "Burroughs; educators Werner Baer, Harlan Hanson; poets Wallace Stevens, T.",
+      "S.",
+      "Eliot and E.",
+      "E.",
+      "Cummings; conductor Leonard Bernstein; cellist Yo Yo Ma; pianist and composer Charlie Albright; composer John Alden Carpenter; comedian, television show host and writer Conan O'Brien; actors Tatyana Ali, Nestor Carbonell, Matt Damon, Fred Gwynne, Hill Harper, Rashida Jones, Tommy Lee Jones, Ashley Judd, Jack Lemmon, Natalie Portman, Mira Sorvino, Elisabeth Shue, and Scottie Thompson; film directors Darren Aronofsky, Terrence Malick, Mira Nair, and Whit Stillman; architect Philip Johnson; musicians Rivers Cuomo, Tom Morello, and Gram Parsons; musician, producer and composer Ryan Leslie; serial killer Ted Kaczynski; programmer and activist Richard Stallman; NFL quarterback Ryan Fitzpatrick; NFL center Matt Birk; NBA player Jeremy Lin; US Ski Team skier Ryan Max Riley; physician Sachin H.",
+      "Jain; physicist J.",
+      "Robert Oppenheimer; computer pioneer and inventor An Wang; Tibetologist George de Roerich; and Marshall Admiral Isoroku Yamamoto."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a580ab1770dc0001aeeff7a",
+    "title": "Geology",
+    "question": "What equipment is used to identify individual crystals?",
+    "sentences": [
+      "In addition to identifying rocks in the field, petrologists identify rock samples in the laboratory.",
+      "Two of the primary methods for identifying rocks in the laboratory are through optical microscopy and by using an electron microprobe.",
+      "In an optical mineralogy analysis, thin sections of rock samples are analyzed through a petrographic microscope, where the minerals can be identified through their different properties in plane-polarized and cross-polarized light, including their birefringence, pleochroism, twinning, and interference properties with a conoscopic lens.",
+      "In the electron microprobe, individual locations are analyzed for their exact chemical compositions and variation in composition within individual crystals.",
+      "Stable and radioactive isotope studies provide insight into the geochemical evolution of rock units."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67a898f038b7001ab0c3f6",
+    "title": "Private_school",
+    "question": "What does The Private Education Student Financial Assistance help current high school students who are turned away do?",
+    "sentences": [
+      "The Education Service Contracting scheme of the government provides financial assistance for tuition and other school fees of students turned away from public high schools because of enrollment overflows.",
+      "The Tuition Fee Supplement is geared to students enrolled in priority courses in post-secondary and non-degree programmes, including vocational and technical courses.",
+      "The Private Education Student Financial Assistance is made available to underprivileged, but deserving high school graduates, who wish to pursue college/technical education in private colleges and universities."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a679f83f038b7001ab0c365",
+    "title": "Private_school",
+    "question": "How many people protested the school assimilation program in Malaysia?",
+    "sentences": [
+      "After Malaysia's independence in 1957, the government instructed all schools to surrender their properties and be assimilated into the National School system.",
+      "This caused an uproar among the Chinese and a compromise was achieved in that the schools would instead become \"National Type\" schools.",
+      "Under such a system, the government is only in charge of the school curriculum and teaching personnel while the lands still belonged to the schools.",
+      "While Chinese primary schools were allowed to retain Chinese as the medium of instruction, Chinese secondary schools are required to change into English-medium schools.",
+      "Over 60 schools converted to become National Type schools."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5036c5b96ef001a10a984",
+    "title": "Warsaw",
+    "question": "Where can a tribute to the fall of Katyn be found?",
+    "sentences": [
+      "A fine tribute to the fall of Warsaw and history of Poland can be found in the Warsaw Uprising Museum and in the Katyń Museum which preserves the memory of the crime.",
+      "The Warsaw Uprising Museum also operates a rare preserved and operating historic stereoscopic theatre, the Warsaw Fotoplastikon.",
+      "The Museum of Independence preserves patriotic and political objects connected with Poland's struggles for independence.",
+      "Dating back to 1936 Warsaw Historical Museum contains 60 rooms which host a permanent exhibition of the history of Warsaw from its origins until today."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a6ce6b54eec6b001a80a6a8",
+    "title": "Pharmacy",
+    "question": "What is no different between online pharmacies and community pharmacies?",
+    "sentences": [
+      "Since about the year 2000, a growing number of Internet pharmacies have been established worldwide.",
+      "Many of these pharmacies are similar to community pharmacies, and in fact, many of them are actually operated by brick-and-mortar community pharmacies that serve consumers online and those that walk in their door.",
+      "The primary difference is the method by which the medications are requested and received.",
+      "Some customers consider this to be more convenient and private method rather than traveling to a community drugstore where another customer might overhear about the drugs that they take.",
+      "Internet pharmacies (also known as online pharmacies) are also recommended to some patients by their physicians if they are homebound."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a57f717770dc0001aeeff07",
+    "title": "Geology",
+    "question": "What is one thing measuring in crystal lattices shows in ash layers?",
+    "sentences": [
+      "For many geologic applications, isotope ratios of radioactive elements are measured in minerals that give the amount of time that has passed since a rock passed through its particular closure temperature, the point at which different radiometric isotopes stop diffusing into and out of the crystal lattice.",
+      "These are used in geochronologic and thermochronologic studies.",
+      "Common methods include uranium-lead dating, potassium-argon dating, argon-argon dating and uranium-thorium dating.",
+      "These methods are used for a variety of applications.",
+      "Dating of lava and volcanic ash layers found within a stratigraphic sequence can provide absolute age data for sedimentary rock units which do not contain radioactive isotopes and calibrate relative dating techniques.",
+      "These methods can also be used to determine ages of pluton emplacement.",
+      "Thermochemical techniques can be used to determine temperature profiles within the crust, the uplift of mountain ranges, and paleotopography."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5489b5b96ef001a10ac2b",
+    "title": "Computational_complexity_theory",
+    "question": "What type of machine is a computational model that is not allowed to branch out to check many different possibilities at once?",
+    "sentences": [
+      "However, some computational problems are easier to analyze in terms of more unusual resources.",
+      "For example, a non-deterministic Turing machine is a computational model that is allowed to branch out to check many different possibilities at once.",
+      "The non-deterministic Turing machine has very little to do with how we physically want to compute algorithms, but its branching exactly captures many of the mathematical models we want to analyze, so that non-deterministic time is a very important resource in analyzing computational problems."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4f3a25b96ef001a10a758",
+    "title": "Immune_system",
+    "question": "What kind of immune response do smaller drugs provoke?",
+    "sentences": [
+      "Larger drugs (>500 Da) can provoke a neutralizing immune response, particularly if the drugs are administered repeatedly, or in larger doses.",
+      "This limits the effectiveness of drugs based on larger peptides and proteins (which are typically larger than 6000 Da).",
+      "In some cases, the drug itself is not immunogenic, but may be co-administered with an immunogenic compound, as is sometimes the case for Taxol.",
+      "Computational methods have been developed to predict the immunogenicity of peptides and proteins, which are particularly useful in designing therapeutic antibodies, assessing likely virulence of mutations in viral coat particles, and validation of proposed peptide-based drug treatments.",
+      "Early techniques relied mainly on the observation that hydrophilic amino acids are overrepresented in epitope regions than hydrophobic amino acids; however, more recent developments rely on machine learning techniques using databases of existing known epitopes, usually on well-studied virus proteins, as a training set.",
+      "A publicly accessible database has been established for the cataloguing of epitopes from pathogens known to be recognizable by B cells.",
+      "The emerging field of bioinformatics-based studies of immunogenicity is referred to as immunoinformatics.",
+      "Immunoproteomics is the study of large sets of proteins (proteomics) involved in the immune response."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad400f0604f3c001a3ffcf1",
+    "title": "Yuan_dynasty",
+    "question": " Who was Genghis's 4th son?",
+    "sentences": [
+      "Genghis Khan united the Mongol and Turkic tribes of the steppes and became Great Khan in 1206.",
+      "He and his successors expanded the Mongol empire across Asia.",
+      "Under the reign of Genghis' third son, Ögedei Khan, the Mongols destroyed the weakened Jin dynasty in 1234, conquering most of northern China. Ögedei offered his nephew Kublai a position in Xingzhou, Hebei.",
+      "Kublai was unable to read Chinese but had several Han Chinese teachers attached to him since his early years by his mother Sorghaghtani.",
+      "He sought the counsel of Chinese Buddhist and Confucian advisers.",
+      "Möngke Khan succeeded Ögedei's son, Güyük, as Great Khan in 1251.",
+      "He granted his brother Kublai control over Mongol held territories in China.",
+      "Kublai built schools for Confucian scholars, issued paper money, revived Chinese rituals, and endorsed policies that stimulated agricultural and commercial growth.",
+      "He adopted as his capital city Kaiping in Inner Mongolia, later renamed Shangdu."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4bea25b96ef001a109ef6",
+    "title": "Warsaw",
+    "question": "Who was Masovia II of Boleslaw?",
+    "sentences": [
+      "The first fortified settlements on the site of today's Warsaw were located in Bródno (9th/10th century) and Jazdów (12th/13th century).",
+      "After Jazdów was raided by nearby clans and dukes, a new similar settlement was established on the site of a small fishing village called Warszowa.",
+      "The Prince of Płock, Bolesław II of Masovia, established this settlement, the modern-day Warsaw, in about 1300.",
+      "In the beginning of the 14th century it became one of the seats of the Dukes of Masovia, becoming the official capital of Masovian Duchy in 1413.",
+      "14th-century Warsaw's economy rested on mostly crafts and trade.",
+      "Upon the extinction of the local ducal line, the duchy was reincorporated into the Polish Crown in 1526."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a8251c231013a001a3353f0",
+    "title": "Harvard_University",
+    "question": "What actor starred in the Movie Saving Private Ryan?",
+    "sentences": [
+      "Other: Civil rights leader W.",
+      "E.",
+      "B.",
+      "Du Bois; philosopher Henry David Thoreau; authors Ralph Waldo Emerson and William S.",
+      "Burroughs; educators Werner Baer, Harlan Hanson; poets Wallace Stevens, T.",
+      "S.",
+      "Eliot and E.",
+      "E.",
+      "Cummings; conductor Leonard Bernstein; cellist Yo Yo Ma; pianist and composer Charlie Albright; composer John Alden Carpenter; comedian, television show host and writer Conan O'Brien; actors Tatyana Ali, Nestor Carbonell, Matt Damon, Fred Gwynne, Hill Harper, Rashida Jones, Tommy Lee Jones, Ashley Judd, Jack Lemmon, Natalie Portman, Mira Sorvino, Elisabeth Shue, and Scottie Thompson; film directors Darren Aronofsky, Terrence Malick, Mira Nair, and Whit Stillman; architect Philip Johnson; musicians Rivers Cuomo, Tom Morello, and Gram Parsons; musician, producer and composer Ryan Leslie; serial killer Ted Kaczynski; programmer and activist Richard Stallman; NFL quarterback Ryan Fitzpatrick; NFL center Matt Birk; NBA player Jeremy Lin; US Ski Team skier Ryan Max Riley; physician Sachin H.",
+      "Jain; physicist J.",
+      "Robert Oppenheimer; computer pioneer and inventor An Wang; Tibetologist George de Roerich; and Marshall Admiral Isoroku Yamamoto."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a0c7cb3f5590b0018dab42a",
+    "title": "Amazon_rainforest",
+    "question": "Only small portions of the Amazon forest are a result of what?",
+    "sentences": [
+      "Terra preta (black earth), which is distributed over large areas in the Amazon forest, is now widely accepted as a product of indigenous soil management.",
+      "The development of this fertile soil allowed agriculture and silviculture in the previously hostile environment; meaning that large portions of the Amazon rainforest are probably the result of centuries of human management, rather than naturally occurring as has previously been supposed.",
+      "In the region of the Xingu tribe, remains of some of these large settlements in the middle of the Amazon forest were found in 2003 by Michael Heckenberger and colleagues of the University of Florida.",
+      "Among those were evidence of roads, bridges and large plazas."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67a898f038b7001ab0c3f7",
+    "title": "Private_school",
+    "question": "What program provides financial assistance for tuition and fees for a college or technical education?",
+    "sentences": [
+      "The Education Service Contracting scheme of the government provides financial assistance for tuition and other school fees of students turned away from public high schools because of enrollment overflows.",
+      "The Tuition Fee Supplement is geared to students enrolled in priority courses in post-secondary and non-degree programmes, including vocational and technical courses.",
+      "The Private Education Student Financial Assistance is made available to underprivileged, but deserving high school graduates, who wish to pursue college/technical education in private colleges and universities."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a679f83f038b7001ab0c366",
+    "title": "Private_school",
+    "question": "What happened to schools after Chinese independence in 1957?",
+    "sentences": [
+      "After Malaysia's independence in 1957, the government instructed all schools to surrender their properties and be assimilated into the National School system.",
+      "This caused an uproar among the Chinese and a compromise was achieved in that the schools would instead become \"National Type\" schools.",
+      "Under such a system, the government is only in charge of the school curriculum and teaching personnel while the lands still belonged to the schools.",
+      "While Chinese primary schools were allowed to retain Chinese as the medium of instruction, Chinese secondary schools are required to change into English-medium schools.",
+      "Over 60 schools converted to become National Type schools."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a63772268151a001a9222f4",
+    "title": "Victoria_(Australia)",
+    "question": "Who feared that Holland might establish their own settlement?",
+    "sentences": [
+      "After the founding of the colony of New South Wales in 1788, Australia was divided into an eastern half named New South Wales and a western half named New Holland, under the administration of the colonial government in Sydney.",
+      "The first European settlement in the area later known as Victoria was established in October 1803 under Lieutenant-Governor David Collins at Sullivan Bay on Port Phillip.",
+      "It consisted of 402 people (5 Government officials, 9 officers of marines, 2 drummers, and 39 privates, 5 soldiers' wives, and a child, 307 convicts, 17 convicts' wives, and 7 children).",
+      "They had been sent from England in HMS Calcutta under the command of Captain Daniel Woodriff, principally out of fear that the French, who had been exploring the area, might establish their own settlement and thereby challenge British rights to the continent."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5036c5b96ef001a10a985",
+    "title": "Warsaw",
+    "question": "What museum preserves the memory of independence?",
+    "sentences": [
+      "A fine tribute to the fall of Warsaw and history of Poland can be found in the Warsaw Uprising Museum and in the Katyń Museum which preserves the memory of the crime.",
+      "The Warsaw Uprising Museum also operates a rare preserved and operating historic stereoscopic theatre, the Warsaw Fotoplastikon.",
+      "The Museum of Independence preserves patriotic and political objects connected with Poland's struggles for independence.",
+      "Dating back to 1936 Warsaw Historical Museum contains 60 rooms which host a permanent exhibition of the history of Warsaw from its origins until today."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a01a604f3c001a3fe973",
+    "title": "French_and_Indian_War",
+    "question": "Who allied in the French and Indian war?",
+    "sentences": [
+      "The French and Indian War (1754–1763) was the North American theater of the worldwide Seven Years' War.",
+      "The war was fought between the colonies of British America and New France, with both sides supported by military units from their parent countries of Great Britain and France, as well as Native American allies.",
+      "At the start of the war, the French North American colonies had a population of roughly 60,000 European settlers, compared with 2 million in the British North American colonies.",
+      "The outnumbered French particularly depended on the Indians.",
+      "Long in conflict, the metropole nations declared war on each other in 1756, escalating the war from a regional affair into an intercontinental conflict."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a7505e497ca42001a521de2",
+    "title": "1973_oil_crisis",
+    "question": "What years did the dollar price of oil rise by 2% per year? ",
+    "sentences": [
+      "This contributed to the \"Oil Shock\".",
+      "After 1971, OPEC was slow to readjust prices to reflect this depreciation.",
+      "From 1947 to 1967, the dollar price of oil had risen by less than two percent per year.",
+      "Until the oil shock, the price had also remained fairly stable versus other currencies and commodities.",
+      "OPEC ministers had not developed institutional mechanisms to update prices in sync with changing market conditions, so their real incomes lagged.",
+      "The substantial price increases of 1973–1974 largely returned their prices and corresponding incomes to Bretton Woods levels in terms of commodities such as gold."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5489b5b96ef001a10ac2a",
+    "title": "Computational_complexity_theory",
+    "question": "What is harder to analyze in terms of more unusual resources?",
+    "sentences": [
+      "However, some computational problems are easier to analyze in terms of more unusual resources.",
+      "For example, a non-deterministic Turing machine is a computational model that is allowed to branch out to check many different possibilities at once.",
+      "The non-deterministic Turing machine has very little to do with how we physically want to compute algorithms, but its branching exactly captures many of the mathematical models we want to analyze, so that non-deterministic time is a very important resource in analyzing computational problems."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad4f3a25b96ef001a10a759",
+    "title": "Immune_system",
+    "question": "What does the neutralizing immune response mean for drugs based on smaller peptides and proteins?",
+    "sentences": [
+      "Larger drugs (>500 Da) can provoke a neutralizing immune response, particularly if the drugs are administered repeatedly, or in larger doses.",
+      "This limits the effectiveness of drugs based on larger peptides and proteins (which are typically larger than 6000 Da).",
+      "In some cases, the drug itself is not immunogenic, but may be co-administered with an immunogenic compound, as is sometimes the case for Taxol.",
+      "Computational methods have been developed to predict the immunogenicity of peptides and proteins, which are particularly useful in designing therapeutic antibodies, assessing likely virulence of mutations in viral coat particles, and validation of proposed peptide-based drug treatments.",
+      "Early techniques relied mainly on the observation that hydrophilic amino acids are overrepresented in epitope regions than hydrophobic amino acids; however, more recent developments rely on machine learning techniques using databases of existing known epitopes, usually on well-studied virus proteins, as a training set.",
+      "A publicly accessible database has been established for the cataloguing of epitopes from pathogens known to be recognizable by B cells.",
+      "The emerging field of bioinformatics-based studies of immunogenicity is referred to as immunoinformatics.",
+      "Immunoproteomics is the study of large sets of proteins (proteomics) involved in the immune response."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad400f0604f3c001a3ffcf0",
+    "title": "Yuan_dynasty",
+    "question": " When did Genghis Khan kill Great Khan?",
+    "sentences": [
+      "Genghis Khan united the Mongol and Turkic tribes of the steppes and became Great Khan in 1206.",
+      "He and his successors expanded the Mongol empire across Asia.",
+      "Under the reign of Genghis' third son, Ögedei Khan, the Mongols destroyed the weakened Jin dynasty in 1234, conquering most of northern China. Ögedei offered his nephew Kublai a position in Xingzhou, Hebei.",
+      "Kublai was unable to read Chinese but had several Han Chinese teachers attached to him since his early years by his mother Sorghaghtani.",
+      "He sought the counsel of Chinese Buddhist and Confucian advisers.",
+      "Möngke Khan succeeded Ögedei's son, Güyük, as Great Khan in 1251.",
+      "He granted his brother Kublai control over Mongol held territories in China.",
+      "Kublai built schools for Confucian scholars, issued paper money, revived Chinese rituals, and endorsed policies that stimulated agricultural and commercial growth.",
+      "He adopted as his capital city Kaiping in Inner Mongolia, later renamed Shangdu."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a8251c231013a001a3353f3",
+    "title": "Harvard_University",
+    "question": "Who was the directer of Noah in 2014?",
+    "sentences": [
+      "Other: Civil rights leader W.",
+      "E.",
+      "B.",
+      "Du Bois; philosopher Henry David Thoreau; authors Ralph Waldo Emerson and William S.",
+      "Burroughs; educators Werner Baer, Harlan Hanson; poets Wallace Stevens, T.",
+      "S.",
+      "Eliot and E.",
+      "E.",
+      "Cummings; conductor Leonard Bernstein; cellist Yo Yo Ma; pianist and composer Charlie Albright; composer John Alden Carpenter; comedian, television show host and writer Conan O'Brien; actors Tatyana Ali, Nestor Carbonell, Matt Damon, Fred Gwynne, Hill Harper, Rashida Jones, Tommy Lee Jones, Ashley Judd, Jack Lemmon, Natalie Portman, Mira Sorvino, Elisabeth Shue, and Scottie Thompson; film directors Darren Aronofsky, Terrence Malick, Mira Nair, and Whit Stillman; architect Philip Johnson; musicians Rivers Cuomo, Tom Morello, and Gram Parsons; musician, producer and composer Ryan Leslie; serial killer Ted Kaczynski; programmer and activist Richard Stallman; NFL quarterback Ryan Fitzpatrick; NFL center Matt Birk; NBA player Jeremy Lin; US Ski Team skier Ryan Max Riley; physician Sachin H.",
+      "Jain; physicist J.",
+      "Robert Oppenheimer; computer pioneer and inventor An Wang; Tibetologist George de Roerich; and Marshall Admiral Isoroku Yamamoto."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad546c75b96ef001a10ac0e",
+    "title": "Computational_complexity_theory",
+    "question": "What uses a flexible set of rules to determine its future actions?",
+    "sentences": [
+      "A deterministic Turing machine is the most basic Turing machine, which uses a fixed set of rules to determine its future actions.",
+      "A probabilistic Turing machine is a deterministic Turing machine with an extra supply of random bits.",
+      "The ability to make probabilistic decisions often helps algorithms solve problems more efficiently.",
+      "Algorithms that use random bits are called randomized algorithms.",
+      "A non-deterministic Turing machine is a deterministic Turing machine with an added feature of non-determinism, which allows a Turing machine to have multiple possible future actions from a given state.",
+      "One way to view non-determinism is that the Turing machine branches into many possible computational paths at each step, and if it solves the problem in any of these branches, it is said to have solved the problem.",
+      "Clearly, this model is not meant to be a physically realizable model, it is just a theoretically interesting abstract machine that gives rise to particularly interesting complexity classes.",
+      "For examples, see non-deterministic algorithm."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a0c7cb3f5590b0018dab42b",
+    "title": "Amazon_rainforest",
+    "question": "In 2000 who found evidence of a large settlement in the Amazon rain forest?",
+    "sentences": [
+      "Terra preta (black earth), which is distributed over large areas in the Amazon forest, is now widely accepted as a product of indigenous soil management.",
+      "The development of this fertile soil allowed agriculture and silviculture in the previously hostile environment; meaning that large portions of the Amazon rainforest are probably the result of centuries of human management, rather than naturally occurring as has previously been supposed.",
+      "In the region of the Xingu tribe, remains of some of these large settlements in the middle of the Amazon forest were found in 2003 by Michael Heckenberger and colleagues of the University of Florida.",
+      "Among those were evidence of roads, bridges and large plazas."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a67a898f038b7001ab0c3f4",
+    "title": "Private_school",
+    "question": "Why would students be turned away from non-degree programmes?",
+    "sentences": [
+      "The Education Service Contracting scheme of the government provides financial assistance for tuition and other school fees of students turned away from public high schools because of enrollment overflows.",
+      "The Tuition Fee Supplement is geared to students enrolled in priority courses in post-secondary and non-degree programmes, including vocational and technical courses.",
+      "The Private Education Student Financial Assistance is made available to underprivileged, but deserving high school graduates, who wish to pursue college/technical education in private colleges and universities."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5036c5b96ef001a10a986",
+    "title": "Warsaw",
+    "question": "What type of theatre is the Katyn Fotoplastikon?",
+    "sentences": [
+      "A fine tribute to the fall of Warsaw and history of Poland can be found in the Warsaw Uprising Museum and in the Katyń Museum which preserves the memory of the crime.",
+      "The Warsaw Uprising Museum also operates a rare preserved and operating historic stereoscopic theatre, the Warsaw Fotoplastikon.",
+      "The Museum of Independence preserves patriotic and political objects connected with Poland's struggles for independence.",
+      "Dating back to 1936 Warsaw Historical Museum contains 60 rooms which host a permanent exhibition of the history of Warsaw from its origins until today."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a01a604f3c001a3fe972",
+    "title": "French_and_Indian_War",
+    "question": "When was the French and Indian Treaty?",
+    "sentences": [
+      "The French and Indian War (1754–1763) was the North American theater of the worldwide Seven Years' War.",
+      "The war was fought between the colonies of British America and New France, with both sides supported by military units from their parent countries of Great Britain and France, as well as Native American allies.",
+      "At the start of the war, the French North American colonies had a population of roughly 60,000 European settlers, compared with 2 million in the British North American colonies.",
+      "The outnumbered French particularly depended on the Indians.",
+      "Long in conflict, the metropole nations declared war on each other in 1756, escalating the war from a regional affair into an intercontinental conflict."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a7505e497ca42001a521de3",
+    "title": "1973_oil_crisis",
+    "question": "What happened in 1973-1974?",
+    "sentences": [
+      "This contributed to the \"Oil Shock\".",
+      "After 1971, OPEC was slow to readjust prices to reflect this depreciation.",
+      "From 1947 to 1967, the dollar price of oil had risen by less than two percent per year.",
+      "Until the oil shock, the price had also remained fairly stable versus other currencies and commodities.",
+      "OPEC ministers had not developed institutional mechanisms to update prices in sync with changing market conditions, so their real incomes lagged.",
+      "The substantial price increases of 1973–1974 largely returned their prices and corresponding incomes to Bretton Woods levels in terms of commodities such as gold."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad28861d7d075001a42993e",
+    "title": "Rhine",
+    "question": "What name is used only for larger streams farther to the north?",
+    "sentences": [
+      "The name Rijn, from here on, is used only for smaller streams farther to the north, which together formed the main river Rhine in Roman times.",
+      "Though they retained the name, these streams no longer carry water from the Rhine, but are used for draining the surrounding land and polders.",
+      "From Wijk bij Duurstede, the old north branch of the Rhine is called Kromme Rijn (\"Bent Rhine\") past Utrecht, first Leidse Rijn (\"Rhine of Leiden\") and then, Oude Rijn (\"Old Rhine\").",
+      "The latter flows west into a sluice at Katwijk, where its waters can be discharged into the North Sea.",
+      "This branch once formed the line along which the Limes Germanicus were built.",
+      "During periods of lower sea levels within the various ice ages, the Rhine took a left turn, creating the Channel River, the course of which now lies below the English Channel."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a8251c231013a001a3353f2",
+    "title": "Harvard_University",
+    "question": "What actor starred in The Men in Black?",
+    "sentences": [
+      "Other: Civil rights leader W.",
+      "E.",
+      "B.",
+      "Du Bois; philosopher Henry David Thoreau; authors Ralph Waldo Emerson and William S.",
+      "Burroughs; educators Werner Baer, Harlan Hanson; poets Wallace Stevens, T.",
+      "S.",
+      "Eliot and E.",
+      "E.",
+      "Cummings; conductor Leonard Bernstein; cellist Yo Yo Ma; pianist and composer Charlie Albright; composer John Alden Carpenter; comedian, television show host and writer Conan O'Brien; actors Tatyana Ali, Nestor Carbonell, Matt Damon, Fred Gwynne, Hill Harper, Rashida Jones, Tommy Lee Jones, Ashley Judd, Jack Lemmon, Natalie Portman, Mira Sorvino, Elisabeth Shue, and Scottie Thompson; film directors Darren Aronofsky, Terrence Malick, Mira Nair, and Whit Stillman; architect Philip Johnson; musicians Rivers Cuomo, Tom Morello, and Gram Parsons; musician, producer and composer Ryan Leslie; serial killer Ted Kaczynski; programmer and activist Richard Stallman; NFL quarterback Ryan Fitzpatrick; NFL center Matt Birk; NBA player Jeremy Lin; US Ski Team skier Ryan Max Riley; physician Sachin H.",
+      "Jain; physicist J.",
+      "Robert Oppenheimer; computer pioneer and inventor An Wang; Tibetologist George de Roerich; and Marshall Admiral Isoroku Yamamoto."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad50bb95b96ef001a10aaae",
+    "title": "Warsaw",
+    "question": "What is Warsaw's name in the Vrisovci language?",
+    "sentences": [
+      "Warsaw's name in the Polish language is Warszawa, approximately /vɑːrˈʃɑːvə/ (also formerly spelled Warszewa and Warszowa), meaning \"belonging to Warsz\", Warsz being a shortened form of the masculine name of Slavic origin Warcisław; see also etymology of Wrocław.",
+      "Folk etymology attributes the city name to a fisherman, Wars, and his wife, Sawa.",
+      "According to legend, Sawa was a mermaid living in the Vistula River with whom Wars fell in love.",
+      "In actuality, Warsz was a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood.",
+      "See also the Vršovci family which had escaped to Poland.",
+      "The official city name in full is miasto stołeczne Warszawa (English: \"The Capital City of Warsaw\").",
+      "A native or resident of Warsaw is known as a Varsovian – in Polish warszawiak (male), warszawianka (female), warszawiacy (plural)."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad546c75b96ef001a10ac0f",
+    "title": "Computational_complexity_theory",
+    "question": "What is a deterministic Turing machine with an extra supply of random ribbons?",
+    "sentences": [
+      "A deterministic Turing machine is the most basic Turing machine, which uses a fixed set of rules to determine its future actions.",
+      "A probabilistic Turing machine is a deterministic Turing machine with an extra supply of random bits.",
+      "The ability to make probabilistic decisions often helps algorithms solve problems more efficiently.",
+      "Algorithms that use random bits are called randomized algorithms.",
+      "A non-deterministic Turing machine is a deterministic Turing machine with an added feature of non-determinism, which allows a Turing machine to have multiple possible future actions from a given state.",
+      "One way to view non-determinism is that the Turing machine branches into many possible computational paths at each step, and if it solves the problem in any of these branches, it is said to have solved the problem.",
+      "Clearly, this model is not meant to be a physically realizable model, it is just a theoretically interesting abstract machine that gives rise to particularly interesting complexity classes.",
+      "For examples, see non-deterministic algorithm."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a0c7cb3f5590b0018dab42c",
+    "title": "Amazon_rainforest",
+    "question": "The poor soil found over much of the Amazon force is a result of what?",
+    "sentences": [
+      "Terra preta (black earth), which is distributed over large areas in the Amazon forest, is now widely accepted as a product of indigenous soil management.",
+      "The development of this fertile soil allowed agriculture and silviculture in the previously hostile environment; meaning that large portions of the Amazon rainforest are probably the result of centuries of human management, rather than naturally occurring as has previously been supposed.",
+      "In the region of the Xingu tribe, remains of some of these large settlements in the middle of the Amazon forest were found in 2003 by Michael Heckenberger and colleagues of the University of Florida.",
+      "Among those were evidence of roads, bridges and large plazas."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad3a01a604f3c001a3fe971",
+    "title": "French_and_Indian_War",
+    "question": "When wasn't the French and Indian War?",
+    "sentences": [
+      "The French and Indian War (1754–1763) was the North American theater of the worldwide Seven Years' War.",
+      "The war was fought between the colonies of British America and New France, with both sides supported by military units from their parent countries of Great Britain and France, as well as Native American allies.",
+      "At the start of the war, the French North American colonies had a population of roughly 60,000 European settlers, compared with 2 million in the British North American colonies.",
+      "The outnumbered French particularly depended on the Indians.",
+      "Long in conflict, the metropole nations declared war on each other in 1756, escalating the war from a regional affair into an intercontinental conflict."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad28861d7d075001a42993f",
+    "title": "Rhine",
+    "question": "What streams continue to carry water from the Rhine?",
+    "sentences": [
+      "The name Rijn, from here on, is used only for smaller streams farther to the north, which together formed the main river Rhine in Roman times.",
+      "Though they retained the name, these streams no longer carry water from the Rhine, but are used for draining the surrounding land and polders.",
+      "From Wijk bij Duurstede, the old north branch of the Rhine is called Kromme Rijn (\"Bent Rhine\") past Utrecht, first Leidse Rijn (\"Rhine of Leiden\") and then, Oude Rijn (\"Old Rhine\").",
+      "The latter flows west into a sluice at Katwijk, where its waters can be discharged into the North Sea.",
+      "This branch once formed the line along which the Limes Germanicus were built.",
+      "During periods of lower sea levels within the various ice ages, the Rhine took a left turn, creating the Channel River, the course of which now lies below the English Channel."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad40cdb604f3c001a400093",
+    "title": "Yuan_dynasty",
+    "question": "There were many Chinese with what expected status?",
+    "sentences": [
+      "The historian Frederick W.",
+      "Mote wrote that the usage of the term \"social classes\" for this system was misleading and that the position of people within the four-class system was not an indication of their actual social power and wealth, but just entailed \"degrees of privilege\" to which they were entitled institutionally and legally, so a person's standing within the classes was not a guarantee of their standing, since there were rich and well socially standing Chinese while there were less rich Mongol and Semu than there were Mongol and Semu who lived in poverty and were ill treated."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a7505e497ca42001a521de1",
+    "title": "1973_oil_crisis",
+    "question": "Who was slow to readjust prices? ",
+    "sentences": [
+      "This contributed to the \"Oil Shock\".",
+      "After 1971, OPEC was slow to readjust prices to reflect this depreciation.",
+      "From 1947 to 1967, the dollar price of oil had risen by less than two percent per year.",
+      "Until the oil shock, the price had also remained fairly stable versus other currencies and commodities.",
+      "OPEC ministers had not developed institutional mechanisms to update prices in sync with changing market conditions, so their real incomes lagged.",
+      "The substantial price increases of 1973–1974 largely returned their prices and corresponding incomes to Bretton Woods levels in terms of commodities such as gold."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad40cdb604f3c001a400092",
+    "title": "Yuan_dynasty",
+    "question": " What did Mote think the Yuan class system didn't represent?",
+    "sentences": [
+      "The historian Frederick W.",
+      "Mote wrote that the usage of the term \"social classes\" for this system was misleading and that the position of people within the four-class system was not an indication of their actual social power and wealth, but just entailed \"degrees of privilege\" to which they were entitled institutionally and legally, so a person's standing within the classes was not a guarantee of their standing, since there were rich and well socially standing Chinese while there were less rich Mongol and Semu than there were Mongol and Semu who lived in poverty and were ill treated."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5a63772268151a001a9222f0",
+    "title": "Victoria_(Australia)",
+    "question": "When did Captain Daniel Woodriff visit New South Wales?",
+    "sentences": [
+      "After the founding of the colony of New South Wales in 1788, Australia was divided into an eastern half named New South Wales and a western half named New Holland, under the administration of the colonial government in Sydney.",
+      "The first European settlement in the area later known as Victoria was established in October 1803 under Lieutenant-Governor David Collins at Sullivan Bay on Port Phillip.",
+      "It consisted of 402 people (5 Government officials, 9 officers of marines, 2 drummers, and 39 privates, 5 soldiers' wives, and a child, 307 convicts, 17 convicts' wives, and 7 children).",
+      "They had been sent from England in HMS Calcutta under the command of Captain Daniel Woodriff, principally out of fear that the French, who had been exploring the area, might establish their own settlement and thereby challenge British rights to the continent."
+    ],
+    "accepted": []
+  },
+  {
+    "id": "5ad5489b5b96ef001a10ac2e",
+    "title": "Computational_complexity_theory",
+    "question": "What is the least critical resource in the analysis of computational problems associated with non-deterministic Turing machines?",
+    "sentences": [
+      "However, some computational problems are easier to analyze in terms of more unusual resources.",
+      "For example, a non-deterministic Turing machine is a computational model that is allowed to branch out to check many different possibilities at once.",
+      "The non-deterministic Turing machine has very little to do with how we physically want to compute algorithms, but its branching exactly captures many of the mathematical models we want to analyze, so that non-deterministic time is a very important resource in analyzing computational problems."
+    ],
+    "accepted": []
+  }
+]

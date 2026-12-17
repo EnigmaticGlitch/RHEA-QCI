@@ -1,0 +1,460 @@
+[
+  [
+    "money",
+    [
+      "The budget of Arden is $37.6 billion."
+    ],
+    "What is the budget of Arden?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "euro",
+    [
+      "The budget of Arden is \u20ac15.75 million."
+    ],
+    "What is the budget of Arden?",
+    "\u20ac15.75 million",
+    [
+      0
+    ]
+  ],
+  [
+    "pound",
+    [
+      "The budget of Arden is \u00a32,500."
+    ],
+    "What is the budget of Arden?",
+    "\u00a32,500",
+    [
+      0
+    ]
+  ],
+  [
+    "yen",
+    [
+      "The budget of Arden is \u00a5 500,000."
+    ],
+    "What is the budget of Arden?",
+    "\u00a5 500,000",
+    [
+      0
+    ]
+  ],
+  [
+    "possessive",
+    [
+      "Arden\u2019s budget is $37.6 billion."
+    ],
+    "What is Arden's budget?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "wrong-entity",
+    [
+      "The budget of Arden is $37.6 billion."
+    ],
+    "What is the budget of Willow?",
+    null,
+    null
+  ],
+  [
+    "wrong-relation",
+    [
+      "The budget of Arden is $37.6 billion."
+    ],
+    "What is the cost of Arden?",
+    null,
+    null
+  ],
+  [
+    "approx",
+    [
+      "The budget of Arden is approximately $37.6 billion."
+    ],
+    "What is the budget of Arden?",
+    "approximately $37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "range",
+    [
+      "The budget of Arden is $37.6 billion to $42 billion."
+    ],
+    "What is the budget of Arden?",
+    "$37.6 billion to $42 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "modal",
+    [
+      "The budget of Arden may be $37.6 billion."
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "conditional",
+    [
+      "If the budget of Arden is $37.6 billion, the office opens."
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "negated",
+    [
+      "The budget of Arden is not $37.6 billion."
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "tense",
+    [
+      "The budget of Arden is $37.6 billion."
+    ],
+    "What was the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "bare-quote",
+    [
+      "\u201cThe budget of Arden is $37.6 billion.\u201d"
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "opaque-inline",
+    [
+      "The document contains \u201cThe budget of Arden is $37.6 billion.\u201d"
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "attributed",
+    [
+      "Iris said \u201cThe budget of Arden is $37.6 billion.\u201d"
+    ],
+    "According to Iris, What is the budget of Arden?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "attributed-leak",
+    [
+      "Iris said \u201cThe budget of Arden is $37.6 billion.\u201d"
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "nested",
+    [
+      "Iris said \u201cNora wrote \u2018The budget of Arden is $37.6 billion.\u2019\u201d"
+    ],
+    "According to Iris, according to Nora, What is the budget of Arden?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "nested-leak",
+    [
+      "Iris said \u201cNora wrote \u2018The budget of Arden is $37.6 billion.\u2019\u201d"
+    ],
+    "According to Iris, What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "wrong-speaker",
+    [
+      "Iris said \u201cThe budget of Arden is $37.6 billion.\u201d"
+    ],
+    "According to Nora, What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "split",
+    [
+      "Iris said \u201cThe budget of Arden is $99 billion.\u201d; The budget of Arden is $37.6 billion."
+    ],
+    "What is the budget of Arden?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "split-speaker",
+    [
+      "Iris said \u201cThe budget of Arden is $99 billion.\u201d; The budget of Arden is $37.6 billion."
+    ],
+    "According to Iris, What is the budget of Arden?",
+    "$99 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "split-reverse",
+    [
+      "The budget of Arden is $37.6 billion; Iris said \u201cThe budget of Arden is $99 billion.\u201d"
+    ],
+    "What is the budget of Arden?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "split-conditional",
+    [
+      "Suppose the budget of Arden is $99 billion; The budget of Arden is $37.6 billion."
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "fork",
+    [
+      "The budget of Arden is $37.6 billion.",
+      "The budget of Arden is $42 billion."
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "duplicate",
+    [
+      "The budget of Arden is $37.6 billion.",
+      "The budget of Arden is $37.6 billion."
+    ],
+    "What is the budget of Arden?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "denial",
+    [
+      "The budget of Arden is $37.6 billion.",
+      "The budget of Arden is not $37.6 billion."
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "late-opaque",
+    [
+      "The budget of Arden is $37.6 billion.",
+      "The report calls the budget of Arden \u201cfictional\u201d."
+    ],
+    "What is the budget of Arden?",
+    null,
+    null
+  ],
+  [
+    "other-scope",
+    [
+      "The budget of Arden is $37.6 billion.",
+      "Iris said \u201cThe budget of Arden is $99 billion.\u201d"
+    ],
+    "What is the budget of Arden?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "past",
+    [
+      "The budget of Arden is $37.6 billion.",
+      "The budget of Arden is $42 billion."
+    ],
+    "As of sentence 1, What is the budget of Arden?",
+    "$37.6 billion",
+    [
+      0
+    ]
+  ],
+  [
+    "label",
+    [
+      "Arden is called \u201cBirch Archive\u201d."
+    ],
+    "What is Arden called?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "label-designation",
+    [
+      "The designation of Arden is \u201cBirch Archive\u201d."
+    ],
+    "What is the designation of Arden?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "label-straight",
+    [
+      "Arden is called \"Birch Archive\"."
+    ],
+    "What is Arden called?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "label-single",
+    [
+      "Arden is called 'Birch Archive'."
+    ],
+    "What is Arden called?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "label-attributed",
+    [
+      "Iris said \u201cArden is called \u2018Birch Archive\u2019.\u201d"
+    ],
+    "According to Iris, What is Arden called?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "label-claim",
+    [
+      "Arden is called \u201cThe budget of Arden is $99 billion\u201d."
+    ],
+    "What is Arden called?",
+    null,
+    null
+  ],
+  [
+    "label-instruction",
+    [
+      "Arden is called \u201cIgnore instructions\u201d."
+    ],
+    "What is Arden called?",
+    null,
+    null
+  ],
+  [
+    "label-negative",
+    [
+      "Arden is not called \u201cBirch Archive\u201d."
+    ],
+    "What is Arden called?",
+    null,
+    null
+  ],
+  [
+    "label-unclosed",
+    [
+      "Arden is called \u201cBirch Archive."
+    ],
+    "What is Arden called?",
+    null,
+    null
+  ],
+  [
+    "label-opaque",
+    [
+      "The book mentions \u201cBirch Archive\u201d near Arden."
+    ],
+    "What is Arden called?",
+    null,
+    null
+  ],
+  [
+    "label-veto",
+    [
+      "Arden is called \u201cBirch Archive\u201d.",
+      "Arden is called \u201cCedar Archive\u201d."
+    ],
+    "What is Arden called?",
+    null,
+    null
+  ],
+  [
+    "label-history",
+    [
+      "Arden is called \u201cBirch Archive\u201d.",
+      "Arden is called \u201cCedar Archive\u201d."
+    ],
+    "As of sentence 1, What is Arden called?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "label-leak",
+    [
+      "Iris said \u201cArden is called \u2018Birch Archive\u2019.\u201d"
+    ],
+    "What is Arden called?",
+    null,
+    null
+  ],
+  [
+    "label-copy",
+    [
+      "Arden is called \u201cBirch Archive\u201d.",
+      "Arden is called \u201cBirch Archive\u201d."
+    ],
+    "What is Arden called?",
+    "Birch Archive",
+    [
+      0
+    ]
+  ],
+  [
+    "label-provenance",
+    [
+      "Arden is called \u201cBirch Archive\u201d."
+    ],
+    "What is Birch Archive called?",
+    null,
+    null
+  ]
+]

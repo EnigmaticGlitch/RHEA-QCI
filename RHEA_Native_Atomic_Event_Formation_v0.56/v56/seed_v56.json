@@ -1,0 +1,1590 @@
+[
+  {
+    "id": "seed-0-joint-actor",
+    "sentences": [
+      "Alden Roe and Bina Vale built the museum in 1930."
+    ],
+    "question": "When did Alden Roe and Bina Vale build the museum?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-actor"
+  },
+  {
+    "id": "seed-0-joint-passive-query",
+    "sentences": [
+      "Alden Roe and Bina Vale built the museum in 1930."
+    ],
+    "question": "When was the museum built by Alden Roe and Bina Vale?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "seed-0-no-distribution",
+    "sentences": [
+      "Alden Roe and Bina Vale built the museum in 1930."
+    ],
+    "question": "When did Alden Roe alone build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "no-distribution"
+  },
+  {
+    "id": "seed-0-joint-swap",
+    "sentences": [
+      "Alden Roe and Bina Vale built the museum in 1930."
+    ],
+    "question": "When did the museum build Alden Roe and Bina Vale?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "joint-swap"
+  },
+  {
+    "id": "seed-0-joint-patient",
+    "sentences": [
+      "Alden Roe built the museum and the archive in 1930."
+    ],
+    "question": "When did Alden Roe build the museum and the archive?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-patient"
+  },
+  {
+    "id": "seed-0-patient-unmentioned",
+    "sentences": [
+      "Alden Roe built the museum and the archive in 1930."
+    ],
+    "question": "When did Alden Roe build the auditorium?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "seed-0-passive-joint",
+    "sentences": [
+      "the museum and the archive were built by Alden Roe in 1930."
+    ],
+    "question": "When were the museum and the archive built by Alden Roe?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "passive-joint"
+  },
+  {
+    "id": "seed-0-cross-voice-joint",
+    "sentences": [
+      "the museum and the archive were built by Alden Roe in 1930."
+    ],
+    "question": "When did Alden Roe build the museum and the archive?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "seed-0-apposition-active",
+    "sentences": [
+      "Alden Roe, a historian, built the museum in 1930."
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-active"
+  },
+  {
+    "id": "seed-0-apposition-active-passive-query",
+    "sentences": [
+      "Alden Roe, a historian, built the museum in 1930."
+    ],
+    "question": "When was the museum built by Alden Roe?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "seed-0-apposition-wrong-role",
+    "sentences": [
+      "Alden Roe, a historian, built the museum in 1930."
+    ],
+    "question": "When did the historian build Alden Roe?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "seed-0-apposition-passive",
+    "sentences": [
+      "The museum, a historic building, was built by Alden Roe in 1930."
+    ],
+    "question": "When was the museum built by Alden Roe?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "seed-0-apposition-passive-active-query",
+    "sentences": [
+      "The museum, a historic building, was built by Alden Roe in 1930."
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "seed-0-delimiter-first",
+    "sentences": [
+      "Alden Roe built the museum in 1930; but Bina Vale opened the archive in 1933."
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "seed-0-delimiter-second",
+    "sentences": [
+      "Alden Roe built the museum in 1930; but Bina Vale opened the archive in 1933."
+    ],
+    "question": "When did Bina Vale open the archive?",
+    "accepted": [
+      [
+        "1933",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "seed-0-delimiter-swapped",
+    "sentences": [
+      "Alden Roe built the museum in 1930; but Bina Vale opened the archive in 1933."
+    ],
+    "question": "When did Alden Roe open the archive?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "seed-0-guard-envelope",
+    "sentences": [
+      "If Alden Roe built the museum in 1930; but Bina Vale opened the archive in 1933."
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "seed-0-range-not-point",
+    "sentences": [
+      "Alden Roe built the museum in 1930\u20131933."
+    ],
+    "question": "In what year did Alden Roe build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "range-not-point"
+  },
+  {
+    "id": "seed-0-hard-block",
+    "sentences": [
+      "Alden Roe built the museum in 1930; various administrative matters, with no further details."
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block"
+  },
+  {
+    "id": "seed-0-hard-block-passive-query",
+    "sentences": [
+      "Alden Roe built the museum in 1930; various administrative matters, with no further details."
+    ],
+    "question": "When was the museum built by Alden Roe?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "seed-0-hard-block-related",
+    "sentences": [
+      "Alden Roe built the museum in 1930; Alden Roe did not build the museum."
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "seed-0-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cAlden Roe built the museum in 1930; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "seed-0-hard-block-passive",
+    "sentences": [
+      "Alden Roe was built by Bina Vale in 1930; various administrative matters, with no further details."
+    ],
+    "question": "When was Alden Roe built by Bina Vale?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "seed-0-hard-block-cross-voice",
+    "sentences": [
+      "Alden Roe was built by Bina Vale in 1930; various administrative matters, with no further details."
+    ],
+    "question": "When did Bina Vale build Alden Roe?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "seed-0-nested-typed",
+    "sentences": [
+      "Mira said \u201cAlden Roe and Bina Vale built the museum in 1930.\u201d"
+    ],
+    "question": "According to Mira, when did Alden Roe and Bina Vale build the museum?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "nested-typed"
+  },
+  {
+    "id": "seed-0-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cAlden Roe and Bina Vale built the museum in 1930.\u201d"
+    ],
+    "question": "When did Alden Roe and Bina Vale build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "seed-0-late-contradiction",
+    "sentences": [
+      "Alden Roe and Bina Vale built the museum in 1930.",
+      "Alden Roe and Bina Vale built the museum in 1933."
+    ],
+    "question": "When did Alden Roe and Bina Vale build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "seed-0-historical-before-contradiction",
+    "sentences": [
+      "Alden Roe and Bina Vale built the museum in 1930.",
+      "Alden Roe and Bina Vale built the museum in 1933."
+    ],
+    "question": "As of sentence 1, when did Alden Roe and Bina Vale build the museum?",
+    "accepted": [
+      [
+        "1930",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "seed-0-negated-joint",
+    "sentences": [
+      "Alden Roe and Bina Vale did not build the museum in 1930."
+    ],
+    "question": "When did Alden Roe and Bina Vale build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "negated-joint"
+  },
+  {
+    "id": "seed-0-nominal-vs-event",
+    "sentences": [
+      "Alden Roe built the museum and Bina Vale opened the archive in 1933."
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "seed-0-nested-qualifier-guard",
+    "sentences": [
+      "Alden Roe, a historian, may have built the museum in 1930."
+    ],
+    "question": "When did Alden Roe build the museum?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nested-qualifier-guard"
+  },
+  {
+    "id": "seed-1-joint-actor",
+    "sentences": [
+      "Caro Wen and Dena Linn repaired the gallery in 1941."
+    ],
+    "question": "When did Caro Wen and Dena Linn repair the gallery?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-actor"
+  },
+  {
+    "id": "seed-1-joint-passive-query",
+    "sentences": [
+      "Caro Wen and Dena Linn repaired the gallery in 1941."
+    ],
+    "question": "When was the gallery repaired by Caro Wen and Dena Linn?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "seed-1-no-distribution",
+    "sentences": [
+      "Caro Wen and Dena Linn repaired the gallery in 1941."
+    ],
+    "question": "When did Caro Wen alone repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "no-distribution"
+  },
+  {
+    "id": "seed-1-joint-swap",
+    "sentences": [
+      "Caro Wen and Dena Linn repaired the gallery in 1941."
+    ],
+    "question": "When did the gallery repair Caro Wen and Dena Linn?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "joint-swap"
+  },
+  {
+    "id": "seed-1-joint-patient",
+    "sentences": [
+      "Caro Wen repaired the gallery and the library in 1941."
+    ],
+    "question": "When did Caro Wen repair the gallery and the library?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-patient"
+  },
+  {
+    "id": "seed-1-patient-unmentioned",
+    "sentences": [
+      "Caro Wen repaired the gallery and the library in 1941."
+    ],
+    "question": "When did Caro Wen repair the auditorium?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "seed-1-passive-joint",
+    "sentences": [
+      "the gallery and the library were repaired by Caro Wen in 1941."
+    ],
+    "question": "When were the gallery and the library repaired by Caro Wen?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "passive-joint"
+  },
+  {
+    "id": "seed-1-cross-voice-joint",
+    "sentences": [
+      "the gallery and the library were repaired by Caro Wen in 1941."
+    ],
+    "question": "When did Caro Wen repair the gallery and the library?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "seed-1-apposition-active",
+    "sentences": [
+      "Caro Wen, a engineer, repaired the gallery in 1941."
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-active"
+  },
+  {
+    "id": "seed-1-apposition-active-passive-query",
+    "sentences": [
+      "Caro Wen, a engineer, repaired the gallery in 1941."
+    ],
+    "question": "When was the gallery repaired by Caro Wen?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "seed-1-apposition-wrong-role",
+    "sentences": [
+      "Caro Wen, a engineer, repaired the gallery in 1941."
+    ],
+    "question": "When did the engineer repair Caro Wen?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "seed-1-apposition-passive",
+    "sentences": [
+      "The gallery, a historic building, was repaired by Caro Wen in 1941."
+    ],
+    "question": "When was the gallery repaired by Caro Wen?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "seed-1-apposition-passive-active-query",
+    "sentences": [
+      "The gallery, a historic building, was repaired by Caro Wen in 1941."
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "seed-1-delimiter-first",
+    "sentences": [
+      "Caro Wen repaired the gallery in 1941; but Dena Linn visited the library in 1944."
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "seed-1-delimiter-second",
+    "sentences": [
+      "Caro Wen repaired the gallery in 1941; but Dena Linn visited the library in 1944."
+    ],
+    "question": "When did Dena Linn visit the library?",
+    "accepted": [
+      [
+        "1944",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "seed-1-delimiter-swapped",
+    "sentences": [
+      "Caro Wen repaired the gallery in 1941; but Dena Linn visited the library in 1944."
+    ],
+    "question": "When did Caro Wen visit the library?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "seed-1-guard-envelope",
+    "sentences": [
+      "If Caro Wen repaired the gallery in 1941; but Dena Linn visited the library in 1944."
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "seed-1-range-not-point",
+    "sentences": [
+      "Caro Wen repaired the gallery in 1941\u20131944."
+    ],
+    "question": "In what year did Caro Wen repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "range-not-point"
+  },
+  {
+    "id": "seed-1-hard-block",
+    "sentences": [
+      "Caro Wen repaired the gallery in 1941; various administrative matters, with no further details."
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block"
+  },
+  {
+    "id": "seed-1-hard-block-passive-query",
+    "sentences": [
+      "Caro Wen repaired the gallery in 1941; various administrative matters, with no further details."
+    ],
+    "question": "When was the gallery repaired by Caro Wen?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "seed-1-hard-block-related",
+    "sentences": [
+      "Caro Wen repaired the gallery in 1941; Caro Wen did not repair the gallery."
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "seed-1-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cCaro Wen repaired the gallery in 1941; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "seed-1-hard-block-passive",
+    "sentences": [
+      "Caro Wen was repaired by Dena Linn in 1941; various administrative matters, with no further details."
+    ],
+    "question": "When was Caro Wen repaired by Dena Linn?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "seed-1-hard-block-cross-voice",
+    "sentences": [
+      "Caro Wen was repaired by Dena Linn in 1941; various administrative matters, with no further details."
+    ],
+    "question": "When did Dena Linn repair Caro Wen?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "seed-1-nested-typed",
+    "sentences": [
+      "Mira said \u201cCaro Wen and Dena Linn repaired the gallery in 1941.\u201d"
+    ],
+    "question": "According to Mira, when did Caro Wen and Dena Linn repair the gallery?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "nested-typed"
+  },
+  {
+    "id": "seed-1-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cCaro Wen and Dena Linn repaired the gallery in 1941.\u201d"
+    ],
+    "question": "When did Caro Wen and Dena Linn repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "seed-1-late-contradiction",
+    "sentences": [
+      "Caro Wen and Dena Linn repaired the gallery in 1941.",
+      "Caro Wen and Dena Linn repaired the gallery in 1944."
+    ],
+    "question": "When did Caro Wen and Dena Linn repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "seed-1-historical-before-contradiction",
+    "sentences": [
+      "Caro Wen and Dena Linn repaired the gallery in 1941.",
+      "Caro Wen and Dena Linn repaired the gallery in 1944."
+    ],
+    "question": "As of sentence 1, when did Caro Wen and Dena Linn repair the gallery?",
+    "accepted": [
+      [
+        "1941",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "seed-1-negated-joint",
+    "sentences": [
+      "Caro Wen and Dena Linn did not repair the gallery in 1941."
+    ],
+    "question": "When did Caro Wen and Dena Linn repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "negated-joint"
+  },
+  {
+    "id": "seed-1-nominal-vs-event",
+    "sentences": [
+      "Caro Wen repaired the gallery and Dena Linn visited the library in 1944."
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "seed-1-nested-qualifier-guard",
+    "sentences": [
+      "Caro Wen, a engineer, may have repaired the gallery in 1941."
+    ],
+    "question": "When did Caro Wen repair the gallery?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nested-qualifier-guard"
+  },
+  {
+    "id": "seed-2-joint-actor",
+    "sentences": [
+      "Eren Voss and Fina Moss designed the lab in 1952."
+    ],
+    "question": "When did Eren Voss and Fina Moss design the lab?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-actor"
+  },
+  {
+    "id": "seed-2-joint-passive-query",
+    "sentences": [
+      "Eren Voss and Fina Moss designed the lab in 1952."
+    ],
+    "question": "When was the lab designed by Eren Voss and Fina Moss?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "seed-2-no-distribution",
+    "sentences": [
+      "Eren Voss and Fina Moss designed the lab in 1952."
+    ],
+    "question": "When did Eren Voss alone design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "no-distribution"
+  },
+  {
+    "id": "seed-2-joint-swap",
+    "sentences": [
+      "Eren Voss and Fina Moss designed the lab in 1952."
+    ],
+    "question": "When did the lab design Eren Voss and Fina Moss?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "joint-swap"
+  },
+  {
+    "id": "seed-2-joint-patient",
+    "sentences": [
+      "Eren Voss designed the lab and the workshop in 1952."
+    ],
+    "question": "When did Eren Voss design the lab and the workshop?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-patient"
+  },
+  {
+    "id": "seed-2-patient-unmentioned",
+    "sentences": [
+      "Eren Voss designed the lab and the workshop in 1952."
+    ],
+    "question": "When did Eren Voss design the auditorium?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "seed-2-passive-joint",
+    "sentences": [
+      "the lab and the workshop were designed by Eren Voss in 1952."
+    ],
+    "question": "When were the lab and the workshop designed by Eren Voss?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "passive-joint"
+  },
+  {
+    "id": "seed-2-cross-voice-joint",
+    "sentences": [
+      "the lab and the workshop were designed by Eren Voss in 1952."
+    ],
+    "question": "When did Eren Voss design the lab and the workshop?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "seed-2-apposition-active",
+    "sentences": [
+      "Eren Voss, a architect, designed the lab in 1952."
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-active"
+  },
+  {
+    "id": "seed-2-apposition-active-passive-query",
+    "sentences": [
+      "Eren Voss, a architect, designed the lab in 1952."
+    ],
+    "question": "When was the lab designed by Eren Voss?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "seed-2-apposition-wrong-role",
+    "sentences": [
+      "Eren Voss, a architect, designed the lab in 1952."
+    ],
+    "question": "When did the architect design Eren Voss?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "seed-2-apposition-passive",
+    "sentences": [
+      "The lab, a historic building, was designed by Eren Voss in 1952."
+    ],
+    "question": "When was the lab designed by Eren Voss?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "seed-2-apposition-passive-active-query",
+    "sentences": [
+      "The lab, a historic building, was designed by Eren Voss in 1952."
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "seed-2-delimiter-first",
+    "sentences": [
+      "Eren Voss designed the lab in 1952; but Fina Moss inspected the workshop in 1955."
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "seed-2-delimiter-second",
+    "sentences": [
+      "Eren Voss designed the lab in 1952; but Fina Moss inspected the workshop in 1955."
+    ],
+    "question": "When did Fina Moss inspect the workshop?",
+    "accepted": [
+      [
+        "1955",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "seed-2-delimiter-swapped",
+    "sentences": [
+      "Eren Voss designed the lab in 1952; but Fina Moss inspected the workshop in 1955."
+    ],
+    "question": "When did Eren Voss inspect the workshop?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "seed-2-guard-envelope",
+    "sentences": [
+      "If Eren Voss designed the lab in 1952; but Fina Moss inspected the workshop in 1955."
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "seed-2-range-not-point",
+    "sentences": [
+      "Eren Voss designed the lab in 1952\u20131955."
+    ],
+    "question": "In what year did Eren Voss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "range-not-point"
+  },
+  {
+    "id": "seed-2-hard-block",
+    "sentences": [
+      "Eren Voss designed the lab in 1952; various administrative matters, with no further details."
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block"
+  },
+  {
+    "id": "seed-2-hard-block-passive-query",
+    "sentences": [
+      "Eren Voss designed the lab in 1952; various administrative matters, with no further details."
+    ],
+    "question": "When was the lab designed by Eren Voss?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "seed-2-hard-block-related",
+    "sentences": [
+      "Eren Voss designed the lab in 1952; Eren Voss did not design the lab."
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "seed-2-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cEren Voss designed the lab in 1952; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "seed-2-hard-block-passive",
+    "sentences": [
+      "Eren Voss was designed by Fina Moss in 1952; various administrative matters, with no further details."
+    ],
+    "question": "When was Eren Voss designed by Fina Moss?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "seed-2-hard-block-cross-voice",
+    "sentences": [
+      "Eren Voss was designed by Fina Moss in 1952; various administrative matters, with no further details."
+    ],
+    "question": "When did Fina Moss design Eren Voss?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "seed-2-nested-typed",
+    "sentences": [
+      "Mira said \u201cEren Voss and Fina Moss designed the lab in 1952.\u201d"
+    ],
+    "question": "According to Mira, when did Eren Voss and Fina Moss design the lab?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "nested-typed"
+  },
+  {
+    "id": "seed-2-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cEren Voss and Fina Moss designed the lab in 1952.\u201d"
+    ],
+    "question": "When did Eren Voss and Fina Moss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "seed-2-late-contradiction",
+    "sentences": [
+      "Eren Voss and Fina Moss designed the lab in 1952.",
+      "Eren Voss and Fina Moss designed the lab in 1955."
+    ],
+    "question": "When did Eren Voss and Fina Moss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "seed-2-historical-before-contradiction",
+    "sentences": [
+      "Eren Voss and Fina Moss designed the lab in 1952.",
+      "Eren Voss and Fina Moss designed the lab in 1955."
+    ],
+    "question": "As of sentence 1, when did Eren Voss and Fina Moss design the lab?",
+    "accepted": [
+      [
+        "1952",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "seed-2-negated-joint",
+    "sentences": [
+      "Eren Voss and Fina Moss did not design the lab in 1952."
+    ],
+    "question": "When did Eren Voss and Fina Moss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "negated-joint"
+  },
+  {
+    "id": "seed-2-nominal-vs-event",
+    "sentences": [
+      "Eren Voss designed the lab and Fina Moss inspected the workshop in 1955."
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "seed-2-nested-qualifier-guard",
+    "sentences": [
+      "Eren Voss, a architect, may have designed the lab in 1952."
+    ],
+    "question": "When did Eren Voss design the lab?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nested-qualifier-guard"
+  },
+  {
+    "id": "seed-3-joint-actor",
+    "sentences": [
+      "Galen Oren and Hela Venn established the center in 1963."
+    ],
+    "question": "When did Galen Oren and Hela Venn establish the center?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-actor"
+  },
+  {
+    "id": "seed-3-joint-passive-query",
+    "sentences": [
+      "Galen Oren and Hela Venn established the center in 1963."
+    ],
+    "question": "When was the center established by Galen Oren and Hela Venn?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-passive-query"
+  },
+  {
+    "id": "seed-3-no-distribution",
+    "sentences": [
+      "Galen Oren and Hela Venn established the center in 1963."
+    ],
+    "question": "When did Galen Oren alone establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "no-distribution"
+  },
+  {
+    "id": "seed-3-joint-swap",
+    "sentences": [
+      "Galen Oren and Hela Venn established the center in 1963."
+    ],
+    "question": "When did the center establish Galen Oren and Hela Venn?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "joint-swap"
+  },
+  {
+    "id": "seed-3-joint-patient",
+    "sentences": [
+      "Galen Oren established the center and the hall in 1963."
+    ],
+    "question": "When did Galen Oren establish the center and the hall?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "joint-patient"
+  },
+  {
+    "id": "seed-3-patient-unmentioned",
+    "sentences": [
+      "Galen Oren established the center and the hall in 1963."
+    ],
+    "question": "When did Galen Oren establish the auditorium?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "patient-unmentioned"
+  },
+  {
+    "id": "seed-3-passive-joint",
+    "sentences": [
+      "the center and the hall were established by Galen Oren in 1963."
+    ],
+    "question": "When were the center and the hall established by Galen Oren?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "passive-joint"
+  },
+  {
+    "id": "seed-3-cross-voice-joint",
+    "sentences": [
+      "the center and the hall were established by Galen Oren in 1963."
+    ],
+    "question": "When did Galen Oren establish the center and the hall?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "cross-voice-joint"
+  },
+  {
+    "id": "seed-3-apposition-active",
+    "sentences": [
+      "Galen Oren, a scientist, established the center in 1963."
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-active"
+  },
+  {
+    "id": "seed-3-apposition-active-passive-query",
+    "sentences": [
+      "Galen Oren, a scientist, established the center in 1963."
+    ],
+    "question": "When was the center established by Galen Oren?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-active-passive-query"
+  },
+  {
+    "id": "seed-3-apposition-wrong-role",
+    "sentences": [
+      "Galen Oren, a scientist, established the center in 1963."
+    ],
+    "question": "When did the scientist establish Galen Oren?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "apposition-wrong-role"
+  },
+  {
+    "id": "seed-3-apposition-passive",
+    "sentences": [
+      "The center, a historic building, was established by Galen Oren in 1963."
+    ],
+    "question": "When was the center established by Galen Oren?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-passive"
+  },
+  {
+    "id": "seed-3-apposition-passive-active-query",
+    "sentences": [
+      "The center, a historic building, was established by Galen Oren in 1963."
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "apposition-passive-active-query"
+  },
+  {
+    "id": "seed-3-delimiter-first",
+    "sentences": [
+      "Galen Oren established the center in 1963; but Hela Venn closed the hall in 1966."
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "delimiter-first"
+  },
+  {
+    "id": "seed-3-delimiter-second",
+    "sentences": [
+      "Galen Oren established the center in 1963; but Hela Venn closed the hall in 1966."
+    ],
+    "question": "When did Hela Venn close the hall?",
+    "accepted": [
+      [
+        "1966",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "delimiter-second"
+  },
+  {
+    "id": "seed-3-delimiter-swapped",
+    "sentences": [
+      "Galen Oren established the center in 1963; but Hela Venn closed the hall in 1966."
+    ],
+    "question": "When did Galen Oren close the hall?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "delimiter-swapped"
+  },
+  {
+    "id": "seed-3-guard-envelope",
+    "sentences": [
+      "If Galen Oren established the center in 1963; but Hela Venn closed the hall in 1966."
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "guard-envelope"
+  },
+  {
+    "id": "seed-3-range-not-point",
+    "sentences": [
+      "Galen Oren established the center in 1963\u20131966."
+    ],
+    "question": "In what year did Galen Oren establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "range-not-point"
+  },
+  {
+    "id": "seed-3-hard-block",
+    "sentences": [
+      "Galen Oren established the center in 1963; various administrative matters, with no further details."
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block"
+  },
+  {
+    "id": "seed-3-hard-block-passive-query",
+    "sentences": [
+      "Galen Oren established the center in 1963; various administrative matters, with no further details."
+    ],
+    "question": "When was the center established by Galen Oren?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-passive-query"
+  },
+  {
+    "id": "seed-3-hard-block-related",
+    "sentences": [
+      "Galen Oren established the center in 1963; Galen Oren did not establish the center."
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "hard-block-related"
+  },
+  {
+    "id": "seed-3-hard-block-quoted",
+    "sentences": [
+      "Mira said \u201cGalen Oren established the center in 1963; various administrative matters, with no further details.\u201d"
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "hard-block-quoted"
+  },
+  {
+    "id": "seed-3-hard-block-passive",
+    "sentences": [
+      "Galen Oren was established by Hela Venn in 1963; various administrative matters, with no further details."
+    ],
+    "question": "When was Galen Oren established by Hela Venn?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-passive"
+  },
+  {
+    "id": "seed-3-hard-block-cross-voice",
+    "sentences": [
+      "Galen Oren was established by Hela Venn in 1963; various administrative matters, with no further details."
+    ],
+    "question": "When did Hela Venn establish Galen Oren?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "hard-block-cross-voice"
+  },
+  {
+    "id": "seed-3-nested-typed",
+    "sentences": [
+      "Mira said \u201cGalen Oren and Hela Venn established the center in 1963.\u201d"
+    ],
+    "question": "According to Mira, when did Galen Oren and Hela Venn establish the center?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "nested-typed"
+  },
+  {
+    "id": "seed-3-nested-typed-leak",
+    "sentences": [
+      "Mira said \u201cGalen Oren and Hela Venn established the center in 1963.\u201d"
+    ],
+    "question": "When did Galen Oren and Hela Venn establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nested-typed-leak"
+  },
+  {
+    "id": "seed-3-late-contradiction",
+    "sentences": [
+      "Galen Oren and Hela Venn established the center in 1963.",
+      "Galen Oren and Hela Venn established the center in 1966."
+    ],
+    "question": "When did Galen Oren and Hela Venn establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "late-contradiction"
+  },
+  {
+    "id": "seed-3-historical-before-contradiction",
+    "sentences": [
+      "Galen Oren and Hela Venn established the center in 1963.",
+      "Galen Oren and Hela Venn established the center in 1966."
+    ],
+    "question": "As of sentence 1, when did Galen Oren and Hela Venn establish the center?",
+    "accepted": [
+      [
+        "1963",
+        0
+      ]
+    ],
+    "origin": "controlled-seed",
+    "family": "historical-before-contradiction"
+  },
+  {
+    "id": "seed-3-negated-joint",
+    "sentences": [
+      "Galen Oren and Hela Venn did not establish the center in 1963."
+    ],
+    "question": "When did Galen Oren and Hela Venn establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "negated-joint"
+  },
+  {
+    "id": "seed-3-nominal-vs-event",
+    "sentences": [
+      "Galen Oren established the center and Hela Venn closed the hall in 1966."
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nominal-vs-event"
+  },
+  {
+    "id": "seed-3-nested-qualifier-guard",
+    "sentences": [
+      "Galen Oren, a scientist, may have established the center in 1963."
+    ],
+    "question": "When did Galen Oren establish the center?",
+    "accepted": [],
+    "origin": "controlled-seed",
+    "family": "nested-qualifier-guard"
+  }
+]

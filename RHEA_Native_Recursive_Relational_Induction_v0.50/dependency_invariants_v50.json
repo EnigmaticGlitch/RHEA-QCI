@@ -1,0 +1,14 @@
+{
+  "path_support_all_sources": true,
+  "source_spans_exact": true,
+  "late_conflict_revokes": true,
+  "historical_view": true,
+  "duplicate_no_root_change": true,
+  "selector_requires_identity": true,
+  "role_scope_preserved": true,
+  "type_conflict_veto": true,
+  "cycle_veto": true,
+  "nontransitive_membership": true,
+  "inverse_negative_veto": true,
+  "same_record_path_spans": true
+}

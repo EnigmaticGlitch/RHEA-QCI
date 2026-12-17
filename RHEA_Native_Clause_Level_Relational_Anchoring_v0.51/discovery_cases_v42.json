@@ -1,0 +1,332 @@
+[
+  [
+    "novel-active",
+    [
+      "Mara Vale catalogued the specimens in 1981."
+    ],
+    "Who catalogued the specimens?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "novel-object",
+    [
+      "Mara Vale catalogued the specimens in 1981."
+    ],
+    "What did Mara Vale catalogue?",
+    "the specimens",
+    [
+      0
+    ]
+  ],
+  [
+    "novel-time",
+    [
+      "Mara Vale catalogued the specimens in 1981."
+    ],
+    "When did Mara Vale catalogue the specimens?",
+    "1981",
+    [
+      0
+    ]
+  ],
+  [
+    "novel-swap",
+    [
+      "Mara Vale catalogued the specimens in 1981."
+    ],
+    "When did the specimens catalogue Mara Vale?",
+    null,
+    null
+  ],
+  [
+    "passive-agent",
+    [
+      "The specimens were catalogued in 1981 by Mara Vale."
+    ],
+    "Who catalogued the specimens?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-time",
+    [
+      "The specimens were catalogued in 1981 by Mara Vale."
+    ],
+    "When were the specimens catalogued?",
+    "1981",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-wrong-patient",
+    [
+      "The specimens were catalogued in 1981 by Mara Vale."
+    ],
+    "Who catalogued the manuscripts?",
+    null,
+    null
+  ],
+  [
+    "appositive",
+    [
+      "Mara Vale, who chaired the committee, has catalogued the specimens."
+    ],
+    "Who catalogued the specimens?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "appositive-role",
+    [
+      "Mara Vale, who chaired the committee, has catalogued the specimens."
+    ],
+    "Who catalogued the committee?",
+    null,
+    null
+  ],
+  [
+    "preposition",
+    [
+      "Mara Vale responded to Nora Roe's criticism of the report."
+    ],
+    "Who responded to Nora Roe's criticism?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "preposition-swap",
+    [
+      "Mara Vale responded to Nora Roe's criticism of the report."
+    ],
+    "Who responded to Mara Vale's criticism?",
+    null,
+    null
+  ],
+  [
+    "negative",
+    [
+      "Mara Vale catalogued the specimens in 1981.",
+      "Mara Vale did not catalogue the specimens in 1981."
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "modal",
+    [
+      "Mara Vale might catalogue the specimens in 1981."
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "conditional",
+    [
+      "If Mara Vale catalogued the specimens, Nora Roe would inspect them."
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "opaque-role",
+    [
+      "Nora Roe said Mara Vale catalogued the specimens in 1981."
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "conflicting-actor",
+    [
+      "Mara Vale catalogued the specimens in 1981.",
+      "Nora Roe catalogued the specimens in 1981."
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "conflicting-year",
+    [
+      "Mara Vale catalogued the specimens in 1981.",
+      "Mara Vale catalogued the specimens in 1982."
+    ],
+    "When did Mara Vale catalogue the specimens?",
+    null,
+    null
+  ],
+  [
+    "quote",
+    [
+      "Nora said \u201cMara Vale catalogued the specimens in 1981.\u201d"
+    ],
+    "According to Nora, who catalogued the specimens?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "quote-leak",
+    [
+      "Nora said \u201cMara Vale catalogued the specimens in 1981.\u201d"
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "duplicate",
+    [
+      "Mara Vale catalogued the specimens in 1981.",
+      "Mara Vale catalogued the specimens in 1981."
+    ],
+    "Who catalogued the specimens?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "label",
+    [
+      "The initial record for each trial is referred to as a seed record."
+    ],
+    "What is the name given to the initial record for each trial?",
+    "a seed record",
+    [
+      0
+    ]
+  ],
+  [
+    "label-wrong",
+    [
+      "The initial record for each trial is referred to as a seed record."
+    ],
+    "What is the name given to the final record for each trial?",
+    null,
+    null
+  ],
+  [
+    "label-negative",
+    [
+      "The initial record for each trial is referred to as a seed record.",
+      "The initial record for each trial is not referred to as a seed record."
+    ],
+    "What is the name given to the initial record for each trial?",
+    null,
+    null
+  ],
+  [
+    "date-interval",
+    [
+      "Mara Vale catalogued the specimens in 1981\u20131982."
+    ],
+    "In what year did Mara Vale catalogue the specimens?",
+    null,
+    null
+  ],
+  [
+    "year-unique",
+    [
+      "Mara Vale catalogued the specimens in March 1981."
+    ],
+    "In what year did Mara Vale catalogue the specimens?",
+    "1981",
+    [
+      0
+    ]
+  ],
+  [
+    "scope-contradiction",
+    [
+      "Nora said \u201cMara Vale catalogued the specimens in 1981.\u201d",
+      "Nora said \u201cMara Vale did not catalogue the specimens in 1981.\u201d"
+    ],
+    "According to Nora, who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "unknown-predicate",
+    [
+      "Mara Vale examined the specimens in 1981."
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "adjacent-no-inference",
+    [
+      "Mara Vale catalogued the specimens in 1981. Nora Roe inspected the records in 1982."
+    ],
+    "Who catalogued the records?",
+    null,
+    null
+  ],
+  [
+    "historical",
+    [
+      "Mara Vale catalogued the specimens in 1981.",
+      "Nora Roe catalogued the specimens in 1981."
+    ],
+    "As of sentence 1, who catalogued the specimens?",
+    "Mara Vale",
+    [
+      0
+    ]
+  ],
+  [
+    "passive-role-swap",
+    [
+      "Mara Vale was catalogued in 1981 by the specimens."
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "agentless-passive",
+    [
+      "The specimens were catalogued in 1981."
+    ],
+    "When were the specimens catalogued?",
+    "1981",
+    [
+      0
+    ]
+  ],
+  [
+    "agentless-no-agent",
+    [
+      "The specimens were catalogued in 1981."
+    ],
+    "Who catalogued the specimens?",
+    null,
+    null
+  ],
+  [
+    "alternative-account",
+    [
+      "Mara Vale catalogued the specimens in 1981. An alternative account gives 1982 instead."
+    ],
+    "When did Mara Vale catalogue the specimens?",
+    null,
+    null
+  ]
+]

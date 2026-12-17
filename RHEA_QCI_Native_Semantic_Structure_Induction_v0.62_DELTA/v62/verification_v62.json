@@ -1,0 +1,202 @@
+{
+  "status": "verified",
+  "promotion": "rejected-full-candidate-retained-as-experimental",
+  "final_decisions": {
+    "records": 5351,
+    "parent_correct": 4283,
+    "selected_correct": 4300,
+    "new_correct": 18,
+    "lost_correct": 1,
+    "parent_unsupported": 22,
+    "selected_unsupported": 7,
+    "selected_wrong_positive": 3,
+    "selected_cited_correct": 1446,
+    "positives": 2490,
+    "negatives": 2861,
+    "newly_wrong_emissions": 0
+  },
+  "final_runs": [
+    "development_final",
+    "audit_final",
+    "regression_final",
+    "legacy_final",
+    "prospective_final"
+  ],
+  "all_authenticated_decision_receipts": 10435,
+  "final_authenticated_decision_receipts": 5351,
+  "development_pilot_receipts": 5084,
+  "authenticated_model_versions": [
+    {
+      "model_id": "215274477e996df910f24143abce4f9755708185319e986f6d77fb760e99eccf",
+      "rules": 18,
+      "artifact": "development_history/initial/model_v62.json"
+    },
+    {
+      "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+      "rules": 22,
+      "artifact": "development_history/context/model_v62.json"
+    },
+    {
+      "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+      "rules": 22,
+      "artifact": "model_v62.json"
+    },
+    {
+      "model_id": "9b04056ca11d1cceef4ce4d909ebc04c7461432d76ef024f1bb778a435b00473",
+      "rules": 23,
+      "artifact": "lifecycle_model_v62.json"
+    }
+  ],
+  "authenticated_integrity_controller_bundles": 1,
+  "receipt_tamper_context_purpose_rejections": 3,
+  "checks_passed": 20,
+  "controller_steps_passed": 5,
+  "runs": {
+    "audit_context": {
+      "records": 43,
+      "parent_correct": 27,
+      "selected_correct": 27,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "parent_unsupported": 15,
+      "selected_unsupported": 15,
+      "selected_wrong_positive": 1,
+      "selected_cited_correct": 12,
+      "positives": 13,
+      "negatives": 30,
+      "newly_wrong_emissions": 0
+    },
+    "audit_final": {
+      "records": 43,
+      "parent_correct": 27,
+      "selected_correct": 42,
+      "new_correct": 15,
+      "lost_correct": 0,
+      "parent_unsupported": 15,
+      "selected_unsupported": 0,
+      "selected_wrong_positive": 0,
+      "selected_cited_correct": 12,
+      "positives": 13,
+      "negatives": 30,
+      "newly_wrong_emissions": 0
+    },
+    "audit_review": {
+      "records": 43,
+      "parent_correct": 27,
+      "selected_correct": 40,
+      "new_correct": 13,
+      "lost_correct": 0,
+      "parent_unsupported": 15,
+      "selected_unsupported": 2,
+      "selected_wrong_positive": 0,
+      "selected_cited_correct": 12,
+      "positives": 13,
+      "negatives": 30,
+      "newly_wrong_emissions": 0
+    },
+    "development_context": {
+      "records": 264,
+      "parent_correct": 261,
+      "selected_correct": 264,
+      "new_correct": 3,
+      "lost_correct": 0,
+      "parent_unsupported": 0,
+      "selected_unsupported": 0,
+      "selected_wrong_positive": 0,
+      "selected_cited_correct": 66,
+      "positives": 66,
+      "negatives": 198,
+      "newly_wrong_emissions": 0
+    },
+    "development_final": {
+      "records": 264,
+      "parent_correct": 261,
+      "selected_correct": 264,
+      "new_correct": 3,
+      "lost_correct": 0,
+      "parent_unsupported": 0,
+      "selected_unsupported": 0,
+      "selected_wrong_positive": 0,
+      "selected_cited_correct": 66,
+      "positives": 66,
+      "negatives": 198,
+      "newly_wrong_emissions": 0
+    },
+    "development_initial": {
+      "records": 216,
+      "parent_correct": 210,
+      "selected_correct": 213,
+      "new_correct": 3,
+      "lost_correct": 0,
+      "parent_unsupported": 0,
+      "selected_unsupported": 0,
+      "selected_wrong_positive": 3,
+      "selected_cited_correct": 51,
+      "positives": 54,
+      "negatives": 162,
+      "newly_wrong_emissions": 0
+    },
+    "legacy_final": {
+      "records": 478,
+      "parent_correct": 432,
+      "selected_correct": 432,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "parent_unsupported": 6,
+      "selected_unsupported": 6,
+      "selected_wrong_positive": 1,
+      "selected_cited_correct": 115,
+      "positives": 155,
+      "negatives": 323,
+      "newly_wrong_emissions": 0
+    },
+    "prospective_final": {
+      "records": 48,
+      "parent_correct": 24,
+      "selected_correct": 24,
+      "new_correct": 0,
+      "lost_correct": 0,
+      "parent_unsupported": 1,
+      "selected_unsupported": 1,
+      "selected_wrong_positive": 0,
+      "selected_cited_correct": 1,
+      "positives": 24,
+      "negatives": 24,
+      "newly_wrong_emissions": 0
+    },
+    "regression_final": {
+      "records": 4518,
+      "parent_correct": 3539,
+      "selected_correct": 3538,
+      "new_correct": 0,
+      "lost_correct": 1,
+      "parent_unsupported": 0,
+      "selected_unsupported": 0,
+      "selected_wrong_positive": 2,
+      "selected_cited_correct": 1252,
+      "positives": 2232,
+      "negatives": 2286,
+      "newly_wrong_emissions": 0
+    },
+    "regression_review": {
+      "records": 4518,
+      "parent_correct": 3539,
+      "selected_correct": 3538,
+      "new_correct": 0,
+      "lost_correct": 1,
+      "parent_unsupported": 0,
+      "selected_unsupported": 0,
+      "selected_wrong_positive": 2,
+      "selected_cited_correct": 1252,
+      "positives": 2232,
+      "negatives": 2286,
+      "newly_wrong_emissions": 0
+    }
+  },
+  "freeze_model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+  "freeze_code_sha256": {
+    "typed_structure_v62.py": "e00744f932d3461d483868fc8c74aae507929e65835828d9a4121a2285b9a178",
+    "probe_v62.py": "fd553a8e3ad5b5032cedb44628fb763f241c7e076b1a0253ba771a8c198c486c",
+    "evaluate_v62.py": "ace3baca309a0c46427102ba2502169182700992102f5845b9b05be5f16b8443"
+  }
+}

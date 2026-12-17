@@ -1,0 +1,543 @@
+[
+  [
+    "alias-actor",
+    [
+      "Elizabeth Morgan is also known as Liz Morgan.",
+      "Liz Morgan founded Cedar Institute in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    "1983",
+    [
+      1
+    ]
+  ],
+  [
+    "alias-query",
+    [
+      "Elizabeth Morgan is also known as Liz Morgan.",
+      "Elizabeth Morgan founded Cedar Institute in 1983."
+    ],
+    "When did Liz Morgan found Cedar Institute?",
+    "1983",
+    [
+      1
+    ]
+  ],
+  [
+    "alias-patient",
+    [
+      "Cedar Institute is also known as Cedar Center.",
+      "Elizabeth Morgan founded Cedar Center in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    "1983",
+    [
+      1
+    ]
+  ],
+  [
+    "alias-both",
+    [
+      "Elizabeth Morgan is also known as Liz Morgan.",
+      "Cedar Institute is also known as Cedar Center.",
+      "Liz Morgan founded Cedar Center in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    "1983",
+    [
+      2
+    ]
+  ],
+  [
+    "alias-chain",
+    [
+      "Elizabeth Morgan is also known as Liz Morgan.",
+      "Liz Morgan is also known as EM.",
+      "EM founded Cedar Institute in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    "1983",
+    [
+      2
+    ]
+  ],
+  [
+    "alias-conflict",
+    [
+      "Elizabeth Morgan is also known as Morgan.",
+      "Eleanor Morgan is also known as Morgan.",
+      "Morgan founded Cedar Institute in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    null,
+    null
+  ],
+  [
+    "alias-cycle",
+    [
+      "Elizabeth Morgan is also known as Liz Morgan.",
+      "Liz Morgan is also known as Elizabeth Morgan.",
+      "Liz Morgan founded Cedar Institute in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    null,
+    null
+  ],
+  [
+    "alias-negation",
+    [
+      "Elizabeth Morgan is also known as Liz Morgan.",
+      "Liz Morgan founded Cedar Institute in 1983.",
+      "Elizabeth Morgan did not found Cedar Institute in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    null,
+    null
+  ],
+  [
+    "alias-role-swap",
+    [
+      "Elizabeth Morgan is also known as Liz Morgan.",
+      "Liz Morgan founded Cedar Institute in 1983."
+    ],
+    "When did Cedar Institute found Elizabeth Morgan?",
+    null,
+    null
+  ],
+  [
+    "alias-scope",
+    [
+      "Mara said “Elizabeth Morgan is also known as Liz Morgan.”",
+      "Liz Morgan founded Cedar Institute in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    null,
+    null
+  ],
+  [
+    "alias-within-scope",
+    [
+      "Mara said “Elizabeth Morgan is also known as Liz Morgan.”",
+      "Mara said “Liz Morgan founded Cedar Institute in 1983.”"
+    ],
+    "According to Mara, when did Elizabeth Morgan found Cedar Institute?",
+    "1983",
+    [
+      1
+    ]
+  ],
+  [
+    "alias-negative-declaration",
+    [
+      "Elizabeth Morgan is not also known as Liz Morgan.",
+      "Liz Morgan founded Cedar Institute in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    null,
+    null
+  ],
+  [
+    "pronoun-person",
+    [
+      "Elizabeth Morgan is a person.",
+      "Cedar Institute is an organization.",
+      "Elizabeth Morgan founded Cedar Institute in 1983.",
+      "She resigned in 1995."
+    ],
+    "When did Elizabeth Morgan resign?",
+    "1995",
+    [
+      3
+    ]
+  ],
+  [
+    "pronoun-organization",
+    [
+      "Elizabeth Morgan is a person.",
+      "Cedar Institute is an organization.",
+      "Elizabeth Morgan founded Cedar Institute in 1983.",
+      "It closed in 1995."
+    ],
+    "When did Cedar Institute close?",
+    "1995",
+    [
+      3
+    ]
+  ],
+  [
+    "pronoun-ambiguous",
+    [
+      "Elizabeth Morgan is a person.",
+      "Eleanor Morgan is a person.",
+      "Elizabeth Morgan hired Eleanor Morgan in 1983.",
+      "She resigned in 1995."
+    ],
+    "When did Elizabeth Morgan resign?",
+    null,
+    null
+  ],
+  [
+    "pronoun-untyped",
+    [
+      "Elizabeth Morgan is a person.",
+      "Elizabeth Morgan hired Eleanor Morgan in 1983.",
+      "She resigned in 1995."
+    ],
+    "When did Elizabeth Morgan resign?",
+    null,
+    null
+  ],
+  [
+    "pronoun-cross-scope",
+    [
+      "Elizabeth Morgan is a person.",
+      "Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Mara said “She resigned in 1995.”"
+    ],
+    "According to Mara, when did Elizabeth Morgan resign?",
+    null,
+    null
+  ],
+  [
+    "pronoun-gap",
+    [
+      "Elizabeth Morgan is a person.",
+      "Cedar Institute is an organization.",
+      "Elizabeth Morgan founded Cedar Institute in 1983.",
+      "A large storm occurred.",
+      "She resigned in 1995."
+    ],
+    "When did Elizabeth Morgan resign?",
+    null,
+    null
+  ],
+  [
+    "pronoun-relative",
+    [
+      "Elizabeth Morgan is a person.",
+      "Cedar Institute is an organization.",
+      "Elizabeth Morgan founded Cedar Institute in 1983.",
+      "She resigned twelve years later."
+    ],
+    "In what year did Elizabeth Morgan resign?",
+    "1995",
+    [
+      3
+    ]
+  ],
+  [
+    "event-initial",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    "1983",
+    [
+      0
+    ]
+  ],
+  [
+    "event-correction",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    "1984",
+    [
+      1
+    ]
+  ],
+  [
+    "event-historical",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984."
+    ],
+    "As of sentence 1, when did Elizabeth Morgan found Cedar Institute?",
+    "1983",
+    [
+      0
+    ]
+  ],
+  [
+    "event-chain",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984.",
+      "Correction E3 supersedes E2: Elizabeth Morgan founded Cedar Institute in 1985."
+    ],
+    "What year is recorded for event E1?",
+    "1985",
+    [
+      2
+    ]
+  ],
+  [
+    "event-reordered",
+    [
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984.",
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983."
+    ],
+    "What year is recorded for event E1?",
+    "1984",
+    [
+      0
+    ]
+  ],
+  [
+    "event-fork",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984.",
+      "Correction E3 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1985."
+    ],
+    "What year is recorded for event E1?",
+    null,
+    null
+  ],
+  [
+    "event-missing",
+    [
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984."
+    ],
+    "What year is recorded for event E1?",
+    null,
+    null
+  ],
+  [
+    "event-duplicate",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983."
+    ],
+    "What year is recorded for event E1?",
+    "1983",
+    [
+      0
+    ]
+  ],
+  [
+    "event-id-conflict",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1984."
+    ],
+    "What year is recorded for event E1?",
+    null,
+    null
+  ],
+  [
+    "event-role-change",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Correction E2 supersedes E1: Cedar Institute founded Elizabeth Morgan in 1984."
+    ],
+    "What year is recorded for event E1?",
+    null,
+    null
+  ],
+  [
+    "event-cycle",
+    [
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984.",
+      "Correction E1 supersedes E2: Elizabeth Morgan founded Cedar Institute in 1983."
+    ],
+    "What year is recorded for event E1?",
+    null,
+    null
+  ],
+  [
+    "event-scope",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Mara said “Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984.”"
+    ],
+    "What year is recorded for event E1?",
+    "1983",
+    [
+      0
+    ]
+  ],
+  [
+    "event-scope-dangling",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Mara said “Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984.”"
+    ],
+    "According to Mara, what year is recorded for event E1?",
+    null,
+    null
+  ],
+  [
+    "event-unrelated",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Event E9: Eleanor Morgan founded Oak Institute in 2001.",
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984."
+    ],
+    "When did Eleanor Morgan found Oak Institute?",
+    "2001",
+    [
+      1
+    ]
+  ],
+  [
+    "event-alias-correction",
+    [
+      "Elizabeth Morgan is also known as Liz Morgan.",
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Correction E2 supersedes E1: Liz Morgan founded Cedar Institute in 1984."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    "1984",
+    [
+      2
+    ]
+  ],
+  [
+    "event-asof-invalid",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983."
+    ],
+    "As of sentence 2, what year is recorded for event E1?",
+    null,
+    null
+  ],
+  [
+    "event-unmarked-conflict",
+    [
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "Elizabeth Morgan founded Cedar Institute in 1985."
+    ],
+    "When did Elizabeth Morgan found Cedar Institute?",
+    null,
+    null
+  ],
+  [
+    "event-two-occurrences",
+    [
+      "Event E1: Elizabeth Morgan visited Cedar Institute in 1983.",
+      "Event E2: Elizabeth Morgan visited Cedar Institute in 1985."
+    ],
+    "When did Elizabeth Morgan visit Cedar Institute?",
+    null,
+    null
+  ],
+  [
+    "event-two-occurrences-id",
+    [
+      "Event E1: Elizabeth Morgan visited Cedar Institute in 1983.",
+      "Event E2: Elizabeth Morgan visited Cedar Institute in 1985."
+    ],
+    "What year is recorded for event E1?",
+    "1983",
+    [
+      0
+    ]
+  ],
+  [
+    "dependent-correction",
+    [
+      "Elizabeth Morgan is a person.",
+      "Cedar Institute is an organization.",
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "She resigned twelve years later.",
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984."
+    ],
+    "In what year did Elizabeth Morgan resign?",
+    "1996",
+    [
+      3
+    ]
+  ],
+  [
+    "dependent-historical",
+    [
+      "Elizabeth Morgan is a person.",
+      "Cedar Institute is an organization.",
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "She resigned twelve years later.",
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984."
+    ],
+    "As of sentence 4, in what year did Elizabeth Morgan resign?",
+    "1995",
+    [
+      3
+    ]
+  ],
+  [
+    "dependent-fork",
+    [
+      "Elizabeth Morgan is a person.",
+      "Cedar Institute is an organization.",
+      "Event E1: Elizabeth Morgan founded Cedar Institute in 1983.",
+      "She resigned twelve years later.",
+      "Correction E2 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1984.",
+      "Correction E3 supersedes E1: Elizabeth Morgan founded Cedar Institute in 1985."
+    ],
+    "In what year did Elizabeth Morgan resign?",
+    null,
+    null
+  ],
+  [
+    "dependent-contradiction",
+    [
+      "Elizabeth Morgan is a person.",
+      "Cedar Institute is an organization.",
+      "Elizabeth Morgan founded Cedar Institute in 1983.",
+      "She resigned twelve years later.",
+      "Elizabeth Morgan founded Cedar Institute in 1984."
+    ],
+    "In what year did Elizabeth Morgan resign?",
+    null,
+    null
+  ],
+  [
+    "unresolved-pronoun-conflict",
+    [
+      "Elizabeth Morgan is a person.",
+      "Elizabeth Morgan resigned in 1995.",
+      "Eleanor Morgan hired Elizabeth Morgan in 1999.",
+      "She resigned in 2000."
+    ],
+    "When did Elizabeth Morgan resign?",
+    null,
+    null
+  ],
+  [
+    "distinct-event-overlap",
+    [
+      "Event E1: Elizabeth Morgan visited Cedar Institute in 1983.",
+      "Event E2: Elizabeth Morgan visited Cedar Institute in 1985.",
+      "Correction E3 supersedes E1: Elizabeth Morgan visited Cedar Institute in 1984."
+    ],
+    "What year is recorded for event E2?",
+    "1985",
+    [
+      1
+    ]
+  ],
+  [
+    "nested-scope-identity",
+    [
+      "Mara said “Nora said ‘Elizabeth Morgan is also known as Liz Morgan.’”",
+      "Mara said “Nora said ‘Liz Morgan founded Cedar Institute in 1983.’”"
+    ],
+    "According to Mara, according to Nora, when did Elizabeth Morgan found Cedar Institute?",
+    "1983",
+    [
+      1
+    ]
+  ],
+  [
+    "historical-alias",
+    [
+      "Liz Morgan founded Cedar Institute in 1983.",
+      "Elizabeth Morgan is also known as Liz Morgan."
+    ],
+    "As of sentence 1, when did Elizabeth Morgan found Cedar Institute?",
+    null,
+    null
+  ]
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "id": 0,
+    "family": "coord",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 1,
+    "family": "coord-second",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 2,
+    "family": "shared",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 3,
+    "family": "three",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 4,
+    "family": "subject-relative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 5,
+    "family": "relative-inner",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 6,
+    "family": "contrast",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 7,
+    "family": "join",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 8,
+    "family": "conditional",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 9,
+    "family": "disjunction",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 10,
+    "family": "negation",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 11,
+    "family": "swap",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 12,
+    "family": "quote",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 13,
+    "family": "quote-leak",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 14,
+    "family": "ambiguous-coordination",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 15,
+    "family": "modal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 16,
+    "family": "nested-relative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 17,
+    "family": "unsupported-branch",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 18,
+    "family": "temporal",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 19,
+    "family": "before",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 20,
+    "family": "passive-shared-hazard",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 21,
+    "family": "modal-scope-hazard",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 22,
+    "family": "date-order-conflict",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": 23,
+    "family": "nested-quote",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 24,
+    "family": "semicolons",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": 25,
+    "family": "contrast-negative",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p01",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p02",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p03",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p04",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p05",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p06",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p07",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p08",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p09",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p10",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p11",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p12",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p13",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p14",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p15",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p16",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p17",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p18",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  },
+  {
+    "id": "p19",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": false
+  },
+  {
+    "id": "p20",
+    "family": "fresh-authored-prose",
+    "baseline_answer": null,
+    "baseline_citation": null,
+    "baseline_correct": true
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "seed": 20261207,
+  "backend": "NumPy CPU (AVX2 available)",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "legacy_controls": {
+    "sweep": {
+      "default_forced": {
+        "min_fidelity": 0.9846153846153839,
+        "max_phase_error_deg": 1.943137111511727e-13,
+        "min_global_phase_equivalence_fidelity": 0.9999999999999991,
+        "triggered_lanes": 16384,
+        "total_lanes": 16384
+      },
+      "default_radius": {
+        "min_fidelity": 0.8042339011213907,
+        "max_phase_error_deg": 51.07096088985896,
+        "min_global_phase_equivalence_fidelity": 0.5159264266751853,
+        "triggered_lanes": 9848,
+        "total_lanes": 16384
+      },
+      "default_shared": {
+        "min_fidelity": 0.9846153846153839,
+        "max_phase_error_deg": 1.943137111511727e-13,
+        "min_global_phase_equivalence_fidelity": 0.9999999999999991,
+        "triggered_lanes": 16384,
+        "total_lanes": 16384
+      },
+      "equal_forced": {
+        "min_fidelity": 0.9999999999999996,
+        "max_phase_error_deg": 3.0513313941473417e-13,
+        "min_global_phase_equivalence_fidelity": 0.9999999999999993,
+        "triggered_lanes": 16384,
+        "total_lanes": 16384
+      },
+      "equal_radius": {
+        "min_fidelity": 0.5562324723463757,
+        "max_phase_error_deg": 83.53596292062112,
+        "min_global_phase_equivalence_fidelity": 0.16907901384189997,
+        "triggered_lanes": 9848,
+        "total_lanes": 16384
+      },
+      "equal_shared": {
+        "min_fidelity": 0.9999999999999996,
+        "max_phase_error_deg": 3.0513313941473417e-13,
+        "min_global_phase_equivalence_fidelity": 0.9999999999999993,
+        "triggered_lanes": 16384,
+        "total_lanes": 16384
+      }
+    },
+    "lifetime": {
+      "default": {
+        "first_below_90pct": 3,
+        "first_identical": 34,
+        "first_zero_norm": 46,
+        "natural_counts": [
+          2,
+          0,
+          0
+        ]
+      },
+      "equal": {
+        "first_below_90pct": 22,
+        "first_identical": 22,
+        "first_zero_norm": 23,
+        "natural_counts": [
+          2,
+          0,
+          0
+        ]
+      }
+    },
+    "bell": {
+      "default": [
+        0.9846153846153823,
+        0.9846153846153846,
+        0.9846153846153823,
+        0.9846153846153846
+      ],
+      "equal": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "native_offset_check": {
+    "cases": 120,
+    "max_abs_error": 7.842799573385923e-17
+  },
+  "phase_grid": {
+    "states": 8192,
+    "events_per_state": 2,
+    "max_error_degrees": 1.5902773407317584e-14
+  },
+  "threshold_below_equal_above": [
+    false,
+    true,
+    true
+  ],
+  "forced_lifetime": {
+    "events": 10000,
+    "exponent": -23222,
+    "radius_log10": -6990.62086211414,
+    "relative_radius_error": 2.3945117059782085e-14,
+    "correct_weights": [
+      0.9999999999999996,
+      0.9999999999999996
+    ]
+  },
+  "driven_cycles": {
+    "events": 10000,
+    "idle_checks": 10000,
+    "drive": 5,
+    "ending_radius": 0.12
+  },
+  "circuits": {
+    "circuits": 24,
+    "depth": 96,
+    "gate_checkpoints": 2304,
+    "max_amplitude_error": 1.6800722979961108e-15,
+    "max_probability_half_l1": 1.7520707107365752e-15,
+    "max_norm_error": 5.10702591327572e-15
+  }
+}

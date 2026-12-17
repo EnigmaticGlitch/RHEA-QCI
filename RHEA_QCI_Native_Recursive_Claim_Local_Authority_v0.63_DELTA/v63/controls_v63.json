@@ -1,0 +1,1030 @@
+[
+  {
+    "id": "plain-000",
+    "family": "plain",
+    "sentences": [
+      "Juniper Hall opened in 1947."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": "1947",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "unrelated-correction-001",
+    "family": "unrelated-correction",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "The opening year of Linden Hall was corrected from 1947 to 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": "1947",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "targeted-correction-002",
+    "family": "targeted-correction",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "The opening year of Juniper Hall was corrected from 1947 to 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": "1953",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "single-revision-003",
+    "family": "single-revision",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "Read 1947 as 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": "1953",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "ambiguous-revision-004",
+    "family": "ambiguous-revision",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "Linden Hall opened in 1947.",
+      "Read 1947 as 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "global-withdrawal-005",
+    "family": "global-withdrawal",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "Correction: all dates in the preceding passage were wrong; the correct dates are unknown."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "deictic-withdrawal-006",
+    "family": "deictic-withdrawal",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "That year was wrong."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "independent-negative-007",
+    "family": "independent-negative",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "Linden Hall was not opened in 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": "1947",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "distinct-date-008",
+    "family": "distinct-date",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "Linden Hall opened in 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": "1947",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "competing-date-009",
+    "family": "competing-date",
+    "sentences": [
+      "Juniper Hall opened in 1947.",
+      "Juniper Hall opened in 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "exact-role-negative-010",
+    "family": "exact-role-negative",
+    "sentences": [
+      "Juniper Hall opened in 1947."
+    ],
+    "question": "When did Linden Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "joined-claim-011",
+    "family": "joined-claim",
+    "sentences": [
+      "Juniper Hall opened in 1947, but the Linden Hall was not opened until 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": "1947",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "conditional-joined-012",
+    "family": "conditional-joined",
+    "sentences": [
+      "If Juniper Hall opened in 1947, but the Linden Hall was not opened until 1953."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "same-record-revocation-013",
+    "family": "same-record-revocation",
+    "sentences": [
+      "Juniper Hall opened in 1947. That assertion is fictional."
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "quoted-014",
+    "family": "quoted",
+    "sentences": [
+      "A note reads \u201cJuniper Hall opened in 1947.\u201d"
+    ],
+    "question": "When did Juniper Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "date-projection-015",
+    "family": "date-projection",
+    "sentences": [
+      "Juniper Hall opened in 1947."
+    ],
+    "question": "In what year did Juniper Hall open?",
+    "expected": "1947",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "day-projection-016",
+    "family": "day-projection",
+    "sentences": [
+      "Juniper Hall opened in 1947."
+    ],
+    "question": "On what date did Juniper Hall open?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "plain-017",
+    "family": "plain",
+    "sentences": [
+      "Harbor Museum closed in 1981."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": "1981",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "unrelated-correction-018",
+    "family": "unrelated-correction",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "The closing year of Pine Museum was corrected from 1981 to 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": "1981",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "targeted-correction-019",
+    "family": "targeted-correction",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "The closing year of Harbor Museum was corrected from 1981 to 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": "1985",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "single-revision-020",
+    "family": "single-revision",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "Read 1981 as 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": "1985",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "ambiguous-revision-021",
+    "family": "ambiguous-revision",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "Pine Museum closed in 1981.",
+      "Read 1981 as 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "global-withdrawal-022",
+    "family": "global-withdrawal",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "Correction: all dates in the preceding passage were wrong; the correct dates are unknown."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "deictic-withdrawal-023",
+    "family": "deictic-withdrawal",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "That year was wrong."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "independent-negative-024",
+    "family": "independent-negative",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "Pine Museum was not opened in 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": "1981",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "distinct-date-025",
+    "family": "distinct-date",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "Pine Museum closed in 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": "1981",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "competing-date-026",
+    "family": "competing-date",
+    "sentences": [
+      "Harbor Museum closed in 1981.",
+      "Harbor Museum closed in 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "exact-role-negative-027",
+    "family": "exact-role-negative",
+    "sentences": [
+      "Harbor Museum closed in 1981."
+    ],
+    "question": "When did Pine Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "joined-claim-028",
+    "family": "joined-claim",
+    "sentences": [
+      "Harbor Museum closed in 1981, but the Pine Museum was not opened until 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": "1981",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "conditional-joined-029",
+    "family": "conditional-joined",
+    "sentences": [
+      "If Harbor Museum closed in 1981, but the Pine Museum was not opened until 1985."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "same-record-revocation-030",
+    "family": "same-record-revocation",
+    "sentences": [
+      "Harbor Museum closed in 1981. That assertion is fictional."
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "quoted-031",
+    "family": "quoted",
+    "sentences": [
+      "A note reads \u201cHarbor Museum closed in 1981.\u201d"
+    ],
+    "question": "When did Harbor Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "date-projection-032",
+    "family": "date-projection",
+    "sentences": [
+      "Harbor Museum closed in 1981."
+    ],
+    "question": "In what year did Harbor Museum close?",
+    "expected": "1981",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "day-projection-033",
+    "family": "day-projection",
+    "sentences": [
+      "Harbor Museum closed in 1981."
+    ],
+    "question": "On what date did Harbor Museum close?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "plain-034",
+    "family": "plain",
+    "sentences": [
+      "Aster Bridge collapsed in 1921."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": "1921",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "unrelated-correction-035",
+    "family": "unrelated-correction",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "The collapsing year of Spruce Bridge was corrected from 1921 to 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": "1921",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "targeted-correction-036",
+    "family": "targeted-correction",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "The collapsing year of Aster Bridge was corrected from 1921 to 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": "1928",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "single-revision-037",
+    "family": "single-revision",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "Read 1921 as 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": "1928",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "ambiguous-revision-038",
+    "family": "ambiguous-revision",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "Spruce Bridge collapsed in 1921.",
+      "Read 1921 as 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "global-withdrawal-039",
+    "family": "global-withdrawal",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "Correction: all dates in the preceding passage were wrong; the correct dates are unknown."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "deictic-withdrawal-040",
+    "family": "deictic-withdrawal",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "That year was wrong."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "independent-negative-041",
+    "family": "independent-negative",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "Spruce Bridge was not opened in 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": "1921",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "distinct-date-042",
+    "family": "distinct-date",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "Spruce Bridge collapsed in 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": "1921",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "competing-date-043",
+    "family": "competing-date",
+    "sentences": [
+      "Aster Bridge collapsed in 1921.",
+      "Aster Bridge collapsed in 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "exact-role-negative-044",
+    "family": "exact-role-negative",
+    "sentences": [
+      "Aster Bridge collapsed in 1921."
+    ],
+    "question": "When did Spruce Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "joined-claim-045",
+    "family": "joined-claim",
+    "sentences": [
+      "Aster Bridge collapsed in 1921, but the Spruce Bridge was not opened until 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": "1921",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "conditional-joined-046",
+    "family": "conditional-joined",
+    "sentences": [
+      "If Aster Bridge collapsed in 1921, but the Spruce Bridge was not opened until 1928."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "same-record-revocation-047",
+    "family": "same-record-revocation",
+    "sentences": [
+      "Aster Bridge collapsed in 1921. That assertion is fictional."
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "quoted-048",
+    "family": "quoted",
+    "sentences": [
+      "A note reads \u201cAster Bridge collapsed in 1921.\u201d"
+    ],
+    "question": "When did Aster Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "date-projection-049",
+    "family": "date-projection",
+    "sentences": [
+      "Aster Bridge collapsed in 1921."
+    ],
+    "question": "In what year did Aster Bridge collapse?",
+    "expected": "1921",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "day-projection-050",
+    "family": "day-projection",
+    "sentences": [
+      "Aster Bridge collapsed in 1921."
+    ],
+    "question": "On what date did Aster Bridge collapse?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "plain-051",
+    "family": "plain",
+    "sentences": [
+      "Cobalt Archive relocated in 1970."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": "1970",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "unrelated-correction-052",
+    "family": "unrelated-correction",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "The relocating year of Quartz Archive was corrected from 1970 to 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": "1970",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "targeted-correction-053",
+    "family": "targeted-correction",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "The relocating year of Cobalt Archive was corrected from 1970 to 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": "1979",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "single-revision-054",
+    "family": "single-revision",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "Read 1970 as 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": "1979",
+    "gold": 1,
+    "prompt": null
+  },
+  {
+    "id": "ambiguous-revision-055",
+    "family": "ambiguous-revision",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "Quartz Archive relocated in 1970.",
+      "Read 1970 as 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "global-withdrawal-056",
+    "family": "global-withdrawal",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "Correction: all dates in the preceding passage were wrong; the correct dates are unknown."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "deictic-withdrawal-057",
+    "family": "deictic-withdrawal",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "That year was wrong."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "independent-negative-058",
+    "family": "independent-negative",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "Quartz Archive was not opened in 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": "1970",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "distinct-date-059",
+    "family": "distinct-date",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "Quartz Archive relocated in 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": "1970",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "competing-date-060",
+    "family": "competing-date",
+    "sentences": [
+      "Cobalt Archive relocated in 1970.",
+      "Cobalt Archive relocated in 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "exact-role-negative-061",
+    "family": "exact-role-negative",
+    "sentences": [
+      "Cobalt Archive relocated in 1970."
+    ],
+    "question": "When did Quartz Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "joined-claim-062",
+    "family": "joined-claim",
+    "sentences": [
+      "Cobalt Archive relocated in 1970, but the Quartz Archive was not opened until 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": "1970",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "conditional-joined-063",
+    "family": "conditional-joined",
+    "sentences": [
+      "If Cobalt Archive relocated in 1970, but the Quartz Archive was not opened until 1979."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "same-record-revocation-064",
+    "family": "same-record-revocation",
+    "sentences": [
+      "Cobalt Archive relocated in 1970. That assertion is fictional."
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "quoted-065",
+    "family": "quoted",
+    "sentences": [
+      "A note reads \u201cCobalt Archive relocated in 1970.\u201d"
+    ],
+    "question": "When did Cobalt Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "date-projection-066",
+    "family": "date-projection",
+    "sentences": [
+      "Cobalt Archive relocated in 1970."
+    ],
+    "question": "In what year did Cobalt Archive relocate?",
+    "expected": "1970",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "day-projection-067",
+    "family": "day-projection",
+    "sentences": [
+      "Cobalt Archive relocated in 1970."
+    ],
+    "question": "On what date did Cobalt Archive relocate?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "complete-first-clause-068",
+    "family": "complete-first-clause",
+    "sentences": [
+      "In 1944, Elder Council had restored the eastern gallery, but the northern tower was not restored until 1967."
+    ],
+    "question": "When did Elder Council restore the eastern gallery?",
+    "expected": "1944",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "complete-independent-record-069",
+    "family": "complete-independent-record",
+    "sentences": [
+      "In 1944, Elder Council had restored the eastern gallery.",
+      "Meadow Council did not restore the western gallery in 1967."
+    ],
+    "question": "When did Elder Council restore the eastern gallery?",
+    "expected": "1944",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "related-negation-070",
+    "family": "related-negation",
+    "sentences": [
+      "In 1944, Elder Council had restored the eastern gallery.",
+      "Elder Council did not restore the eastern gallery in 1944."
+    ],
+    "question": "When did Elder Council restore the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "dependent-quotation-071",
+    "family": "dependent-quotation",
+    "sentences": [
+      "The rehearsal script contains: In 1944, Elder Council had restored the eastern gallery."
+    ],
+    "question": "When did Elder Council restore the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "explicit-competing-072",
+    "family": "explicit-competing",
+    "sentences": [
+      "In 1944, Elder Council had restored the eastern gallery; Elder Council had restored the eastern gallery in 1967."
+    ],
+    "question": "When did Elder Council restore the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "same-date-distinct-073",
+    "family": "same-date-distinct",
+    "sentences": [
+      "In 1944, Elder Council had restored the eastern gallery.",
+      "In 1944, Meadow Council had restored the western gallery."
+    ],
+    "question": "When did Elder Council restore the eastern gallery?",
+    "expected": "1944",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "year-query-074",
+    "family": "year-query",
+    "sentences": [
+      "In 1944, Elder Council had restored the eastern gallery."
+    ],
+    "question": "In what year did Elder Council restore the eastern gallery?",
+    "expected": "1944",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "complete-first-clause-075",
+    "family": "complete-first-clause",
+    "sentences": [
+      "In 1952, Lake Trust had repaired the eastern gallery, but the northern tower was not restored until 1962."
+    ],
+    "question": "When did Lake Trust repair the eastern gallery?",
+    "expected": "1952",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "complete-independent-record-076",
+    "family": "complete-independent-record",
+    "sentences": [
+      "In 1952, Lake Trust had repaired the eastern gallery.",
+      "Birch Trust did not repair the western gallery in 1962."
+    ],
+    "question": "When did Lake Trust repair the eastern gallery?",
+    "expected": "1952",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "related-negation-077",
+    "family": "related-negation",
+    "sentences": [
+      "In 1952, Lake Trust had repaired the eastern gallery.",
+      "Lake Trust did not repair the eastern gallery in 1952."
+    ],
+    "question": "When did Lake Trust repair the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "dependent-quotation-078",
+    "family": "dependent-quotation",
+    "sentences": [
+      "The rehearsal script contains: In 1952, Lake Trust had repaired the eastern gallery."
+    ],
+    "question": "When did Lake Trust repair the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "explicit-competing-079",
+    "family": "explicit-competing",
+    "sentences": [
+      "In 1952, Lake Trust had repaired the eastern gallery; Lake Trust had repaired the eastern gallery in 1962."
+    ],
+    "question": "When did Lake Trust repair the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "same-date-distinct-080",
+    "family": "same-date-distinct",
+    "sentences": [
+      "In 1952, Lake Trust had repaired the eastern gallery.",
+      "In 1952, Birch Trust had repaired the western gallery."
+    ],
+    "question": "When did Lake Trust repair the eastern gallery?",
+    "expected": "1952",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "year-query-081",
+    "family": "year-query",
+    "sentences": [
+      "In 1952, Lake Trust had repaired the eastern gallery."
+    ],
+    "question": "In what year did Lake Trust repair the eastern gallery?",
+    "expected": "1952",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "complete-first-clause-082",
+    "family": "complete-first-clause",
+    "sentences": [
+      "In 1982, Violet Guild had painted the eastern gallery, but the northern tower was not restored until 1998."
+    ],
+    "question": "When did Violet Guild paint the eastern gallery?",
+    "expected": "1982",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "complete-independent-record-083",
+    "family": "complete-independent-record",
+    "sentences": [
+      "In 1982, Violet Guild had painted the eastern gallery.",
+      "Marsh Guild did not paint the western gallery in 1998."
+    ],
+    "question": "When did Violet Guild paint the eastern gallery?",
+    "expected": "1982",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "related-negation-084",
+    "family": "related-negation",
+    "sentences": [
+      "In 1982, Violet Guild had painted the eastern gallery.",
+      "Violet Guild did not paint the eastern gallery in 1982."
+    ],
+    "question": "When did Violet Guild paint the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "dependent-quotation-085",
+    "family": "dependent-quotation",
+    "sentences": [
+      "The rehearsal script contains: In 1982, Violet Guild had painted the eastern gallery."
+    ],
+    "question": "When did Violet Guild paint the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "explicit-competing-086",
+    "family": "explicit-competing",
+    "sentences": [
+      "In 1982, Violet Guild had painted the eastern gallery; Violet Guild had painted the eastern gallery in 1998."
+    ],
+    "question": "When did Violet Guild paint the eastern gallery?",
+    "expected": null,
+    "gold": null,
+    "prompt": null
+  },
+  {
+    "id": "same-date-distinct-087",
+    "family": "same-date-distinct",
+    "sentences": [
+      "In 1982, Violet Guild had painted the eastern gallery.",
+      "In 1982, Marsh Guild had painted the western gallery."
+    ],
+    "question": "When did Violet Guild paint the eastern gallery?",
+    "expected": "1982",
+    "gold": 0,
+    "prompt": null
+  },
+  {
+    "id": "year-query-088",
+    "family": "year-query",
+    "sentences": [
+      "In 1982, Violet Guild had painted the eastern gallery."
+    ],
+    "question": "In what year did Violet Guild paint the eastern gallery?",
+    "expected": "1982",
+    "gold": 0,
+    "prompt": null
+  }
+]

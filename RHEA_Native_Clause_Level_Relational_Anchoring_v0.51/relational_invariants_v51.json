@@ -1,0 +1,20 @@
+{
+  "controls": true,
+  "old_correct_retained": true,
+  "old_unsupported": true,
+  "exact": true,
+  "reversible": true,
+  "tamper": true,
+  "diverse": true,
+  "no_quarantined_rules": true,
+  "transferred": true,
+  "inherited_visibility": true,
+  "no_runtime_errors": true,
+  "join_learned": true,
+  "join_anchors": true,
+  "join_reconstruction": true,
+  "join_revocation": true,
+  "join_historical": true,
+  "duplicate": true,
+  "apposition_revocation": true
+}

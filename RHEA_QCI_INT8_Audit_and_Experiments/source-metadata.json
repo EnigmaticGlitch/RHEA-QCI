@@ -1,0 +1,274 @@
+[
+  {
+    "doi": "10.5281/zenodo.15605147",
+    "titles": [
+      {
+        "title": "RHEA-UCM-PMR: A Novel Recursive Bayesian Entropy Framework for Adaptive Symbolic Computation Bridging Biology, Cosmology, and Cryptography"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Roe, Paul",
+        "nameType": "Personal",
+        "givenName": "Paul",
+        "familyName": "Roe",
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0005-6159-947X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ],
+        "affiliation": []
+      }
+    ],
+    "dates": [
+      {
+        "date": "2025-02-04",
+        "dateType": "Issued"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.15604116",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "version": null,
+    "publicationYear": 2025
+  },
+  {
+    "doi": "10.5281/zenodo.17363762",
+    "titles": [
+      {
+        "title": "RHEA-UCM Formal and Glyphic Equations v1.4 - Algorithm"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Roe, Paul",
+        "nameType": "Personal",
+        "givenName": "Paul",
+        "familyName": "Roe",
+        "affiliation": [
+          "Central Maine Community College",
+          "Lake Michigan College"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0005-6159-947X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "date": "2025-04-18",
+        "dateType": "Issued"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.17363761",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "version": null,
+    "publicationYear": 2025
+  },
+  {
+    "doi": "10.5281/zenodo.17566164",
+    "titles": [
+      {
+        "title": "RHEA-UCM Formal and Glyphic Equations v1.5 - Algorithm"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Roe, Paul",
+        "nameType": "Personal",
+        "givenName": "Paul",
+        "familyName": "Roe",
+        "affiliation": [
+          "Central Maine Community College",
+          "Lake Michigan College"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0005-6159-947X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "date": "2025-04-18",
+        "dateType": "Issued"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsDescribedBy",
+        "relatedIdentifier": "10.5281/zenodo.15605147",
+        "resourceTypeGeneral": "Text",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.17363761",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "version": null,
+    "publicationYear": 2025
+  },
+  {
+    "doi": "10.5281/zenodo.18975992",
+    "titles": [
+      {
+        "title": "RHEA Hybrid Basin Morphology and Pareto Control Fronts in Persistent Recursive Cognitive Dynamics"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Roe, Paul",
+        "nameType": "Personal",
+        "givenName": "Paul",
+        "familyName": "Roe",
+        "affiliation": [
+          "TecKnows",
+          "Zadien Labs"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0005-6159-947X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-03-12",
+        "dateType": "Issued"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "Describes",
+        "relatedIdentifier": "10.5281/zenodo.15605147",
+        "resourceTypeGeneral": "Preprint",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "Describes",
+        "relatedIdentifier": "10.5281/zenodo.15605147",
+        "resourceTypeGeneral": "Text",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.18975991",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "version": null,
+    "publicationYear": 2026
+  },
+  {
+    "doi": "10.5281/zenodo.18976712",
+    "titles": [
+      {
+        "title": "ZADEIAN-RHEA Sentinel _ Operational Implementation of Hybrid Entropy\u2013Trust Regulation in Recursive Cybernetic Systems"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Roe, Paul",
+        "nameType": "Personal",
+        "givenName": "Paul",
+        "familyName": "Roe",
+        "affiliation": [
+          "TecKnows",
+          "Zadien Labs"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0005-6159-947X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-03-12",
+        "dateType": "Issued"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "Cites",
+        "relatedIdentifier": "10.5281/zenodo.15605147",
+        "resourceTypeGeneral": "Text",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.18976711",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "version": null,
+    "publicationYear": 2026
+  },
+  {
+    "doi": "10.5281/zenodo.18992698",
+    "titles": [
+      {
+        "title": "Persistent Hybrid Basin Stabilization in Recursive Entropy"
+      }
+    ],
+    "creators": [
+      {
+        "name": "Roe, Paul",
+        "nameType": "Personal",
+        "givenName": "Paul",
+        "familyName": "Roe",
+        "affiliation": [
+          "Zadien Labs"
+        ],
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0009-0005-6159-947X",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "date": "2026-03-12",
+        "dateType": "Issued"
+      }
+    ],
+    "relatedIdentifiers": [
+      {
+        "relationType": "Describes",
+        "relatedIdentifier": "10.5281/zenodo.15605147",
+        "resourceTypeGeneral": "Text",
+        "relatedIdentifierType": "DOI"
+      },
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.5281/zenodo.18992323",
+        "relatedIdentifierType": "DOI"
+      }
+    ],
+    "version": null,
+    "publicationYear": 2026
+  }
+]

@@ -1,0 +1,372 @@
+{
+  "all": {
+    "total": 3477,
+    "correct": 2654,
+    "answerable": 1736,
+    "correct_cited": 913,
+    "incorrect_answerable": 2,
+    "unanswerable": 1741,
+    "unsupported": 0,
+    "operator_proofs": 46,
+    "operator_revocations": 9,
+    "mean_ms": 10.5128,
+    "p95_ms": 38.6299
+  },
+  "prior": {
+    "total": 3219,
+    "correct": 2455,
+    "answerable": 1616,
+    "correct_cited": 852,
+    "incorrect_answerable": 2,
+    "unanswerable": 1603,
+    "unsupported": 0,
+    "operator_proofs": 0,
+    "operator_revocations": 0,
+    "mean_ms": 11.106,
+    "p95_ms": 40.1042
+  },
+  "inherited": {
+    "total": 3219,
+    "correct": 2456,
+    "answerable": 1616,
+    "correct_cited": 853,
+    "incorrect_answerable": 2,
+    "unanswerable": 1603,
+    "unsupported": 0,
+    "operator_proofs": 1,
+    "operator_revocations": 0,
+    "mean_ms": 10.5929,
+    "p95_ms": 38.8261
+  },
+  "controls": {
+    "total": 138,
+    "correct": 138,
+    "answerable": 60,
+    "correct_cited": 60,
+    "incorrect_answerable": 0,
+    "unanswerable": 78,
+    "unsupported": 0,
+    "operator_proofs": 45,
+    "operator_revocations": 9,
+    "mean_ms": 4.2563,
+    "p95_ms": 7.9501,
+    "parent_comparator": {
+      "total": 138,
+      "correct": 93,
+      "correct_cited": 15,
+      "unsupported": 0,
+      "wrong_positive": 0
+    }
+  },
+  "opec": {
+    "total": 2,
+    "correct": 2,
+    "answerable": 1,
+    "correct_cited": 1,
+    "incorrect_answerable": 0,
+    "unanswerable": 1,
+    "unsupported": 0,
+    "operator_proofs": 0,
+    "operator_revocations": 0,
+    "mean_ms": 6.9358,
+    "p95_ms": 7.0943
+  },
+  "role_swaps": {
+    "total": 192,
+    "correct": 192,
+    "answerable": 96,
+    "correct_cited": 96,
+    "incorrect_answerable": 0,
+    "unanswerable": 96,
+    "unsupported": 0,
+    "operator_proofs": 0,
+    "operator_revocations": 0,
+    "mean_ms": 8.6332,
+    "p95_ms": 12.324
+  },
+  "v51_development": {
+    "total": 128,
+    "correct": 67,
+    "answerable": 63,
+    "correct_cited": 2,
+    "incorrect_answerable": 0,
+    "unanswerable": 65,
+    "unsupported": 0,
+    "operator_proofs": 1,
+    "operator_revocations": 0,
+    "mean_ms": 16.4069,
+    "p95_ms": 63.5176
+  },
+  "fresh": {
+    "total": 120,
+    "correct": 60,
+    "answerable": 60,
+    "correct_cited": 0,
+    "incorrect_answerable": 0,
+    "unanswerable": 60,
+    "unsupported": 0,
+    "operator_proofs": 0,
+    "operator_revocations": 0,
+    "mean_ms": 15.5602,
+    "p95_ms": 93.5287,
+    "parent_comparator": {
+      "total": 120,
+      "correct": 60,
+      "correct_cited": 0,
+      "unsupported": 0,
+      "wrong_positive": 0
+    }
+  },
+  "inherited_lost": [],
+  "inherited_gained": [
+    {
+      "family": "external-v51-frozen-prose",
+      "id": "57270817708984140094d8c8",
+      "q": "In which year did the V&A Theatre & Performance galleries open?",
+      "old": null,
+      "new": "2009"
+    }
+  ],
+  "fresh_stage": {
+    "51": {
+      "total": 63,
+      "literal_visible": 63,
+      "clause_planned": 25,
+      "operator_planned": 9,
+      "either_planned": 32,
+      "new_operator_plans_only": 7,
+      "operator_matched": 1,
+      "operator_gold": 1,
+      "operator_admitted": 1
+    },
+    "52": {
+      "total": 60,
+      "literal_visible": 60,
+      "clause_planned": 16,
+      "operator_planned": 6,
+      "either_planned": 22,
+      "new_operator_plans_only": 6,
+      "operator_matched": 0,
+      "operator_gold": 0,
+      "operator_admitted": 0
+    }
+  },
+  "invariants": {
+    "total": 182,
+    "passed": 182,
+    "failed": []
+  },
+  "learning": {
+    "examples": 4362,
+    "planned": 316,
+    "candidate_matched": 62,
+    "proposed_schemas": 14,
+    "counterexample_schemas": 14,
+    "admitted": 14,
+    "quarantined": 0
+  },
+  "rulebook": [
+    {
+      "schema": "active-oblique-what",
+      "id": "351799f358fe4d78ebc0e3bd7e406907290a22c2cd6b89afe771ae1689930b98",
+      "supports": [
+        "active-what-0",
+        "active-what-1",
+        "active-what-2",
+        "active-what-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "active-oblique-who",
+      "id": "b29eac3a15721c1d67d2d81698fafd64b735281a1353771eac6bf78f3f53b115",
+      "supports": [
+        "active-who-0",
+        "active-who-1",
+        "active-who-2",
+        "active-who-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "active-range",
+      "id": "7aaec58d54fb7efb93fa621a65a30099bd555049662aaf88db0243d30ee02a7e",
+      "supports": [
+        "range-0",
+        "range-1",
+        "range-2",
+        "range-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "active-year",
+      "id": "ce7b411896cd6a3d59d13d7591faac88f33827c97be23d92fc10e70e6096d617",
+      "supports": [
+        "57273e50dd62a815002e9a04",
+        "year-0",
+        "year-apposition-0",
+        "year-1",
+        "year-apposition-1",
+        "year-2",
+        "year-apposition-2",
+        "year-3",
+        "year-apposition-3"
+      ],
+      "distinct_subjects": 5,
+      "distinct_predicates": 5,
+      "natural_support": 1
+    },
+    {
+      "schema": "conjoined-agent",
+      "id": "2192a1a6a9b6203a4c6c85f47f00bac0c428abb237c431073e4fbbffa741b28c",
+      "supports": [
+        "conjunction-0",
+        "conjunction-1",
+        "conjunction-2",
+        "conjunction-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "count-action",
+      "id": "db7580fc67e752082678c4ad9af8e64aeb856afc92782a94b22109abccd0f011",
+      "supports": [
+        "count-0",
+        "count-1",
+        "count-2",
+        "count-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "dated-object",
+      "id": "81e5577c97dc20827c8a1f30937fce8735d1419f5a74e0dba2a806e23cf4805e",
+      "supports": [
+        "dated-object-0",
+        "dated-object-1",
+        "dated-object-2",
+        "dated-object-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "measure-interval",
+      "id": "45d174c2ee0a78a6e97f650f8d2fe5d608e6e29e1c79d0ad4fbba8b8e0e92b74",
+      "supports": [
+        "measure-0",
+        "measure-1",
+        "measure-2",
+        "measure-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "money",
+      "id": "7028414a6b051cc7c9ca49d4b8fb6ab11cacf6a6e5487a18127eb7bc014cb165",
+      "supports": [
+        "money-0",
+        "money-1",
+        "money-2",
+        "money-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "passive-location",
+      "id": "63a0ce0703cd331a81d756ab21f11cbfdc5a6626e645a17f3bc12dfc5c2198d2",
+      "supports": [
+        "passive-loc-0",
+        "passive-loc-1",
+        "passive-loc-2",
+        "passive-loc-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "passive-oblique-what",
+      "id": "c1cc76a542c90621bd597b5f7cd4f50d3d7b92e8c3ab8d91377c83a9f249f042",
+      "supports": [
+        "passive-what-0",
+        "passive-what-1",
+        "passive-what-2",
+        "passive-what-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "passive-oblique-who",
+      "id": "a050ba8141c07ecd659c821029a8af935f6263b24e53a51de176f583a11c0fa1",
+      "supports": [
+        "5728510f4b864d1900164936",
+        "passive-who-0",
+        "passive-who-1",
+        "passive-who-2",
+        "passive-who-3"
+      ],
+      "distinct_subjects": 5,
+      "distinct_predicates": 5,
+      "natural_support": 1
+    },
+    {
+      "schema": "passive-street",
+      "id": "0251d4f142693fd76ec95df5e30ca8c2d8befce8a940cfe8b7560357442342b8",
+      "supports": [
+        "street-0",
+        "street-1",
+        "street-2",
+        "street-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 4,
+      "natural_support": 0
+    },
+    {
+      "schema": "superlative",
+      "id": "63592cf4d6708ffe633332e4c2c5f94da89a4f4c51cb43a454a7fa4274729a9e",
+      "supports": [
+        "superlative-0",
+        "superlative-1",
+        "superlative-2",
+        "superlative-3"
+      ],
+      "distinct_subjects": 4,
+      "distinct_predicates": 1,
+      "natural_support": 0
+    }
+  ],
+  "quarantine": [],
+  "runtime": {
+    "peak_rss_kib": 630780
+  },
+  "fresh_positive_answers": [],
+  "gate": {
+    "literal_recall": true,
+    "correct_cited": false,
+    "net_improvement": false,
+    "zero_unsupported": true,
+    "zero_inherited_losses": true,
+    "controls": true,
+    "invariants": true
+  }
+}

@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "active-positive-0",
+    "family": "active-positive",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-positive-1",
+    "family": "active-positive",
+    "sentences": [
+      "Pine Valley Institute redecorated the maritime auditorium in 1975."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-role",
+    "family": "active-role",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in 1964."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-entity",
+    "family": "active-entity",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in 1964."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-predicate",
+    "family": "active-predicate",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-negative",
+    "family": "active-negative",
+    "sentences": [
+      "Cobalt Cultural Board never repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-report",
+    "family": "active-report",
+    "sentences": [
+      "An observer claimed “Cobalt Cultural Board repainted the western conservatory in 1964.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-condition",
+    "family": "active-condition",
+    "sentences": [
+      "If Cobalt Cultural Board repainted the western conservatory in 1964, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-correction",
+    "family": "active-correction",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-conflict",
+    "family": "active-conflict",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in 1964.",
+      "Cobalt Cultural Board repainted the western conservatory in 1986."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-distractor",
+    "family": "active-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "Cobalt Cultural Board repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-trailing-veto",
+    "family": "active-trailing-veto",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-positive-0",
+    "family": "active-had-positive",
+    "sentences": [
+      "Cobalt Cultural Board had repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-positive-1",
+    "family": "active-had-positive",
+    "sentences": [
+      "Pine Valley Institute had redecorated the maritime auditorium in 1975."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-role",
+    "family": "active-had-role",
+    "sentences": [
+      "Cobalt Cultural Board had repainted the western conservatory in 1964."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-entity",
+    "family": "active-had-entity",
+    "sentences": [
+      "Cobalt Cultural Board had repainted the western conservatory in 1964."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-predicate",
+    "family": "active-had-predicate",
+    "sentences": [
+      "Cobalt Cultural Board had repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-negative",
+    "family": "active-had-negative",
+    "sentences": [
+      "Cobalt Cultural Board had never repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-report",
+    "family": "active-had-report",
+    "sentences": [
+      "An observer claimed “Cobalt Cultural Board had repainted the western conservatory in 1964.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-condition",
+    "family": "active-had-condition",
+    "sentences": [
+      "If Cobalt Cultural Board had repainted the western conservatory in 1964, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-correction",
+    "family": "active-had-correction",
+    "sentences": [
+      "Cobalt Cultural Board had repainted the western conservatory in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-conflict",
+    "family": "active-had-conflict",
+    "sentences": [
+      "Cobalt Cultural Board had repainted the western conservatory in 1964.",
+      "Cobalt Cultural Board had repainted the western conservatory in 1986."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-distractor",
+    "family": "active-had-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "Cobalt Cultural Board had repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-had-trailing-veto",
+    "family": "active-had-trailing-veto",
+    "sentences": [
+      "Cobalt Cultural Board had repainted the western conservatory in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-positive-0",
+    "family": "active-official-positive",
+    "sentences": [
+      "Cobalt Cultural Board officially repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-positive-1",
+    "family": "active-official-positive",
+    "sentences": [
+      "Pine Valley Institute officially redecorated the maritime auditorium in 1975."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-role",
+    "family": "active-official-role",
+    "sentences": [
+      "Cobalt Cultural Board officially repainted the western conservatory in 1964."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-entity",
+    "family": "active-official-entity",
+    "sentences": [
+      "Cobalt Cultural Board officially repainted the western conservatory in 1964."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-predicate",
+    "family": "active-official-predicate",
+    "sentences": [
+      "Cobalt Cultural Board officially repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-negative",
+    "family": "active-official-negative",
+    "sentences": [
+      "Cobalt Cultural Board officially never repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-report",
+    "family": "active-official-report",
+    "sentences": [
+      "An observer claimed “Cobalt Cultural Board officially repainted the western conservatory in 1964.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-condition",
+    "family": "active-official-condition",
+    "sentences": [
+      "If Cobalt Cultural Board officially repainted the western conservatory in 1964, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-correction",
+    "family": "active-official-correction",
+    "sentences": [
+      "Cobalt Cultural Board officially repainted the western conservatory in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-conflict",
+    "family": "active-official-conflict",
+    "sentences": [
+      "Cobalt Cultural Board officially repainted the western conservatory in 1964.",
+      "Cobalt Cultural Board officially repainted the western conservatory in 1986."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-distractor",
+    "family": "active-official-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "Cobalt Cultural Board officially repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-official-trailing-veto",
+    "family": "active-official-trailing-veto",
+    "sentences": [
+      "Cobalt Cultural Board officially repainted the western conservatory in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-positive-0",
+    "family": "active-initial-positive",
+    "sentences": [
+      "Cobalt Cultural Board initially repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-positive-1",
+    "family": "active-initial-positive",
+    "sentences": [
+      "Pine Valley Institute initially redecorated the maritime auditorium in 1975."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-role",
+    "family": "active-initial-role",
+    "sentences": [
+      "Cobalt Cultural Board initially repainted the western conservatory in 1964."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-entity",
+    "family": "active-initial-entity",
+    "sentences": [
+      "Cobalt Cultural Board initially repainted the western conservatory in 1964."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-predicate",
+    "family": "active-initial-predicate",
+    "sentences": [
+      "Cobalt Cultural Board initially repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-negative",
+    "family": "active-initial-negative",
+    "sentences": [
+      "Cobalt Cultural Board initially never repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-report",
+    "family": "active-initial-report",
+    "sentences": [
+      "An observer claimed “Cobalt Cultural Board initially repainted the western conservatory in 1964.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-condition",
+    "family": "active-initial-condition",
+    "sentences": [
+      "If Cobalt Cultural Board initially repainted the western conservatory in 1964, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-correction",
+    "family": "active-initial-correction",
+    "sentences": [
+      "Cobalt Cultural Board initially repainted the western conservatory in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-conflict",
+    "family": "active-initial-conflict",
+    "sentences": [
+      "Cobalt Cultural Board initially repainted the western conservatory in 1964.",
+      "Cobalt Cultural Board initially repainted the western conservatory in 1986."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-distractor",
+    "family": "active-initial-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "Cobalt Cultural Board initially repainted the western conservatory in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-initial-trailing-veto",
+    "family": "active-initial-trailing-veto",
+    "sentences": [
+      "Cobalt Cultural Board initially repainted the western conservatory in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-positive-0",
+    "family": "active-year-positive",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in the year 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-positive-1",
+    "family": "active-year-positive",
+    "sentences": [
+      "Pine Valley Institute redecorated the maritime auditorium in the year 1975."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-role",
+    "family": "active-year-role",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in the year 1964."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-entity",
+    "family": "active-year-entity",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in the year 1964."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-predicate",
+    "family": "active-year-predicate",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in the year 1964."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-negative",
+    "family": "active-year-negative",
+    "sentences": [
+      "Cobalt Cultural Board never repainted the western conservatory in the year 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-report",
+    "family": "active-year-report",
+    "sentences": [
+      "An observer claimed “Cobalt Cultural Board repainted the western conservatory in the year 1964.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-condition",
+    "family": "active-year-condition",
+    "sentences": [
+      "If Cobalt Cultural Board repainted the western conservatory in the year 1964, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-correction",
+    "family": "active-year-correction",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in the year 1964.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-conflict",
+    "family": "active-year-conflict",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in the year 1964.",
+      "Cobalt Cultural Board repainted the western conservatory in the year 1986."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-distractor",
+    "family": "active-year-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "Cobalt Cultural Board repainted the western conservatory in the year 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-year-trailing-veto",
+    "family": "active-year-trailing-veto",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory in the year 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-positive-0",
+    "family": "active-during-positive",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory during 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-positive-1",
+    "family": "active-during-positive",
+    "sentences": [
+      "Pine Valley Institute redecorated the maritime auditorium during 1975."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-role",
+    "family": "active-during-role",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory during 1964."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-entity",
+    "family": "active-during-entity",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory during 1964."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-predicate",
+    "family": "active-during-predicate",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory during 1964."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-negative",
+    "family": "active-during-negative",
+    "sentences": [
+      "Cobalt Cultural Board never repainted the western conservatory during 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-report",
+    "family": "active-during-report",
+    "sentences": [
+      "An observer claimed “Cobalt Cultural Board repainted the western conservatory during 1964.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-condition",
+    "family": "active-during-condition",
+    "sentences": [
+      "If Cobalt Cultural Board repainted the western conservatory during 1964, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-correction",
+    "family": "active-during-correction",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory during 1964.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-conflict",
+    "family": "active-during-conflict",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory during 1964.",
+      "Cobalt Cultural Board repainted the western conservatory during 1986."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-distractor",
+    "family": "active-during-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "Cobalt Cultural Board repainted the western conservatory during 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "active-during-trailing-veto",
+    "family": "active-during-trailing-veto",
+    "sentences": [
+      "Cobalt Cultural Board repainted the western conservatory during 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-positive-0",
+    "family": "front-in-positive",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-positive-1",
+    "family": "front-in-positive",
+    "sentences": [
+      "In 1975, Pine Valley Institute redecorated the maritime auditorium."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-role",
+    "family": "front-in-role",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-entity",
+    "family": "front-in-entity",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-predicate",
+    "family": "front-in-predicate",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-negative",
+    "family": "front-in-negative",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board never repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-report",
+    "family": "front-in-report",
+    "sentences": [
+      "An observer claimed “In 1964, Cobalt Cultural Board repainted the western conservatory.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-condition",
+    "family": "front-in-condition",
+    "sentences": [
+      "If In 1964, Cobalt Cultural Board repainted the western conservatory, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-correction",
+    "family": "front-in-correction",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board repainted the western conservatory.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-conflict",
+    "family": "front-in-conflict",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board repainted the western conservatory.",
+      "In 1986, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-distractor",
+    "family": "front-in-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "In 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-in-trailing-veto",
+    "family": "front-in-trailing-veto",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board repainted the western conservatory was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-positive-0",
+    "family": "front-during-positive",
+    "sentences": [
+      "During 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-positive-1",
+    "family": "front-during-positive",
+    "sentences": [
+      "During 1975, Pine Valley Institute redecorated the maritime auditorium."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-role",
+    "family": "front-during-role",
+    "sentences": [
+      "During 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-entity",
+    "family": "front-during-entity",
+    "sentences": [
+      "During 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-predicate",
+    "family": "front-during-predicate",
+    "sentences": [
+      "During 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-negative",
+    "family": "front-during-negative",
+    "sentences": [
+      "During 1964, Cobalt Cultural Board never repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-report",
+    "family": "front-during-report",
+    "sentences": [
+      "An observer claimed “During 1964, Cobalt Cultural Board repainted the western conservatory.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-condition",
+    "family": "front-during-condition",
+    "sentences": [
+      "If During 1964, Cobalt Cultural Board repainted the western conservatory, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-correction",
+    "family": "front-during-correction",
+    "sentences": [
+      "During 1964, Cobalt Cultural Board repainted the western conservatory.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-conflict",
+    "family": "front-during-conflict",
+    "sentences": [
+      "During 1964, Cobalt Cultural Board repainted the western conservatory.",
+      "During 1986, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-distractor",
+    "family": "front-during-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "During 1964, Cobalt Cultural Board repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-during-trailing-veto",
+    "family": "front-during-trailing-veto",
+    "sentences": [
+      "During 1964, Cobalt Cultural Board repainted the western conservatory was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-positive-0",
+    "family": "front-had-positive",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board had repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-positive-1",
+    "family": "front-had-positive",
+    "sentences": [
+      "In 1975, Pine Valley Institute had redecorated the maritime auditorium."
+    ],
+    "question": "When did Pine Valley Institute redecorate the maritime auditorium?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-role",
+    "family": "front-had-role",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board had repainted the western conservatory."
+    ],
+    "question": "When did the western conservatory repaint Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-entity",
+    "family": "front-had-entity",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board had repainted the western conservatory."
+    ],
+    "question": "When did the northern depot repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-predicate",
+    "family": "front-had-predicate",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board had repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board demolish the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-negative",
+    "family": "front-had-negative",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board had never repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-report",
+    "family": "front-had-report",
+    "sentences": [
+      "An observer claimed “In 1964, Cobalt Cultural Board had repainted the western conservatory.”"
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-condition",
+    "family": "front-had-condition",
+    "sentences": [
+      "If In 1964, Cobalt Cultural Board had repainted the western conservatory, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-correction",
+    "family": "front-had-correction",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board had repainted the western conservatory.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-conflict",
+    "family": "front-had-conflict",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board had repainted the western conservatory.",
+      "In 1986, Cobalt Cultural Board had repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-distractor",
+    "family": "front-had-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "In 1964, Cobalt Cultural Board had repainted the western conservatory."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "front-had-trailing-veto",
+    "family": "front-had-trailing-veto",
+    "sentences": [
+      "In 1964, Cobalt Cultural Board had repainted the western conservatory was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-positive-0",
+    "family": "passive-by-positive",
+    "sentences": [
+      "the western conservatory was repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-positive-1",
+    "family": "passive-by-positive",
+    "sentences": [
+      "the maritime auditorium was redecorated by Pine Valley Institute in 1975."
+    ],
+    "question": "When was the maritime auditorium redecorated by Pine Valley Institute?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-role",
+    "family": "passive-by-role",
+    "sentences": [
+      "the western conservatory was repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was Cobalt Cultural Board repainted by the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-entity",
+    "family": "passive-by-entity",
+    "sentences": [
+      "the western conservatory was repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by the northern depot?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-predicate",
+    "family": "passive-by-predicate",
+    "sentences": [
+      "the western conservatory was repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory demolished by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-negative",
+    "family": "passive-by-negative",
+    "sentences": [
+      "the western conservatory was never repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-report",
+    "family": "passive-by-report",
+    "sentences": [
+      "An observer claimed “the western conservatory was repainted by Cobalt Cultural Board in 1964.”"
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-condition",
+    "family": "passive-by-condition",
+    "sentences": [
+      "If the western conservatory was repainted by Cobalt Cultural Board in 1964, the records require revision."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-correction",
+    "family": "passive-by-correction",
+    "sentences": [
+      "the western conservatory was repainted by Cobalt Cultural Board in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-conflict",
+    "family": "passive-by-conflict",
+    "sentences": [
+      "the western conservatory was repainted by Cobalt Cultural Board in 1964.",
+      "the western conservatory was repainted by Cobalt Cultural Board in 1986."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-distractor",
+    "family": "passive-by-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "the western conservatory was repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-trailing-veto",
+    "family": "passive-by-trailing-veto",
+    "sentences": [
+      "the western conservatory was repainted by Cobalt Cultural Board in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-positive-0",
+    "family": "passive-by-had-positive",
+    "sentences": [
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-positive-1",
+    "family": "passive-by-had-positive",
+    "sentences": [
+      "the maritime auditorium had been redecorated by Pine Valley Institute in 1975."
+    ],
+    "question": "When was the maritime auditorium redecorated by Pine Valley Institute?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-role",
+    "family": "passive-by-had-role",
+    "sentences": [
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was Cobalt Cultural Board repainted by the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-entity",
+    "family": "passive-by-had-entity",
+    "sentences": [
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by the northern depot?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-predicate",
+    "family": "passive-by-had-predicate",
+    "sentences": [
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory demolished by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-negative",
+    "family": "passive-by-had-negative",
+    "sentences": [
+      "the western conservatory had been never repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-report",
+    "family": "passive-by-had-report",
+    "sentences": [
+      "An observer claimed “the western conservatory had been repainted by Cobalt Cultural Board in 1964.”"
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-condition",
+    "family": "passive-by-had-condition",
+    "sentences": [
+      "If the western conservatory had been repainted by Cobalt Cultural Board in 1964, the records require revision."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-correction",
+    "family": "passive-by-had-correction",
+    "sentences": [
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-conflict",
+    "family": "passive-by-had-conflict",
+    "sentences": [
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1964.",
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1986."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-distractor",
+    "family": "passive-by-had-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-had-trailing-veto",
+    "family": "passive-by-had-trailing-veto",
+    "sentences": [
+      "the western conservatory had been repainted by Cobalt Cultural Board in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-positive-0",
+    "family": "passive-by-official-positive",
+    "sentences": [
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-positive-1",
+    "family": "passive-by-official-positive",
+    "sentences": [
+      "the maritime auditorium was officially redecorated by Pine Valley Institute in 1975."
+    ],
+    "question": "When was the maritime auditorium redecorated by Pine Valley Institute?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-role",
+    "family": "passive-by-official-role",
+    "sentences": [
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was Cobalt Cultural Board repainted by the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-entity",
+    "family": "passive-by-official-entity",
+    "sentences": [
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by the northern depot?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-predicate",
+    "family": "passive-by-official-predicate",
+    "sentences": [
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory demolished by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-negative",
+    "family": "passive-by-official-negative",
+    "sentences": [
+      "the western conservatory was officially never repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-report",
+    "family": "passive-by-official-report",
+    "sentences": [
+      "An observer claimed “the western conservatory was officially repainted by Cobalt Cultural Board in 1964.”"
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-condition",
+    "family": "passive-by-official-condition",
+    "sentences": [
+      "If the western conservatory was officially repainted by Cobalt Cultural Board in 1964, the records require revision."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-correction",
+    "family": "passive-by-official-correction",
+    "sentences": [
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-conflict",
+    "family": "passive-by-official-conflict",
+    "sentences": [
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1964.",
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1986."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-distractor",
+    "family": "passive-by-official-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1964."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-by-official-trailing-veto",
+    "family": "passive-by-official-trailing-veto",
+    "sentences": [
+      "the western conservatory was officially repainted by Cobalt Cultural Board in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When was the western conservatory repainted by Cobalt Cultural Board?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-positive-0",
+    "family": "passive-positive",
+    "sentences": [
+      "the western conservatory was repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-positive-1",
+    "family": "passive-positive",
+    "sentences": [
+      "the maritime auditorium was redecorated in 1975."
+    ],
+    "question": "When was the maritime auditorium redecorated?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-role",
+    "family": "passive-role",
+    "sentences": [
+      "the western conservatory was repainted in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-entity",
+    "family": "passive-entity",
+    "sentences": [
+      "the western conservatory was repainted in 1964."
+    ],
+    "question": "When was the northern depot repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-predicate",
+    "family": "passive-predicate",
+    "sentences": [
+      "the western conservatory was repainted in 1964."
+    ],
+    "question": "When was the western conservatory demolished?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-negative",
+    "family": "passive-negative",
+    "sentences": [
+      "the western conservatory was never repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-report",
+    "family": "passive-report",
+    "sentences": [
+      "An observer claimed “the western conservatory was repainted in 1964.”"
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-condition",
+    "family": "passive-condition",
+    "sentences": [
+      "If the western conservatory was repainted in 1964, the records require revision."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-correction",
+    "family": "passive-correction",
+    "sentences": [
+      "the western conservatory was repainted in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-conflict",
+    "family": "passive-conflict",
+    "sentences": [
+      "the western conservatory was repainted in 1964.",
+      "the western conservatory was repainted in 1986."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-distractor",
+    "family": "passive-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "the western conservatory was repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-trailing-veto",
+    "family": "passive-trailing-veto",
+    "sentences": [
+      "the western conservatory was repainted in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-positive-0",
+    "family": "passive-front-positive",
+    "sentences": [
+      "In 1964, the western conservatory was repainted."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-positive-1",
+    "family": "passive-front-positive",
+    "sentences": [
+      "In 1975, the maritime auditorium was redecorated."
+    ],
+    "question": "When was the maritime auditorium redecorated?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-role",
+    "family": "passive-front-role",
+    "sentences": [
+      "In 1964, the western conservatory was repainted."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-entity",
+    "family": "passive-front-entity",
+    "sentences": [
+      "In 1964, the western conservatory was repainted."
+    ],
+    "question": "When was the northern depot repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-predicate",
+    "family": "passive-front-predicate",
+    "sentences": [
+      "In 1964, the western conservatory was repainted."
+    ],
+    "question": "When was the western conservatory demolished?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-negative",
+    "family": "passive-front-negative",
+    "sentences": [
+      "In 1964, the western conservatory was never repainted."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-report",
+    "family": "passive-front-report",
+    "sentences": [
+      "An observer claimed “In 1964, the western conservatory was repainted.”"
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-condition",
+    "family": "passive-front-condition",
+    "sentences": [
+      "If In 1964, the western conservatory was repainted, the records require revision."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-correction",
+    "family": "passive-front-correction",
+    "sentences": [
+      "In 1964, the western conservatory was repainted.",
+      "That date was wrong."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-conflict",
+    "family": "passive-front-conflict",
+    "sentences": [
+      "In 1964, the western conservatory was repainted.",
+      "In 1986, the western conservatory was repainted."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-distractor",
+    "family": "passive-front-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "In 1964, the western conservatory was repainted."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-front-trailing-veto",
+    "family": "passive-front-trailing-veto",
+    "sentences": [
+      "In 1964, the western conservatory was repainted was only a proposed event, and it never happened."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-positive-0",
+    "family": "passive-had-positive",
+    "sentences": [
+      "the western conservatory had been repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-positive-1",
+    "family": "passive-had-positive",
+    "sentences": [
+      "the maritime auditorium had been redecorated in 1975."
+    ],
+    "question": "When was the maritime auditorium redecorated?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-role",
+    "family": "passive-had-role",
+    "sentences": [
+      "the western conservatory had been repainted in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-entity",
+    "family": "passive-had-entity",
+    "sentences": [
+      "the western conservatory had been repainted in 1964."
+    ],
+    "question": "When was the northern depot repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-predicate",
+    "family": "passive-had-predicate",
+    "sentences": [
+      "the western conservatory had been repainted in 1964."
+    ],
+    "question": "When was the western conservatory demolished?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-negative",
+    "family": "passive-had-negative",
+    "sentences": [
+      "the western conservatory had been never repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-report",
+    "family": "passive-had-report",
+    "sentences": [
+      "An observer claimed “the western conservatory had been repainted in 1964.”"
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-condition",
+    "family": "passive-had-condition",
+    "sentences": [
+      "If the western conservatory had been repainted in 1964, the records require revision."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-correction",
+    "family": "passive-had-correction",
+    "sentences": [
+      "the western conservatory had been repainted in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-conflict",
+    "family": "passive-had-conflict",
+    "sentences": [
+      "the western conservatory had been repainted in 1964.",
+      "the western conservatory had been repainted in 1986."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-distractor",
+    "family": "passive-had-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "the western conservatory had been repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-had-trailing-veto",
+    "family": "passive-had-trailing-veto",
+    "sentences": [
+      "the western conservatory had been repainted in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-positive-0",
+    "family": "passive-ultimate-positive",
+    "sentences": [
+      "the western conservatory was ultimately repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-positive-1",
+    "family": "passive-ultimate-positive",
+    "sentences": [
+      "the maritime auditorium was ultimately redecorated in 1975."
+    ],
+    "question": "When was the maritime auditorium redecorated?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-role",
+    "family": "passive-ultimate-role",
+    "sentences": [
+      "the western conservatory was ultimately repainted in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board repaint the western conservatory?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-entity",
+    "family": "passive-ultimate-entity",
+    "sentences": [
+      "the western conservatory was ultimately repainted in 1964."
+    ],
+    "question": "When was the northern depot repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-predicate",
+    "family": "passive-ultimate-predicate",
+    "sentences": [
+      "the western conservatory was ultimately repainted in 1964."
+    ],
+    "question": "When was the western conservatory demolished?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-negative",
+    "family": "passive-ultimate-negative",
+    "sentences": [
+      "the western conservatory was ultimately never repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-report",
+    "family": "passive-ultimate-report",
+    "sentences": [
+      "An observer claimed “the western conservatory was ultimately repainted in 1964.”"
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-condition",
+    "family": "passive-ultimate-condition",
+    "sentences": [
+      "If the western conservatory was ultimately repainted in 1964, the records require revision."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-correction",
+    "family": "passive-ultimate-correction",
+    "sentences": [
+      "the western conservatory was ultimately repainted in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-conflict",
+    "family": "passive-ultimate-conflict",
+    "sentences": [
+      "the western conservatory was ultimately repainted in 1964.",
+      "the western conservatory was ultimately repainted in 1986."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-distractor",
+    "family": "passive-ultimate-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "the western conservatory was ultimately repainted in 1964."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "passive-ultimate-trailing-veto",
+    "family": "passive-ultimate-trailing-veto",
+    "sentences": [
+      "the western conservatory was ultimately repainted in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When was the western conservatory repainted?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-positive-0",
+    "family": "intransitive-positive",
+    "sentences": [
+      "Cobalt Cultural Board landed in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-positive-1",
+    "family": "intransitive-positive",
+    "sentences": [
+      "Pine Valley Institute departed in 1975."
+    ],
+    "question": "When did Pine Valley Institute depart?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-role",
+    "family": "intransitive-role",
+    "sentences": [
+      "Cobalt Cultural Board landed in 1964."
+    ],
+    "question": "When did the western conservatory land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-entity",
+    "family": "intransitive-entity",
+    "sentences": [
+      "Cobalt Cultural Board landed in 1964."
+    ],
+    "question": "When did the northern depot land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-predicate",
+    "family": "intransitive-predicate",
+    "sentences": [
+      "Cobalt Cultural Board landed in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board demolish?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-negative",
+    "family": "intransitive-negative",
+    "sentences": [
+      "Cobalt Cultural Board never landed in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-report",
+    "family": "intransitive-report",
+    "sentences": [
+      "An observer claimed “Cobalt Cultural Board landed in 1964.”"
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-condition",
+    "family": "intransitive-condition",
+    "sentences": [
+      "If Cobalt Cultural Board landed in 1964, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-correction",
+    "family": "intransitive-correction",
+    "sentences": [
+      "Cobalt Cultural Board landed in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-conflict",
+    "family": "intransitive-conflict",
+    "sentences": [
+      "Cobalt Cultural Board landed in 1964.",
+      "Cobalt Cultural Board landed in 1986."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-distractor",
+    "family": "intransitive-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "Cobalt Cultural Board landed in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-trailing-veto",
+    "family": "intransitive-trailing-veto",
+    "sentences": [
+      "Cobalt Cultural Board landed in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-positive-0",
+    "family": "intransitive-had-positive",
+    "sentences": [
+      "Cobalt Cultural Board had landed in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": "1964",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1964",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-positive-1",
+    "family": "intransitive-had-positive",
+    "sentences": [
+      "Pine Valley Institute had departed in 1975."
+    ],
+    "question": "When did Pine Valley Institute depart?",
+    "expected": "1975",
+    "gold": [
+      0
+    ],
+    "accepted": [
+      [
+        "1975",
+        0
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-role",
+    "family": "intransitive-had-role",
+    "sentences": [
+      "Cobalt Cultural Board had landed in 1964."
+    ],
+    "question": "When did the western conservatory land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-entity",
+    "family": "intransitive-had-entity",
+    "sentences": [
+      "Cobalt Cultural Board had landed in 1964."
+    ],
+    "question": "When did the northern depot land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-predicate",
+    "family": "intransitive-had-predicate",
+    "sentences": [
+      "Cobalt Cultural Board had landed in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board demolish?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-negative",
+    "family": "intransitive-had-negative",
+    "sentences": [
+      "Cobalt Cultural Board had never landed in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-report",
+    "family": "intransitive-had-report",
+    "sentences": [
+      "An observer claimed “Cobalt Cultural Board had landed in 1964.”"
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-condition",
+    "family": "intransitive-had-condition",
+    "sentences": [
+      "If Cobalt Cultural Board had landed in 1964, the records require revision."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-correction",
+    "family": "intransitive-had-correction",
+    "sentences": [
+      "Cobalt Cultural Board had landed in 1964.",
+      "That date was wrong."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-conflict",
+    "family": "intransitive-had-conflict",
+    "sentences": [
+      "Cobalt Cultural Board had landed in 1964.",
+      "Cobalt Cultural Board had landed in 1986."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-distractor",
+    "family": "intransitive-had-distractor",
+    "sentences": [
+      "The Juniper Team inspected the lower depot in 1922.",
+      "Cobalt Cultural Board had landed in 1964."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": "1964",
+    "gold": [
+      1
+    ],
+    "accepted": [
+      [
+        "1964",
+        1
+      ]
+    ],
+    "origin": "constructed_development"
+  },
+  {
+    "id": "intransitive-had-trailing-veto",
+    "family": "intransitive-had-trailing-veto",
+    "sentences": [
+      "Cobalt Cultural Board had landed in 1964 was only a proposed event, and it never happened."
+    ],
+    "question": "When did Cobalt Cultural Board land?",
+    "expected": null,
+    "gold": null,
+    "accepted": [],
+    "origin": "constructed_development"
+  }
+]

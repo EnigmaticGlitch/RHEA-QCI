@@ -1,0 +1,127 @@
+{
+  "answerable": {
+    "total": 60,
+    "retained": 53,
+    "unlimited": 53,
+    "rank_one": 4,
+    "top_32": 34,
+    "any_tested_route": 40,
+    "routes": {
+      "cloze": 37,
+      "compiler": 13,
+      "investigation": 1,
+      "transformation": 0,
+      "discovery": 6,
+      "abstraction": 17,
+      "dependency": 0,
+      "induced_rule_bindings": 0
+    },
+    "raw_cloze": 1,
+    "raw_compiler": 0,
+    "queries_with_nonempty_pmr": 1,
+    "injection_admitted": 60
+  },
+  "missed": {
+    "total": 59,
+    "retained": 52,
+    "unlimited": 52,
+    "rank_one": 4,
+    "top_32": 33,
+    "any_tested_route": 39,
+    "routes": {
+      "cloze": 36,
+      "compiler": 13,
+      "investigation": 1,
+      "transformation": 0,
+      "discovery": 6,
+      "abstraction": 17,
+      "dependency": 0,
+      "induced_rule_bindings": 0
+    },
+    "raw_cloze": 0,
+    "raw_compiler": 0,
+    "queries_with_nonempty_pmr": 0,
+    "injection_admitted": 59
+  },
+  "retained_but_missed": {
+    "total": 52,
+    "retained": 52,
+    "unlimited": 52,
+    "rank_one": 4,
+    "top_32": 33,
+    "any_tested_route": 34,
+    "routes": {
+      "cloze": 31,
+      "compiler": 11,
+      "investigation": 1,
+      "transformation": 0,
+      "discovery": 6,
+      "abstraction": 14,
+      "dependency": 0,
+      "induced_rule_bindings": 0
+    },
+    "raw_cloze": 0,
+    "raw_compiler": 0,
+    "queries_with_nonempty_pmr": 0,
+    "injection_admitted": 52
+  },
+  "missing_candidate": {
+    "total": 7,
+    "retained": 0,
+    "unlimited": 0,
+    "rank_one": 0,
+    "top_32": 0,
+    "any_tested_route": 5,
+    "routes": {
+      "cloze": 5,
+      "compiler": 2,
+      "investigation": 0,
+      "transformation": 0,
+      "discovery": 0,
+      "abstraction": 3,
+      "dependency": 0,
+      "induced_rule_bindings": 0
+    },
+    "raw_cloze": 0,
+    "raw_compiler": 0,
+    "queries_with_nonempty_pmr": 0,
+    "injection_admitted": 7
+  },
+  "unanswerable": {
+    "total": 60,
+    "retained": 0,
+    "unlimited": 0,
+    "rank_one": 0,
+    "top_32": 0,
+    "any_tested_route": 37,
+    "routes": {
+      "cloze": 34,
+      "compiler": 5,
+      "investigation": 0,
+      "transformation": 0,
+      "discovery": 5,
+      "abstraction": 9,
+      "dependency": 0,
+      "induced_rule_bindings": 0
+    },
+    "raw_cloze": 0,
+    "raw_compiler": 0,
+    "queries_with_nonempty_pmr": 0,
+    "injection_admitted": 60
+  },
+  "production_correct": 61,
+  "uncapped_correct": 61,
+  "all_decisions_unchanged_at_unlimited": true,
+  "calls": 132,
+  "candidate_probe": {
+    "original": 53,
+    "quote_access": 59,
+    "currency_access": 54,
+    "both": 60
+  },
+  "review": {
+    "review": 12,
+    "clear": 31,
+    "qualified": 16
+  }
+}

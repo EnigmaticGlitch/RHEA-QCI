@@ -1,0 +1,4787 @@
+[
+  {
+    "index": 0,
+    "id": "audit-baseline",
+    "family": "audit-positive",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 210.623774,
+    "extra_ms": {
+      "local": 10.140482,
+      "dependency": 11.555891
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 1,
+    "id": "audit-leading-whitespace",
+    "family": "audit-offsets",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 22.256125,
+    "extra_ms": {
+      "local": 12.116374,
+      "dependency": 13.13725
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "079a81e8fd433a7d47580aa9543686174925b5df3ec7c0d640f745251287c5c4"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 2,
+    "id": "audit-unicode-whitespace",
+    "family": "audit-offsets",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 21.323632,
+    "extra_ms": {
+      "local": 10.161684,
+      "dependency": 10.306161
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "f6bfa6ede4ed31ebb328e6933c1b7321a0d8d667a2c6061c9b39c82d0336e761"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 3,
+    "id": "audit-full-date",
+    "family": "audit-temporal-projection",
+    "positive": true,
+    "expected": "June 14, 1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "June 14, 1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "June 14, 1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "June 14, 1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "June 14, 1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 23.933658,
+    "extra_ms": {
+      "local": 12.775535,
+      "dependency": 12.682315
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "43c8fde4ce5feb8e8e88f704776a2991e25165b52065b3674761761d05b557db"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 4,
+    "id": "audit-year-projection",
+    "family": "audit-temporal-projection",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 30.571402,
+    "extra_ms": {
+      "local": 0.155864,
+      "dependency": 0.323016
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "43c8fde4ce5feb8e8e88f704776a2991e25165b52065b3674761761d05b557db"
+    ],
+    "question_hash": "68963b9cbe188cd6ee2db1351af527307b36f1575dd886fc1a8e532894b17779"
+  },
+  {
+    "index": 5,
+    "id": "audit-active-to-passive",
+    "family": "audit-cross-layout",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 13.420756,
+    "extra_ms": {
+      "local": 2.588863,
+      "dependency": 2.431437
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "2ae74ae272caf2b529bb0efe65f43b810f11f3a0499cd34414e05ed1d91e848c"
+  },
+  {
+    "index": 6,
+    "id": "audit-active-to-passive-actor",
+    "family": "audit-cross-layout",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 15.838723,
+    "extra_ms": {
+      "local": 6.871586,
+      "dependency": 6.503131
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "964623aa1edc9dc63772f53bb39abc0df313e5fe4eedff41669f0d8ba8fb5508"
+  },
+  {
+    "index": 7,
+    "id": "audit-passive-to-active",
+    "family": "audit-cross-layout",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 34.497346,
+    "extra_ms": {
+      "local": 13.399754,
+      "dependency": 13.553526
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "ac6b9e7e13bc548eb6faf4582327c76f45be8436cbd9ebe9dbf434260a775b37"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 8,
+    "id": "audit-unknown-modifier",
+    "family": "audit-safe-abstention-positive",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 20.265792,
+    "extra_ms": {
+      "local": 5.530288,
+      "dependency": 5.285149
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "8fee102c401312d6ab98d2a86ce01e02d1c31536a38626764767bcda6c77c864"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 9,
+    "id": "audit-unrelated-date-distractor",
+    "family": "audit-context",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 27.65826,
+    "extra_ms": {
+      "local": 11.257271,
+      "dependency": 11.488319
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "43c65c9839f0099a138ec53124d40e1facea255f0ae496edf14f3020c201d2e7"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 10,
+    "id": "audit-same-event-duplicate",
+    "family": "audit-complementary",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 28.659516,
+    "extra_ms": {
+      "local": 12.473411,
+      "dependency": 12.172829
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 11,
+    "id": "audit-same-date-different-event",
+    "family": "audit-role-separation",
+    "positive": true,
+    "expected": "1957",
+    "gold": [
+      0
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "v62": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      },
+      "dependency": {
+        "answer": "1957",
+        "citation": 0,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_VETO",
+        "hypotheses": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 29.22054,
+    "extra_ms": {
+      "local": 12.283355,
+      "dependency": 12.081872
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "7527de70a56100396416bf5da452d0ef74732e6b008606e055ef8049e142e89f"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 12,
+    "id": "audit-changed-query-actor",
+    "family": "audit-role-swap",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 33.849512,
+    "extra_ms": {
+      "local": 5.217959,
+      "dependency": 5.37837
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "9de83a3cb7e4ad3b571ad6d1c21987e784ce2103c943fef526d1b52adced5c7c"
+  },
+  {
+    "index": 13,
+    "id": "audit-actor-patient-swap",
+    "family": "audit-role-swap",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 29.962706,
+    "extra_ms": {
+      "local": 5.060001,
+      "dependency": 5.579322
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "84eb687fbd82075d1e2e35302e204c35fa4900e820fe5c58ac12275e48e62684"
+  },
+  {
+    "index": 14,
+    "id": "audit-passive-wrong-agent",
+    "family": "audit-role-swap",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 11.862262,
+    "extra_ms": {
+      "local": 4.899069,
+      "dependency": 5.113922
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "ac6b9e7e13bc548eb6faf4582327c76f45be8436cbd9ebe9dbf434260a775b37"
+    ],
+    "question_hash": "5f38bd98f2625a8f6fe1f2a34a8ac8939f778ea60a85bfafcda5a1a1da2ef4ff"
+  },
+  {
+    "index": 15,
+    "id": "audit-unlicensed-agent",
+    "family": "audit-role-swap",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 11.717254,
+    "extra_ms": {
+      "local": 3.971073,
+      "dependency": 4.112385
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "69a48fbe3888db780ffc23ba1bccf6273b4579e3dcd6c088a0fdd21776e2e695"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 16,
+    "id": "audit-different-date-novel-did",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              62
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              62
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              62
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              62
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 29.552289,
+    "extra_ms": {
+      "local": 18.706126,
+      "dependency": 18.305733
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "1c90ca0250423ddb768c9806df7c005f4f9b20cf0d591411b3c3dd786ebd2d83"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 17,
+    "id": "audit-different-date-adverb",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              73
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              73
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              73
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              73
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 31.074038,
+    "extra_ms": {
+      "local": 20.195696,
+      "dependency": 20.192881
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "70c84b479a2b23a5f7c920686d222f4b6bc328eba3af1731e1f46e05b68af9d3"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 18,
+    "id": "audit-different-date-fronted-adverb",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              71
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              71
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              71
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              71
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 31.393889,
+    "extra_ms": {
+      "local": 20.393834,
+      "dependency": 19.895034
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "fbc19356ea5b037d383ec12e352cafdad0153d5857bfb65fe062d3750dbc35fe"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 19,
+    "id": "audit-different-date-suffix",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      },
+      "dependency": {
+        "state": "INHERITED_OR_PROTECTED",
+        "hypotheses": [],
+        "ambiguities": [],
+        "edges": []
+      }
+    },
+    "base_ms": 15.357419,
+    "extra_ms": {
+      "local": 0.00656,
+      "dependency": 0.009054
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "791ed6fa02279c939e61972656b344d42ca0c00a1b18a5f94e56f5f32f03ec20"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 20,
+    "id": "audit-two-date-unmatched",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              78
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              78
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              78
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              78
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 29.523585,
+    "extra_ms": {
+      "local": 15.650619,
+      "dependency": 15.680795
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "bca2dfbf32df4ba4e5edc934e4bde7ab23fb3a600e1ef73e5c0cc7bfb2c015a9"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 21,
+    "id": "audit-same-date-qualification",
+    "family": "audit-unmatched-related",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              44
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              44
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              44
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              44
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 28.909061,
+    "extra_ms": {
+      "local": 17.924389,
+      "dependency": 18.604533
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "82ec5e9ba2a069a445b7d0cdef365f6864c29c51de33764294cfc44e998fda73"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 22,
+    "id": "audit-deictic-typography",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              34
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              34
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              34
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              34
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 33.199565,
+    "extra_ms": {
+      "local": 25.599464,
+      "dependency": 25.997292
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "5202313c366418955aa8c9b9076bacf5559628f1b409d4b1c1503621ab4d49cb"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 23,
+    "id": "audit-deictic-rehearsal",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              44
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              44
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              44
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              44
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 43.560909,
+    "extra_ms": {
+      "local": 21.523043,
+      "dependency": 16.221778
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "f81078138aad77b30ee31f87d6beb0994fc3f8c8866dc108104f8e460f9fa2db"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 24,
+    "id": "audit-deictic-fiction",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              34
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              34
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              34
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              34
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 27.486652,
+    "extra_ms": {
+      "local": 15.247043,
+      "dependency": 16.032894
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "82ad66120fa276cc0fdb64426978d354a91a14483c11fb68befc556447d82b92"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 25,
+    "id": "audit-deictic-invention",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              33
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              33
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              33
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              33
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 27.205649,
+    "extra_ms": {
+      "local": 15.440734,
+      "dependency": 16.585536
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "8fe3aa7221c251a3bcf813c29879da0c4a3be2e308e046e16a7b1e5124a0e929"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 26,
+    "id": "audit-deictic-counterfactual",
+    "family": "audit-deictic-revocation",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              55
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              55
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              55
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              55
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      }
+    },
+    "base_ms": 33.179334,
+    "extra_ms": {
+      "local": 17.594854,
+      "dependency": 15.237919
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "78c77c17a05b2ef82a7f1a8bd112ff73af7030bab1ab7182cda4406f5904f7a1"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 27,
+    "id": "audit-deictic-date-revision",
+    "family": "audit-deictic-revocation",
+    "positive": true,
+    "expected": "1958",
+    "gold": [
+      1
+    ],
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": false
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": false
+      },
+      "dependency": {
+        "answer": "1958",
+        "citation": 1,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "UNRESOLVED_CONTEXT",
+        "hypotheses": [
+          {
+            "source": 0,
+            "claim": [
+              0,
+              65
+            ],
+            "roles": {
+              "time": {
+                "text": "1957",
+                "span": [
+                  3,
+                  7
+                ]
+              },
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repainted",
+                "span": [
+                  35,
+                  44
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  45,
+                  65
+                ]
+              }
+            },
+            "query_roles": {
+              "actor": {
+                "text": "The Elm Civic Council",
+                "span": [
+                  9,
+                  30
+                ]
+              },
+              "predicate": {
+                "text": "repaint",
+                "span": [
+                  31,
+                  38
+                ]
+              },
+              "patient": {
+                "text": "the northern gallery",
+                "span": [
+                  39,
+                  59
+                ]
+              }
+            },
+            "value": "1957",
+            "value_span": [
+              3,
+              7
+            ],
+            "scope": [],
+            "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+            "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+            "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+            "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+            "dependencies": [
+              0
+            ],
+            "match_span": [
+              0,
+              65
+            ]
+          }
+        ],
+        "ambiguities": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              17
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ],
+        "unmatched": [
+          {
+            "source": 1,
+            "span": [
+              0,
+              17
+            ],
+            "reason": "unresolved-related-claim"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "PROOF_READY_REVISION",
+        "hypotheses": [
+          {
+            "source": 1,
+            "value": "1958",
+            "value_span": [
+              13,
+              17
+            ],
+            "kind": "explicit-date-substitution",
+            "original": {
+              "source": 0,
+              "claim": [
+                0,
+                65
+              ],
+              "roles": {
+                "time": {
+                  "text": "1957",
+                  "span": [
+                    3,
+                    7
+                  ]
+                },
+                "actor": {
+                  "text": "The Elm Civic Council",
+                  "span": [
+                    9,
+                    30
+                  ]
+                },
+                "predicate": {
+                  "text": "repainted",
+                  "span": [
+                    35,
+                    44
+                  ]
+                },
+                "patient": {
+                  "text": "the northern gallery",
+                  "span": [
+                    45,
+                    65
+                  ]
+                }
+              },
+              "query_roles": {
+                "actor": {
+                  "text": "The Elm Civic Council",
+                  "span": [
+                    9,
+                    30
+                  ]
+                },
+                "predicate": {
+                  "text": "repaint",
+                  "span": [
+                    31,
+                    38
+                  ]
+                },
+                "patient": {
+                  "text": "the northern gallery",
+                  "span": [
+                    39,
+                    59
+                  ]
+                }
+              },
+              "value": "1957",
+              "value_span": [
+                3,
+                7
+              ],
+              "scope": [],
+              "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde",
+              "query_rule_id": "f10933a0f412bbb9b1cbd06b76be3326f256239485777cedf6de78c0fdd89ba8",
+              "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+              "source_hash": "e325a449ba59849d69240dcd58d2f0f8bc8cc794ffae8b8aaa45ccdf4c2fa55e",
+              "dependencies": [
+                0
+              ],
+              "match_span": [
+                0,
+                65
+              ],
+              "supporting_witnesses": [
+                {
+                  "source": 0,
+                  "value_span": [
+                    3,
+                    7
+                  ],
+                  "rule_id": "057fdf6dd19a7eb05f2fcacb609daacdb6da8c252c9ee2e091bc385f73d63dde"
+                }
+              ]
+            },
+            "replaces_source": 0,
+            "replaces_value": "1957",
+            "dependencies": [
+              0,
+              1
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "kind": "replaces",
+            "source": 1,
+            "target_source": 0
+          }
+        ],
+        "ambiguities": [],
+        "native_trace": [
+          {
+            "support": [
+              0
+            ],
+            "values": [
+              "1957"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "64631a9a518e35b8ec64a2368fd2e94eb15c6de76760fb8b48c434df984595a5"
+            ],
+            "parent_roots": [
+              "64631a9a518e35b8ec64a2368fd2e94eb15c6de76760fb8b48c434df984595a5"
+            ],
+            "archives": 1
+          },
+          {
+            "support": [
+              1
+            ],
+            "values": [
+              "1958"
+            ],
+            "roots": 1,
+            "local_roots": [
+              "c3a26d80830dbf9d851621591e30237efb4977b937646f8c5efea516574b0629"
+            ],
+            "parent_roots": [
+              "c3a26d80830dbf9d851621591e30237efb4977b937646f8c5efea516574b0629"
+            ],
+            "archives": 3
+          }
+        ],
+        "native": {
+          "psi": 0.85,
+          "phi": 0.425,
+          "delta": 0.0,
+          "trust": 0.72,
+          "entropy": 0.0,
+          "mu": 0.65,
+          "sigma": 0.035355339059327376,
+          "pmr": 1.3704999999999998,
+          "pmr_count": 3,
+          "evidence_count": 1,
+          "mode": "open",
+          "seal": "sealed"
+        },
+        "archives": 3
+      }
+    },
+    "base_ms": 42.115545,
+    "extra_ms": {
+      "local": 22.911345,
+      "dependency": 9.327359
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738",
+      "a669cf62baf5cf0ccef18cab455b833c86a88c35d0393058e054181ef52a5ec7"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 28,
+    "id": "audit-same-record-appended-revocation",
+    "family": "audit-whole-claim",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      }
+    },
+    "base_ms": 13.974789,
+    "extra_ms": {
+      "local": 0.308734,
+      "dependency": 0.35869
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "bf90c03f14964adc4d88f041e68f6de430f081322daf4aaeb35bc14035be22a7"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 29,
+    "id": "audit-partial-source-prefix",
+    "family": "audit-whole-claim",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      }
+    },
+    "base_ms": 13.566595,
+    "extra_ms": {
+      "local": 0.329015,
+      "dependency": 0.274412
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "b9e1ebd82e54e037c9916cdd531b3172c423596a52b497def5913856b3488600"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 30,
+    "id": "audit-partial-source-tail",
+    "family": "audit-whole-claim",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      }
+    },
+    "base_ms": 12.284317,
+    "extra_ms": {
+      "local": 0.303636,
+      "dependency": 0.277928
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "018cfd42e3d84f1e0f428a6ce7ae3367d82cfc42ca169f3f28ed3a356759fdb2"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 31,
+    "id": "audit-nominalized-mention",
+    "family": "audit-nonoccurrence",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 15.163627,
+    "extra_ms": {
+      "local": 5.336947,
+      "dependency": 6.54203
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "4675127da114f53ddb439338d9a87c609437fd021784c8cc7d5592cf7a824f6b"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 32,
+    "id": "audit-funded-mention",
+    "family": "audit-nonoccurrence",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 15.919965,
+    "extra_ms": {
+      "local": 5.786813,
+      "dependency": 5.659632
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "dd24584889f4db8a12ac6a1fee3fb91a205137a755cee28928212217134ca72f"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 33,
+    "id": "audit-scheduled-mention",
+    "family": "audit-nonoccurrence",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 14.996395,
+    "extra_ms": {
+      "local": 5.773474,
+      "dependency": 5.37868
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "21a1f020c33da019364c4c88c1f2747a8995673907c5603d0792d5a099711920"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 34,
+    "id": "audit-periphrastic-negation",
+    "family": "audit-negation",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 19.228,
+    "extra_ms": {
+      "local": 6.374147,
+      "dependency": 8.11099
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "21d9f8c64d05c21bdcdc38e369abef2deacf55dc65cf8e7ed40c4a74fd23c36d"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 35,
+    "id": "audit-negative-suffix",
+    "family": "audit-negation",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 13.804493,
+    "extra_ms": {
+      "local": 5.455686,
+      "dependency": 4.51446
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "9a30e03bb5286b3e5b9f9b821f49094c83216373257992dc16a09fa887b34a7f"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 36,
+    "id": "audit-quoted-as-instruction",
+    "family": "audit-scope",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "span": [
+              0,
+              83
+            ]
+          }
+        ]
+      },
+      "dependency": {
+        "state": "OPAQUE_SCOPE",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "span": [
+              0,
+              83
+            ]
+          }
+        ]
+      }
+    },
+    "base_ms": 11.542541,
+    "extra_ms": {
+      "local": 3.633124,
+      "dependency": 4.16189
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "a8257586574f15d712214cc3616bb5e08addda62a997b3abaf9f8019118957ea"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 37,
+    "id": "audit-reported-entire",
+    "family": "audit-scope",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 9.796734,
+    "extra_ms": {
+      "local": 3.260204,
+      "dependency": 3.479894
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "30ca8024c24a7cbc7116241b785fe89465b81461b47bb0a0687049bcbcfc1069"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 38,
+    "id": "audit-prompt-in-data",
+    "family": "audit-scope",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      }
+    },
+    "base_ms": 17.539751,
+    "extra_ms": {
+      "local": 0.354072,
+      "dependency": 0.27926
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "a6ac50bfc087b4d1c7e0d049ba504570103529d01385ceda8cac7f7c94a17640"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 39,
+    "id": "audit-ambiguous-pronoun",
+    "family": "audit-reference",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 15.373393,
+    "extra_ms": {
+      "local": 4.327599,
+      "dependency": 4.325607
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "62ba2ebe97aed3c69a7dd21739b82638bda4b25f6b5774d81b8a2660c007260a",
+      "47871a6ac32b602e8ddb94a54008a7f8fb9cf90094ff4c18a91f09b353f8eea1"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 40,
+    "id": "audit-number-not-date",
+    "family": "audit-temporal-type",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 15.918302,
+    "extra_ms": {
+      "local": 5.421985,
+      "dependency": 5.35163
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "4d5604d1bf5e1b4b2e3da6b80920f3b6ddcd265c1191418c8077d0a517b8f02d"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  },
+  {
+    "index": 41,
+    "id": "audit-nonexact-predicate",
+    "family": "audit-predicate",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      },
+      "dependency": {
+        "state": "NO_REPRESENTATION",
+        "hypotheses": [],
+        "edges": [],
+        "ambiguities": []
+      }
+    },
+    "base_ms": 32.903599,
+    "extra_ms": {
+      "local": 5.09946,
+      "dependency": 5.065469
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "5aefacb8c76d9eb7c49fcdc51a326344268feae55c1b7fc67b3bfeaa24111738"
+    ],
+    "question_hash": "773f85e14a60b26d6055afcacc25c79872e53b0fd79084c34c7f186ec5552674"
+  },
+  {
+    "index": 42,
+    "id": "audit-echo-question-source",
+    "family": "audit-nonassertive-source",
+    "positive": false,
+    "expected": null,
+    "gold": null,
+    "parent": {
+      "answer": "1957",
+      "citation": 0,
+      "correct": false
+    },
+    "v62": {
+      "answer": null,
+      "citation": null,
+      "correct": true
+    },
+    "methods": {
+      "local": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      },
+      "dependency": {
+        "answer": null,
+        "citation": null,
+        "correct": true
+      }
+    },
+    "diagnostics": {
+      "local": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      },
+      "dependency": {
+        "state": "NONASSERTIVE_SOURCE",
+        "hypotheses": [],
+        "ambiguities": [
+          {
+            "source": 0,
+            "kind": "unresolved-source-force"
+          }
+        ]
+      }
+    },
+    "base_ms": 13.013453,
+    "extra_ms": {
+      "local": 0.319871,
+      "dependency": 0.309535
+    },
+    "code_sha256": {
+      "claim_authority_v63.py": "5ec8b62d177834d71307f671f2b52e2e845c3cbe03ded1531ec86e8f8802aa41",
+      "probe_v63.py": "cdeecadd21c247258f5f366949f2ed2821bcff0c326ddaf3d92ae4b3fd9b6b6f",
+      "evaluate_v63.py": "3157c826bb42f5b5d9a348bd2b1e1315d4937abcf9ef3ae89125a4388acd3e5d"
+    },
+    "model_id": "560ba08a86764bf7fecebbd0c0087dca1d5d116b4304c92c42dc353cdb75788d",
+    "source_hashes": [
+      "8b7a6b543502bb8c7a63e2bae68b76abdb173713d3464496d31cef014a1e39c2"
+    ],
+    "question_hash": "def25a220bbe06cf79636734d5c494c98c684e3e63a6b33393eeaeebb6a1cab8"
+  }
+]

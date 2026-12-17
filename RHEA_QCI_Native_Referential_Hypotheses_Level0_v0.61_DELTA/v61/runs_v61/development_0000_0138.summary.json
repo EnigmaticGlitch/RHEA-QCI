@@ -1,0 +1,35 @@
+{
+  "mode": "development",
+  "range": [
+    0,
+    138
+  ],
+  "records": 138,
+  "before_correct": 120,
+  "after_correct": 138,
+  "new_correct": 18,
+  "lost_correct": 0,
+  "newly_wrong": [],
+  "changed": 18,
+  "new_unsupported": [],
+  "median_ms": 8.79583,
+  "mean_ms": 18.1583,
+  "p95_ms": 18.42646,
+  "peak_rss_kib": 1069528,
+  "codehashes": {
+    "referential_hypotheses_v61.py": "97630c4a9c76bcb00650fc35ec5d65fdfed5b98e09382b8db8562a6af34e3ae3",
+    "probe_v61.py": "fb2bf03e16ea7cbf5d0221d64d86014401725757a1128bd544d76fb645083d02",
+    "level_zero_controller_v61.py": "ada8fdae5b8c4e230e4bf9d02fe8df2139c99175e7931291db253b9fb8150642"
+  },
+  "parenthashes": {
+    "v60/referent_proposition_v60.py": "b332f7fc3e1cbee423bacf29cd22bafa160814c022569d9b30a9d95a77c79153",
+    "v59/compositional_span_v59.py": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+    "v58/native_meaning_graph_v58.py": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c"
+  },
+  "ablation": {
+    "parent": 120,
+    "coref_only": 126,
+    "definitions_only": 132,
+    "combined": 138
+  }
+}

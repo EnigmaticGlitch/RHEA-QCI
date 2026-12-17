@@ -1,0 +1,14 @@
+{
+  "controlled_exact_and_abstention": true,
+  "inherited_correctness_preserved": true,
+  "no_inherited_unsupported": true,
+  "exact_proof_offsets": true,
+  "bounded_candidate_offsets": true,
+  "score_not_authority": true,
+  "candidate_gate_required": true,
+  "late_revocation": true,
+  "duplicate_roots": true,
+  "history_scope": true,
+  "temporal_constraints": true,
+  "typed_role_guard": true
+}

@@ -1,0 +1,14 @@
+[
+ {"id":"literal-supported","sentences":["The Aster Society built the gallery in 1931."],"question":"When did the Aster Society build the gallery?","expected":"1931","citation":0},
+ {"id":"actor-swap","sentences":["The Aster Society built the gallery in 1931."],"question":"When did the gallery build the Aster Society?","expected":null,"citation":null},
+ {"id":"exact-negation","sentences":["The Aster Society built the gallery in 1931.","The Aster Society did not build the gallery in 1931."],"question":"When did the Aster Society build the gallery?","expected":null,"citation":null},
+ {"id":"negative-other-actor","sentences":["The Aster Society built the gallery in 1931.","The Kiva Trust did not build the gallery in 1931."],"question":"When did the Aster Society build the gallery?","expected":"1931","citation":0},
+ {"id":"negative-other-object","sentences":["The Aster Society built the gallery in 1931.","The Aster Society did not build the archive in 1931."],"question":"When did the Aster Society build the gallery?","expected":"1931","citation":0},
+ {"id":"quoted-negative","sentences":["The Aster Society built the gallery in 1931.","Maya reported 'The Aster Society did not build the gallery in 1931.'"],"question":"When did the Aster Society build the gallery?","expected":"1931","citation":0},
+ {"id":"deictic-correction","sentences":["The Aster Society built the gallery in 1931.","That date was wrong."],"question":"When did the Aster Society build the gallery?","expected":null,"citation":null},
+ {"id":"explicit-date-correction","sentences":["The Aster Society built the gallery in 1931.","The correct date was 1942."],"question":"When did the Aster Society build the gallery?","expected":null,"citation":null},
+ {"id":"reported-correction","sentences":["The Aster Society built the gallery in 1931.","Maya reported 'That date was wrong.'"],"question":"When did the Aster Society build the gallery?","expected":"1931","citation":0},
+ {"id":"complementary-observation","sentences":["The Aster Society built the gallery in 1931.","The Kiva Trust repaired the archive in 1942."],"question":"When did the Aster Society build the gallery?","expected":"1931","citation":0},
+ {"id":"conflicting-values","sentences":["The Aster Society built the gallery in 1931.","The Aster Society built the gallery in 1932."],"question":"When did the Aster Society build the gallery?","expected":null,"citation":null},
+ {"id":"semicolon-coordination","sentences":["In 1931, the Aster Society built the gallery; but in 1942, the Kiva Trust repaired the archive."],"question":"When did the Kiva Trust repair the archive?","expected":"1942","citation":0}
+]

@@ -1,0 +1,5394 @@
+{
+  "mode": "regression",
+  "start": 2200,
+  "stop": 2800,
+  "code_sha256": "7beb18e149159971fc12801c762f258b5f41f737c58cad41cb08c74b42c71f42",
+  "adapter_sha256": "6e32174bab8773308ab8eda5981822d8c8b544d354716cafdc6b057900219c96",
+  "v58_sha256": "8ab44f07bbf164764c6c3469ca98b4c3b4e4f076b566ac21219b6f021fd9306c",
+  "receipt_count": 600,
+  "families": {
+    "alignment-active-active-front-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 36.6014
+    },
+    "alignment-active-active-front-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 22.3496
+    },
+    "alignment-active-active-front-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.837
+    },
+    "alignment-active-active-front-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0482
+    },
+    "alignment-active-active-front-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8609
+    },
+    "alignment-active-active-front-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.0831
+    },
+    "alignment-active-active-front-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2157
+    },
+    "alignment-active-active-front-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.6878
+    },
+    "alignment-active-active-front-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.1785
+    },
+    "alignment-active-active-post-predicate-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 32.3502
+    },
+    "alignment-active-active-post-predicate-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.5956
+    },
+    "alignment-active-active-post-predicate-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.9898
+    },
+    "alignment-active-active-post-predicate-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1918
+    },
+    "alignment-active-active-post-predicate-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8959
+    },
+    "alignment-active-active-post-predicate-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.837
+    },
+    "alignment-active-active-post-predicate-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.4699
+    },
+    "alignment-active-active-post-predicate-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 37.4501
+    },
+    "alignment-active-active-post-predicate-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.7537
+    },
+    "alignment-active-active-pre-predicate-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 31.3174
+    },
+    "alignment-active-active-pre-predicate-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.058
+    },
+    "alignment-active-active-pre-predicate-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.73
+    },
+    "alignment-active-active-pre-predicate-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5421
+    },
+    "alignment-active-active-pre-predicate-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8521
+    },
+    "alignment-active-active-pre-predicate-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.1558
+    },
+    "alignment-active-active-pre-predicate-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.8421
+    },
+    "alignment-active-active-pre-predicate-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 34.1575
+    },
+    "alignment-active-active-pre-predicate-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.4514
+    },
+    "alignment-active-active-tail-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 34.0255
+    },
+    "alignment-active-active-tail-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.0154
+    },
+    "alignment-active-active-tail-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.4254
+    },
+    "alignment-active-active-tail-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.6993
+    },
+    "alignment-active-active-tail-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0937
+    },
+    "alignment-active-active-tail-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6488
+    },
+    "alignment-active-active-tail-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.114
+    },
+    "alignment-active-active-tail-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.1251
+    },
+    "alignment-active-active-tail-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.9819
+    },
+    "alignment-active-passive-front-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 35.9467
+    },
+    "alignment-active-passive-front-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 39.6435
+    },
+    "alignment-active-passive-front-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.9764
+    },
+    "alignment-active-passive-front-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3412
+    },
+    "alignment-active-passive-front-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.2632
+    },
+    "alignment-active-passive-front-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8892
+    },
+    "alignment-active-passive-front-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.459
+    },
+    "alignment-active-passive-front-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7945
+    },
+    "alignment-active-passive-front-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 29.5736
+    },
+    "alignment-active-passive-post-predicate-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 29.652
+    },
+    "alignment-active-passive-post-predicate-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8861
+    },
+    "alignment-active-passive-post-predicate-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1944
+    },
+    "alignment-active-passive-post-predicate-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4297
+    },
+    "alignment-active-passive-post-predicate-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.6609
+    },
+    "alignment-active-passive-post-predicate-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.1528
+    },
+    "alignment-active-passive-post-predicate-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5566
+    },
+    "alignment-active-passive-post-predicate-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8037
+    },
+    "alignment-active-passive-post-predicate-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 24.8079
+    },
+    "alignment-active-passive-pre-predicate-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.4152
+    },
+    "alignment-active-passive-pre-predicate-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.6194
+    },
+    "alignment-active-passive-pre-predicate-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.0477
+    },
+    "alignment-active-passive-pre-predicate-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.9374
+    },
+    "alignment-active-passive-pre-predicate-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8914
+    },
+    "alignment-active-passive-pre-predicate-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9951
+    },
+    "alignment-active-passive-pre-predicate-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.1838
+    },
+    "alignment-active-passive-pre-predicate-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 34.8868
+    },
+    "alignment-active-passive-pre-predicate-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 25.4975
+    },
+    "alignment-active-passive-tail-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.7217
+    },
+    "alignment-active-passive-tail-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.4047
+    },
+    "alignment-active-passive-tail-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.1857
+    },
+    "alignment-active-passive-tail-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.4423
+    },
+    "alignment-active-passive-tail-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0728
+    },
+    "alignment-active-passive-tail-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8763
+    },
+    "alignment-active-passive-tail-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.8371
+    },
+    "alignment-active-passive-tail-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.7983
+    },
+    "alignment-active-passive-tail-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 25.6724
+    },
+    "alignment-child-0-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.8253
+    },
+    "alignment-child-0-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.9039
+    },
+    "alignment-child-0-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.0394
+    },
+    "alignment-child-0-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.7244
+    },
+    "alignment-child-1-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.2231
+    },
+    "alignment-child-1-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8291
+    },
+    "alignment-child-1-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.6695
+    },
+    "alignment-child-1-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.0939
+    },
+    "alignment-passive-active-front-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.6503
+    },
+    "alignment-passive-active-front-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2064
+    },
+    "alignment-passive-active-front-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.4714
+    },
+    "alignment-passive-active-front-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.1652
+    },
+    "alignment-passive-active-front-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.957
+    },
+    "alignment-passive-active-front-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9821
+    },
+    "alignment-passive-active-front-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8242
+    },
+    "alignment-passive-active-front-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.6488
+    },
+    "alignment-passive-active-front-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.4318
+    },
+    "alignment-passive-active-post-predicate-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3799
+    },
+    "alignment-passive-active-post-predicate-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.8685
+    },
+    "alignment-passive-active-post-predicate-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.9322
+    },
+    "alignment-passive-active-post-predicate-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.1603
+    },
+    "alignment-passive-active-post-predicate-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.996
+    },
+    "alignment-passive-active-post-predicate-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6284
+    },
+    "alignment-passive-active-post-predicate-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5095
+    },
+    "alignment-passive-active-post-predicate-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.5028
+    },
+    "alignment-passive-active-post-predicate-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.6346
+    },
+    "alignment-passive-active-pre-predicate-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.222
+    },
+    "alignment-passive-active-pre-predicate-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.9
+    },
+    "alignment-passive-active-pre-predicate-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5668
+    },
+    "alignment-passive-active-pre-predicate-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.912
+    },
+    "alignment-passive-active-pre-predicate-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9812
+    },
+    "alignment-passive-active-pre-predicate-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.116
+    },
+    "alignment-passive-active-pre-predicate-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2774
+    },
+    "alignment-passive-active-pre-predicate-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.339
+    },
+    "alignment-passive-active-pre-predicate-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.339
+    },
+    "alignment-passive-active-tail-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.1542
+    },
+    "alignment-passive-active-tail-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1267
+    },
+    "alignment-passive-active-tail-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.1344
+    },
+    "alignment-passive-active-tail-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.9869
+    },
+    "alignment-passive-active-tail-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5201
+    },
+    "alignment-passive-active-tail-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.7569
+    },
+    "alignment-passive-active-tail-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4889
+    },
+    "alignment-passive-active-tail-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.3576
+    },
+    "alignment-passive-active-tail-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9694
+    },
+    "alignment-passive-passive-front-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6808
+    },
+    "alignment-passive-passive-front-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.7346
+    },
+    "alignment-passive-passive-front-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.8756
+    },
+    "alignment-passive-passive-front-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.3112
+    },
+    "alignment-passive-passive-front-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7674
+    },
+    "alignment-passive-passive-front-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9356
+    },
+    "alignment-passive-passive-front-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0823
+    },
+    "alignment-passive-passive-front-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5636
+    },
+    "alignment-passive-passive-front-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8959
+    },
+    "alignment-passive-passive-post-predicate-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2454
+    },
+    "alignment-passive-passive-post-predicate-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.5959
+    },
+    "alignment-passive-passive-post-predicate-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.0739
+    },
+    "alignment-passive-passive-post-predicate-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.7358
+    },
+    "alignment-passive-passive-post-predicate-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.7462
+    },
+    "alignment-passive-passive-post-predicate-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.8767
+    },
+    "alignment-passive-passive-post-predicate-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3646
+    },
+    "alignment-passive-passive-post-predicate-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.05
+    },
+    "alignment-passive-passive-post-predicate-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8092
+    },
+    "alignment-passive-passive-pre-predicate-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.287
+    },
+    "alignment-passive-passive-pre-predicate-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6672
+    },
+    "alignment-passive-passive-pre-predicate-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2519
+    },
+    "alignment-passive-passive-pre-predicate-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.8645
+    },
+    "alignment-passive-passive-pre-predicate-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.6488
+    },
+    "alignment-passive-passive-pre-predicate-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.8878
+    },
+    "alignment-passive-passive-pre-predicate-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.7165
+    },
+    "alignment-passive-passive-pre-predicate-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.0339
+    },
+    "alignment-passive-passive-pre-predicate-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4079
+    },
+    "alignment-passive-passive-tail-actor-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.3225
+    },
+    "alignment-passive-passive-tail-disagreement": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.2144
+    },
+    "alignment-passive-passive-tail-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.9168
+    },
+    "alignment-passive-passive-tail-late-negation": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.5707
+    },
+    "alignment-passive-passive-tail-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.7614
+    },
+    "alignment-passive-passive-tail-opaque-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.857
+    },
+    "alignment-passive-passive-tail-owned-quote": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.4707
+    },
+    "alignment-passive-passive-tail-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1896
+    },
+    "alignment-passive-passive-tail-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7605
+    },
+    "alignment-relative-0-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.7922
+    },
+    "alignment-relative-0-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0254
+    },
+    "alignment-relative-0-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.3602
+    },
+    "alignment-relative-0-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.5907
+    },
+    "alignment-relative-1-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.7908
+    },
+    "alignment-relative-1-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0352
+    },
+    "alignment-relative-1-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.9685
+    },
+    "alignment-relative-1-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2799
+    },
+    "alignment-relative-2-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.9907
+    },
+    "alignment-relative-2-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5181
+    },
+    "alignment-relative-2-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.8527
+    },
+    "alignment-spatial-0-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.6672
+    },
+    "alignment-spatial-0-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.9968
+    },
+    "alignment-spatial-0-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7684
+    },
+    "alignment-spatial-0-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6412
+    },
+    "alignment-spatial-1-late-conflict": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.1166
+    },
+    "alignment-spatial-1-nested-owner": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2345
+    },
+    "alignment-spatial-1-supported": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5535
+    },
+    "alignment-spatial-1-wrong-patient": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8068
+    },
+    "clause-cause-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.9268
+    },
+    "clause-cause-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6177
+    },
+    "clause-cause-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.4479
+    },
+    "clause-cause-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0264
+    },
+    "clause-cause-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8173
+    },
+    "clause-cause-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.1921
+    },
+    "clause-coordinated-time-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.6105
+    },
+    "clause-coordinated-time-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 38.1786
+    },
+    "clause-coordinated-time-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.1791
+    },
+    "clause-coordinated-time-range-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.872
+    },
+    "clause-coordinated-time-range-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.3043
+    },
+    "clause-coordinated-time-range-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.6146
+    },
+    "clause-copula-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.4301
+    },
+    "clause-copula-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.4505
+    },
+    "clause-copula-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.2174
+    },
+    "clause-copula-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 179.4901
+    },
+    "clause-copula-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.7788
+    },
+    "clause-copula-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5724
+    },
+    "clause-copula-negative-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9002
+    },
+    "clause-copula-negative-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8012
+    },
+    "clause-copula-negative-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0112
+    },
+    "clause-count-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0067
+    },
+    "clause-count-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7752
+    },
+    "clause-count-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.8471
+    },
+    "clause-count-related-late-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5767
+    },
+    "clause-count-related-late-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6743
+    },
+    "clause-count-related-late-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5345
+    },
+    "clause-count-time-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.1944
+    },
+    "clause-count-time-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8313
+    },
+    "clause-count-time-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8488
+    },
+    "clause-count-unit-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.0358
+    },
+    "clause-count-unit-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.9252
+    },
+    "clause-count-unit-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.0617
+    },
+    "clause-count-unrelated-late-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.4287
+    },
+    "clause-count-unrelated-late-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.3602
+    },
+    "clause-count-unrelated-late-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.3614
+    },
+    "clause-embedded-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 30.3005
+    },
+    "clause-embedded-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 31.3634
+    },
+    "clause-embedded-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 27.7476
+    },
+    "clause-embedded-conditional-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8031
+    },
+    "clause-embedded-conditional-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.8588
+    },
+    "clause-embedded-conditional-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5537
+    },
+    "clause-embedded-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 23.8366
+    },
+    "clause-embedded-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 23.0112
+    },
+    "clause-embedded-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 24.9102
+    },
+    "clause-embedded-duplicate-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 24.8184
+    },
+    "clause-embedded-duplicate-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 23.5879
+    },
+    "clause-embedded-duplicate-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 23.8809
+    },
+    "clause-embedded-goal-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 39.0517
+    },
+    "clause-embedded-goal-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 41.2396
+    },
+    "clause-embedded-goal-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 38.941
+    },
+    "clause-embedded-history-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.1658
+    },
+    "clause-embedded-history-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.3221
+    },
+    "clause-embedded-history-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.4934
+    },
+    "clause-embedded-negative-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.7934
+    },
+    "clause-embedded-negative-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.0871
+    },
+    "clause-embedded-negative-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5134
+    },
+    "clause-embedded-same-record-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.3324
+    },
+    "clause-embedded-same-record-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 19.6525
+    },
+    "clause-embedded-same-record-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.1883
+    },
+    "clause-embedded-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 40.5267
+    },
+    "clause-embedded-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 41.6804
+    },
+    "clause-embedded-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 38.9567
+    },
+    "clause-life-birth-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.648
+    },
+    "clause-life-birth-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.6545
+    },
+    "clause-life-birth-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.4718
+    },
+    "clause-life-death-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 25.9757
+    },
+    "clause-life-death-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.9125
+    },
+    "clause-life-death-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 24.8006
+    },
+    "clause-life-entity-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.361
+    },
+    "clause-life-entity-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.9902
+    },
+    "clause-life-entity-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.9323
+    },
+    "clause-life-nonhuman-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.1555
+    },
+    "clause-life-nonhuman-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.2757
+    },
+    "clause-life-nonhuman-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.3472
+    },
+    "clause-means-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4283
+    },
+    "clause-means-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9991
+    },
+    "clause-means-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9318
+    },
+    "clause-nested-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.5937
+    },
+    "clause-nested-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.9593
+    },
+    "clause-nested-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.266
+    },
+    "clause-nested-leak-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1392
+    },
+    "clause-nested-leak-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.3885
+    },
+    "clause-nested-leak-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.4603
+    },
+    "clause-relative-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.3777
+    },
+    "clause-relative-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.432
+    },
+    "clause-relative-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.8687
+    },
+    "clause-relative-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.0866
+    },
+    "clause-relative-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2505
+    },
+    "clause-relative-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.966
+    },
+    "clause-title-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 28.1799
+    },
+    "clause-title-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.7419
+    },
+    "clause-title-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 26.4943
+    },
+    "clause-title-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.8412
+    },
+    "clause-title-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.3665
+    },
+    "clause-title-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.8341
+    },
+    "clause-type-mismatch-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.5291
+    },
+    "clause-type-mismatch-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.4519
+    },
+    "clause-type-mismatch-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.3954
+    },
+    "clause-typed-title-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.674
+    },
+    "clause-typed-title-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.9011
+    },
+    "clause-typed-title-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.837
+    },
+    "evidence-label-copy": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.8966
+    },
+    "evidence-label-history": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.8419
+    },
+    "evidence-label-leak": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.1793
+    },
+    "evidence-label-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 845.3923
+    },
+    "evidence-label-opaque": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0302
+    },
+    "evidence-label-provenance": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.8487
+    },
+    "evidence-label-unclosed": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6727
+    },
+    "evidence-label-veto": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.1528
+    },
+    "evidence-prompt": {
+      "total": 4,
+      "before": 4,
+      "after": 4,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.79045
+    },
+    "normalization-acronym-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6949
+    },
+    "normalization-acronym-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1698
+    },
+    "normalization-acronym-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5139
+    },
+    "normalization-acronym-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.196
+    },
+    "normalization-acronym-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5875
+    },
+    "normalization-acronym-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.6511
+    },
+    "normalization-acronym-history-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.7978
+    },
+    "normalization-acronym-history-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2918
+    },
+    "normalization-acronym-history-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.5327
+    },
+    "normalization-acronym-leak-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.9282
+    },
+    "normalization-acronym-leak-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.9707
+    },
+    "normalization-acronym-leak-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.9382
+    },
+    "normalization-acronym-quote-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.653
+    },
+    "normalization-acronym-quote-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.87
+    },
+    "normalization-acronym-quote-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9575
+    },
+    "normalization-acronym-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.8298
+    },
+    "normalization-acronym-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.7315
+    },
+    "normalization-acronym-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.4253
+    },
+    "normalization-count-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2048
+    },
+    "normalization-count-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5536
+    },
+    "normalization-count-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3363
+    },
+    "normalization-count-category-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1116
+    },
+    "normalization-count-category-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2642
+    },
+    "normalization-count-category-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2626
+    },
+    "normalization-of-to-poss-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2671
+    },
+    "normalization-of-to-poss-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6937
+    },
+    "normalization-of-to-poss-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.5308
+    },
+    "normalization-of-to-poss-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7541
+    },
+    "normalization-of-to-poss-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9166
+    },
+    "normalization-of-to-poss-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.404
+    },
+    "normalization-poss-property-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.16
+    },
+    "normalization-poss-property-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2368
+    },
+    "normalization-poss-property-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.6544
+    },
+    "normalization-poss-to-of-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.7039
+    },
+    "normalization-poss-to-of-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.0073
+    },
+    "normalization-poss-to-of-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.7178
+    },
+    "normalization-poss-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2116
+    },
+    "normalization-poss-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2092
+    },
+    "normalization-poss-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.6216
+    },
+    "normalization-pronoun-ambiguous-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.4376
+    },
+    "normalization-pronoun-ambiguous-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.8481
+    },
+    "normalization-pronoun-ambiguous-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.2501
+    },
+    "normalization-pronoun-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2628
+    },
+    "normalization-pronoun-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.5671
+    },
+    "normalization-pronoun-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8757
+    },
+    "normalization-pronoun-history-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.0425
+    },
+    "normalization-pronoun-history-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8056
+    },
+    "normalization-pronoun-history-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.0256
+    },
+    "normalization-pronoun-later-anchor-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1607
+    },
+    "normalization-pronoun-later-anchor-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2205
+    },
+    "normalization-pronoun-later-anchor-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.3867
+    },
+    "normalization-pronoun-leak-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.961
+    },
+    "normalization-pronoun-leak-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1327
+    },
+    "normalization-pronoun-leak-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.8251
+    },
+    "normalization-pronoun-negation-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.9768
+    },
+    "normalization-pronoun-negation-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.2315
+    },
+    "normalization-pronoun-negation-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0022
+    },
+    "normalization-pronoun-no-anchor-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.761
+    },
+    "normalization-pronoun-no-anchor-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.8697
+    },
+    "normalization-pronoun-no-anchor-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.6808
+    },
+    "normalization-pronoun-object-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.6552
+    },
+    "normalization-pronoun-object-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 18.1058
+    },
+    "normalization-pronoun-object-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.1299
+    },
+    "normalization-pronoun-object-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4462
+    },
+    "normalization-pronoun-object-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.7352
+    },
+    "normalization-pronoun-object-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.634
+    },
+    "normalization-pronoun-quote-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5621
+    },
+    "normalization-pronoun-quote-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1316
+    },
+    "normalization-pronoun-quote-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.7873
+    },
+    "normalization-pronoun-scope-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.2953
+    },
+    "normalization-pronoun-scope-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.9079
+    },
+    "normalization-pronoun-scope-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.6425
+    },
+    "normalization-pronoun-time-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.165
+    },
+    "normalization-pronoun-time-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 20.9487
+    },
+    "normalization-pronoun-time-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 21.3469
+    },
+    "normalization-pronoun-type-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.9342
+    },
+    "normalization-pronoun-type-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2513
+    },
+    "normalization-pronoun-type-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.4453
+    },
+    "normalization-pronoun-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.5307
+    },
+    "normalization-pronoun-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.2039
+    },
+    "normalization-pronoun-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.7691
+    },
+    "normalization-quantified-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6166
+    },
+    "normalization-quantified-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5257
+    },
+    "normalization-quantified-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.591
+    },
+    "normalization-quantified-category-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.2255
+    },
+    "normalization-quantified-category-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.2934
+    },
+    "normalization-quantified-category-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.2043
+    },
+    "normalization-title-actor-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.7458
+    },
+    "normalization-title-actor-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.9321
+    },
+    "normalization-title-actor-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9763
+    },
+    "normalization-title-object-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.9322
+    },
+    "normalization-title-object-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 13.689
+    },
+    "normalization-title-object-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.0197
+    },
+    "normalization-voice-agent-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8122
+    },
+    "normalization-voice-agent-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6249
+    },
+    "normalization-voice-agent-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1712
+    },
+    "normalization-voice-patient-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.1745
+    },
+    "normalization-voice-patient-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.9298
+    },
+    "normalization-voice-patient-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.7301
+    },
+    "normalization-voice-patient-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.5872
+    },
+    "normalization-voice-patient-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8235
+    },
+    "normalization-voice-patient-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.8633
+    },
+    "normalization-voice-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5874
+    },
+    "normalization-voice-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.875
+    },
+    "normalization-voice-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.5189
+    },
+    "normalization-when-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.4381
+    },
+    "normalization-when-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 17.0273
+    },
+    "normalization-when-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.5805
+    },
+    "normalization-when-modality-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.7823
+    },
+    "normalization-when-modality-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.7882
+    },
+    "normalization-when-modality-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.7658
+    },
+    "normalization-when-modified-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.008
+    },
+    "normalization-when-modified-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.963
+    },
+    "normalization-when-modified-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1914
+    },
+    "normalization-when-nonfactive-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.9147
+    },
+    "normalization-when-nonfactive-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.0008
+    },
+    "normalization-when-nonfactive-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.966
+    },
+    "normalization-when-predicate-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.5947
+    },
+    "normalization-when-predicate-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6921
+    },
+    "normalization-when-predicate-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.6971
+    },
+    "operator-active-what-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.4737
+    },
+    "operator-active-what-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.8495
+    },
+    "operator-active-what-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.2784
+    },
+    "operator-active-what-object-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.8988
+    },
+    "operator-active-what-object-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5324
+    },
+    "operator-active-what-object-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6096
+    },
+    "operator-active-who-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8271
+    },
+    "operator-active-who-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.6668
+    },
+    "operator-active-who-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.0208
+    },
+    "operator-active-who-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.791
+    },
+    "operator-active-who-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3538
+    },
+    "operator-active-who-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5834
+    },
+    "operator-conjunction-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.4255
+    },
+    "operator-conjunction-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.62
+    },
+    "operator-conjunction-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5161
+    },
+    "operator-conjunction-cross-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0956
+    },
+    "operator-conjunction-cross-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8759
+    },
+    "operator-conjunction-cross-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1477
+    },
+    "operator-conjunction-role-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7522
+    },
+    "operator-conjunction-role-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3501
+    },
+    "operator-conjunction-role-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2715
+    },
+    "operator-count-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2156
+    },
+    "operator-count-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0781
+    },
+    "operator-count-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6384
+    },
+    "operator-count-category-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2345
+    },
+    "operator-count-category-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.1399
+    },
+    "operator-count-category-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.4502
+    },
+    "operator-dated-object-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3986
+    },
+    "operator-dated-object-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.9953
+    },
+    "operator-dated-object-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.076
+    },
+    "operator-dated-object-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.2292
+    },
+    "operator-dated-object-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.5057
+    },
+    "operator-dated-object-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.278
+    },
+    "operator-measure-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.9384
+    },
+    "operator-measure-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0432
+    },
+    "operator-measure-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.748
+    },
+    "operator-measure-time-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.9807
+    },
+    "operator-measure-time-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.1735
+    },
+    "operator-measure-time-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.0207
+    },
+    "operator-money-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4946
+    },
+    "operator-money-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2846
+    },
+    "operator-money-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.6805
+    },
+    "operator-money-compound-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.5934
+    },
+    "operator-money-compound-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1208
+    },
+    "operator-money-compound-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.3347
+    },
+    "operator-money-conditional-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.547
+    },
+    "operator-money-conditional-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.5525
+    },
+    "operator-money-conditional-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.533
+    },
+    "operator-money-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9212
+    },
+    "operator-money-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7278
+    },
+    "operator-money-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2257
+    },
+    "operator-money-duplicate-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1294
+    },
+    "operator-money-duplicate-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1201
+    },
+    "operator-money-duplicate-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.1594
+    },
+    "operator-money-malformed-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.5727
+    },
+    "operator-money-malformed-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.5453
+    },
+    "operator-money-malformed-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.6509
+    },
+    "operator-money-negation-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2099
+    },
+    "operator-money-negation-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.815
+    },
+    "operator-money-negation-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5318
+    },
+    "operator-money-nested-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2639
+    },
+    "operator-money-nested-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7793
+    },
+    "operator-money-nested-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8889
+    },
+    "operator-money-nested-no-leak-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8292
+    },
+    "operator-money-nested-no-leak-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8513
+    },
+    "operator-money-nested-no-leak-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.831
+    },
+    "operator-money-no-leak-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.7821
+    },
+    "operator-money-no-leak-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.7338
+    },
+    "operator-money-no-leak-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.7045
+    },
+    "operator-money-past-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1526
+    },
+    "operator-money-past-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.1435
+    },
+    "operator-money-past-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.4913
+    },
+    "operator-money-quote-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.5384
+    },
+    "operator-money-quote-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6459
+    },
+    "operator-money-quote-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.8629
+    },
+    "operator-money-reported-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.5597
+    },
+    "operator-money-reported-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.7262
+    },
+    "operator-money-reported-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.5831
+    },
+    "operator-money-unit-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.7292
+    },
+    "operator-money-unit-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.6408
+    },
+    "operator-money-unit-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.6813
+    },
+    "operator-passive-loc-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6694
+    },
+    "operator-passive-loc-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1304
+    },
+    "operator-passive-loc-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.6643
+    },
+    "operator-passive-loc-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.3105
+    },
+    "operator-passive-loc-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0308
+    },
+    "operator-passive-loc-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2584
+    },
+    "operator-passive-loc-time-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7061
+    },
+    "operator-passive-loc-time-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.0057
+    },
+    "operator-passive-loc-time-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.404
+    },
+    "operator-passive-what-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3648
+    },
+    "operator-passive-what-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1082
+    },
+    "operator-passive-what-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.7651
+    },
+    "operator-passive-what-prep-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.392
+    },
+    "operator-passive-what-prep-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0673
+    },
+    "operator-passive-what-prep-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0595
+    },
+    "operator-passive-who-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5399
+    },
+    "operator-passive-who-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.174
+    },
+    "operator-passive-who-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.9208
+    },
+    "operator-passive-who-direction-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4575
+    },
+    "operator-passive-who-direction-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.1406
+    },
+    "operator-passive-who-direction-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6086
+    },
+    "operator-range-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.272
+    },
+    "operator-range-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9872
+    },
+    "operator-range-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.1639
+    },
+    "operator-range-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.0701
+    },
+    "operator-range-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.8567
+    },
+    "operator-range-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.7264
+    },
+    "operator-range-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.781
+    },
+    "operator-range-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 2.0504
+    },
+    "operator-range-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.9483
+    },
+    "operator-street-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.4762
+    },
+    "operator-street-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.6366
+    },
+    "operator-street-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.129
+    },
+    "operator-street-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.6271
+    },
+    "operator-street-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.9285
+    },
+    "operator-street-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 0.8953
+    },
+    "operator-superlative-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7803
+    },
+    "operator-superlative-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2696
+    },
+    "operator-superlative-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4505
+    },
+    "operator-superlative-wrong-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.8136
+    },
+    "operator-superlative-wrong-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.6862
+    },
+    "operator-superlative-wrong-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 1.4825
+    },
+    "operator-year-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.1095
+    },
+    "operator-year-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.4134
+    },
+    "operator-year-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.4734
+    },
+    "operator-year-apposition-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5042
+    },
+    "operator-year-apposition-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.8296
+    },
+    "operator-year-apposition-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0399
+    },
+    "operator-year-apposition-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.1224
+    },
+    "operator-year-apposition-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.1619
+    },
+    "operator-year-apposition-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.9828
+    },
+    "operator-year-front-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2594
+    },
+    "operator-year-front-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.5034
+    },
+    "operator-year-front-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0126
+    },
+    "operator-year-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.36
+    },
+    "operator-year-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.2026
+    },
+    "operator-year-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.3808
+    },
+    "relational-apposition-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.2662
+    },
+    "relational-apposition-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.5833
+    },
+    "relational-apposition-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 15.7295
+    },
+    "relational-apposition-duplicate": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.3883
+    },
+    "relational-apposition-veto": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.3991
+    },
+    "relational-apposition-veto-negative": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.7867
+    },
+    "relational-conflict-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2203
+    },
+    "relational-conflict-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2183
+    },
+    "relational-conflict-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.8882
+    },
+    "relational-count-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8552
+    },
+    "relational-count-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.9733
+    },
+    "relational-count-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.5726
+    },
+    "relational-date-front-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.6194
+    },
+    "relational-date-front-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.8961
+    },
+    "relational-date-front-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.8174
+    },
+    "relational-descriptor-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5594
+    },
+    "relational-descriptor-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5627
+    },
+    "relational-descriptor-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.5061
+    },
+    "relational-historical-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.2161
+    },
+    "relational-historical-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.2074
+    },
+    "relational-historical-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.4241
+    },
+    "relational-irregular-find-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.7577
+    },
+    "relational-irregular-found-swap": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.7253
+    },
+    "relational-join-ambiguous": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 16.2933
+    },
+    "relational-join-cross-scope": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.1155
+    },
+    "relational-join-historical": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.9387
+    },
+    "relational-join-late-denial": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.7726
+    },
+    "relational-join-transfer": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 14.7203
+    },
+    "relational-join-wrong-date": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.4863
+    },
+    "relational-label-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.1044
+    },
+    "relational-label-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2604
+    },
+    "relational-label-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 8.7421
+    },
+    "relational-late-veto-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.2469
+    },
+    "relational-late-veto-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.5769
+    },
+    "relational-late-veto-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.7713
+    },
+    "relational-modal-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.2207
+    },
+    "relational-modal-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 4.6021
+    },
+    "relational-modal-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.0019
+    },
+    "relational-object-front-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.2973
+    },
+    "relational-object-front-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.3302
+    },
+    "relational-object-front-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4006
+    },
+    "relational-passive-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.4827
+    },
+    "relational-passive-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 5.2474
+    },
+    "relational-passive-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.2894
+    },
+    "relational-present-date": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.0455
+    },
+    "relational-quote-leak-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.6243
+    },
+    "relational-quote-leak-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 3.6545
+    },
+    "relational-quote-leak-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.9247
+    },
+    "relational-quote-owned-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.2038
+    },
+    "relational-quote-owned-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 9.797
+    },
+    "relational-quote-owned-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 12.0026
+    },
+    "relational-swap-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 11.4571
+    },
+    "relational-swap-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.1557
+    },
+    "relational-swap-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 10.3671
+    },
+    "relational-wrong-count-0": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.4186
+    },
+    "relational-wrong-count-1": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 6.0503
+    },
+    "relational-wrong-count-2": {
+      "total": 1,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "new_unsupported": 0,
+      "mean_ms": 7.2193
+    }
+  },
+  "before": 600,
+  "after": 600,
+  "gained": 0,
+  "lost": 0,
+  "changed": 0,
+  "new_unsupported": [],
+  "new_wrong_outputs": [],
+  "peak_rss_kib": 1097224,
+  "mean_ms": 11.7102,
+  "p95_ms": 28.1799
+}
