@@ -1,0 +1,27 @@
+
+# Zadien Labs: private credentials and local runtime artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+*_Receipt_Key*.bin
+*_Model_Key*.bin
+*_Master_Key*.bin
+*_Private_Key*.bin
+*_License_Key*.bin
+credentials.json
+secrets.json
+secrets/
+private_keys/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.pending-*
